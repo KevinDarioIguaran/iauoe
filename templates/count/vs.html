@@ -1,0 +1,37 @@
+{% extends 'base/base.html' %}
+{% load static %}
+
+{% block content %}
+
+<div class="p-3 sm:p-5">
+    <header class="mb-4 md:mb-6">
+        <div class="flex items-center gap-2 md:gap-3 py-3 md:py-4 text-xs md:text-sm text-[#8B7355] border-b border-[#E8E0D0] mb-4 md:mb-8 overflow-x-auto">
+            <a href="{% url 'blog:index' %}" class="hover:text-[#C65D3B] transition-colors flex-shrink-0">
+                <i class="fa-solid fa-house"></i>
+            </a>
+            <i class="fa-solid fa-chevron-right text-xs flex-shrink-0"></i>
+            <a href="{% url 'count:index' %}" class="hover:text-[#C65D3B] transition-colors flex-shrink-0">Conteo</a>
+            <i class="fa-solid fa-chevron-right text-xs flex-shrink-0"></i>
+            <span class="text-[#5A5048] truncate">Comparación</span>
+        </div>
+    </header>
+
+    {% if calendar_html %}
+    <div class="calendar-container">
+        {{ calendar_html|safe }}
+    </div>
+    {% else %}
+    <div class="flex flex-col items-center justify-center py-16 text-center">
+        <div class="w-16 h-16 rounded-full bg-[#d4af37]/10 flex items-center justify-center mb-4">
+            <i class="fa-solid fa-box-open text-[#d4af37] text-2xl"></i>
+        </div>
+        <h1 class="text-2xl sm:text-3xl md:text-4xl font-display text-[#2c241b] font-medium tracking-tight mb-2">
+            No hay calendario disponible
+        </h1>
+        <p class="text-sm text-[#c65d47]/70 font-display">
+            El calendario aún no ha sido generado para este año
+        </p>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,53 @@
+<div id="modalOverlay" class="fixed hidden inset-0 bg-black/20 z-50 flex items-center justify-center">
+    <div id="modalDialog"
+        class="relative bg-white border border-gray-100 rounded-2xl shadow-lg w-full mx-4 flex flex-col">
+        <div class="flex items-center justify-between p-5 border-b border-gray-200 shrink-0">
+            <h2 id="modalTitle" class="text-base font-medium text-gray-900">
+                Título
+            </h2>
+            <button onclick="closeModal()" class="text-gray-500 hover:text-gray-600 text-xl">
+                ✕
+            </button>
+        </div>
+        <div id="modalBody" class="p-5 overflow-auto flex-1">
+            <div id="modalContent"></div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function openModal(title, templateId, width = 600) {
+        const template = document.getElementById(templateId);
+        const overlay = document.getElementById('modalOverlay');
+        const dialog = document.getElementById('modalDialog');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalContent = document.getElementById('modalContent');
+
+        modalTitle.textContent = title;
+        modalContent.innerHTML = template.innerHTML;
+
+        dialog.style.maxWidth = `${Number(width)}px`;
+        dialog.style.maxHeight = '90vh';
+        dialog.style.height = 'auto';
+
+        overlay.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+        if (typeof stopCamera === 'function') {
+            stopCamera('cameraVideo');
+        }
+
+        const overlay = document.getElementById('modalOverlay');
+        const modalContent = document.getElementById('modalContent');
+
+        overlay.classList.add('hidden');
+
+        if (modalContent) {
+            modalContent.innerHTML = '';
+        }
+
+        document.body.style.overflow = 'auto';
+    }
+</script>

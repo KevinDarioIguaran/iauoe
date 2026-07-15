@@ -1,0 +1,1275 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-05 09:41-0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: blog/models.py:59
+msgid "Borrador"
+msgstr "డ్రాఫ్ట్"
+
+#: blog/models.py:60
+msgid "Publicado"
+msgstr "ప్రచురించబడింది"
+
+#: blog/models.py:65
+msgid "Titulo"
+msgstr "అర్హత"
+
+#: blog/models.py:66
+msgid "Ingrese el titulo del articulo"
+msgstr "వ్యాసం యొక్క శీర్షికను నమోదు చేయండి"
+
+#: blog/models.py:71
+msgid "Slug"
+msgstr "స్లగ్"
+
+#: blog/models.py:72
+msgid ""
+"Ingrese el slug del articulo (se generará automáticamente si se deja en "
+"blanco(si no sabe como generar el slug, deje este campo en blanco))"
+msgstr ""
+"కథనం స్లగ్‌ని నమోదు చేయండి (ఖాళీగా వదిలేస్తే అది స్వయంచాలకంగా "
+"రూపొందించబడుతుంది (స్లగ్‌ను ఎలా రూపొందించాలో మీకు తెలియకపోతే, ఈ ఫీల్డ్‌ను "
+"ఖాళీగా ఉంచండి))"
+
+#: blog/models.py:76
+msgid "Resumen"
+msgstr "సారాంశం"
+
+#: blog/models.py:77
+msgid "Ingrese el resumen del articulo"
+msgstr "వ్యాసం సారాంశాన్ని నమోదు చేయండి"
+
+#: blog/models.py:80
+msgid "Contenido"
+msgstr "కంటెంట్"
+
+#: blog/models.py:81
+msgid "Ingrese el contenido del articulo"
+msgstr "వ్యాసం యొక్క కంటెంట్‌ను నమోదు చేయండి"
+
+#: blog/models.py:87
+msgid "Categoría"
+msgstr "వర్గం"
+
+#: blog/models.py:88
+msgid "Seleccione la categoría del articulo"
+msgstr "వ్యాసం యొక్క వర్గాన్ని ఎంచుకోండి"
+
+#: blog/models.py:93 templates/blog/article_list.html:73
+msgid "Etiquetas"
+msgstr "ట్యాగ్‌లు"
+
+#: blog/models.py:94
+msgid "Seleccione las etiquetas del articulo"
+msgstr "వ్యాసం ట్యాగ్‌లను ఎంచుకోండి"
+
+#: blog/models.py:99
+msgid "Autor"
+msgstr "రచయిత"
+
+#: blog/models.py:100
+msgid "Seleccione el autor del articulo"
+msgstr "వ్యాసం యొక్క రచయితను ఎంచుకోండి"
+
+#: blog/models.py:104
+msgid "Imagen destacada"
+msgstr "ఫీచర్ చేయబడిన చిత్రం"
+
+#: blog/models.py:105
+msgid "Seleccione la imagen destacada del articulo"
+msgstr "కథనం యొక్క ఫీచర్ చేయబడిన చిత్రాన్ని ఎంచుకోండి"
+
+#: blog/models.py:109
+msgid "Imagen 2"
+msgstr "చిత్రం 2"
+
+#: blog/models.py:110
+msgid "Seleccione la imagen 2 del articulo"
+msgstr "వ్యాసం యొక్క చిత్రం 2ని ఎంచుకోండి"
+
+#: blog/models.py:114
+msgid "Imagen 3"
+msgstr "చిత్రం 3"
+
+#: blog/models.py:115
+msgid "Seleccione la imagen 3 del articulo"
+msgstr "వ్యాసం యొక్క చిత్రం 3ని ఎంచుకోండి"
+
+#: blog/models.py:119
+msgid "Archivo PDF"
+msgstr "PDF ఫైల్"
+
+#: blog/models.py:120
+msgid "Seleccione el archivo PDF del articulo"
+msgstr "వ్యాసం యొక్క PDF ఫైల్‌ను ఎంచుకోండి"
+
+#: blog/models.py:126
+msgid "Estado"
+msgstr "రాష్ట్రం"
+
+#: blog/models.py:127
+msgid "Seleccione el estado del articulo(Borrador o Publicado)"
+msgstr "కథనం యొక్క స్థితిని ఎంచుకోండి (డ్రాఫ్ట్ లేదా ప్రచురించబడింది)"
+
+#: blog/models.py:132
+msgid "Visualizaciones"
+msgstr "వీక్షణలు"
+
+#: blog/models.py:133
+msgid "Número de veces que se ha visto el articulo"
+msgstr "కథనాన్ని ఎన్నిసార్లు వీక్షించారు"
+
+#: blog/models.py:137 blog/models.py:203 dictionaries/models.py:60
+msgid "Creado el"
+msgstr "న సృష్టించబడింది"
+
+#: blog/models.py:138
+msgid "Fecha y hora de creación del articulo"
+msgstr "వ్యాసం సృష్టించిన తేదీ మరియు సమయం"
+
+#: blog/models.py:142 dictionaries/models.py:61
+msgid "Actualizado el"
+msgstr "నవీకరించబడింది"
+
+#: blog/models.py:143
+msgid "Fecha y hora de la última actualización del articulo"
+msgstr "కథనం యొక్క చివరి నవీకరణ తేదీ మరియు సమయం"
+
+#: blog/models.py:148
+msgid "Publicado el"
+msgstr "ప్రచురించబడింది"
+
+#: blog/models.py:149
+msgid "Fecha y hora de publicación del articulo"
+msgstr "వ్యాసం ప్రచురణ తేదీ మరియు సమయం"
+
+#: blog/models.py:173
+msgid "Artículo"
+msgstr "వ్యాసం"
+
+#: blog/models.py:174
+msgid "Seleccione el artículo al que pertenece el comentario"
+msgstr "వ్యాఖ్యకు సంబంధించిన కథనాన్ని ఎంచుకోండి"
+
+#: blog/models.py:182 users/models.py:130
+msgid "Usuario"
+msgstr "వినియోగదారు"
+
+#: blog/models.py:183
+msgid "Seleccione el usuario que realiza el comentario"
+msgstr "వ్యాఖ్య చేసిన వినియోగదారుని ఎంచుకోండి"
+
+#: blog/models.py:192
+msgid "Comentario padre"
+msgstr "తండ్రి వ్యాఖ్య"
+
+#: blog/models.py:193
+msgid ""
+"Seleccione el comentario al que responde (dejar en blanco si no es una "
+"respuesta)"
+msgstr ""
+"మీరు ప్రత్యుత్తరం ఇస్తున్న వ్యాఖ్యను ఎంచుకోండి (ప్రత్యుత్తరం కాకపోతే ఖాళీగా "
+"ఉంచండి)"
+
+#: blog/models.py:197
+msgid "Contenido del comentario"
+msgstr "కామెంట్ కంటెంట్"
+
+#: blog/models.py:198
+msgid "Ingrese el contenido del comentario"
+msgstr "వ్యాఖ్య కంటెంట్‌ని నమోదు చేయండి"
+
+#: blog/models.py:204
+msgid "Fecha y hora de creación del comentario"
+msgstr "వ్యాఖ్య సృష్టి తేదీ మరియు సమయం"
+
+#: blog/models.py:209
+msgid "Activo"
+msgstr "ఆస్తి"
+
+#: blog/models.py:210
+msgid "Indica si el comentario está activo"
+msgstr "వ్యాఖ్య సక్రియంగా ఉందో లేదో సూచిస్తుంది"
+
+#: dictionaries/admin.py:34
+msgid "Información Básica"
+msgstr "ప్రాథమిక సమాచారం"
+
+#: dictionaries/admin.py:37
+msgid "Fuente y Estado"
+msgstr "మూలం మరియు రాష్ట్రం"
+
+#: dictionaries/admin.py:40 dictionaries/models.py:18
+#: dictionaries/models.py:140 dictionaries/models.py:197
+#: dictionaries/models.py:256
+msgid "Metadatos"
+msgstr "మెటాడేటా"
+
+#: dictionaries/admin.py:56 dictionaries/admin.py:68
+#: dictionaries/models.py:139 dictionaries/models.py:189
+#: library/texts/models.py:192
+msgid "Texto"
+msgstr "వచనం"
+
+#: dictionaries/models.py:9
+msgid "Raíz"
+msgstr "రూట్"
+
+#: dictionaries/models.py:10
+msgid "Lingüística"
+msgstr "భాషాశాస్త్రం"
+
+#: dictionaries/models.py:11
+msgid "Desconocida"
+msgstr "తెలియదు"
+
+#: dictionaries/models.py:15 library/texts/models.py:71
+#: library/texts/models.py:88 users/forms/register.py:10 utilities/models.py:7
+msgid "Nombre"
+msgstr "పేరు"
+
+#: dictionaries/models.py:16
+msgid "Versión"
+msgstr "వెర్షన్"
+
+#: dictionaries/models.py:17
+msgid "Importado el"
+msgstr "దిగుమతి చేయబడింది"
+
+#: dictionaries/models.py:21 dictionaries/models.py:54
+msgid "Versión de Fuente"
+msgstr "ఫాంట్ వెర్షన్"
+
+#: dictionaries/models.py:22
+msgid "Versiones de Fuente"
+msgstr "ఫాంట్ సంస్కరణలు"
+
+#: dictionaries/models.py:40
+msgid "Hebreo"
+msgstr "హిబ్రూ"
+
+#: dictionaries/models.py:41 library/texts/models.py:17
+msgid "Griego"
+msgstr "గ్రీకు"
+
+#: dictionaries/models.py:44
+msgid "Número Strong"
+msgstr "బలమైన సంఖ్య"
+
+#: dictionaries/models.py:45
+msgid "Número Strong (Entero)"
+msgstr "బలమైన సంఖ్య (పూర్ణాంకం)"
+
+#: dictionaries/models.py:46 library/texts/models.py:65
+#: library/texts/models.py:120 library/texts/models.py:158
+#: library/texts/models.py:191 templates/partials/_sidebar.html:88
+#: utilities/models.py:11
+msgid "Idioma"
+msgstr "భాష"
+
+#: dictionaries/models.py:47
+msgid "Lema"
+msgstr "నినాదం"
+
+#: dictionaries/models.py:48
+msgid "Transliteración"
+msgstr "లిప్యంతరీకరణ"
+
+#: dictionaries/models.py:49
+msgid "Pronunciación"
+msgstr "ఉచ్చారణ"
+
+#: dictionaries/models.py:56
+msgid "Está Activo"
+msgstr "చురుకుగా ఉంది"
+
+#: dictionaries/models.py:57
+msgid "Válido Desde"
+msgstr "నుండి చెల్లుతుంది"
+
+#: dictionaries/models.py:58
+msgid "Válido Hasta"
+msgstr "వరకు చెల్లుతుంది"
+
+#: dictionaries/models.py:59
+msgid "Datos Adicionales"
+msgstr "అదనపు డేటా"
+
+#: dictionaries/models.py:64
+msgid "Entrada Strong"
+msgstr "బలమైన ప్రవేశం"
+
+#: dictionaries/models.py:65
+msgid "Entradas Strong"
+msgstr "బలమైన టిక్కెట్లు"
+
+#: dictionaries/models.py:111
+msgid "El número Strong debe contener al menos un dígito."
+msgstr "బలమైన సంఖ్య తప్పనిసరిగా కనీసం ఒక అంకెను కలిగి ఉండాలి."
+
+#: dictionaries/models.py:123
+msgid "Ya existe una entrada activa con este número Strong e idioma."
+msgstr "ఈ బలమైన సంఖ్య మరియు భాషతో ఇప్పటికే యాక్టివ్ ఎంట్రీ ఉంది."
+
+#: dictionaries/models.py:136 dictionaries/models.py:179
+msgid "Entrada"
+msgstr "ప్రవేశ ద్వారం"
+
+#: dictionaries/models.py:138
+msgid "Fuente"
+msgstr "ఫౌంటెన్"
+
+#: dictionaries/models.py:143
+msgid "Definición"
+msgstr "నిర్వచనం"
+
+#: dictionaries/models.py:144
+msgid "Definiciones"
+msgstr "నిర్వచనాలు"
+
+#: dictionaries/models.py:187
+msgid "Entrada Relacionada"
+msgstr "సంబంధిత ప్రవేశం"
+
+#: dictionaries/models.py:195
+msgid "Tipo"
+msgstr "అబ్బాయి"
+
+#: dictionaries/models.py:200
+msgid "Derivación"
+msgstr "ఉత్పన్నం"
+
+#: dictionaries/models.py:201
+msgid "Derivaciones"
+msgstr "ఉత్పన్నాలు"
+
+#: dictionaries/models.py:228
+msgid "Una derivación debe tener un texto no vacío o una entrada relacionada."
+msgstr ""
+"ఉత్పన్నం తప్పనిసరిగా ఖాళీ కాని వచనం లేదా సంబంధిత ఎంట్రీని కలిగి ఉండాలి."
+
+#: dictionaries/models.py:246
+msgid "Entrada Origen"
+msgstr "మూలం ఎంట్రీ"
+
+#: dictionaries/models.py:252
+msgid "Entrada Destino"
+msgstr "డెస్టినేషన్ ఎంట్రీ"
+
+#: dictionaries/models.py:254
+msgid "Tipo de Relación"
+msgstr "సంబంధం రకం"
+
+#: dictionaries/models.py:255
+msgid "Es Simétrica"
+msgstr "ఇది సౌష్టవంగా ఉంటుంది"
+
+#: dictionaries/models.py:259
+msgid "Relación Léxica"
+msgstr "లెక్సికల్ సంబంధం"
+
+#: dictionaries/models.py:260
+msgid "Relaciones Léxicas"
+msgstr "లెక్సికల్ సంబంధాలు"
+
+#: dictionaries/models.py:281
+msgid "El tipo de relación no debe estar vacío ni contener solo espacios."
+msgstr "సంబంధం రకం ఖాళీగా ఉండకూడదు లేదా ఖాళీలను మాత్రమే కలిగి ఉండకూడదు."
+
+#: library/texts/models.py:10
+msgid "Hebreo bíblico"
+msgstr "బైబిల్ హిబ్రూ"
+
+#: library/texts/models.py:11
+msgid "Forma original en hebreo antiguo"
+msgstr "ప్రాచీన హీబ్రూలో అసలు రూపం"
+
+#: library/texts/models.py:18
+msgid "Forma en griego koiné o Septuaginta"
+msgstr "కోయిన్ గ్రీక్ లేదా సెప్టాజింట్‌లో రూపం"
+
+#: library/texts/models.py:24
+msgid "Arameo"
+msgstr "అరామిక్"
+
+#: library/texts/models.py:25
+msgid "Arameo bíblico (también llamado arameo imperial tardío)"
+msgstr "బైబిల్ అరామిక్ (దీనిని లేట్ ఇంపీరియల్ అరామిక్ అని కూడా పిలుస్తారు)"
+
+#: library/texts/models.py:31
+msgid "Fenicio"
+msgstr "ఫోనీషియన్"
+
+#: library/texts/models.py:32
+msgid "Forma comparativa semítica reconstruida (si existe)"
+msgstr "పునర్నిర్మించిన సెమిటిక్ తులనాత్మక రూపం (ఉన్నట్లయితే)"
+
+#: library/texts/models.py:36 library/texts/models.py:89
+#: library/texts/models.py:122
+msgid "Descripción"
+msgstr "వివరణ"
+
+#: library/texts/models.py:37
+msgid ""
+"Describa quién fue este personaje en las Escrituras (no incluya el nombre)"
+msgstr "లేఖనాలలో ఈ పాత్ర ఎవరిదో వివరించండి (పేరును చేర్చవద్దు)"
+
+#: library/texts/models.py:41
+msgid "Significado"
+msgstr "అర్థం"
+
+#: library/texts/models.py:42
+msgid "Significado del nombre en español (no incluya el nombre)"
+msgstr "స్పానిష్‌లో పేరు యొక్క అర్థం (పేరును చేర్చవద్దు)"
+
+#: library/texts/models.py:45 library/texts/models.py:58
+msgid "Personaje"
+msgstr "పాత్ర"
+
+#: library/texts/models.py:46
+msgid "Personajes"
+msgstr "పాత్రలు"
+
+#: library/texts/models.py:59
+msgid "Personaje al que pertenece la traducción"
+msgstr "అనువాదం ఎవరికి సంబంధించినది"
+
+#: library/texts/models.py:66
+msgid "Idioma de la traducción"
+msgstr "అనువాద భాష"
+
+#: library/texts/models.py:72
+msgid "Nombre del personaje en este idioma"
+msgstr "ఈ భాషలో అక్షరం పేరు"
+
+#: library/texts/models.py:76
+msgid "Traducción de personaje"
+msgstr "అక్షర అనువాదం"
+
+#: library/texts/models.py:77
+msgid "Traducciones de personajes"
+msgstr "అక్షర అనువాదాలు"
+
+#: library/texts/models.py:92 library/texts/models.py:103
+msgid "Catálogo"
+msgstr "కేటలాగ్"
+
+#: library/texts/models.py:93
+msgid "Catálogos"
+msgstr "కేటలాగ్‌లు"
+
+#: library/texts/models.py:101
+msgid "Título en Español"
+msgstr "స్పానిష్‌లో శీర్షిక"
+
+#: library/texts/models.py:104
+msgid "Orden"
+msgstr "ఆర్డర్ చేయండి"
+
+#: library/texts/models.py:108 library/texts/models.py:118
+#: library/texts/models.py:140
+msgid "Libro"
+msgstr "పుస్తకం"
+
+#: library/texts/models.py:109
+msgid "Libros"
+msgstr "పుస్తకాలు"
+
+#: library/texts/models.py:121 library/texts/models.py:159
+msgid "Título"
+msgstr "అర్హత"
+
+#: library/texts/models.py:123 library/texts/models.py:145
+#: templates/library/book_detail.html:48
+msgid "Capítulos"
+msgstr "అధ్యాయాలు"
+
+#: library/texts/models.py:125
+msgid "Traducción del libro"
+msgstr "పుస్తక అనువాదం"
+
+#: library/texts/models.py:126
+msgid "Traducciones de los libros"
+msgstr "పుస్తక అనువాదాలు"
+
+#: library/texts/models.py:141
+msgid "Número"
+msgstr "సంఖ్య"
+
+#: library/texts/models.py:144 library/texts/models.py:156
+#: library/texts/models.py:173 templates/library/chapter_detail.html:23
+#: templates/library/chapter_detail.html:62
+#: templates/library/chapter_detail.html:76 templates/library/search.html:90
+msgid "Capítulo"
+msgstr "అధ్యాయం"
+
+#: library/texts/models.py:162
+msgid "Traducción del capítulo"
+msgstr "అధ్యాయం అనువాదం"
+
+#: library/texts/models.py:163
+msgid "Traducciones de los capítulos"
+msgstr "అధ్యాయ అనువాదాలు"
+
+#: library/texts/models.py:174
+msgid "Versículo"
+msgstr "పద్యం"
+
+#: library/texts/models.py:177 library/texts/models.py:189
+msgid "Verso"
+msgstr "పద్యం"
+
+#: library/texts/models.py:178
+msgid "Versos"
+msgstr "పద్యాలు"
+
+#: library/texts/models.py:195
+msgid "Traducción del verso"
+msgstr "పద్య అనువాదం"
+
+#: library/texts/models.py:196
+msgid "Traducciones de los versos"
+msgstr "పద్యాల అనువాదాలు"
+
+#: templates/account/base_login.html:9
+msgid "Autenticación"
+msgstr "ప్రమాణీకరణ"
+
+#: templates/account/base_login.html:39
+msgid "Enviar"
+msgstr "పంపండి"
+
+#: templates/account/login.html:18 templates/account/register.html:37
+#: users/forms/login.py:6
+msgid "Correo Electrónico"
+msgstr "ఇమెయిల్"
+
+#: templates/account/login.html:22 templates/account/register.html:41
+msgid "tu.correo@proveedor.com"
+msgstr "your.mail@provider.com"
+
+#: templates/account/login.html:29 templates/account/profile.html:85
+#: templates/account/register.html:49 users/forms/change_email.py:20
+#: users/forms/change_email.py:22 users/forms/delete_account.py:25
+#: users/forms/login.py:7 users/forms/register.py:12
+msgid "Contraseña"
+msgstr "పాస్వర్డ్"
+
+#: templates/account/login.html:41 users/forms/login.py:8
+msgid "Recuérdame"
+msgstr "నన్ను గుర్తుంచుకో"
+
+#: templates/account/login.html:54
+msgid "Cancelar"
+msgstr "రద్దు చేయి"
+
+#: templates/account/login.html:58
+msgid "Iniciar Sesión"
+msgstr "లాగిన్ చేయండి"
+
+#: templates/account/login.html:70
+msgid "¿Olvidaste tu contraseña?"
+msgstr "మీ పాస్‌వర్డ్ మర్చిపోయారా?"
+
+#: templates/account/login.html:74
+msgid "¿No tienes cuenta?"
+msgstr "ఖాతా లేదా?"
+
+#: templates/account/login.html:77 templates/account/register.html:80
+msgid "Crear cuenta"
+msgstr "ఖాతాను సృష్టించండి"
+
+#: templates/account/profile.html:5
+msgid "Perfil de Usuario"
+msgstr "వినియోగదారు ప్రొఫైల్"
+
+#: templates/account/profile.html:24
+msgid "Tu perfil"
+msgstr "మీ ప్రొఫైల్"
+
+#: templates/account/profile.html:25
+msgid "Privacidad"
+msgstr "గోప్యత"
+
+#: templates/account/profile.html:34
+msgid " Cambiar foto de perfil"
+msgstr "ప్రొఫైల్ ఫోటో మార్చండి"
+
+#: templates/account/profile.html:40
+msgid "Información de perfil"
+msgstr "ప్రొఫైల్ సమాచారం"
+
+#: templates/account/profile.html:43
+msgid "Nombre de usuario"
+msgstr "వినియోగదారు పేరు"
+
+#: templates/account/profile.html:49
+msgid " Cambiar nombre de usuario"
+msgstr "వినియోగదారు పేరు మార్చండి"
+
+#: templates/account/profile.html:52 templates/account/profile.html:65
+#: templates/account/profile.html:79 templates/account/profile.html:92
+msgid "Editar"
+msgstr "సవరించు"
+
+#: templates/account/profile.html:57 users/forms/change_bio.py:17
+#: users/models.py:119
+msgid "Biografía"
+msgstr "జీవిత చరిత్ర"
+
+#: templates/account/profile.html:62
+msgid " Cambiar biografía"
+msgstr "జీవిత చరిత్రను మార్చండి"
+
+#: templates/account/profile.html:71 users/forms/register.py:9
+msgid "Correo electrónico"
+msgstr "ఇమెయిల్"
+
+#: templates/account/profile.html:76
+msgid " Cambiar correo electrónico"
+msgstr "ఇమెయిల్ మార్చండి"
+
+#: templates/account/profile.html:90
+msgid " Cambiar contraseña"
+msgstr "పాస్వర్డ్ మార్చండి"
+
+#: templates/account/profile.html:102
+msgid "Zona peligrosa"
+msgstr "ప్రమాదకరమైన ప్రాంతం"
+
+#: templates/account/profile.html:107 templates/account/profile.html:112
+msgid "Cerrar sesión"
+msgstr "సైన్ అవుట్ చేయండి"
+
+#: templates/account/profile.html:118
+msgid "Desactivar cuenta"
+msgstr "ఖాతాను నిష్క్రియం చేయండి"
+
+#: templates/account/profile.html:122
+msgid " Desactivar cuenta"
+msgstr "ఖాతాను నిష్క్రియం చేయండి"
+
+#: templates/account/profile.html:124
+msgid "Desactivar"
+msgstr "నిష్క్రియం చేయండి"
+
+#: templates/account/profile.html:130
+msgid "Eliminar cuenta"
+msgstr "ఖాతాను తొలగించండి"
+
+#: templates/account/profile.html:134
+msgid " Eliminar cuenta"
+msgstr "ఖాతాను తొలగించండి"
+
+#: templates/account/profile.html:136
+msgid "Eliminar"
+msgstr "తొలగించు"
+
+#: templates/account/register.html:4
+msgid "Registro de Cuenta"
+msgstr "ఖాతా నమోదు"
+
+#: templates/account/register.html:14 users/forms/change_name.py:14
+#: users/forms/change_name.py:16 users/models.py:49
+msgid "Primer nombre"
+msgstr "మొదటి పేరు"
+
+#: templates/account/register.html:18
+msgid "Tu primer nombre"
+msgstr "మీ మొదటి పేరు"
+
+#: templates/account/register.html:25 users/forms/register.py:11
+msgid "Apellido"
+msgstr "ఇంటిపేరు"
+
+#: templates/account/register.html:29
+msgid "Tu apellido"
+msgstr "మీ ఇంటిపేరు"
+
+#: templates/account/register.html:59 users/forms/register.py:13
+msgid "Confirmar contraseña"
+msgstr "పాస్‌వర్డ్‌ని నిర్ధారించండి"
+
+#: templates/account/register.html:88
+msgid "¿Ya tienes cuenta?"
+msgstr "మీకు ఇప్పటికే ఖాతా ఉందా?"
+
+#: templates/account/register.html:92
+msgid "Iniciar sesión"
+msgstr "లాగిన్ చేయండి"
+
+#: templates/base/base.html:27
+msgid "Toggle sidebar"
+msgstr "సైడ్‌బార్‌ని టోగుల్ చేయండి"
+
+#: templates/blog/article_list.html:12
+msgid "Explorar Artículos"
+msgstr "కథనాలను బ్రౌజ్ చేయండి"
+
+#: templates/blog/article_list.html:16
+msgid "Inicio"
+msgstr "ప్రారంభించండి"
+
+#: templates/blog/article_list.html:24
+#: templates/partials/library/_library_navbar.html:30
+msgid "Buscar"
+msgstr "వెతకండి"
+
+#: templates/blog/article_list.html:29
+msgid "Buscar artículos..."
+msgstr "కథనాలను శోధించండి..."
+
+#: templates/blog/article_list.html:46
+msgid "Categorías"
+msgstr "వర్గాలు"
+
+#: templates/blog/article_list.html:52
+msgid "Todas"
+msgstr "అన్నీ"
+
+#: templates/blog/article_list.html:65
+msgid "Sin categorías."
+msgstr "వర్గాలు లేవు."
+
+#: templates/blog/article_list.html:91
+msgid "Filtrando por:"
+msgstr "దీని ద్వారా ఫిల్టర్ చేస్తోంది:"
+
+#: templates/blog/article_list.html:173
+#: templates/partials/blog/_article_cards.html:49
+#: templates/partials/blog/_hero_article.html:63
+msgid "Leer"
+msgstr "చదవండి"
+
+#: templates/blog/article_list.html:181
+msgid "No se encontraron artículos."
+msgstr "అంశాలు ఏవీ కనుగొనబడలేదు."
+
+#: templates/count/index.html:13
+msgid "Conteo"
+msgstr "లెక్కించు"
+
+#: templates/count/index.html:20
+msgid "vs. Gregoriano"
+msgstr "వర్సెస్ గ్రెగోరియన్"
+
+#: templates/count/index.html:25
+msgid "Descargar PDF"
+msgstr "PDFని డౌన్‌లోడ్ చేయండి"
+
+#: templates/count/index.html:41
+msgid "No hay calendario disponible"
+msgstr "క్యాలెండర్ అందుబాటులో లేదు"
+
+#: templates/count/index.html:44
+msgid "El calendario aún no ha sido generado para este año"
+msgstr "ఈ సంవత్సరానికి సంబంధించిన క్యాలెండర్ ఇంకా రూపొందించబడలేదు"
+
+#: templates/library/book_detail.html:4 templates/library/index.html:5
+#: templates/partials/_sidebar.html:25
+msgid "Biblioteca"
+msgstr "లైబ్రరీ"
+
+#: templates/library/book_detail.html:31
+msgid "cap."
+msgstr "అధ్యాయం"
+
+#: templates/library/chapter_detail.html:31
+msgid "versos"
+msgstr "పద్యాలు"
+
+#: templates/library/search.html:3
+msgid "Búsqueda - Biblioteca"
+msgstr "శోధన - లైబ్రరీ"
+
+#: templates/library/search.html:18
+msgid "Resultados para"
+msgstr "కోసం ఫలితాలు"
+
+#: templates/library/search.html:48
+msgid "Sin resultados"
+msgstr "ఫలితాలు లేవు"
+
+#: templates/library/search.html:50
+msgid "No hay coincidencias para"
+msgstr "కోసం మ్యాచ్‌లు లేవు"
+
+#: templates/library/search.html:53
+msgid "Verifica la ortografía o prueba con otra referencia."
+msgstr "మీ అక్షరక్రమాన్ని తనిఖీ చేయండి లేదా మరొక సూచనను ప్రయత్నించండి."
+
+#: templates/library/search.html:65
+msgid "Consejos de búsqueda"
+msgstr "శోధన చిట్కాలు"
+
+#: templates/library/search.html:75
+msgid "Libro completo"
+msgstr "పూర్తి పుస్తకం"
+
+#: templates/library/search.html:77 templates/library/search.html:92
+#: templates/library/search.html:107
+msgid "Escribe"
+msgstr "వ్రాస్తాడు"
+
+#: templates/library/search.html:105
+msgid "Versículo específico"
+msgstr "నిర్దిష్ట పద్యం"
+
+#: templates/partials/_footer.html:7
+msgid "De libre uso"
+msgstr "ఉపయోగించడానికి ఉచితం"
+
+#: templates/partials/_footer.html:11
+msgid "Códex"
+msgstr "కోడెక్స్"
+
+#: templates/partials/_footer.html:12
+msgid "Targum"
+msgstr "టార్గమ్"
+
+#: templates/partials/_footer.html:13
+msgid "Biblia"
+msgstr "బైబిల్"
+
+#: templates/partials/_footer.html:14
+msgid "Blog"
+msgstr "బ్లాగు"
+
+#: templates/partials/_sidebar.html:34
+msgid "Diccionario"
+msgstr "నిఘంటువు"
+
+#: templates/partials/_sidebar.html:43
+msgid "Estudiar"
+msgstr "చదువు"
+
+#: templates/partials/_sidebar.html:52
+#: templates/partials/blog/_hero_article.html:7
+msgid "Blog & Noticias"
+msgstr "బ్లాగ్ & వార్తలు"
+
+#: templates/partials/_sidebar.html:61
+msgid "Calendario"
+msgstr "క్యాలెండర్"
+
+#: templates/partials/_sidebar.html:70
+msgid "Arqueología"
+msgstr "ఆర్కియాలజీ"
+
+#: templates/partials/_sidebar.html:79
+msgid "Mi cuenta"
+msgstr "నా ఖాతా"
+
+#: templates/partials/blog/_article_cards.html:57
+msgid "No hay artículos adicionales para mostrar."
+msgstr "ప్రదర్శించడానికి అదనపు అంశాలు ఏవీ లేవు."
+
+#: templates/partials/blog/_hero_article.html:11
+msgid "Ver todos"
+msgstr "అన్నీ చూడండి"
+
+#: templates/partials/blog/_hero_article.html:73
+msgid "No hay artículos publicados"
+msgstr "ప్రచురించబడిన కథనాలు లేవు"
+
+#: templates/partials/blog/_hero_article.html:74
+msgid "Vuelve pronto para descubrir nuevos hallazgos."
+msgstr "కొత్త అన్వేషణల కోసం త్వరలో తిరిగి తనిఖీ చేయండి."
+
+#: templates/partials/blog/_news_list.html:5
+msgid "Últimas Noticias"
+msgstr "తాజా వార్తలు"
+
+#: templates/partials/blog/_news_list.html:38
+msgid "No hay noticias recientes."
+msgstr "ఇటీవలి వార్తలేమీ లేవు."
+
+#: templates/partials/library/_book_list.html:6
+msgid "Todos"
+msgstr "అన్నీ"
+
+#: templates/partials/library/_library_navbar.html:12
+msgid "Libro, capítulo:verso (Ej: Génesis 1:1)"
+msgstr "పుస్తకం, అధ్యాయం:వచనం (ఉదా: ఆదికాండము 1:1)"
+
+#: templates/partials/library/_library_navbar.html:19
+msgid "Todos los catálogos"
+msgstr "అన్ని కేటలాగ్‌లు"
+
+#: templates/partials/library/_library_navbar.html:41
+msgid "Lista de Libros"
+msgstr "పుస్తకాల జాబితా"
+
+#: users/admin.py:10
+msgid "Aplicación"
+msgstr "అప్లికేషన్"
+
+#: users/forms/Change_profile_photo_privacy.py:7
+msgid "Pública"
+msgstr "పబ్లిక్"
+
+#: users/forms/Change_profile_photo_privacy.py:8
+msgid "Privada"
+msgstr "ప్రైవేట్"
+
+#: users/forms/Change_profile_photo_privacy.py:15
+msgid "Privacidad de la foto de perfil"
+msgstr "ప్రొఫైల్ ఫోటో గోప్యత"
+
+#: users/forms/change_bio.py:15
+msgid "Escribe tu biografía aquí..."
+msgstr "మీ జీవిత చరిత్రను ఇక్కడ వ్రాయండి..."
+
+#: users/forms/change_bio.py:18
+msgid "La biografía debe tener al menos 5 caracteres."
+msgstr "బయో తప్పనిసరిగా కనీసం 5 అక్షరాలు ఉండాలి."
+
+#: users/forms/change_email.py:13
+msgid "nuevo@email.com"
+msgstr "new@email.com"
+
+#: users/forms/change_email.py:15
+msgid "Nuevo correo electrónico"
+msgstr "కొత్త ఇమెయిల్"
+
+#: users/forms/change_email.py:24
+msgid "Debes confirmar tu contraseña para cambiar tu correo."
+msgstr ""
+"మీ ఇమెయిల్‌ను మార్చడానికి మీరు తప్పనిసరిగా మీ పాస్‌వర్డ్‌ను నిర్ధారించాలి."
+
+#: users/forms/change_email.py:36
+msgid "Este es tu correo actual. Usa uno diferente."
+msgstr "ఇది మీ ప్రస్తుత ఇమెయిల్. వేరొక దానిని ఉపయోగించండి."
+
+#: users/forms/change_email.py:41 users/models.py:43
+msgid "Este correo electrónico ya está registrado."
+msgstr "ఈ ఇమెయిల్ ఇప్పటికే నమోదు చేయబడింది."
+
+#: users/forms/change_email.py:50
+msgid "La contraseña es obligatoria."
+msgstr "పాస్వర్డ్ అవసరం."
+
+#: users/forms/change_email.py:53
+msgid "La contraseña es incorrecta."
+msgstr "పాస్వర్డ్ తప్పు."
+
+#: users/forms/change_name.py:18 users/models.py:52
+msgid "El primer nombre debe tener al menos 2 caracteres."
+msgstr "మొదటి పేరు తప్పనిసరిగా కనీసం 2 అక్షరాలు ఉండాలి."
+
+#: users/forms/change_name.py:21
+msgid "El primer nombre solo debe contener letras, espacios y guiones."
+msgstr "మొదటి పేరు అక్షరాలు, ఖాళీలు మరియు హైఫన్‌లను మాత్రమే కలిగి ఉండాలి."
+
+#: users/forms/change_name.py:30 users/forms/change_name.py:32
+#: users/models.py:59
+msgid "Primer apellido"
+msgstr "మొదటి ఇంటిపేరు"
+
+#: users/forms/change_name.py:34
+msgid "El apellido debe tener al menos 2 caracteres."
+msgstr "చివరి పేరు తప్పనిసరిగా కనీసం 2 అక్షరాలు ఉండాలి."
+
+#: users/forms/change_name.py:37
+msgid "El apellido solo debe contener letras, espacios y guiones."
+msgstr "చివరి పేరు అక్షరాలు, ఖాళీలు మరియు హైఫన్‌లను మాత్రమే కలిగి ఉండాలి."
+
+#: users/forms/change_password.py:13 users/forms/change_password.py:15
+msgid "Contraseña actual"
+msgstr "ప్రస్తుత పాస్వర్డ్"
+
+#: users/forms/change_password.py:21 users/forms/change_password.py:23
+msgid "Nueva contraseña"
+msgstr "కొత్త పాస్‌వర్డ్"
+
+#: users/forms/change_password.py:25
+msgid "Mínimo 8 caracteres, debe incluir mayúscula, minúscula y número."
+msgstr ""
+"కనీసం 8 అక్షరాలు, తప్పనిసరిగా పెద్ద అక్షరం, చిన్న అక్షరం మరియు సంఖ్యను కలిగి"
+" ఉండాలి."
+
+#: users/forms/change_password.py:30
+msgid "Confirma tu nueva contraseña"
+msgstr "మీ కొత్త పాస్‌వర్డ్‌ను నిర్ధారించండి"
+
+#: users/forms/change_password.py:32
+msgid "Confirmar nueva contraseña"
+msgstr "కొత్త పాస్‌వర్డ్‌ను నిర్ధారించండి"
+
+#: users/forms/change_password.py:44
+msgid "La contraseña actual es incorrecta."
+msgstr "ప్రస్తుత పాస్‌వర్డ్ తప్పు."
+
+#: users/forms/change_password.py:53
+msgid "La nueva contraseña es igual a la actual."
+msgstr "కొత్త పాస్‌వర్డ్ ప్రస్తుత పాస్‌వర్డ్‌గానే ఉంది."
+
+#: users/forms/change_password.py:60
+msgid "La contraseña no cumple los requisitos de seguridad."
+msgstr "పాస్‌వర్డ్ భద్రతా అవసరాలకు అనుగుణంగా లేదు."
+
+#: users/forms/change_password.py:70
+msgid "Debes confirmar la nueva contraseña."
+msgstr "మీరు తప్పనిసరిగా కొత్త పాస్‌వర్డ్‌ను నిర్ధారించాలి."
+
+#: users/forms/change_password.py:73
+msgid "Las contraseñas no coinciden."
+msgstr "పాస్‌వర్డ్‌లు సరిపోలడం లేదు."
+
+#: users/forms/change_profile_photo.py:15
+msgid "Foto de perfil"
+msgstr "ప్రొఫైల్ ఫోటో"
+
+#: users/forms/deactivate_account.py:10
+msgid "Escribe DESACTIVAR para confirmar"
+msgstr "నిర్ధారించడానికి DEACTIVATE అని టైప్ చేయండి"
+
+#: users/forms/deactivate_account.py:12 users/forms/delete_account.py:12
+msgid "Confirmación"
+msgstr "నిర్ధారణ"
+
+#: users/forms/deactivate_account.py:13
+msgid ""
+"Tu cuenta será desactivada pero podrás reactivarla después. Escribe "
+"\"DESACTIVAR\" para confirmar."
+msgstr ""
+"మీ ఖాతా డీయాక్టివేట్ చేయబడుతుంది కానీ మీరు దానిని తర్వాత మళ్లీ యాక్టివేట్ "
+"చేయవచ్చు. నిర్ధారించడానికి \"DEACTIVATE\" అని టైప్ చేయండి."
+
+#: users/forms/deactivate_account.py:16
+msgid "Debes escribir exactamente \"DESACTIVAR\" para confirmar."
+msgstr "నిర్ధారించడానికి మీరు ఖచ్చితంగా \"DEACTIVATE\" అని టైప్ చేయాలి."
+
+#: users/forms/delete_account.py:10
+msgid "Escribe ELIMINAR CUENTA para confirmar"
+msgstr "నిర్ధారించడానికి ఖాతా తొలగించు అని టైప్ చేయండి"
+
+#: users/forms/delete_account.py:13
+msgid "Esta acción es irreversible. Escribe \"ELIMINAR CUENTA\" para confirmar."
+msgstr ""
+"ఈ చర్య తిరుగులేనిది. నిర్ధారించడానికి \"ఖాతాను తొలగించు\" అని టైప్ చేయండి."
+
+#: users/forms/delete_account.py:16
+msgid "Debes escribir exactamente \"ELIMINAR CUENTA\" para confirmar."
+msgstr "నిర్ధారించడానికి మీరు ఖచ్చితంగా \"ఖాతాను తొలగించు\" అని టైప్ చేయాలి."
+
+#: users/forms/delete_account.py:23
+msgid "Ingresa tu contraseña para confirmar"
+msgstr "నిర్ధారించడానికి మీ పాస్‌వర్డ్‌ను నమోదు చేయండి"
+
+#: users/forms/delete_account.py:39
+msgid "Contraseña incorrecta."
+msgstr "పాస్‌వర్డ్ తప్పు."
+
+#: users/forms/login.py:27
+msgid "Credenciales inválidas"
+msgstr "చెల్లని ఆధారాలు"
+
+#: users/forms/register.py:18
+msgid "Este correo ya está registrado"
+msgstr "ఈ ఇమెయిల్ ఇప్పటికే నమోదు చేయబడింది"
+
+#: users/forms/register.py:24
+msgid "El nombre debe tener al menos 2 caracteres"
+msgstr "పేరు తప్పనిసరిగా కనీసం 2 అక్షరాలు ఉండాలి"
+
+#: users/forms/register.py:30
+msgid "El apellido debe tener al menos 2 caracteres"
+msgstr "చివరి పేరు తప్పనిసరిగా కనీసం 2 అక్షరాలు ఉండాలి"
+
+#: users/forms/register.py:38
+msgid "Las contraseñas no coinciden"
+msgstr "పాస్‌వర్డ్‌లు సరిపోలడం లేదు"
+
+#: users/models.py:15
+msgid "El usuario debe tener un correo electrónico."
+msgstr "వినియోగదారు తప్పనిసరిగా ఇమెయిల్ కలిగి ఉండాలి."
+
+#: users/models.py:29
+msgid "El superusuario debe tener is_staff=True."
+msgstr "సూపర్‌యూజర్ తప్పనిసరిగా is_staff=Trueని కలిగి ఉండాలి."
+
+#: users/models.py:31
+msgid "El superusuario debe tener is_superuser=True."
+msgstr "సూపర్యూజర్ తప్పనిసరిగా is_superuser=Trueని కలిగి ఉండాలి."
+
+#: users/models.py:37
+msgid "ID"
+msgstr "ID"
+
+#: users/models.py:37
+msgid "ID del usuario"
+msgstr "వినియోగదారు ID"
+
+#: users/models.py:50
+msgid "Primer nombre del usuario."
+msgstr "వినియోగదారు మొదటి పేరు."
+
+#: users/models.py:60
+msgid "Primer apellido del usuario."
+msgstr "వినియోగదారు మొదటి చివరి పేరు."
+
+#: users/models.py:62
+msgid "El primer apellido debe tener al menos 2 caracteres."
+msgstr "మొదటి చివరి పేరు తప్పనిసరిగా కనీసం 2 అక్షరాలు ఉండాలి."
+
+#: users/models.py:73
+msgid ""
+"El número de teléfono debe ser en el formato: '+999999999'. Hasta 15 dígitos"
+" permitidos."
+msgstr ""
+"ఫోన్ నంబర్ తప్పనిసరిగా ఈ ఫార్మాట్‌లో ఉండాలి: '+999999999'. గరిష్టంగా 15 "
+"అంకెలు అనుమతించబడతాయి."
+
+#: users/models.py:76
+msgid "Número de teléfono en formato internacional."
+msgstr "అంతర్జాతీయ ఆకృతిలో టెలిఫోన్ నంబర్."
+
+#: users/models.py:83
+msgid "Imagen de perfil"
+msgstr "ప్రొఫైల్ చిత్రం"
+
+#: users/models.py:84
+msgid "Imagen de perfil del usuario."
+msgstr "వినియోగదారు ప్రొఫైల్ చిత్రం."
+
+#: users/models.py:89
+msgid "¿Imagen de perfil pública?"
+msgstr "పబ్లిక్ ప్రొఫైల్ ఫోటో?"
+
+#: users/models.py:90
+msgid "Determina si la imagen de perfil es visible para otros usuarios."
+msgstr "ప్రొఫైల్ చిత్రం ఇతర వినియోగదారులకు కనిపిస్తుందో లేదో నిర్ణయిస్తుంది."
+
+#: users/models.py:93
+msgid "¿Cuenta verificada?"
+msgstr "ధృవీకరించబడిన ఖాతా?"
+
+#: users/models.py:95
+msgid "¿Activo?"
+msgstr "ఆస్తి?"
+
+#: users/models.py:96
+msgid "¿Es staff?"
+msgstr "ఇది సిబ్బందినా?"
+
+#: users/models.py:100
+msgid "groups"
+msgstr "సమూహాలు"
+
+#: users/models.py:102
+msgid "The groups this user belongs to."
+msgstr "ఈ వినియోగదారుకు చెందిన సమూహాలు."
+
+#: users/models.py:109
+msgid "user permissions"
+msgstr "వినియోగదారు అనుమతులు"
+
+#: users/models.py:111
+msgid "Specific permissions for this user."
+msgstr "ఈ వినియోగదారు కోసం నిర్దిష్ట అనుమతులు."
+
+#: users/models.py:120
+msgid "Una breve descripción sobre el usuario."
+msgstr "వినియోగదారు గురించి సంక్షిప్త వివరణ."
+
+#: users/models.py:131
+msgid "Usuarios"
+msgstr "వినియోగదారులు"
+
+#: users/models.py:153
+msgid "Usuario pendiente"
+msgstr "పెండింగ్‌లో ఉన్న వినియోగదారు"
+
+#: users/models.py:154
+msgid "Usuarios pendientes"
+msgstr "పెండింగ్ వినియోగదారులు"
+
+#: users/models.py:202
+msgid "Código de cambio de correo electrónico"
+msgstr "ఇమెయిల్ కోడ్ మార్చండి"
+
+#: users/models.py:203
+msgid "Códigos de cambio de correo electrónico"
+msgstr "ఇమెయిల్ కోడ్‌లను మార్చండి"
+
+#: users/tasks.py:129
+msgid "Confirm your new email address"
+msgstr "మీ కొత్త ఇమెయిల్ చిరునామాను నిర్ధారించండి"
+
+#: users/views.py:112 users/views.py:118 users/views.py:126 users/views.py:133
+#: users/views.py:150
+msgid "The link is not valid or has already been used."
+msgstr "లింక్ చెల్లదు లేదా ఇప్పటికే ఉపయోగించబడింది."
+
+#: utilities/models.py:6 utilities/models.py:9
+msgid "Código"
+msgstr "కోడ్"
+
+#: utilities/models.py:8
+msgid "RTL"
+msgstr "RTL"
+
+#: utilities/models.py:12
+msgid "Idiomas"
+msgstr "భాషలు"
+
+#: utilities/validators.py:40
+msgid "Archivo no válido."
+msgstr "చెల్లని ఫైల్."
+
+#: utilities/validators.py:44
+#, python-format
+msgid "%(name)s: Tipo de archivo no permitido."
+msgstr "%(name)s: ఫైల్ రకం అనుమతించబడదు."
+
+#: utilities/validators.py:49
+#, python-format
+msgid "%(name)s: El archivo no tiene extensión."
+msgstr "%(name)s: ఫైల్‌కు పొడిగింపు లేదు."
+
+#: utilities/validators.py:56
+#, python-format
+msgid "%(name)s: Extensión no permitida (%(exts)s)."
+msgstr "%(name)s: పొడిగింపు అనుమతించబడదు (%(exts)s)."
+
+#: utilities/validators.py:64
+#, python-format
+msgid "%(name)s: Excede el tamaño máximo permitido (%(max)s MB)."
+msgstr "%(name)s: అనుమతించబడిన గరిష్ట పరిమాణాన్ని మించిపోయింది (%(max)s MB)."
+
+#: utilities/validators.py:82
+#, python-format
+msgid "%(name)s: Formato no permitido (%(fmt)s)."
+msgstr "%(name)s: ఫార్మాట్ అనుమతించబడదు (%(fmt)s)."
+
+#: utilities/validators.py:91
+#, python-format
+msgid "%(name)s: La extensión no coincide con el formato real (%(fmt)s)."
+msgstr "%(name)s: పొడిగింపు వాస్తవ ఆకృతికి (%(fmt)s) సరిపోలడం లేదు."
+
+#: utilities/validators.py:99
+#, python-format
+msgid "%(name)s: Dimensiones demasiado grandes (%(w)sx%(h)s)."
+msgstr "%(name)s: కొలతలు చాలా పెద్దవి (%(w)sx%(h)s)."
+
+#: utilities/validators.py:111
+#, python-format
+msgid "%(name)s: Archivo inválido o corrupto."
+msgstr "%(name)s: చెల్లని లేదా పాడైన ఫైల్."

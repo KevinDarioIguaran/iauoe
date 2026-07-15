@@ -1,0 +1,338 @@
+{
+  "language": "Azerbaijani",
+  "code": "az",
+  "rtl": false,
+  "country_code": "az",
+  "book-details": [
+    {
+      "id": 1,
+      "title": "Yaradılış",
+      "description": "Kainatın və bəşəriyyətin mənşəyi, o cümlədən yaradılış, süqut, daşqın və xalqların səpələnməsindən bəhs edir. İlahi əhdin başlanğıcını və Misirdə İsrail xalqının qurulmasını göstərən patriarxlar İbrahim, İshaq, Yaqub və Yusifin hekayəsi ilə davam edir."
+    },
+    {
+      "id": 2,
+      "title": "Çıxış",
+      "description": "İsrailin Misirdəki zülmündən, Musanın çağırışından, bəlalardan, ölkədən çıxışından və Qırmızı dənizi keçməsindən bəhs edir. Sinayda bağlanan əhdi, Qanunun verilməsini və məskənin tikintisini Allahın Öz xalqı arasında mövcudluğunun simvolu kimi təsvir edir."
+    },
+    {
+      "id": 3,
+      "title": "Levililər",
+      "description": "İsrailin dini sistemini inkişaf etdirir: qurbanlar, Levili kahinlik, təmizlik qanunları və müqəddəslik kodları. İnsanların Allaha necə yaxınlaşmalı və Onun üçün ayrı-ayrılıqda yaşamalıdırlar."
+    },
+    {
+      "id": 4,
+      "title": "Nömrələr",
+      "description": "İnsanların siyahıya alınmasını, qəbilə təşkilatını və səhrada qırx illik səyahətini qeyd edir. Üsyanları, cəzaları və itaətsizliyə baxmayaraq Allahın sədaqətini nəql edir."
+    },
+    {
+      "id": 5,
+      "title": "Qanunun təkrarı",
+      "description": "Kənana girməzdən əvvəl Musanın son çıxışları. Qanunu təkrarlayır, əhdi təsdiq edir və itaətə çağırır, xeyir-dua və lənətlər barədə xəbərdarlıq edir."
+    },
+    {
+      "id": 6,
+      "title": "Joshua",
+      "description": "Yeşuanın rəhbərliyi altında Kənanın hərbi fəthini, patriarxlara verilən vədlərin yerinə yetirilməsini və ərazinin qəbilələr arasında bölüşdürülməsini təsvir edir."
+    },
+    {
+      "id": 7,
+      "title": "Hakimlər",
+      "description": "İsrailin dəfələrlə bütpərəstliyə düşdüyü mənəvi və siyasi anarxiya dövrünü təqdim edir. Allah günahın, zülmün və bərpanın təkrarlanan dövrəsində xilaskarlar kimi hakimləri qaldırır."
+    },
+    {
+      "id": 8,
+      "title": "Rut",
+      "description": "Hakimlərin dövründə çəkilən film, sadiqliyi sayəsində Allahın xalqına inteqrasiya edən və padşah Davudun əcdadına çevrilən Moavlı qadının hekayəsindən bəhs edir."
+    },
+    {
+      "id": 9,
+      "title": "1 Şamuel",
+      "description": "İsrailin monarxiyaya keçidini qeyd edir. Şamuelin xidməti, Şaulun padşahlığı və Davudun Allahın seçdiyi əsas fiqur kimi yüksəlişindən bəhs edir."
+    },
+    {
+      "id": 10,
+      "title": "2 Şamuel",
+      "description": "Davudun vahid İsrail üzərində hökmranlığını, fəthlərini, Qüdsün paytaxt kimi qurulmasını və ailə və milli nəticələrə səbəb olan şəxsi uğursuzluqlarını təsvir edir."
+    },
+    {
+      "id": 11,
+      "title": "1 Krallar",
+      "description": "Süleymanın hakimiyyətini, məbədin tikintisini və müdrikliyini xatırladır. Onun ölümündən sonra səltənət İsrail (şimalda) və Yəhudada (cənubda) bölünür."
+    },
+    {
+      "id": 12,
+      "title": "2 Kral",
+      "description": "İsrailin (e.ə. 722) və Yəhudanın (e.ə. 586) süqutuna səbəb olan və sürgünlə nəticələnən bütpərəstliyi və mənəvi tənəzzülü vurğulayaraq hər iki krallığın tarixini izləyir."
+    },
+    {
+      "id": 13,
+      "title": "1 Salnamələr",
+      "description": "Adəmdən Davuda qədər tarixin teoloji baxışı, şəcərə, məbəd və ibadət üzərində vurğulanır."
+    },
+    {
+      "id": 14,
+      "title": "2 Salnamələr",
+      "description": "Yəhudanın Süleymandan sürgünə qədər olan tarixini xatırlayır, məbədə sadiqliyə və dini islahatlara diqqət yetirir."
+    },
+    {
+      "id": 15,
+      "title": "Ezra",
+      "description": "Fars fərmanı ilə Babil sürgünündən qayıtmağı, məbədin yenidən qurulmasını və ibadətlərin bərpasını təsvir edir."
+    },
+    {
+      "id": 16,
+      "title": "Nehemya",
+      "description": "Qüds divarlarının yenidən qurulmasından və milli kimliyi bərpa etmək üçün sosial və mənəvi islahatlardan bəhs edir."
+    },
+    {
+      "id": 17,
+      "title": "Ester",
+      "description": "Fars İmperiyasında qurulan bu, Esterin müdaxiləsi ilə yəhudi xalqının məhv olmaqdan necə qorunduğunu göstərir."
+    },
+    {
+      "id": 18,
+      "title": "İş",
+      "description": "Poetik dialoqlar vasitəsilə ağrı, ədalət və Allahın hökmranlığı arasındakı əlaqəni şübhə altına alan saleh insanın əzabını araşdırır."
+    },
+    {
+      "id": 19,
+      "title": "Zəbur",
+      "description": "İsrailin ruhani həyatını əks etdirən həmd, mərsiyə, yalvarış və minnətdarlığı əhatə edən 150 məzmur toplusu."
+    },
+    {
+      "id": 20,
+      "title": "atalar sözləri",
+      "description": "Ehtiyatlı, ədalətli və Allah qorxusu ilə necə yaşamağı öyrədən praktiki hikmət əsasən Süleymana aid edilirdi."
+    },
+    {
+      "id": 21,
+      "title": "Vaiz",
+      "description": "Allahsız həyatın puçluğu və həqiqi məqsədin axtarışı haqqında ekzistensial düşüncə."
+    },
+    {
+      "id": 22,
+      "title": "Süleymanın mahnısı",
+      "description": "İnsan sevgisini, ehtirasını və öhdəlik daxilində yaxınlığı tərənnüm edən lirik şeir."
+    },
+    {
+      "id": 23,
+      "title": "Yeşaya",
+      "description": "Aşşur dövründəki peyğəmbərliklər mühakimə xəbərdarlığını bərpa və gələcək Məsih vədləri ilə birləşdirdi."
+    },
+    {
+      "id": 24,
+      "title": "Yeremya",
+      "description": "Yəhudanın son günlərində peyğəmbərlik xidməti, Yerusəlimin süqutunu və sürgünü, yeni əhd vədini elan edir."
+    },
+    {
+      "id": 25,
+      "title": "Mərsiyələr",
+      "description": "Babil işğalından sonra Qüdsün dağıdılmasından mərsiyə tutan beş şeir."
+    },
+    {
+      "id": 26,
+      "title": "Ezekel",
+      "description": "Sürgündə verilən peyğəmbərliklər və simvolik görüntülər, o cümlədən hökm, bərpa və gələcək məbəd."
+    },
+    {
+      "id": 27,
+      "title": "Daniel",
+      "description": "Babildə sədaqət hekayələri və imperiyalar və son zamanlar haqqında apokaliptik görüntülər."
+    },
+    {
+      "id": 28,
+      "title": "Huşə",
+      "description": "Peyğəmbərin evliliyindən İsrailin vəfasızlığının və Allahın möhkəm sevgisinin simvolu kimi istifadə edir."
+    },
+    {
+      "id": 29,
+      "title": "Joel",
+      "description": "Çəyirtkə bəlasını hökm obrazı kimi təsvir edir və tövbəyə çağırır."
+    },
+    {
+      "id": 30,
+      "title": "Amos",
+      "description": "Sosial ədalətsizliyi və yalançı dindarlığı pisləyən şimal krallığının peyğəmbəri."
+    },
+    {
+      "id": 31,
+      "title": "Obadiah",
+      "description": "Edomun zorakılığına və qüruruna qarşı peyğəmbərlik."
+    },
+    {
+      "id": 32,
+      "title": "Yunus",
+      "description": "Peyğəmbərin Ninevaya olan missiyasını və Allahın başqa millətlərə olan mərhəmətini izah edir."
+    },
+    {
+      "id": 33,
+      "title": "Mika",
+      "description": "Sosial korrupsiyanı pisləyir və gələcək bərpanı və Məsihi elan edir."
+    },
+    {
+      "id": 34,
+      "title": "Nahum",
+      "description": "İlahi ədalət aktı kimi Ninevanın qəti süqutunu elan edir."
+    },
+    {
+      "id": 35,
+      "title": "Habakkuk",
+      "description": "Şər problemi haqqında Allahla dialoq, imanın cavab olduğu qənaətinə gəlmək."
+    },
+    {
+      "id": 36,
+      "title": "Sefanya",
+      "description": "Rəbbin günü haqqında xəbərdarlıq edir və bərpa üçün ümid verir."
+    },
+    {
+      "id": 37,
+      "title": "Haggai",
+      "description": "Sürgündən sonra xalqı məbədi yenidən qurmağa çağırır."
+    },
+    {
+      "id": 38,
+      "title": "Zəkəriyyə",
+      "description": "Sürgündən sonrakı dövrdə simvolik baxışlar və məsihçi vədlər."
+    },
+    {
+      "id": 39,
+      "title": "Malaki",
+      "description": "Ruhani pozğunluğu pisləyən və qabaqcıl bir elçinin gəlişini elan edən sonuncu OT peyğəmbəri."
+    },
+    {
+      "id": 40,
+      "title": "Metyu",
+      "description": "İsanı məsihçi peyğəmbərliklərin yerinə yetirilməsi kimi təqdim edən yəhudilərə yönəlmiş bir müjdə."
+    },
+    {
+      "id": 41,
+      "title": "Mark",
+      "description": "İsanın hərəkətlərini, möcüzələrini və səlahiyyətlərini vurğulayan qısa müjdə."
+    },
+    {
+      "id": 42,
+      "title": "Luka",
+      "description": "İsanın şəfqətini və onun universal missiyasını vurğulayan nizamlı hesabat."
+    },
+    {
+      "id": 43,
+      "title": "John",
+      "description": "İsanı mücəssəmə Kəlamı və əbədi həyatın mənbəyi kimi təqdim edən teoloji müjdə."
+    },
+    {
+      "id": 44,
+      "title": "Hərəkətlər",
+      "description": "İlk kilsənin tarixi, Müqəddəs Ruhun işi və Müjdənin Yerusəlimdən Romaya yayılması."
+    },
+    {
+      "id": 45,
+      "title": "Romalılar",
+      "description": "Günah, lütf və imanla bəraət haqqında teoloji traktat."
+    },
+    {
+      "id": 46,
+      "title": "1 Korinflilərə",
+      "description": "Korinfdəki kilsədəki bölünmələri, əxlaqi problemləri və doktrinal problemləri həll edir."
+    },
+    {
+      "id": 47,
+      "title": "2 Korinflilər",
+      "description": "Apostol xidmətinin müdafiəsi və barışığa çağırış."
+    },
+    {
+      "id": 48,
+      "title": "Qalatiyalılar",
+      "description": "Qanunçuluq üzərində Məsihdə azadlığı vurğulayır."
+    },
+    {
+      "id": 49,
+      "title": "Efeslilər",
+      "description": "Kilsəni Məsihin bədəni və möminlərin birliyi kimi təsvir edir."
+    },
+    {
+      "id": 50,
+      "title": "Filippililər",
+      "description": "Həbsxanada yazılan, əzmkarlığa sövq edən sevinc məktubu."
+    },
+    {
+      "id": 51,
+      "title": "Koloslular",
+      "description": "Məsihin aliliyini hər şeydən ucaldır."
+    },
+    {
+      "id": 52,
+      "title": "1 Saloniklilər",
+      "description": "Məsihin ikinci gəlişinə ümid haqqında öyrədir."
+    },
+    {
+      "id": 53,
+      "title": "2 Saloniklilər",
+      "description": "Axırzamanla bağlı anlaşılmazlıqlara aydınlıq gətirir."
+    },
+    {
+      "id": 54,
+      "title": "1 Timotey",
+      "description": "Kilsənin təşkili üçün təlimatlar."
+    },
+    {
+      "id": 55,
+      "title": "2 Timotey",
+      "description": "Paulun sədaqətə çağıran son mesajı."
+    },
+    {
+      "id": 56,
+      "title": "Titus",
+      "description": "Sağlam liderlik yaratmaq üçün məsləhətlər."
+    },
+    {
+      "id": 57,
+      "title": "Filimon",
+      "description": "Bağışlanma və barışıq haqqında şəxsi məktub."
+    },
+    {
+      "id": 58,
+      "title": "İbranilər",
+      "description": "Məsihi Köhnə Əhdin yerinə yetirilməsi kimi təqdim edir."
+    },
+    {
+      "id": 59,
+      "title": "James",
+      "description": "Fəal, praktik imana diqqət yetirin."
+    },
+    {
+      "id": 60,
+      "title": "1 Peter",
+      "description": "Əzab içində təsəlli və nəsihət."
+    },
+    {
+      "id": 61,
+      "title": "2 Peter",
+      "description": "Saxta müəllimlərə qarşı xəbərdarlıq."
+    },
+    {
+      "id": 62,
+      "title": "1 Yəhya",
+      "description": "Həqiqi imanın sübutu kimi sevgi."
+    },
+    {
+      "id": 63,
+      "title": "2 Yəhya",
+      "description": "Həqiqətdə qalmaq üçün nəsihət."
+    },
+    {
+      "id": 64,
+      "title": "3 Yəhya",
+      "description": "Qonaqpərvərlik nümunəsi və qürurun tənqidi."
+    },
+    {
+      "id": 65,
+      "title": "Jude",
+      "description": "İnamı müdafiə etməyə çağırış."
+    },
+    {
+      "id": 66,
+      "title": "Vəhylər",
+      "description": "Xeyir və şər arasındakı son qarşıdurmanın, Allahın hökmünün və Məsihin yenilənmiş yaradılışla qəti qələbəsinin vəhyləri."
+    }
+  ]
+}

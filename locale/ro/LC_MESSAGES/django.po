@@ -1,0 +1,1275 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-05 09:40-0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1?0:(((n%100>19)||((n%100==0)&&(n!=0)))?2:1));\n"
+
+#: blog/models.py:59
+msgid "Borrador"
+msgstr "Proiect"
+
+#: blog/models.py:60
+msgid "Publicado"
+msgstr "Publicat"
+
+#: blog/models.py:65
+msgid "Titulo"
+msgstr "Calificare"
+
+#: blog/models.py:66
+msgid "Ingrese el titulo del articulo"
+msgstr "Introduceți titlul articolului"
+
+#: blog/models.py:71
+msgid "Slug"
+msgstr "Melc"
+
+#: blog/models.py:72
+msgid ""
+"Ingrese el slug del articulo (se generará automáticamente si se deja en "
+"blanco(si no sabe como generar el slug, deje este campo en blanco))"
+msgstr ""
+"Introduceți slug-ul articolului (va fi generat automat dacă este lăsat "
+"necompletat (dacă nu știți cum să generați slug-ul, lăsați acest câmp "
+"necompletat))"
+
+#: blog/models.py:76
+msgid "Resumen"
+msgstr "Rezumat"
+
+#: blog/models.py:77
+msgid "Ingrese el resumen del articulo"
+msgstr "Introduceți rezumatul articolului"
+
+#: blog/models.py:80
+msgid "Contenido"
+msgstr "Conţinut"
+
+#: blog/models.py:81
+msgid "Ingrese el contenido del articulo"
+msgstr "Introduceți conținutul articolului"
+
+#: blog/models.py:87
+msgid "Categoría"
+msgstr "Categorie"
+
+#: blog/models.py:88
+msgid "Seleccione la categoría del articulo"
+msgstr "Selectați categoria articolului"
+
+#: blog/models.py:93 templates/blog/article_list.html:73
+msgid "Etiquetas"
+msgstr "Etichete"
+
+#: blog/models.py:94
+msgid "Seleccione las etiquetas del articulo"
+msgstr "Selectați etichetele articolului"
+
+#: blog/models.py:99
+msgid "Autor"
+msgstr "Autor"
+
+#: blog/models.py:100
+msgid "Seleccione el autor del articulo"
+msgstr "Selectați autorul articolului"
+
+#: blog/models.py:104
+msgid "Imagen destacada"
+msgstr "Imagine prezentată"
+
+#: blog/models.py:105
+msgid "Seleccione la imagen destacada del articulo"
+msgstr "Selectați imaginea prezentată a articolului"
+
+#: blog/models.py:109
+msgid "Imagen 2"
+msgstr "Imaginea 2"
+
+#: blog/models.py:110
+msgid "Seleccione la imagen 2 del articulo"
+msgstr "Selectați imaginea 2 a articolului"
+
+#: blog/models.py:114
+msgid "Imagen 3"
+msgstr "Imaginea 3"
+
+#: blog/models.py:115
+msgid "Seleccione la imagen 3 del articulo"
+msgstr "Selectați imaginea 3 a articolului"
+
+#: blog/models.py:119
+msgid "Archivo PDF"
+msgstr "Fișier PDF"
+
+#: blog/models.py:120
+msgid "Seleccione el archivo PDF del articulo"
+msgstr "Selectați fișierul PDF al articolului"
+
+#: blog/models.py:126
+msgid "Estado"
+msgstr "Stat"
+
+#: blog/models.py:127
+msgid "Seleccione el estado del articulo(Borrador o Publicado)"
+msgstr "Selectați starea articolului (schiță sau publicat)"
+
+#: blog/models.py:132
+msgid "Visualizaciones"
+msgstr "Vizualizări"
+
+#: blog/models.py:133
+msgid "Número de veces que se ha visto el articulo"
+msgstr "De câte ori a fost vizualizat articolul"
+
+#: blog/models.py:137 blog/models.py:203 dictionaries/models.py:60
+msgid "Creado el"
+msgstr "Creat pe"
+
+#: blog/models.py:138
+msgid "Fecha y hora de creación del articulo"
+msgstr "Data și ora creării articolului"
+
+#: blog/models.py:142 dictionaries/models.py:61
+msgid "Actualizado el"
+msgstr "Actualizat pe"
+
+#: blog/models.py:143
+msgid "Fecha y hora de la última actualización del articulo"
+msgstr "Data și ora ultimei actualizări a articolului"
+
+#: blog/models.py:148
+msgid "Publicado el"
+msgstr "Publicat pe"
+
+#: blog/models.py:149
+msgid "Fecha y hora de publicación del articulo"
+msgstr "Data și ora publicării articolului"
+
+#: blog/models.py:173
+msgid "Artículo"
+msgstr "Articol"
+
+#: blog/models.py:174
+msgid "Seleccione el artículo al que pertenece el comentario"
+msgstr "Selectați articolul căruia îi aparține comentariul"
+
+#: blog/models.py:182 users/models.py:130
+msgid "Usuario"
+msgstr "Utilizator"
+
+#: blog/models.py:183
+msgid "Seleccione el usuario que realiza el comentario"
+msgstr "Selectați utilizatorul care a făcut comentariul"
+
+#: blog/models.py:192
+msgid "Comentario padre"
+msgstr "Comentariul tatălui"
+
+#: blog/models.py:193
+msgid ""
+"Seleccione el comentario al que responde (dejar en blanco si no es una "
+"respuesta)"
+msgstr ""
+"Selectați comentariul la care răspundeți (lăsați necompletat dacă nu este un"
+" răspuns)"
+
+#: blog/models.py:197
+msgid "Contenido del comentario"
+msgstr "Comentează conținutul"
+
+#: blog/models.py:198
+msgid "Ingrese el contenido del comentario"
+msgstr "Introduceți conținutul comentariului"
+
+#: blog/models.py:204
+msgid "Fecha y hora de creación del comentario"
+msgstr "Data și ora creării comentariului"
+
+#: blog/models.py:209
+msgid "Activo"
+msgstr "Atu"
+
+#: blog/models.py:210
+msgid "Indica si el comentario está activo"
+msgstr "Indică dacă comentariul este activ"
+
+#: dictionaries/admin.py:34
+msgid "Información Básica"
+msgstr "Informații de bază"
+
+#: dictionaries/admin.py:37
+msgid "Fuente y Estado"
+msgstr "Sursă și stat"
+
+#: dictionaries/admin.py:40 dictionaries/models.py:18
+#: dictionaries/models.py:140 dictionaries/models.py:197
+#: dictionaries/models.py:256
+msgid "Metadatos"
+msgstr "Metadate"
+
+#: dictionaries/admin.py:56 dictionaries/admin.py:68
+#: dictionaries/models.py:139 dictionaries/models.py:189
+#: library/texts/models.py:192
+msgid "Texto"
+msgstr "Text"
+
+#: dictionaries/models.py:9
+msgid "Raíz"
+msgstr "Rădăcină"
+
+#: dictionaries/models.py:10
+msgid "Lingüística"
+msgstr "Lingvistică"
+
+#: dictionaries/models.py:11
+msgid "Desconocida"
+msgstr "Necunoscut"
+
+#: dictionaries/models.py:15 library/texts/models.py:71
+#: library/texts/models.py:88 users/forms/register.py:10 utilities/models.py:7
+msgid "Nombre"
+msgstr "Nume"
+
+#: dictionaries/models.py:16
+msgid "Versión"
+msgstr "Versiune"
+
+#: dictionaries/models.py:17
+msgid "Importado el"
+msgstr "Importat pe"
+
+#: dictionaries/models.py:21 dictionaries/models.py:54
+msgid "Versión de Fuente"
+msgstr "Versiunea fontului"
+
+#: dictionaries/models.py:22
+msgid "Versiones de Fuente"
+msgstr "Versiuni de font"
+
+#: dictionaries/models.py:40
+msgid "Hebreo"
+msgstr "ebraică"
+
+#: dictionaries/models.py:41 library/texts/models.py:17
+msgid "Griego"
+msgstr "greacă"
+
+#: dictionaries/models.py:44
+msgid "Número Strong"
+msgstr "Numărul lui Strong"
+
+#: dictionaries/models.py:45
+msgid "Número Strong (Entero)"
+msgstr "Numărul lui Strong (întreg)"
+
+#: dictionaries/models.py:46 library/texts/models.py:65
+#: library/texts/models.py:120 library/texts/models.py:158
+#: library/texts/models.py:191 templates/partials/_sidebar.html:88
+#: utilities/models.py:11
+msgid "Idioma"
+msgstr "Limbă"
+
+#: dictionaries/models.py:47
+msgid "Lema"
+msgstr "Motto"
+
+#: dictionaries/models.py:48
+msgid "Transliteración"
+msgstr "Transliterare"
+
+#: dictionaries/models.py:49
+msgid "Pronunciación"
+msgstr "Pronunţie"
+
+#: dictionaries/models.py:56
+msgid "Está Activo"
+msgstr "este activ"
+
+#: dictionaries/models.py:57
+msgid "Válido Desde"
+msgstr "Valabil de la"
+
+#: dictionaries/models.py:58
+msgid "Válido Hasta"
+msgstr "Valabil până la"
+
+#: dictionaries/models.py:59
+msgid "Datos Adicionales"
+msgstr "Date suplimentare"
+
+#: dictionaries/models.py:64
+msgid "Entrada Strong"
+msgstr "Intrare puternică"
+
+#: dictionaries/models.py:65
+msgid "Entradas Strong"
+msgstr "Bilete puternice"
+
+#: dictionaries/models.py:111
+msgid "El número Strong debe contener al menos un dígito."
+msgstr "Numărul puternic trebuie să conțină cel puțin o cifră."
+
+#: dictionaries/models.py:123
+msgid "Ya existe una entrada activa con este número Strong e idioma."
+msgstr "Există deja o intrare activă cu acest număr puternic și limba."
+
+#: dictionaries/models.py:136 dictionaries/models.py:179
+msgid "Entrada"
+msgstr "Intrare"
+
+#: dictionaries/models.py:138
+msgid "Fuente"
+msgstr "Fântână"
+
+#: dictionaries/models.py:143
+msgid "Definición"
+msgstr "Definiţie"
+
+#: dictionaries/models.py:144
+msgid "Definiciones"
+msgstr "Definiții"
+
+#: dictionaries/models.py:187
+msgid "Entrada Relacionada"
+msgstr "Intrare aferentă"
+
+#: dictionaries/models.py:195
+msgid "Tipo"
+msgstr "Tip"
+
+#: dictionaries/models.py:200
+msgid "Derivación"
+msgstr "Derivare"
+
+#: dictionaries/models.py:201
+msgid "Derivaciones"
+msgstr "Derivații"
+
+#: dictionaries/models.py:228
+msgid "Una derivación debe tener un texto no vacío o una entrada relacionada."
+msgstr "O derivație trebuie să aibă un text nevid sau o intrare asociată."
+
+#: dictionaries/models.py:246
+msgid "Entrada Origen"
+msgstr "Intrarea originii"
+
+#: dictionaries/models.py:252
+msgid "Entrada Destino"
+msgstr "Intrare în destinație"
+
+#: dictionaries/models.py:254
+msgid "Tipo de Relación"
+msgstr "Tipul de relație"
+
+#: dictionaries/models.py:255
+msgid "Es Simétrica"
+msgstr "Este simetric"
+
+#: dictionaries/models.py:259
+msgid "Relación Léxica"
+msgstr "Relația lexicală"
+
+#: dictionaries/models.py:260
+msgid "Relaciones Léxicas"
+msgstr "Relații lexicale"
+
+#: dictionaries/models.py:281
+msgid "El tipo de relación no debe estar vacío ni contener solo espacios."
+msgstr "Tipul de relație nu trebuie să fie gol sau să conțină doar spații."
+
+#: library/texts/models.py:10
+msgid "Hebreo bíblico"
+msgstr "ebraică biblică"
+
+#: library/texts/models.py:11
+msgid "Forma original en hebreo antiguo"
+msgstr "Forma originală în ebraica veche"
+
+#: library/texts/models.py:18
+msgid "Forma en griego koiné o Septuaginta"
+msgstr "Formă în greacă koine sau Septuagintă"
+
+#: library/texts/models.py:24
+msgid "Arameo"
+msgstr "aramaică"
+
+#: library/texts/models.py:25
+msgid "Arameo bíblico (también llamado arameo imperial tardío)"
+msgstr "Aramaica biblică (numită și aramaica imperială târzie)"
+
+#: library/texts/models.py:31
+msgid "Fenicio"
+msgstr "fenician"
+
+#: library/texts/models.py:32
+msgid "Forma comparativa semítica reconstruida (si existe)"
+msgstr "Forma comparativă semitică reconstruită (dacă există)"
+
+#: library/texts/models.py:36 library/texts/models.py:89
+#: library/texts/models.py:122
+msgid "Descripción"
+msgstr "Descriere"
+
+#: library/texts/models.py:37
+msgid ""
+"Describa quién fue este personaje en las Escrituras (no incluya el nombre)"
+msgstr ""
+"Descrieți cine a fost acest personaj în scripturi (nu includeți numele)"
+
+#: library/texts/models.py:41
+msgid "Significado"
+msgstr "Sens"
+
+#: library/texts/models.py:42
+msgid "Significado del nombre en español (no incluya el nombre)"
+msgstr "Semnificația numelui în spaniolă (nu includeți numele)"
+
+#: library/texts/models.py:45 library/texts/models.py:58
+msgid "Personaje"
+msgstr "Caracter"
+
+#: library/texts/models.py:46
+msgid "Personajes"
+msgstr "Personaje"
+
+#: library/texts/models.py:59
+msgid "Personaje al que pertenece la traducción"
+msgstr "Personaj căruia îi aparține traducerea"
+
+#: library/texts/models.py:66
+msgid "Idioma de la traducción"
+msgstr "Limba de traducere"
+
+#: library/texts/models.py:72
+msgid "Nombre del personaje en este idioma"
+msgstr "Numele personajului în această limbă"
+
+#: library/texts/models.py:76
+msgid "Traducción de personaje"
+msgstr "Traducerea caracterelor"
+
+#: library/texts/models.py:77
+msgid "Traducciones de personajes"
+msgstr "Traducerile de caractere"
+
+#: library/texts/models.py:92 library/texts/models.py:103
+msgid "Catálogo"
+msgstr "Catalog"
+
+#: library/texts/models.py:93
+msgid "Catálogos"
+msgstr "Cataloagele"
+
+#: library/texts/models.py:101
+msgid "Título en Español"
+msgstr "Titlul în spaniolă"
+
+#: library/texts/models.py:104
+msgid "Orden"
+msgstr "Comanda"
+
+#: library/texts/models.py:108 library/texts/models.py:118
+#: library/texts/models.py:140
+msgid "Libro"
+msgstr "Carte"
+
+#: library/texts/models.py:109
+msgid "Libros"
+msgstr "Cărți"
+
+#: library/texts/models.py:121 library/texts/models.py:159
+msgid "Título"
+msgstr "Calificare"
+
+#: library/texts/models.py:123 library/texts/models.py:145
+#: templates/library/book_detail.html:48
+msgid "Capítulos"
+msgstr "Capitole"
+
+#: library/texts/models.py:125
+msgid "Traducción del libro"
+msgstr "Traducerea cărții"
+
+#: library/texts/models.py:126
+msgid "Traducciones de los libros"
+msgstr "Traduceri de carte"
+
+#: library/texts/models.py:141
+msgid "Número"
+msgstr "Număr"
+
+#: library/texts/models.py:144 library/texts/models.py:156
+#: library/texts/models.py:173 templates/library/chapter_detail.html:23
+#: templates/library/chapter_detail.html:62
+#: templates/library/chapter_detail.html:76 templates/library/search.html:90
+msgid "Capítulo"
+msgstr "Capitol"
+
+#: library/texts/models.py:162
+msgid "Traducción del capítulo"
+msgstr "Traducerea capitolului"
+
+#: library/texts/models.py:163
+msgid "Traducciones de los capítulos"
+msgstr "Traduceri capitole"
+
+#: library/texts/models.py:174
+msgid "Versículo"
+msgstr "Verset"
+
+#: library/texts/models.py:177 library/texts/models.py:189
+msgid "Verso"
+msgstr "Verset"
+
+#: library/texts/models.py:178
+msgid "Versos"
+msgstr "Versuri"
+
+#: library/texts/models.py:195
+msgid "Traducción del verso"
+msgstr "traducere în versuri"
+
+#: library/texts/models.py:196
+msgid "Traducciones de los versos"
+msgstr "Traduceri ale versurilor"
+
+#: templates/account/base_login.html:9
+msgid "Autenticación"
+msgstr "Autentificare"
+
+#: templates/account/base_login.html:39
+msgid "Enviar"
+msgstr "Trimite"
+
+#: templates/account/login.html:18 templates/account/register.html:37
+#: users/forms/login.py:6
+msgid "Correo Electrónico"
+msgstr "E-mail"
+
+#: templates/account/login.html:22 templates/account/register.html:41
+msgid "tu.correo@proveedor.com"
+msgstr "your.mail@provider.com"
+
+#: templates/account/login.html:29 templates/account/profile.html:85
+#: templates/account/register.html:49 users/forms/change_email.py:20
+#: users/forms/change_email.py:22 users/forms/delete_account.py:25
+#: users/forms/login.py:7 users/forms/register.py:12
+msgid "Contraseña"
+msgstr "Parolă"
+
+#: templates/account/login.html:41 users/forms/login.py:8
+msgid "Recuérdame"
+msgstr "Ține-mă minte"
+
+#: templates/account/login.html:54
+msgid "Cancelar"
+msgstr "Anula"
+
+#: templates/account/login.html:58
+msgid "Iniciar Sesión"
+msgstr "Log in"
+
+#: templates/account/login.html:70
+msgid "¿Olvidaste tu contraseña?"
+msgstr "Ați uitat parola?"
+
+#: templates/account/login.html:74
+msgid "¿No tienes cuenta?"
+msgstr "Nu ai un cont?"
+
+#: templates/account/login.html:77 templates/account/register.html:80
+msgid "Crear cuenta"
+msgstr "Creează cont"
+
+#: templates/account/profile.html:5
+msgid "Perfil de Usuario"
+msgstr "Profil utilizator"
+
+#: templates/account/profile.html:24
+msgid "Tu perfil"
+msgstr "Profilul dvs"
+
+#: templates/account/profile.html:25
+msgid "Privacidad"
+msgstr "Confidențialitate"
+
+#: templates/account/profile.html:34
+msgid " Cambiar foto de perfil"
+msgstr "Schimbați fotografia de profil"
+
+#: templates/account/profile.html:40
+msgid "Información de perfil"
+msgstr "Informații de profil"
+
+#: templates/account/profile.html:43
+msgid "Nombre de usuario"
+msgstr "Nume utilizator"
+
+#: templates/account/profile.html:49
+msgid " Cambiar nombre de usuario"
+msgstr "Schimbați numele de utilizator"
+
+#: templates/account/profile.html:52 templates/account/profile.html:65
+#: templates/account/profile.html:79 templates/account/profile.html:92
+msgid "Editar"
+msgstr "Edita"
+
+#: templates/account/profile.html:57 users/forms/change_bio.py:17
+#: users/models.py:119
+msgid "Biografía"
+msgstr "Biografie"
+
+#: templates/account/profile.html:62
+msgid " Cambiar biografía"
+msgstr "Schimbați biografia"
+
+#: templates/account/profile.html:71 users/forms/register.py:9
+msgid "Correo electrónico"
+msgstr "E-mail"
+
+#: templates/account/profile.html:76
+msgid " Cambiar correo electrónico"
+msgstr "Schimbați adresa de e-mail"
+
+#: templates/account/profile.html:90
+msgid " Cambiar contraseña"
+msgstr "Schimbaţi parola"
+
+#: templates/account/profile.html:102
+msgid "Zona peligrosa"
+msgstr "Zona periculoasa"
+
+#: templates/account/profile.html:107 templates/account/profile.html:112
+msgid "Cerrar sesión"
+msgstr "Sign out"
+
+#: templates/account/profile.html:118
+msgid "Desactivar cuenta"
+msgstr "Dezactivați contul"
+
+#: templates/account/profile.html:122
+msgid " Desactivar cuenta"
+msgstr "Dezactivați contul"
+
+#: templates/account/profile.html:124
+msgid "Desactivar"
+msgstr "Dezactivați"
+
+#: templates/account/profile.html:130
+msgid "Eliminar cuenta"
+msgstr "Ștergeți contul"
+
+#: templates/account/profile.html:134
+msgid " Eliminar cuenta"
+msgstr "Ștergeți contul"
+
+#: templates/account/profile.html:136
+msgid "Eliminar"
+msgstr "Elimina"
+
+#: templates/account/register.html:4
+msgid "Registro de Cuenta"
+msgstr "Înregistrarea contului"
+
+#: templates/account/register.html:14 users/forms/change_name.py:14
+#: users/forms/change_name.py:16 users/models.py:49
+msgid "Primer nombre"
+msgstr "Prenume"
+
+#: templates/account/register.html:18
+msgid "Tu primer nombre"
+msgstr "prenumele tău"
+
+#: templates/account/register.html:25 users/forms/register.py:11
+msgid "Apellido"
+msgstr "Nume"
+
+#: templates/account/register.html:29
+msgid "Tu apellido"
+msgstr "Numele tău de familie"
+
+#: templates/account/register.html:59 users/forms/register.py:13
+msgid "Confirmar contraseña"
+msgstr "Confirmați parola"
+
+#: templates/account/register.html:88
+msgid "¿Ya tienes cuenta?"
+msgstr "Ai deja un cont?"
+
+#: templates/account/register.html:92
+msgid "Iniciar sesión"
+msgstr "Log in"
+
+#: templates/base/base.html:27
+msgid "Toggle sidebar"
+msgstr "Comutați bara laterală"
+
+#: templates/blog/article_list.html:12
+msgid "Explorar Artículos"
+msgstr "Răsfoiți articole"
+
+#: templates/blog/article_list.html:16
+msgid "Inicio"
+msgstr "Început"
+
+#: templates/blog/article_list.html:24
+#: templates/partials/library/_library_navbar.html:30
+msgid "Buscar"
+msgstr "Caută"
+
+#: templates/blog/article_list.html:29
+msgid "Buscar artículos..."
+msgstr "Căutați articole..."
+
+#: templates/blog/article_list.html:46
+msgid "Categorías"
+msgstr "Categorii"
+
+#: templates/blog/article_list.html:52
+msgid "Todas"
+msgstr "Toate"
+
+#: templates/blog/article_list.html:65
+msgid "Sin categorías."
+msgstr "Fără categorii."
+
+#: templates/blog/article_list.html:91
+msgid "Filtrando por:"
+msgstr "Filtrarea după:"
+
+#: templates/blog/article_list.html:173
+#: templates/partials/blog/_article_cards.html:49
+#: templates/partials/blog/_hero_article.html:63
+msgid "Leer"
+msgstr "Citire"
+
+#: templates/blog/article_list.html:181
+msgid "No se encontraron artículos."
+msgstr "Nu s-au găsit articole."
+
+#: templates/count/index.html:13
+msgid "Conteo"
+msgstr "Conta"
+
+#: templates/count/index.html:20
+msgid "vs. Gregoriano"
+msgstr "vs. Gregorian"
+
+#: templates/count/index.html:25
+msgid "Descargar PDF"
+msgstr "Descărcați PDF"
+
+#: templates/count/index.html:41
+msgid "No hay calendario disponible"
+msgstr "Nu există calendar disponibil"
+
+#: templates/count/index.html:44
+msgid "El calendario aún no ha sido generado para este año"
+msgstr "Calendarul nu a fost încă generat pentru acest an"
+
+#: templates/library/book_detail.html:4 templates/library/index.html:5
+#: templates/partials/_sidebar.html:25
+msgid "Biblioteca"
+msgstr "Bibliotecă"
+
+#: templates/library/book_detail.html:31
+msgid "cap."
+msgstr "cap."
+
+#: templates/library/chapter_detail.html:31
+msgid "versos"
+msgstr "versuri"
+
+#: templates/library/search.html:3
+msgid "Búsqueda - Biblioteca"
+msgstr "Căutare - Bibliotecă"
+
+#: templates/library/search.html:18
+msgid "Resultados para"
+msgstr "Rezultate pentru"
+
+#: templates/library/search.html:48
+msgid "Sin resultados"
+msgstr "Niciun rezultat"
+
+#: templates/library/search.html:50
+msgid "No hay coincidencias para"
+msgstr "Nu sunt meciuri pentru"
+
+#: templates/library/search.html:53
+msgid "Verifica la ortografía o prueba con otra referencia."
+msgstr "Verificați-vă ortografia sau încercați o altă referință."
+
+#: templates/library/search.html:65
+msgid "Consejos de búsqueda"
+msgstr "Sfaturi de căutare"
+
+#: templates/library/search.html:75
+msgid "Libro completo"
+msgstr "Carte completa"
+
+#: templates/library/search.html:77 templates/library/search.html:92
+#: templates/library/search.html:107
+msgid "Escribe"
+msgstr "Scrie"
+
+#: templates/library/search.html:105
+msgid "Versículo específico"
+msgstr "Vers specific"
+
+#: templates/partials/_footer.html:7
+msgid "De libre uso"
+msgstr "Gratuit de utilizat"
+
+#: templates/partials/_footer.html:11
+msgid "Códex"
+msgstr "Codex"
+
+#: templates/partials/_footer.html:12
+msgid "Targum"
+msgstr "Targum"
+
+#: templates/partials/_footer.html:13
+msgid "Biblia"
+msgstr "Biblie"
+
+#: templates/partials/_footer.html:14
+msgid "Blog"
+msgstr "blog"
+
+#: templates/partials/_sidebar.html:34
+msgid "Diccionario"
+msgstr "Dicţionar"
+
+#: templates/partials/_sidebar.html:43
+msgid "Estudiar"
+msgstr "Studiu"
+
+#: templates/partials/_sidebar.html:52
+#: templates/partials/blog/_hero_article.html:7
+msgid "Blog & Noticias"
+msgstr "Blog și știri"
+
+#: templates/partials/_sidebar.html:61
+msgid "Calendario"
+msgstr "Calendaristic"
+
+#: templates/partials/_sidebar.html:70
+msgid "Arqueología"
+msgstr "Arheologie"
+
+#: templates/partials/_sidebar.html:79
+msgid "Mi cuenta"
+msgstr "Contul meu"
+
+#: templates/partials/blog/_article_cards.html:57
+msgid "No hay artículos adicionales para mostrar."
+msgstr "Nu există elemente suplimentare de afișat."
+
+#: templates/partials/blog/_hero_article.html:11
+msgid "Ver todos"
+msgstr "Vezi toate"
+
+#: templates/partials/blog/_hero_article.html:73
+msgid "No hay artículos publicados"
+msgstr "Nu sunt articole publicate"
+
+#: templates/partials/blog/_hero_article.html:74
+msgid "Vuelve pronto para descubrir nuevos hallazgos."
+msgstr "Reveniți în curând pentru descoperiri noi."
+
+#: templates/partials/blog/_news_list.html:5
+msgid "Últimas Noticias"
+msgstr "Cele mai recente știri"
+
+#: templates/partials/blog/_news_list.html:38
+msgid "No hay noticias recientes."
+msgstr "Nu există știri recente."
+
+#: templates/partials/library/_book_list.html:6
+msgid "Todos"
+msgstr "Toate"
+
+#: templates/partials/library/_library_navbar.html:12
+msgid "Libro, capítulo:verso (Ej: Génesis 1:1)"
+msgstr "Cartea, capitolul:versetul (Ex: Geneza 1:1)"
+
+#: templates/partials/library/_library_navbar.html:19
+msgid "Todos los catálogos"
+msgstr "Toate cataloagele"
+
+#: templates/partials/library/_library_navbar.html:41
+msgid "Lista de Libros"
+msgstr "Lista de cărți"
+
+#: users/admin.py:10
+msgid "Aplicación"
+msgstr "Aplicație"
+
+#: users/forms/Change_profile_photo_privacy.py:7
+msgid "Pública"
+msgstr "Public"
+
+#: users/forms/Change_profile_photo_privacy.py:8
+msgid "Privada"
+msgstr "Privat"
+
+#: users/forms/Change_profile_photo_privacy.py:15
+msgid "Privacidad de la foto de perfil"
+msgstr "Confidențialitatea fotografiei de profil"
+
+#: users/forms/change_bio.py:15
+msgid "Escribe tu biografía aquí..."
+msgstr "Scrie-ti biografia aici..."
+
+#: users/forms/change_bio.py:18
+msgid "La biografía debe tener al menos 5 caracteres."
+msgstr "Biografia trebuie să aibă cel puțin 5 caractere."
+
+#: users/forms/change_email.py:13
+msgid "nuevo@email.com"
+msgstr "nou@email.com"
+
+#: users/forms/change_email.py:15
+msgid "Nuevo correo electrónico"
+msgstr "E-mail nou"
+
+#: users/forms/change_email.py:24
+msgid "Debes confirmar tu contraseña para cambiar tu correo."
+msgstr "Trebuie să vă confirmați parola pentru a vă schimba adresa de e-mail."
+
+#: users/forms/change_email.py:36
+msgid "Este es tu correo actual. Usa uno diferente."
+msgstr "Acesta este e-mailul dvs. actual. Folosiți unul diferit."
+
+#: users/forms/change_email.py:41 users/models.py:43
+msgid "Este correo electrónico ya está registrado."
+msgstr "Acest e-mail este deja înregistrat."
+
+#: users/forms/change_email.py:50
+msgid "La contraseña es obligatoria."
+msgstr "Parola este necesară."
+
+#: users/forms/change_email.py:53
+msgid "La contraseña es incorrecta."
+msgstr "Parola este incorectă."
+
+#: users/forms/change_name.py:18 users/models.py:52
+msgid "El primer nombre debe tener al menos 2 caracteres."
+msgstr "Prenumele trebuie să aibă cel puțin 2 caractere."
+
+#: users/forms/change_name.py:21
+msgid "El primer nombre solo debe contener letras, espacios y guiones."
+msgstr "Prenumele trebuie să conțină numai litere, spații și cratime."
+
+#: users/forms/change_name.py:30 users/forms/change_name.py:32
+#: users/models.py:59
+msgid "Primer apellido"
+msgstr "Primul nume de familie"
+
+#: users/forms/change_name.py:34
+msgid "El apellido debe tener al menos 2 caracteres."
+msgstr "Numele de familie trebuie să aibă cel puțin 2 caractere."
+
+#: users/forms/change_name.py:37
+msgid "El apellido solo debe contener letras, espacios y guiones."
+msgstr "Numele de familie trebuie să conțină numai litere, spații și cratime."
+
+#: users/forms/change_password.py:13 users/forms/change_password.py:15
+msgid "Contraseña actual"
+msgstr "Parola actuală"
+
+#: users/forms/change_password.py:21 users/forms/change_password.py:23
+msgid "Nueva contraseña"
+msgstr "Parolă Nouă"
+
+#: users/forms/change_password.py:25
+msgid "Mínimo 8 caracteres, debe incluir mayúscula, minúscula y número."
+msgstr ""
+"Minim 8 caractere, trebuie să includă litere mari, minuscule și cifre."
+
+#: users/forms/change_password.py:30
+msgid "Confirma tu nueva contraseña"
+msgstr "Confirmați noua parolă"
+
+#: users/forms/change_password.py:32
+msgid "Confirmar nueva contraseña"
+msgstr "Confirmați noua parolă"
+
+#: users/forms/change_password.py:44
+msgid "La contraseña actual es incorrecta."
+msgstr "Parola curentă este incorectă."
+
+#: users/forms/change_password.py:53
+msgid "La nueva contraseña es igual a la actual."
+msgstr "Noua parolă este aceeași cu cea actuală."
+
+#: users/forms/change_password.py:60
+msgid "La contraseña no cumple los requisitos de seguridad."
+msgstr "Parola nu îndeplinește cerințele de securitate."
+
+#: users/forms/change_password.py:70
+msgid "Debes confirmar la nueva contraseña."
+msgstr "Trebuie să confirmați noua parolă."
+
+#: users/forms/change_password.py:73
+msgid "Las contraseñas no coinciden."
+msgstr "Parolele nu se potrivesc."
+
+#: users/forms/change_profile_photo.py:15
+msgid "Foto de perfil"
+msgstr "poza de profil"
+
+#: users/forms/deactivate_account.py:10
+msgid "Escribe DESACTIVAR para confirmar"
+msgstr "Tastați DEACTIVATE pentru a confirma"
+
+#: users/forms/deactivate_account.py:12 users/forms/delete_account.py:12
+msgid "Confirmación"
+msgstr "Confirmare"
+
+#: users/forms/deactivate_account.py:13
+msgid ""
+"Tu cuenta será desactivada pero podrás reactivarla después. Escribe "
+"\"DESACTIVAR\" para confirmar."
+msgstr ""
+"Contul dvs. va fi dezactivat, dar îl puteți reactiva mai târziu. Tastați "
+"„DEACTIVATE” pentru a confirma."
+
+#: users/forms/deactivate_account.py:16
+msgid "Debes escribir exactamente \"DESACTIVAR\" para confirmar."
+msgstr "Trebuie să tastați exact „DEACTIVATE” pentru a confirma."
+
+#: users/forms/delete_account.py:10
+msgid "Escribe ELIMINAR CUENTA para confirmar"
+msgstr "Tastați DELETE ACCOUNT pentru a confirma"
+
+#: users/forms/delete_account.py:13
+msgid "Esta acción es irreversible. Escribe \"ELIMINAR CUENTA\" para confirmar."
+msgstr ""
+"Această acțiune este ireversibilă. Tastați „ȘTERGERE CONTUL” pentru a "
+"confirma."
+
+#: users/forms/delete_account.py:16
+msgid "Debes escribir exactamente \"ELIMINAR CUENTA\" para confirmar."
+msgstr "Trebuie să tastați exact „ȘTERGERE CONTUL” pentru a confirma."
+
+#: users/forms/delete_account.py:23
+msgid "Ingresa tu contraseña para confirmar"
+msgstr "Introduceți parola pentru a confirma"
+
+#: users/forms/delete_account.py:39
+msgid "Contraseña incorrecta."
+msgstr "Parolă incorectă."
+
+#: users/forms/login.py:27
+msgid "Credenciales inválidas"
+msgstr "Acreditări nevalide"
+
+#: users/forms/register.py:18
+msgid "Este correo ya está registrado"
+msgstr "Acest e-mail este deja înregistrat"
+
+#: users/forms/register.py:24
+msgid "El nombre debe tener al menos 2 caracteres"
+msgstr "Numele trebuie să aibă cel puțin 2 caractere"
+
+#: users/forms/register.py:30
+msgid "El apellido debe tener al menos 2 caracteres"
+msgstr "Numele de familie trebuie să aibă cel puțin 2 caractere"
+
+#: users/forms/register.py:38
+msgid "Las contraseñas no coinciden"
+msgstr "Parolele nu se potrivesc"
+
+#: users/models.py:15
+msgid "El usuario debe tener un correo electrónico."
+msgstr "Utilizatorul trebuie să aibă un e-mail."
+
+#: users/models.py:29
+msgid "El superusuario debe tener is_staff=True."
+msgstr "Superutilizatorul trebuie să aibă is_staff=True."
+
+#: users/models.py:31
+msgid "El superusuario debe tener is_superuser=True."
+msgstr "Superutilizatorul trebuie să aibă is_superuser=True."
+
+#: users/models.py:37
+msgid "ID"
+msgstr "ID"
+
+#: users/models.py:37
+msgid "ID del usuario"
+msgstr "ID-ul de utilizator"
+
+#: users/models.py:50
+msgid "Primer nombre del usuario."
+msgstr "Prenumele utilizatorului."
+
+#: users/models.py:60
+msgid "Primer apellido del usuario."
+msgstr "Numele de familie al utilizatorului."
+
+#: users/models.py:62
+msgid "El primer apellido debe tener al menos 2 caracteres."
+msgstr "Primul nume de familie trebuie să aibă cel puțin 2 caractere."
+
+#: users/models.py:73
+msgid ""
+"El número de teléfono debe ser en el formato: '+999999999'. Hasta 15 dígitos"
+" permitidos."
+msgstr ""
+"Numărul de telefon trebuie să fie în formatul: „+999999999”. Sunt permise "
+"până la 15 cifre."
+
+#: users/models.py:76
+msgid "Número de teléfono en formato internacional."
+msgstr "Număr de telefon în format internațional."
+
+#: users/models.py:83
+msgid "Imagen de perfil"
+msgstr "poza de profil"
+
+#: users/models.py:84
+msgid "Imagen de perfil del usuario."
+msgstr "Imagine de profil utilizator."
+
+#: users/models.py:89
+msgid "¿Imagen de perfil pública?"
+msgstr "Poza publică de profil?"
+
+#: users/models.py:90
+msgid "Determina si la imagen de perfil es visible para otros usuarios."
+msgstr ""
+"Stabilește dacă imaginea de profil este vizibilă pentru alți utilizatori."
+
+#: users/models.py:93
+msgid "¿Cuenta verificada?"
+msgstr "Cont verificat?"
+
+#: users/models.py:95
+msgid "¿Activo?"
+msgstr "Atu?"
+
+#: users/models.py:96
+msgid "¿Es staff?"
+msgstr "Este personal?"
+
+#: users/models.py:100
+msgid "groups"
+msgstr "grupuri"
+
+#: users/models.py:102
+msgid "The groups this user belongs to."
+msgstr "Grupurile din care face parte acest utilizator."
+
+#: users/models.py:109
+msgid "user permissions"
+msgstr "permisiunile utilizatorului"
+
+#: users/models.py:111
+msgid "Specific permissions for this user."
+msgstr "Permisiuni specifice pentru acest utilizator."
+
+#: users/models.py:120
+msgid "Una breve descripción sobre el usuario."
+msgstr "O scurtă descriere despre utilizator."
+
+#: users/models.py:131
+msgid "Usuarios"
+msgstr "Utilizatori"
+
+#: users/models.py:153
+msgid "Usuario pendiente"
+msgstr "Utilizator în așteptare"
+
+#: users/models.py:154
+msgid "Usuarios pendientes"
+msgstr "Utilizatori în așteptare"
+
+#: users/models.py:202
+msgid "Código de cambio de correo electrónico"
+msgstr "Cod de modificare a e-mailului"
+
+#: users/models.py:203
+msgid "Códigos de cambio de correo electrónico"
+msgstr "Codurile de schimbare a e-mailului"
+
+#: users/tasks.py:129
+msgid "Confirm your new email address"
+msgstr "Confirmați noua adresă de e-mail"
+
+#: users/views.py:112 users/views.py:118 users/views.py:126 users/views.py:133
+#: users/views.py:150
+msgid "The link is not valid or has already been used."
+msgstr "Linkul nu este valid sau a fost deja folosit."
+
+#: utilities/models.py:6 utilities/models.py:9
+msgid "Código"
+msgstr "Cod"
+
+#: utilities/models.py:8
+msgid "RTL"
+msgstr "RTL"
+
+#: utilities/models.py:12
+msgid "Idiomas"
+msgstr "Limbi"
+
+#: utilities/validators.py:40
+msgid "Archivo no válido."
+msgstr "Fișier nevalid."
+
+#: utilities/validators.py:44
+#, python-format
+msgid "%(name)s: Tipo de archivo no permitido."
+msgstr "%(name)s: Tipul de fișier nu este permis."
+
+#: utilities/validators.py:49
+#, python-format
+msgid "%(name)s: El archivo no tiene extensión."
+msgstr "%(name)s: Fișierul nu are extensie."
+
+#: utilities/validators.py:56
+#, python-format
+msgid "%(name)s: Extensión no permitida (%(exts)s)."
+msgstr "%(name)s: Extensia nu este permisă (%(exts)s)."
+
+#: utilities/validators.py:64
+#, python-format
+msgid "%(name)s: Excede el tamaño máximo permitido (%(max)s MB)."
+msgstr "%(name)s: Depășește dimensiunea maximă permisă (%(max)s MB)."
+
+#: utilities/validators.py:82
+#, python-format
+msgid "%(name)s: Formato no permitido (%(fmt)s)."
+msgstr "%(name)s: Format nu este permis (%(fmt)s)."
+
+#: utilities/validators.py:91
+#, python-format
+msgid "%(name)s: La extensión no coincide con el formato real (%(fmt)s)."
+msgstr "%(name)s: Extensia nu se potrivește cu formatul real (%(fmt)s)."
+
+#: utilities/validators.py:99
+#, python-format
+msgid "%(name)s: Dimensiones demasiado grandes (%(w)sx%(h)s)."
+msgstr "%(name)s: Dimensiuni prea mari (%(w)sx%(h)s)."
+
+#: utilities/validators.py:111
+#, python-format
+msgid "%(name)s: Archivo inválido o corrupto."
+msgstr "%(name)s: Fișier nevalid sau corupt."

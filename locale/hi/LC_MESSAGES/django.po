@@ -1,0 +1,1272 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-05 09:39-0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: blog/models.py:59
+msgid "Borrador"
+msgstr "मसौदा"
+
+#: blog/models.py:60
+msgid "Publicado"
+msgstr "प्रकाशित"
+
+#: blog/models.py:65
+msgid "Titulo"
+msgstr "योग्यता"
+
+#: blog/models.py:66
+msgid "Ingrese el titulo del articulo"
+msgstr "लेख का शीर्षक दर्ज करें"
+
+#: blog/models.py:71
+msgid "Slug"
+msgstr "काउंटर"
+
+#: blog/models.py:72
+msgid ""
+"Ingrese el slug del articulo (se generará automáticamente si se deja en "
+"blanco(si no sabe como generar el slug, deje este campo en blanco))"
+msgstr ""
+"लेख स्लग दर्ज करें (खाली छोड़ने पर यह स्वचालित रूप से उत्पन्न हो जाएगा (यदि "
+"आप नहीं जानते कि स्लग कैसे उत्पन्न करें, तो इस फ़ील्ड को खाली छोड़ दें))"
+
+#: blog/models.py:76
+msgid "Resumen"
+msgstr "सारांश"
+
+#: blog/models.py:77
+msgid "Ingrese el resumen del articulo"
+msgstr "लेख सारांश दर्ज करें"
+
+#: blog/models.py:80
+msgid "Contenido"
+msgstr "सामग्री"
+
+#: blog/models.py:81
+msgid "Ingrese el contenido del articulo"
+msgstr "लेख की सामग्री दर्ज करें"
+
+#: blog/models.py:87
+msgid "Categoría"
+msgstr "वर्ग"
+
+#: blog/models.py:88
+msgid "Seleccione la categoría del articulo"
+msgstr "लेख की श्रेणी का चयन करें"
+
+#: blog/models.py:93 templates/blog/article_list.html:73
+msgid "Etiquetas"
+msgstr "टैग"
+
+#: blog/models.py:94
+msgid "Seleccione las etiquetas del articulo"
+msgstr "आलेख टैग चुनें"
+
+#: blog/models.py:99
+msgid "Autor"
+msgstr "लेखक"
+
+#: blog/models.py:100
+msgid "Seleccione el autor del articulo"
+msgstr "लेख के लेखक का चयन करें"
+
+#: blog/models.py:104
+msgid "Imagen destacada"
+msgstr "फीचर्ड चित्र"
+
+#: blog/models.py:105
+msgid "Seleccione la imagen destacada del articulo"
+msgstr "लेख की विशेष रुप से प्रदर्शित छवि का चयन करें"
+
+#: blog/models.py:109
+msgid "Imagen 2"
+msgstr "छवि 2"
+
+#: blog/models.py:110
+msgid "Seleccione la imagen 2 del articulo"
+msgstr "लेख की छवि 2 का चयन करें"
+
+#: blog/models.py:114
+msgid "Imagen 3"
+msgstr "छवि 3"
+
+#: blog/models.py:115
+msgid "Seleccione la imagen 3 del articulo"
+msgstr "आलेख की छवि 3 चुनें"
+
+#: blog/models.py:119
+msgid "Archivo PDF"
+msgstr "पीडीएफ फाइल"
+
+#: blog/models.py:120
+msgid "Seleccione el archivo PDF del articulo"
+msgstr "लेख की पीडीएफ फाइल का चयन करें"
+
+#: blog/models.py:126
+msgid "Estado"
+msgstr "राज्य"
+
+#: blog/models.py:127
+msgid "Seleccione el estado del articulo(Borrador o Publicado)"
+msgstr "लेख की स्थिति चुनें (मसौदा या प्रकाशित)"
+
+#: blog/models.py:132
+msgid "Visualizaciones"
+msgstr "दृश्य"
+
+#: blog/models.py:133
+msgid "Número de veces que se ha visto el articulo"
+msgstr "लेख को कितनी बार देखा गया है"
+
+#: blog/models.py:137 blog/models.py:203 dictionaries/models.py:60
+msgid "Creado el"
+msgstr "पर बनाया"
+
+#: blog/models.py:138
+msgid "Fecha y hora de creación del articulo"
+msgstr "लेख निर्माण की तिथि और समय"
+
+#: blog/models.py:142 dictionaries/models.py:61
+msgid "Actualizado el"
+msgstr "को अपडेट"
+
+#: blog/models.py:143
+msgid "Fecha y hora de la última actualización del articulo"
+msgstr "लेख के अंतिम अद्यतन की तिथि और समय"
+
+#: blog/models.py:148
+msgid "Publicado el"
+msgstr "पर प्रकाशित"
+
+#: blog/models.py:149
+msgid "Fecha y hora de publicación del articulo"
+msgstr "लेख के प्रकाशन की तिथि और समय"
+
+#: blog/models.py:173
+msgid "Artículo"
+msgstr "लेख"
+
+#: blog/models.py:174
+msgid "Seleccione el artículo al que pertenece el comentario"
+msgstr "उस आलेख का चयन करें जिससे टिप्पणी संबंधित है"
+
+#: blog/models.py:182 users/models.py:130
+msgid "Usuario"
+msgstr "उपयोगकर्ता"
+
+#: blog/models.py:183
+msgid "Seleccione el usuario que realiza el comentario"
+msgstr "उस उपयोगकर्ता का चयन करें जिसने टिप्पणी की है"
+
+#: blog/models.py:192
+msgid "Comentario padre"
+msgstr "पिता की टिप्पणी"
+
+#: blog/models.py:193
+msgid ""
+"Seleccione el comentario al que responde (dejar en blanco si no es una "
+"respuesta)"
+msgstr ""
+"वह टिप्पणी चुनें जिसका आप उत्तर दे रहे हैं (यदि उत्तर नहीं है तो खाली छोड़ "
+"दें)"
+
+#: blog/models.py:197
+msgid "Contenido del comentario"
+msgstr "टिप्पणी सामग्री"
+
+#: blog/models.py:198
+msgid "Ingrese el contenido del comentario"
+msgstr "टिप्पणी सामग्री दर्ज करें"
+
+#: blog/models.py:204
+msgid "Fecha y hora de creación del comentario"
+msgstr "निर्माण दिनांक और समय पर टिप्पणी करें"
+
+#: blog/models.py:209
+msgid "Activo"
+msgstr "संपत्ति"
+
+#: blog/models.py:210
+msgid "Indica si el comentario está activo"
+msgstr "इंगित करता है कि टिप्पणी सक्रिय है या नहीं"
+
+#: dictionaries/admin.py:34
+msgid "Información Básica"
+msgstr "मूल जानकारी"
+
+#: dictionaries/admin.py:37
+msgid "Fuente y Estado"
+msgstr "स्रोत और राज्य"
+
+#: dictionaries/admin.py:40 dictionaries/models.py:18
+#: dictionaries/models.py:140 dictionaries/models.py:197
+#: dictionaries/models.py:256
+msgid "Metadatos"
+msgstr "मेटाडाटा"
+
+#: dictionaries/admin.py:56 dictionaries/admin.py:68
+#: dictionaries/models.py:139 dictionaries/models.py:189
+#: library/texts/models.py:192
+msgid "Texto"
+msgstr "मूलपाठ"
+
+#: dictionaries/models.py:9
+msgid "Raíz"
+msgstr "जड़"
+
+#: dictionaries/models.py:10
+msgid "Lingüística"
+msgstr "भाषा विज्ञान"
+
+#: dictionaries/models.py:11
+msgid "Desconocida"
+msgstr "अज्ञात"
+
+#: dictionaries/models.py:15 library/texts/models.py:71
+#: library/texts/models.py:88 users/forms/register.py:10 utilities/models.py:7
+msgid "Nombre"
+msgstr "नाम"
+
+#: dictionaries/models.py:16
+msgid "Versión"
+msgstr "संस्करण"
+
+#: dictionaries/models.py:17
+msgid "Importado el"
+msgstr "पर आयातित"
+
+#: dictionaries/models.py:21 dictionaries/models.py:54
+msgid "Versión de Fuente"
+msgstr "फ़ॉन्ट संस्करण"
+
+#: dictionaries/models.py:22
+msgid "Versiones de Fuente"
+msgstr "फ़ॉन्ट संस्करण"
+
+#: dictionaries/models.py:40
+msgid "Hebreo"
+msgstr "यहूदी"
+
+#: dictionaries/models.py:41 library/texts/models.py:17
+msgid "Griego"
+msgstr "यूनानी"
+
+#: dictionaries/models.py:44
+msgid "Número Strong"
+msgstr "मजबूत संख्या"
+
+#: dictionaries/models.py:45
+msgid "Número Strong (Entero)"
+msgstr "मजबूत संख्या (पूर्णांक)"
+
+#: dictionaries/models.py:46 library/texts/models.py:65
+#: library/texts/models.py:120 library/texts/models.py:158
+#: library/texts/models.py:191 templates/partials/_sidebar.html:88
+#: utilities/models.py:11
+msgid "Idioma"
+msgstr "भाषा"
+
+#: dictionaries/models.py:47
+msgid "Lema"
+msgstr "सिद्धांत"
+
+#: dictionaries/models.py:48
+msgid "Transliteración"
+msgstr "लिप्यंतरण"
+
+#: dictionaries/models.py:49
+msgid "Pronunciación"
+msgstr "उच्चारण"
+
+#: dictionaries/models.py:56
+msgid "Está Activo"
+msgstr "सक्रिय है"
+
+#: dictionaries/models.py:57
+msgid "Válido Desde"
+msgstr "से मान्य"
+
+#: dictionaries/models.py:58
+msgid "Válido Hasta"
+msgstr "तब तक वैध"
+
+#: dictionaries/models.py:59
+msgid "Datos Adicionales"
+msgstr "अतिरिक्त डेटा"
+
+#: dictionaries/models.py:64
+msgid "Entrada Strong"
+msgstr "जोरदार एंट्री"
+
+#: dictionaries/models.py:65
+msgid "Entradas Strong"
+msgstr "मजबूत टिकट"
+
+#: dictionaries/models.py:111
+msgid "El número Strong debe contener al menos un dígito."
+msgstr "स्ट्रांग संख्या में कम से कम एक अंक होना चाहिए।"
+
+#: dictionaries/models.py:123
+msgid "Ya existe una entrada activa con este número Strong e idioma."
+msgstr ""
+"इस सशक्त संख्या और भाषा के साथ पहले से ही एक सक्रिय प्रविष्टि मौजूद है।"
+
+#: dictionaries/models.py:136 dictionaries/models.py:179
+msgid "Entrada"
+msgstr "प्रवेश द्वार"
+
+#: dictionaries/models.py:138
+msgid "Fuente"
+msgstr "फव्वारा"
+
+#: dictionaries/models.py:143
+msgid "Definición"
+msgstr "परिभाषा"
+
+#: dictionaries/models.py:144
+msgid "Definiciones"
+msgstr "परिभाषाएं"
+
+#: dictionaries/models.py:187
+msgid "Entrada Relacionada"
+msgstr "संबंधित प्रविष्टि"
+
+#: dictionaries/models.py:195
+msgid "Tipo"
+msgstr "लड़का"
+
+#: dictionaries/models.py:200
+msgid "Derivación"
+msgstr "व्युत्पत्ति"
+
+#: dictionaries/models.py:201
+msgid "Derivaciones"
+msgstr "व्युत्पत्तियाँ"
+
+#: dictionaries/models.py:228
+msgid "Una derivación debe tener un texto no vacío o una entrada relacionada."
+msgstr "व्युत्पत्ति में गैर-रिक्त पाठ या संबंधित प्रविष्टि होनी चाहिए।"
+
+#: dictionaries/models.py:246
+msgid "Entrada Origen"
+msgstr "मूल प्रविष्टि"
+
+#: dictionaries/models.py:252
+msgid "Entrada Destino"
+msgstr "गंतव्य प्रवेश"
+
+#: dictionaries/models.py:254
+msgid "Tipo de Relación"
+msgstr "संबंध प्रकार"
+
+#: dictionaries/models.py:255
+msgid "Es Simétrica"
+msgstr "यह सममित है"
+
+#: dictionaries/models.py:259
+msgid "Relación Léxica"
+msgstr "शाब्दिक संबंध"
+
+#: dictionaries/models.py:260
+msgid "Relaciones Léxicas"
+msgstr "शाब्दिक संबंध"
+
+#: dictionaries/models.py:281
+msgid "El tipo de relación no debe estar vacío ni contener solo espacios."
+msgstr ""
+"संबंध प्रकार खाली नहीं होना चाहिए या उसमें केवल रिक्त स्थान नहीं होना चाहिए."
+
+#: library/texts/models.py:10
+msgid "Hebreo bíblico"
+msgstr "बाइबिल हिब्रू"
+
+#: library/texts/models.py:11
+msgid "Forma original en hebreo antiguo"
+msgstr "प्राचीन हिब्रू में मूल रूप"
+
+#: library/texts/models.py:18
+msgid "Forma en griego koiné o Septuaginta"
+msgstr "कोइन ग्रीक या सेप्टुआजेंट में फॉर्म"
+
+#: library/texts/models.py:24
+msgid "Arameo"
+msgstr "इब्रानी"
+
+#: library/texts/models.py:25
+msgid "Arameo bíblico (también llamado arameo imperial tardío)"
+msgstr "बाइबिल अरामाइक (जिसे स्वर्गीय इंपीरियल अरामाइक भी कहा जाता है)"
+
+#: library/texts/models.py:31
+msgid "Fenicio"
+msgstr "Phoenician"
+
+#: library/texts/models.py:32
+msgid "Forma comparativa semítica reconstruida (si existe)"
+msgstr "पुनर्निर्मित सेमिटिक तुलनात्मक प्रपत्र (यदि मौजूद हो)"
+
+#: library/texts/models.py:36 library/texts/models.py:89
+#: library/texts/models.py:122
+msgid "Descripción"
+msgstr "विवरण"
+
+#: library/texts/models.py:37
+msgid ""
+"Describa quién fue este personaje en las Escrituras (no incluya el nombre)"
+msgstr "धर्मग्रंथों में वर्णन करें कि यह पात्र कौन था (नाम शामिल न करें)"
+
+#: library/texts/models.py:41
+msgid "Significado"
+msgstr "अर्थ"
+
+#: library/texts/models.py:42
+msgid "Significado del nombre en español (no incluya el nombre)"
+msgstr "स्पैनिश में नाम का अर्थ (नाम शामिल न करें)"
+
+#: library/texts/models.py:45 library/texts/models.py:58
+msgid "Personaje"
+msgstr "चरित्र"
+
+#: library/texts/models.py:46
+msgid "Personajes"
+msgstr "अक्षर"
+
+#: library/texts/models.py:59
+msgid "Personaje al que pertenece la traducción"
+msgstr "वह पात्र जिससे अनुवाद संबंधित है"
+
+#: library/texts/models.py:66
+msgid "Idioma de la traducción"
+msgstr "अनुवाद भाषा"
+
+#: library/texts/models.py:72
+msgid "Nombre del personaje en este idioma"
+msgstr "इस भाषा में वर्ण का नाम"
+
+#: library/texts/models.py:76
+msgid "Traducción de personaje"
+msgstr "चरित्र अनुवाद"
+
+#: library/texts/models.py:77
+msgid "Traducciones de personajes"
+msgstr "चरित्र अनुवाद"
+
+#: library/texts/models.py:92 library/texts/models.py:103
+msgid "Catálogo"
+msgstr "सूची"
+
+#: library/texts/models.py:93
+msgid "Catálogos"
+msgstr "कैटलाग"
+
+#: library/texts/models.py:101
+msgid "Título en Español"
+msgstr "स्पेनिश में शीर्षक"
+
+#: library/texts/models.py:104
+msgid "Orden"
+msgstr "आदेश"
+
+#: library/texts/models.py:108 library/texts/models.py:118
+#: library/texts/models.py:140
+msgid "Libro"
+msgstr "किताब"
+
+#: library/texts/models.py:109
+msgid "Libros"
+msgstr "किताबें"
+
+#: library/texts/models.py:121 library/texts/models.py:159
+msgid "Título"
+msgstr "योग्यता"
+
+#: library/texts/models.py:123 library/texts/models.py:145
+#: templates/library/book_detail.html:48
+msgid "Capítulos"
+msgstr "अध्याय"
+
+#: library/texts/models.py:125
+msgid "Traducción del libro"
+msgstr "पुस्तक अनुवाद"
+
+#: library/texts/models.py:126
+msgid "Traducciones de los libros"
+msgstr "पुस्तक अनुवाद"
+
+#: library/texts/models.py:141
+msgid "Número"
+msgstr "संख्या"
+
+#: library/texts/models.py:144 library/texts/models.py:156
+#: library/texts/models.py:173 templates/library/chapter_detail.html:23
+#: templates/library/chapter_detail.html:62
+#: templates/library/chapter_detail.html:76 templates/library/search.html:90
+msgid "Capítulo"
+msgstr "अध्याय"
+
+#: library/texts/models.py:162
+msgid "Traducción del capítulo"
+msgstr "अध्याय अनुवाद"
+
+#: library/texts/models.py:163
+msgid "Traducciones de los capítulos"
+msgstr "अध्याय अनुवाद"
+
+#: library/texts/models.py:174
+msgid "Versículo"
+msgstr "कविता"
+
+#: library/texts/models.py:177 library/texts/models.py:189
+msgid "Verso"
+msgstr "कविता"
+
+#: library/texts/models.py:178
+msgid "Versos"
+msgstr "वर्सेज"
+
+#: library/texts/models.py:195
+msgid "Traducción del verso"
+msgstr "पद्य अनुवाद"
+
+#: library/texts/models.py:196
+msgid "Traducciones de los versos"
+msgstr "श्लोकों का अनुवाद"
+
+#: templates/account/base_login.html:9
+msgid "Autenticación"
+msgstr "प्रमाणीकरण"
+
+#: templates/account/base_login.html:39
+msgid "Enviar"
+msgstr "भेजना"
+
+#: templates/account/login.html:18 templates/account/register.html:37
+#: users/forms/login.py:6
+msgid "Correo Electrónico"
+msgstr "ईमेल"
+
+#: templates/account/login.html:22 templates/account/register.html:41
+msgid "tu.correo@proveedor.com"
+msgstr "your.mail@provider.com"
+
+#: templates/account/login.html:29 templates/account/profile.html:85
+#: templates/account/register.html:49 users/forms/change_email.py:20
+#: users/forms/change_email.py:22 users/forms/delete_account.py:25
+#: users/forms/login.py:7 users/forms/register.py:12
+msgid "Contraseña"
+msgstr "पासवर्ड"
+
+#: templates/account/login.html:41 users/forms/login.py:8
+msgid "Recuérdame"
+msgstr "मुझे याद करो"
+
+#: templates/account/login.html:54
+msgid "Cancelar"
+msgstr "रद्द करना"
+
+#: templates/account/login.html:58
+msgid "Iniciar Sesión"
+msgstr "लॉग इन करें"
+
+#: templates/account/login.html:70
+msgid "¿Olvidaste tu contraseña?"
+msgstr "अपना कूट शब्द भूल गए?"
+
+#: templates/account/login.html:74
+msgid "¿No tienes cuenta?"
+msgstr "कोई खाता नहीं है?"
+
+#: templates/account/login.html:77 templates/account/register.html:80
+msgid "Crear cuenta"
+msgstr "खाता बनाएं"
+
+#: templates/account/profile.html:5
+msgid "Perfil de Usuario"
+msgstr "उपयोगकर्ता रूपरेखा"
+
+#: templates/account/profile.html:24
+msgid "Tu perfil"
+msgstr "आपकी प्रोफ़ाइल"
+
+#: templates/account/profile.html:25
+msgid "Privacidad"
+msgstr "गोपनीयता"
+
+#: templates/account/profile.html:34
+msgid " Cambiar foto de perfil"
+msgstr "प्रोफ़ाइल फ़ोटो बदलें"
+
+#: templates/account/profile.html:40
+msgid "Información de perfil"
+msgstr "प्रोफाइल की जानकारी"
+
+#: templates/account/profile.html:43
+msgid "Nombre de usuario"
+msgstr "उपयोगकर्ता नाम"
+
+#: templates/account/profile.html:49
+msgid " Cambiar nombre de usuario"
+msgstr "उपयोक्तानाम बदलें"
+
+#: templates/account/profile.html:52 templates/account/profile.html:65
+#: templates/account/profile.html:79 templates/account/profile.html:92
+msgid "Editar"
+msgstr "संपादन करना"
+
+#: templates/account/profile.html:57 users/forms/change_bio.py:17
+#: users/models.py:119
+msgid "Biografía"
+msgstr "जीवनी"
+
+#: templates/account/profile.html:62
+msgid " Cambiar biografía"
+msgstr "जीवनी बदलें"
+
+#: templates/account/profile.html:71 users/forms/register.py:9
+msgid "Correo electrónico"
+msgstr "ईमेल"
+
+#: templates/account/profile.html:76
+msgid " Cambiar correo electrónico"
+msgstr "बदले ई - मेल"
+
+#: templates/account/profile.html:90
+msgid " Cambiar contraseña"
+msgstr "पासवर्ड बदलें"
+
+#: templates/account/profile.html:102
+msgid "Zona peligrosa"
+msgstr "ख़तरनाक इलाका"
+
+#: templates/account/profile.html:107 templates/account/profile.html:112
+msgid "Cerrar sesión"
+msgstr "साइन आउट"
+
+#: templates/account/profile.html:118
+msgid "Desactivar cuenta"
+msgstr "खाता निष्क्रिय करें"
+
+#: templates/account/profile.html:122
+msgid " Desactivar cuenta"
+msgstr "खाता निष्क्रिय करें"
+
+#: templates/account/profile.html:124
+msgid "Desactivar"
+msgstr "निष्क्रिय करें"
+
+#: templates/account/profile.html:130
+msgid "Eliminar cuenta"
+msgstr "खाता हटा दो"
+
+#: templates/account/profile.html:134
+msgid " Eliminar cuenta"
+msgstr "खाता हटा दो"
+
+#: templates/account/profile.html:136
+msgid "Eliminar"
+msgstr "हटाना"
+
+#: templates/account/register.html:4
+msgid "Registro de Cuenta"
+msgstr "खाता पंजीकरण"
+
+#: templates/account/register.html:14 users/forms/change_name.py:14
+#: users/forms/change_name.py:16 users/models.py:49
+msgid "Primer nombre"
+msgstr "पहला नाम"
+
+#: templates/account/register.html:18
+msgid "Tu primer nombre"
+msgstr "आपका प्रथम नाम"
+
+#: templates/account/register.html:25 users/forms/register.py:11
+msgid "Apellido"
+msgstr "उपनाम"
+
+#: templates/account/register.html:29
+msgid "Tu apellido"
+msgstr "आपका अंतिम नाम"
+
+#: templates/account/register.html:59 users/forms/register.py:13
+msgid "Confirmar contraseña"
+msgstr "पासवर्ड की पुष्टि कीजिये"
+
+#: templates/account/register.html:88
+msgid "¿Ya tienes cuenta?"
+msgstr "क्या पहले से आपका खाता है?"
+
+#: templates/account/register.html:92
+msgid "Iniciar sesión"
+msgstr "लॉग इन करें"
+
+#: templates/base/base.html:27
+msgid "Toggle sidebar"
+msgstr "साइडबार टॉगल करें"
+
+#: templates/blog/article_list.html:12
+msgid "Explorar Artículos"
+msgstr "आलेख ब्राउज़ करें"
+
+#: templates/blog/article_list.html:16
+msgid "Inicio"
+msgstr "शुरू"
+
+#: templates/blog/article_list.html:24
+#: templates/partials/library/_library_navbar.html:30
+msgid "Buscar"
+msgstr "देखो के लिए"
+
+#: templates/blog/article_list.html:29
+msgid "Buscar artículos..."
+msgstr "लेख खोजें..."
+
+#: templates/blog/article_list.html:46
+msgid "Categorías"
+msgstr "श्रेणियाँ"
+
+#: templates/blog/article_list.html:52
+msgid "Todas"
+msgstr "सभी"
+
+#: templates/blog/article_list.html:65
+msgid "Sin categorías."
+msgstr "कोई श्रेणियाँ नहीं."
+
+#: templates/blog/article_list.html:91
+msgid "Filtrando por:"
+msgstr "इसके द्वारा फ़िल्टर करना:"
+
+#: templates/blog/article_list.html:173
+#: templates/partials/blog/_article_cards.html:49
+#: templates/partials/blog/_hero_article.html:63
+msgid "Leer"
+msgstr "पढ़ना"
+
+#: templates/blog/article_list.html:181
+msgid "No se encontraron artículos."
+msgstr "कोई आइटम नहीं मिला।"
+
+#: templates/count/index.html:13
+msgid "Conteo"
+msgstr "गिनती करना"
+
+#: templates/count/index.html:20
+msgid "vs. Gregoriano"
+msgstr "बनाम ग्रेगोरियन"
+
+#: templates/count/index.html:25
+msgid "Descargar PDF"
+msgstr "पीडीएफ डाउनलोड करें"
+
+#: templates/count/index.html:41
+msgid "No hay calendario disponible"
+msgstr "कोई कैलेंडर उपलब्ध नहीं है"
+
+#: templates/count/index.html:44
+msgid "El calendario aún no ha sido generado para este año"
+msgstr "इस वर्ष के लिए अभी तक कैलेंडर तैयार नहीं किया गया है"
+
+#: templates/library/book_detail.html:4 templates/library/index.html:5
+#: templates/partials/_sidebar.html:25
+msgid "Biblioteca"
+msgstr "पुस्तकालय"
+
+#: templates/library/book_detail.html:31
+msgid "cap."
+msgstr "बच्चू."
+
+#: templates/library/chapter_detail.html:31
+msgid "versos"
+msgstr "छंद"
+
+#: templates/library/search.html:3
+msgid "Búsqueda - Biblioteca"
+msgstr "खोज - पुस्तकालय"
+
+#: templates/library/search.html:18
+msgid "Resultados para"
+msgstr "के परिणाम"
+
+#: templates/library/search.html:48
+msgid "Sin resultados"
+msgstr "कोई परिणाम नहीं"
+
+#: templates/library/search.html:50
+msgid "No hay coincidencias para"
+msgstr "के लिए कोई मेल नहीं है"
+
+#: templates/library/search.html:53
+msgid "Verifica la ortografía o prueba con otra referencia."
+msgstr "अपनी वर्तनी जाँचें या कोई अन्य संदर्भ आज़माएँ।"
+
+#: templates/library/search.html:65
+msgid "Consejos de búsqueda"
+msgstr "युक्तियां खोजें"
+
+#: templates/library/search.html:75
+msgid "Libro completo"
+msgstr "पूरी किताब"
+
+#: templates/library/search.html:77 templates/library/search.html:92
+#: templates/library/search.html:107
+msgid "Escribe"
+msgstr "लेखन"
+
+#: templates/library/search.html:105
+msgid "Versículo específico"
+msgstr "विशिष्ट श्लोक"
+
+#: templates/partials/_footer.html:7
+msgid "De libre uso"
+msgstr "उपयोग करने के लिए निःशुल्क"
+
+#: templates/partials/_footer.html:11
+msgid "Códex"
+msgstr "ज़ाब्ता"
+
+#: templates/partials/_footer.html:12
+msgid "Targum"
+msgstr "टारगम"
+
+#: templates/partials/_footer.html:13
+msgid "Biblia"
+msgstr "बाइबिल"
+
+#: templates/partials/_footer.html:14
+msgid "Blog"
+msgstr "ब्लॉग"
+
+#: templates/partials/_sidebar.html:34
+msgid "Diccionario"
+msgstr "शब्दकोष"
+
+#: templates/partials/_sidebar.html:43
+msgid "Estudiar"
+msgstr "अध्ययन"
+
+#: templates/partials/_sidebar.html:52
+#: templates/partials/blog/_hero_article.html:7
+msgid "Blog & Noticias"
+msgstr "ब्लॉग एवं समाचार"
+
+#: templates/partials/_sidebar.html:61
+msgid "Calendario"
+msgstr "कैलेंडर"
+
+#: templates/partials/_sidebar.html:70
+msgid "Arqueología"
+msgstr "पुरातत्त्व"
+
+#: templates/partials/_sidebar.html:79
+msgid "Mi cuenta"
+msgstr "मेरा खाता"
+
+#: templates/partials/blog/_article_cards.html:57
+msgid "No hay artículos adicionales para mostrar."
+msgstr "प्रदर्शित करने के लिए कोई अतिरिक्त आइटम नहीं हैं."
+
+#: templates/partials/blog/_hero_article.html:11
+msgid "Ver todos"
+msgstr "सभी देखें"
+
+#: templates/partials/blog/_hero_article.html:73
+msgid "No hay artículos publicados"
+msgstr "कोई लेख प्रकाशित नहीं हैं"
+
+#: templates/partials/blog/_hero_article.html:74
+msgid "Vuelve pronto para descubrir nuevos hallazgos."
+msgstr "नई खोजों के लिए शीघ्र ही वापस जाँचें।"
+
+#: templates/partials/blog/_news_list.html:5
+msgid "Últimas Noticias"
+msgstr "ताजा खबर"
+
+#: templates/partials/blog/_news_list.html:38
+msgid "No hay noticias recientes."
+msgstr "हाल की कोई खबर नहीं है."
+
+#: templates/partials/library/_book_list.html:6
+msgid "Todos"
+msgstr "सभी"
+
+#: templates/partials/library/_library_navbar.html:12
+msgid "Libro, capítulo:verso (Ej: Génesis 1:1)"
+msgstr "पुस्तक, अध्याय: पद्य (उदाहरण: उत्पत्ति 1:1)"
+
+#: templates/partials/library/_library_navbar.html:19
+msgid "Todos los catálogos"
+msgstr "सभी कैटलॉग"
+
+#: templates/partials/library/_library_navbar.html:41
+msgid "Lista de Libros"
+msgstr "पुस्तक सूची"
+
+#: users/admin.py:10
+msgid "Aplicación"
+msgstr "आवेदन"
+
+#: users/forms/Change_profile_photo_privacy.py:7
+msgid "Pública"
+msgstr "जनता"
+
+#: users/forms/Change_profile_photo_privacy.py:8
+msgid "Privada"
+msgstr "निजी"
+
+#: users/forms/Change_profile_photo_privacy.py:15
+msgid "Privacidad de la foto de perfil"
+msgstr "प्रोफ़ाइल फ़ोटो गोपनीयता"
+
+#: users/forms/change_bio.py:15
+msgid "Escribe tu biografía aquí..."
+msgstr "अपनी जीवनी यहां लिखें..."
+
+#: users/forms/change_bio.py:18
+msgid "La biografía debe tener al menos 5 caracteres."
+msgstr "बायो में कम से कम 5 अक्षर होने चाहिए."
+
+#: users/forms/change_email.py:13
+msgid "nuevo@email.com"
+msgstr "new@email.com"
+
+#: users/forms/change_email.py:15
+msgid "Nuevo correo electrónico"
+msgstr "नया ईमेल"
+
+#: users/forms/change_email.py:24
+msgid "Debes confirmar tu contraseña para cambiar tu correo."
+msgstr "अपना ईमेल बदलने के लिए आपको अपने पासवर्ड की पुष्टि करनी होगी।"
+
+#: users/forms/change_email.py:36
+msgid "Este es tu correo actual. Usa uno diferente."
+msgstr "यह आपका वर्तमान ईमेल है. किसी भिन्न का उपयोग करें."
+
+#: users/forms/change_email.py:41 users/models.py:43
+msgid "Este correo electrónico ya está registrado."
+msgstr "यह ईमेल पहले से ही पंजीकृत है."
+
+#: users/forms/change_email.py:50
+msgid "La contraseña es obligatoria."
+msgstr "पासवर्ड आवश्यक है."
+
+#: users/forms/change_email.py:53
+msgid "La contraseña es incorrecta."
+msgstr "पासवर्ड ग़लत है."
+
+#: users/forms/change_name.py:18 users/models.py:52
+msgid "El primer nombre debe tener al menos 2 caracteres."
+msgstr "पहला नाम कम से कम 2 अक्षर का होना चाहिए."
+
+#: users/forms/change_name.py:21
+msgid "El primer nombre solo debe contener letras, espacios y guiones."
+msgstr "पहले नाम में केवल अक्षर, रिक्त स्थान और हाइफ़न होने चाहिए।"
+
+#: users/forms/change_name.py:30 users/forms/change_name.py:32
+#: users/models.py:59
+msgid "Primer apellido"
+msgstr "प्रथम उपनाम"
+
+#: users/forms/change_name.py:34
+msgid "El apellido debe tener al menos 2 caracteres."
+msgstr "अंतिम नाम कम से कम 2 अक्षर का होना चाहिए."
+
+#: users/forms/change_name.py:37
+msgid "El apellido solo debe contener letras, espacios y guiones."
+msgstr "अंतिम नाम में केवल अक्षर, रिक्त स्थान और हाइफ़न होने चाहिए।"
+
+#: users/forms/change_password.py:13 users/forms/change_password.py:15
+msgid "Contraseña actual"
+msgstr "वर्तमान पासवर्ड"
+
+#: users/forms/change_password.py:21 users/forms/change_password.py:23
+msgid "Nueva contraseña"
+msgstr "नया पासवर्ड"
+
+#: users/forms/change_password.py:25
+msgid "Mínimo 8 caracteres, debe incluir mayúscula, minúscula y número."
+msgstr "न्यूनतम 8 अक्षर, इसमें अपरकेस, लोअरकेस और संख्या शामिल होनी चाहिए।"
+
+#: users/forms/change_password.py:30
+msgid "Confirma tu nueva contraseña"
+msgstr "अपने नये पासवर्ड की पुष्टि करें"
+
+#: users/forms/change_password.py:32
+msgid "Confirmar nueva contraseña"
+msgstr "नए पासवर्ड की पुष्टि करें"
+
+#: users/forms/change_password.py:44
+msgid "La contraseña actual es incorrecta."
+msgstr "वर्तमान पासवर्ड ग़लत है."
+
+#: users/forms/change_password.py:53
+msgid "La nueva contraseña es igual a la actual."
+msgstr "नया पासवर्ड मौजूदा पासवर्ड जैसा ही है."
+
+#: users/forms/change_password.py:60
+msgid "La contraseña no cumple los requisitos de seguridad."
+msgstr "पासवर्ड सुरक्षा आवश्यकताओं को पूरा नहीं करता."
+
+#: users/forms/change_password.py:70
+msgid "Debes confirmar la nueva contraseña."
+msgstr "आपको नए पासवर्ड की पुष्टि करनी होगी."
+
+#: users/forms/change_password.py:73
+msgid "Las contraseñas no coinciden."
+msgstr "सांकेतिक शब्द मेल नहीं खाते।"
+
+#: users/forms/change_profile_photo.py:15
+msgid "Foto de perfil"
+msgstr "खाते की फोटो"
+
+#: users/forms/deactivate_account.py:10
+msgid "Escribe DESACTIVAR para confirmar"
+msgstr "पुष्टि करने के लिए DEACTIVATE टाइप करें"
+
+#: users/forms/deactivate_account.py:12 users/forms/delete_account.py:12
+msgid "Confirmación"
+msgstr "पुष्टीकरण"
+
+#: users/forms/deactivate_account.py:13
+msgid ""
+"Tu cuenta será desactivada pero podrás reactivarla después. Escribe "
+"\"DESACTIVAR\" para confirmar."
+msgstr ""
+"आपका खाता निष्क्रिय कर दिया जाएगा लेकिन आप इसे बाद में पुनः सक्रिय कर सकते "
+"हैं। पुष्टि करने के लिए \"निष्क्रिय करें\" टाइप करें।"
+
+#: users/forms/deactivate_account.py:16
+msgid "Debes escribir exactamente \"DESACTIVAR\" para confirmar."
+msgstr "पुष्टि करने के लिए आपको बिल्कुल \"निष्क्रिय\" टाइप करना होगा।"
+
+#: users/forms/delete_account.py:10
+msgid "Escribe ELIMINAR CUENTA para confirmar"
+msgstr "पुष्टि करने के लिए DELETE ACCOUNT टाइप करें"
+
+#: users/forms/delete_account.py:13
+msgid "Esta acción es irreversible. Escribe \"ELIMINAR CUENTA\" para confirmar."
+msgstr "यह क्रिया अपरिवर्तनीय है. पुष्टि करने के लिए \"खाता हटाएं\" टाइप करें।"
+
+#: users/forms/delete_account.py:16
+msgid "Debes escribir exactamente \"ELIMINAR CUENTA\" para confirmar."
+msgstr "पुष्टि करने के लिए आपको बिल्कुल \"DELETE ACCOUNT\" टाइप करना होगा।"
+
+#: users/forms/delete_account.py:23
+msgid "Ingresa tu contraseña para confirmar"
+msgstr "पुष्टि करने के लिए अपना पासवर्ड दर्ज करें"
+
+#: users/forms/delete_account.py:39
+msgid "Contraseña incorrecta."
+msgstr "गलत पासवर्ड।"
+
+#: users/forms/login.py:27
+msgid "Credenciales inválidas"
+msgstr "अवैध प्रत्यय पत्र"
+
+#: users/forms/register.py:18
+msgid "Este correo ya está registrado"
+msgstr "यह ईमेल पहले से ही पंजीकृत है"
+
+#: users/forms/register.py:24
+msgid "El nombre debe tener al menos 2 caracteres"
+msgstr "नाम कम से कम 2 अक्षर का होना चाहिए"
+
+#: users/forms/register.py:30
+msgid "El apellido debe tener al menos 2 caracteres"
+msgstr "अंतिम नाम कम से कम 2 अक्षर का होना चाहिए"
+
+#: users/forms/register.py:38
+msgid "Las contraseñas no coinciden"
+msgstr "सांकेतिक शब्द मेल नहीं खाते"
+
+#: users/models.py:15
+msgid "El usuario debe tener un correo electrónico."
+msgstr "उपयोगकर्ता के पास एक ईमेल होना चाहिए."
+
+#: users/models.py:29
+msgid "El superusuario debe tener is_staff=True."
+msgstr "सुपरयूजर के पास is_staff=True होना चाहिए।"
+
+#: users/models.py:31
+msgid "El superusuario debe tener is_superuser=True."
+msgstr "सुपरयूजर के पास is_superuser=True होना चाहिए।"
+
+#: users/models.py:37
+msgid "ID"
+msgstr "पहचान"
+
+#: users/models.py:37
+msgid "ID del usuario"
+msgstr "उपयोगकर्ता पहचान"
+
+#: users/models.py:50
+msgid "Primer nombre del usuario."
+msgstr "उपयोगकर्ता का पहला नाम."
+
+#: users/models.py:60
+msgid "Primer apellido del usuario."
+msgstr "उपयोगकर्ता का पहला अंतिम नाम."
+
+#: users/models.py:62
+msgid "El primer apellido debe tener al menos 2 caracteres."
+msgstr "पहला अंतिम नाम कम से कम 2 अक्षर का होना चाहिए."
+
+#: users/models.py:73
+msgid ""
+"El número de teléfono debe ser en el formato: '+999999999'. Hasta 15 dígitos"
+" permitidos."
+msgstr ""
+"फ़ोन नंबर इस प्रारूप में होना चाहिए: '+999999999'। 15 अंकों तक की अनुमति है."
+
+#: users/models.py:76
+msgid "Número de teléfono en formato internacional."
+msgstr "अंतरराष्ट्रीय प्रारूप में टेलीफोन नंबर."
+
+#: users/models.py:83
+msgid "Imagen de perfil"
+msgstr "प्रोफ़ाइल फोटो"
+
+#: users/models.py:84
+msgid "Imagen de perfil del usuario."
+msgstr "उपयोगकर्ता प्रोफ़ाइल छवि."
+
+#: users/models.py:89
+msgid "¿Imagen de perfil pública?"
+msgstr "सार्वजनिक प्रोफ़ाइल चित्र?"
+
+#: users/models.py:90
+msgid "Determina si la imagen de perfil es visible para otros usuarios."
+msgstr ""
+"यह निर्धारित करता है कि प्रोफ़ाइल छवि अन्य उपयोगकर्ताओं के लिए दृश्यमान है "
+"या नहीं।"
+
+#: users/models.py:93
+msgid "¿Cuenta verificada?"
+msgstr "सत्यापित खाते?"
+
+#: users/models.py:95
+msgid "¿Activo?"
+msgstr "संपत्ति?"
+
+#: users/models.py:96
+msgid "¿Es staff?"
+msgstr "क्या यह स्टाफ है?"
+
+#: users/models.py:100
+msgid "groups"
+msgstr "समूह"
+
+#: users/models.py:102
+msgid "The groups this user belongs to."
+msgstr "यह उपयोगकर्ता जिन समूहों से संबंधित है."
+
+#: users/models.py:109
+msgid "user permissions"
+msgstr "उपयोगकर्ता अनुमतियाँ"
+
+#: users/models.py:111
+msgid "Specific permissions for this user."
+msgstr "इस उपयोगकर्ता के लिए विशिष्ट अनुमतियाँ."
+
+#: users/models.py:120
+msgid "Una breve descripción sobre el usuario."
+msgstr "उपयोगकर्ता के बारे में संक्षिप्त विवरण."
+
+#: users/models.py:131
+msgid "Usuarios"
+msgstr "उपयोगकर्ताओं"
+
+#: users/models.py:153
+msgid "Usuario pendiente"
+msgstr "लंबित उपयोगकर्ता"
+
+#: users/models.py:154
+msgid "Usuarios pendientes"
+msgstr "लंबित उपयोगकर्ता"
+
+#: users/models.py:202
+msgid "Código de cambio de correo electrónico"
+msgstr "ईमेल परिवर्तन कोड"
+
+#: users/models.py:203
+msgid "Códigos de cambio de correo electrónico"
+msgstr "ईमेल परिवर्तन कोड"
+
+#: users/tasks.py:129
+msgid "Confirm your new email address"
+msgstr "अपने नए ईमेल पते की पुष्टि करें"
+
+#: users/views.py:112 users/views.py:118 users/views.py:126 users/views.py:133
+#: users/views.py:150
+msgid "The link is not valid or has already been used."
+msgstr "लिंक मान्य नहीं है या पहले ही उपयोग किया जा चुका है."
+
+#: utilities/models.py:6 utilities/models.py:9
+msgid "Código"
+msgstr "कोड"
+
+#: utilities/models.py:8
+msgid "RTL"
+msgstr "आरटीएल"
+
+#: utilities/models.py:12
+msgid "Idiomas"
+msgstr "बोली"
+
+#: utilities/validators.py:40
+msgid "Archivo no válido."
+msgstr "अमान्य लेख्यपत्र।"
+
+#: utilities/validators.py:44
+#, python-format
+msgid "%(name)s: Tipo de archivo no permitido."
+msgstr "%(name)s: फ़ाइल प्रकार की अनुमति नहीं है।"
+
+#: utilities/validators.py:49
+#, python-format
+msgid "%(name)s: El archivo no tiene extensión."
+msgstr "%(name)s: फ़ाइल में कोई एक्सटेंशन नहीं है."
+
+#: utilities/validators.py:56
+#, python-format
+msgid "%(name)s: Extensión no permitida (%(exts)s)."
+msgstr "%(name)s: एक्सटेंशन की अनुमति नहीं है (%(exts)s)."
+
+#: utilities/validators.py:64
+#, python-format
+msgid "%(name)s: Excede el tamaño máximo permitido (%(max)s MB)."
+msgstr "%(name)s: अनुमत अधिकतम आकार (%(max)s एमबी) से अधिक है।"
+
+#: utilities/validators.py:82
+#, python-format
+msgid "%(name)s: Formato no permitido (%(fmt)s)."
+msgstr "%(name)s: प्रारूप की अनुमति नहीं है (%(fmt)s)।"
+
+#: utilities/validators.py:91
+#, python-format
+msgid "%(name)s: La extensión no coincide con el formato real (%(fmt)s)."
+msgstr "%(name)s: एक्सटेंशन वास्तविक प्रारूप (%(fmt)s) से मेल नहीं खाता है।"
+
+#: utilities/validators.py:99
+#, python-format
+msgid "%(name)s: Dimensiones demasiado grandes (%(w)sx%(h)s)."
+msgstr "%(name)s: आयाम बहुत बड़े (%(w)sx%(h)s)."
+
+#: utilities/validators.py:111
+#, python-format
+msgid "%(name)s: Archivo inválido o corrupto."
+msgstr "%(name)s: अमान्य या दूषित फ़ाइल."

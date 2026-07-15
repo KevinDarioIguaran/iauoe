@@ -1,0 +1,338 @@
+{
+  "language": "French",
+  "code": "fr",
+  "rtl": false,
+  "country_code": "fr",
+  "book-details": [
+    {
+      "id": 1,
+      "title": "Genèse",
+      "description": "Raconte les origines de l'univers et de l'humanité, y compris la création, la chute, le déluge et la dispersion des nations. Se poursuit avec l'histoire des patriarches Abraham, Isaac, Jacob et Joseph, montrant le début de l'alliance divine et l'établissement du peuple d'Israël en Égypte."
+    },
+    {
+      "id": 2,
+      "title": "Exode",
+      "description": "Raconte l'oppression d'Israël en Égypte, l'appel de Moïse, les plaies, l'exode et la traversée de la mer Rouge. Décrit l'alliance au Sinaï, le don de la Loi et la construction du tabernacle comme symbole de la présence de Dieu parmi son peuple."
+    },
+    {
+      "id": 3,
+      "title": "Lévitique",
+      "description": "Développe le système religieux d'Israël : les sacrifices, le sacerdoce lévitique, les lois de pureté et les codes de sainteté. Établit comment le peuple devait s'approcher de Dieu et vivre à part pour lui."
+    },
+    {
+      "id": 4,
+      "title": "Nombres",
+      "description": "Enregistre le recensement de la population, l'organisation tribale et le voyage de quarante ans à travers le désert. Raconte les rébellions, les punitions et la fidélité de Dieu malgré la désobéissance."
+    },
+    {
+      "id": 5,
+      "title": "Deutéronome",
+      "description": "Les derniers discours de Moïse avant l'entrée en Canaan. Récapitule la loi, réaffirme l'alliance et appelle à l'obéissance, avertissant des bénédictions et des malédictions."
+    },
+    {
+      "id": 6,
+      "title": "Josué",
+      "description": "Décrit la conquête militaire de Canaan sous Josué, l'accomplissement des promesses faites aux patriarches et la répartition du territoire entre les tribus."
+    },
+    {
+      "id": 7,
+      "title": "Juges",
+      "description": "Présente une période d’anarchie spirituelle et politique dans laquelle Israël tombe à plusieurs reprises dans l’idolâtrie. Dieu suscite des juges comme libérateurs dans un cycle récurrent de péché, d’oppression et de restauration."
+    },
+    {
+      "id": 8,
+      "title": "Ruth",
+      "description": "Situé au temps des juges, il raconte l'histoire d'une femme moabite qui, par sa fidélité, s'intègre au peuple de Dieu et devient une ancêtre du roi David."
+    },
+    {
+      "id": 9,
+      "title": "1Samuel",
+      "description": "Marque la transition d'Israël vers la monarchie. Raconte le ministère de Samuel, le règne de Saül et la montée de David en tant que personnage central choisi par Dieu."
+    },
+    {
+      "id": 10,
+      "title": "2Samuel",
+      "description": "Décrit le règne de David sur un Israël unifié, ses conquêtes, l'établissement de Jérusalem comme capitale et ses échecs personnels qui entraînent des conséquences familiales et nationales."
+    },
+    {
+      "id": 11,
+      "title": "1 Rois",
+      "description": "Raconte le règne de Salomon, la construction du temple et sa sagesse. Après sa mort, le royaume se divise en Israël (au nord) et Juda (au sud)."
+    },
+    {
+      "id": 12,
+      "title": "2 rois",
+      "description": "Suit l'histoire des deux royaumes, mettant en évidence l'idolâtrie et le déclin spirituel qui ont conduit à la chute d'Israël (722 av. J.-C.) et de Juda (586 av. J.-C.), aboutissant à l'exil."
+    },
+    {
+      "id": 13,
+      "title": "1 Chroniques",
+      "description": "Une revue théologique de l'histoire d'Adam à David, avec un accent sur les généalogies, le temple et le culte."
+    },
+    {
+      "id": 14,
+      "title": "2 Chroniques",
+      "description": "Raconte l'histoire de Juda depuis Salomon jusqu'à l'exil, en mettant l'accent sur la fidélité au temple et les réformes religieuses."
+    },
+    {
+      "id": 15,
+      "title": "Esdras",
+      "description": "Décrit le retour de l'exil babylonien sous un décret perse, la reconstruction du temple et la restauration du culte."
+    },
+    {
+      "id": 16,
+      "title": "Néhémie",
+      "description": "Raconte la reconstruction des murs de Jérusalem et les réformes sociales et spirituelles visant à restaurer l'identité nationale."
+    },
+    {
+      "id": 17,
+      "title": "Esther",
+      "description": "Situé dans l'Empire perse, il montre comment le peuple juif est préservé de l'extermination grâce à l'intervention d'Esther."
+    },
+    {
+      "id": 18,
+      "title": "Emploi",
+      "description": "Explorez la souffrance d'un homme juste, interrogeant la relation entre la douleur, la justice et la souveraineté de Dieu à travers des dialogues poétiques."
+    },
+    {
+      "id": 19,
+      "title": "Psaumes",
+      "description": "Un recueil de 150 psaumes couvrant la louange, la lamentation, la pétition et l'action de grâce, reflétant la vie spirituelle d'Israël."
+    },
+    {
+      "id": 20,
+      "title": "Proverbes",
+      "description": "Sagesse pratique attribuée en grande partie à Salomon, enseignant comment vivre avec prudence, justice et crainte de Dieu."
+    },
+    {
+      "id": 21,
+      "title": "Ecclésiaste",
+      "description": "Une réflexion existentielle sur la vanité de la vie sans Dieu et la recherche d'un véritable but."
+    },
+    {
+      "id": 22,
+      "title": "Cantique de Salomon",
+      "description": "Un poème lyrique célébrant l'amour humain, la passion et l'intimité dans l'engagement."
+    },
+    {
+      "id": 23,
+      "title": "Isaïe",
+      "description": "Prophéties pendant la période assyrienne combinant des avertissements de jugement avec des promesses de restauration et de la venue du Messie."
+    },
+    {
+      "id": 24,
+      "title": "Jérémie",
+      "description": "Ministère prophétique pendant les derniers jours de Juda, annonçant la chute de Jérusalem et l'exil, ainsi que la promesse d'une nouvelle alliance."
+    },
+    {
+      "id": 25,
+      "title": "Lamentations",
+      "description": "Cinq poèmes déplorant la destruction de Jérusalem suite à l'invasion babylonienne."
+    },
+    {
+      "id": 26,
+      "title": "Ézéchiel",
+      "description": "Prophéties et visions symboliques données en exil, y compris le jugement, la restauration et un futur temple."
+    },
+    {
+      "id": 27,
+      "title": "Daniel",
+      "description": "Histoires de fidélité à Babylone et visions apocalyptiques sur les empires et la fin des temps."
+    },
+    {
+      "id": 28,
+      "title": "Osée",
+      "description": "Utilise le mariage du prophète comme symbole de l'infidélité d'Israël et de l'amour inébranlable de Dieu."
+    },
+    {
+      "id": 29,
+      "title": "Joël",
+      "description": "Décrit une invasion de sauterelles comme une image du jugement et appelle au repentir."
+    },
+    {
+      "id": 30,
+      "title": "Amos",
+      "description": "Un prophète du royaume du nord qui dénonce l'injustice sociale et la fausse religiosité."
+    },
+    {
+      "id": 31,
+      "title": "Abdias",
+      "description": "Une prophétie contre Édom pour sa violence et son orgueil."
+    },
+    {
+      "id": 32,
+      "title": "Jonas",
+      "description": "Raconte la mission du prophète à Ninive et la miséricorde de Dieu envers les Gentils."
+    },
+    {
+      "id": 33,
+      "title": "Michée",
+      "description": "Dénonce la corruption sociale et annonce la restauration future et le Messie."
+    },
+    {
+      "id": 34,
+      "title": "Nahum",
+      "description": "Annonce la chute définitive de Ninive comme un acte de justice divine."
+    },
+    {
+      "id": 35,
+      "title": "Habacuc",
+      "description": "Un dialogue avec Dieu sur le problème du mal, concluant que la foi est la réponse."
+    },
+    {
+      "id": 36,
+      "title": "Sophonie",
+      "description": "Avertit du jour du Seigneur et offre l’espoir d’une restauration."
+    },
+    {
+      "id": 37,
+      "title": "Aggée",
+      "description": "Exhorte le peuple à reconstruire le temple après l'exil."
+    },
+    {
+      "id": 38,
+      "title": "Zacharie",
+      "description": "Visions symboliques et promesses messianiques dans la période post-exilique."
+    },
+    {
+      "id": 39,
+      "title": "Malachie",
+      "description": "Le dernier prophète de l'Ancien Testament, dénonçant la corruption spirituelle et annonçant la venue d'un messager précurseur."
+    },
+    {
+      "id": 40,
+      "title": "Matthieu",
+      "description": "Un évangile destiné aux Juifs présentant Jésus comme l'accomplissement des prophéties messianiques."
+    },
+    {
+      "id": 41,
+      "title": "Marque",
+      "description": "Un bref évangile mettant l'accent sur les actions, les miracles et l'autorité de Jésus."
+    },
+    {
+      "id": 42,
+      "title": "Luc",
+      "description": "Un récit ordonné mettant en valeur la compassion de Jésus et sa mission universelle."
+    },
+    {
+      "id": 43,
+      "title": "John",
+      "description": "Un évangile théologique présentant Jésus comme Verbe incarné et source de vie éternelle."
+    },
+    {
+      "id": 44,
+      "title": "Actes",
+      "description": "Histoire de l'Église primitive, de l'œuvre du Saint-Esprit et de la propagation de l'Évangile de Jérusalem à Rome."
+    },
+    {
+      "id": 45,
+      "title": "Romains",
+      "description": "Un traité théologique sur le péché, la grâce et la justification par la foi."
+    },
+    {
+      "id": 46,
+      "title": "1 Corinthiens",
+      "description": "Aborde les divisions, les questions morales et les problèmes doctrinaux dans l’église de Corinthe."
+    },
+    {
+      "id": 47,
+      "title": "2 Corinthiens",
+      "description": "Défense du ministère apostolique et appel à la réconciliation."
+    },
+    {
+      "id": 48,
+      "title": "Galates",
+      "description": "Met l'accent sur la liberté en Christ plutôt que sur le légalisme."
+    },
+    {
+      "id": 49,
+      "title": "Éphésiens",
+      "description": "Décrit l'Église comme le corps du Christ et l'unité des croyants."
+    },
+    {
+      "id": 50,
+      "title": "Philippiens",
+      "description": "Une lettre de joie écrite en prison, encourageant à la persévérance."
+    },
+    {
+      "id": 51,
+      "title": "Colossiens",
+      "description": "Exalte la suprématie du Christ sur toutes choses."
+    },
+    {
+      "id": 52,
+      "title": "1 Thessaloniciens",
+      "description": "Enseigne l'espérance dans la seconde venue du Christ."
+    },
+    {
+      "id": 53,
+      "title": "2 Thessaloniciens",
+      "description": "Clarifie les malentendus sur la fin des temps."
+    },
+    {
+      "id": 54,
+      "title": "1 Timothée",
+      "description": "Instructions pour l'organisation de l'église."
+    },
+    {
+      "id": 55,
+      "title": "2 Timothée",
+      "description": "Le dernier message de Paul, appelant à la fidélité."
+    },
+    {
+      "id": 56,
+      "title": "Tite",
+      "description": "Conseils pour établir un leadership sain."
+    },
+    {
+      "id": 57,
+      "title": "Philémon",
+      "description": "Une lettre personnelle sur le pardon et la réconciliation."
+    },
+    {
+      "id": 58,
+      "title": "Hébreux",
+      "description": "Présente le Christ comme l'accomplissement de l'Ancienne Alliance."
+    },
+    {
+      "id": 59,
+      "title": "Jacques",
+      "description": "Accent mis sur la foi active et pratique."
+    },
+    {
+      "id": 60,
+      "title": "1 Pierre",
+      "description": "Réconfort et exhortation au milieu de la souffrance."
+    },
+    {
+      "id": 61,
+      "title": "2 Pierre",
+      "description": "Avertissement contre les faux enseignants."
+    },
+    {
+      "id": 62,
+      "title": "1 Jean",
+      "description": "L'amour comme preuve de la vraie foi."
+    },
+    {
+      "id": 63,
+      "title": "2 Jean",
+      "description": "Exhortation à rester dans la vérité."
+    },
+    {
+      "id": 64,
+      "title": "3 Jean",
+      "description": "Un exemple d’hospitalité et une critique de fierté."
+    },
+    {
+      "id": 65,
+      "title": "Jude",
+      "description": "Un appel à défendre la foi."
+    },
+    {
+      "id": 66,
+      "title": "Révélations",
+      "description": "Révélations du conflit final entre le bien et le mal, le jugement de Dieu et la victoire définitive du Christ avec une création renouvelée."
+    }
+  ]
+}

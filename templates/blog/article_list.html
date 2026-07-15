@@ -1,0 +1,222 @@
+{% extends 'base/base.html' %}
+{% load static %}
+
+
+{% block content %}
+<div class="p-5">
+
+    <div
+        class="flex flex-col sm:flex-row sm:items-center justify-between mb-6 border-b-2 border-[#C65D3B]/30 pb-3 mt-5 gap-4">
+        <h2 class="text-2xl sm:text-3xl font-serif font-bold text-[#2C3E50] flex items-center gap-3">
+            <i class="fa-solid fa-newspaper text-[#C65D3B]"></i>
+            {% trans "Explorar Artículos" %}
+        </h2>
+        <a href="{% url 'blog:index' %}"
+            class="text-[#C65D3B] hover:text-[#B54D2B] font-semibold text-sm flex items-center gap-2 transition-colors w-fit">
+            <i class="fa-solid fa-arrow-left"></i> {% trans "Inicio" %}
+        </a>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-4 gap-6 lg:gap-8">
+        <aside class="lg:col-span-1 space-y-6 order-2 lg:order-1">
+            <div class="bg-white rounded-lg shadow-md border border-[#E8E0D0] p-5 sm:p-6">
+                <h3 class="font-serif font-bold text-lg text-[#2C3E50] mb-4 flex items-center gap-2">
+                    <i class="fa-solid fa-magnifying-glass text-[#C65D3B]"></i> {% trans "Buscar" %}
+                </h3>
+                <form method="get" action="{% url 'blog:article_list' %}">
+                    <div class="relative">
+                        <input type="text" name="q" value="{{ search_query }}"
+                            placeholder="{% trans 'Buscar artículos...' %}"
+                            class="w-full pl-4 pr-10 py-2.5 border-2 border-[#E8E0D0] focus:border-[#C65D3B] focus:outline-none rounded-lg text-sm text-gray-700 placeholder-[#8B7355] transition-colors">
+                        <button type="submit"
+                            class="absolute right-3 top-1/2 -translate-y-1/2 text-[#C65D3B] hover:text-[#B54D2B] transition-colors">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </div>
+                    {% if selected_category %}
+                    <input type="hidden" name="category" value="{{ selected_category }}">
+                    {% endif %}
+                    {% if selected_tag %}
+                    <input type="hidden" name="tag" value="{{ selected_tag }}">
+                    {% endif %}
+                </form>
+            </div>
+            <div class="bg-white rounded-lg shadow-md border border-[#E8E0D0] p-5 sm:p-6">
+                <h3 class="font-serif font-bold text-lg text-[#2C3E50] mb-4 flex items-center gap-2">
+                    <i class="fa-solid fa-folder text-[#C65D3B]"></i> {% trans "Categorías" %}
+                </h3>
+                <ul class="space-y-1">
+                    <li>
+                        <a href="{% url 'blog:article_list' %}{% if search_query %}?q={{ search_query }}{% endif %}"
+                            class="flex items-center justify-between py-2 px-3 rounded-lg text-sm transition-colors {% if not selected_category %}bg-[#C65D3B]/10 text-[#C65D3B] font-semibold{% else %}text-[#5A5048] hover:bg-[#F5F1E8]{% endif %}">
+                            <span><i class="fa-solid fa-layer-group mr-2"></i>{% trans "Todas" %}</span>
+                        </a>
+                    </li>
+                    {% for category in categories %}
+                    <li>
+                        <a href="{% url 'blog:article_list' %}?category={{ category.slug }}{% if search_query %}&q={{ search_query }}{% endif %}"
+                            class="flex items-center justify-between py-2 px-3 rounded-lg text-sm transition-colors {% if selected_category == category.slug %}bg-[#C65D3B]/10 text-[#C65D3B] font-semibold{% else %}text-[#5A5048] hover:bg-[#F5F1E8]{% endif %}">
+                            <span><i class="fa-solid fa-folder mr-2"></i>{{ category.name }}</span>
+                            <span class="text-xs bg-[#F5F1E8] text-[#8B7355] px-2 py-0.5 rounded-full">{{
+                                category.article_count }}</span>
+                        </a>
+                    </li>
+                    {% empty %}
+                    <li class="text-sm text-[#8B7355] py-2">{% trans "Sin categorías." %}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+
+            {% if popular_tags %}
+            <div class="bg-white rounded-lg shadow-md border border-[#E8E0D0] p-5 sm:p-6">
+                <h3 class="font-serif font-bold text-lg text-[#2C3E50] mb-4 flex items-center gap-2">
+                    <i class="fa-solid fa-tags text-[#C65D3B]"></i> {% trans "Etiquetas" %}
+                </h3>
+                <div class="flex flex-wrap gap-2">
+                    {% for tag in popular_tags %}
+                    <a href="{% url 'blog:article_list' %}?tag={{ tag.slug }}{% if search_query %}&q={{ search_query }}{% endif %}"
+                        class="inline-flex items-center px-3 py-1 rounded-full text-xs transition-colors {% if selected_tag == tag.slug %}bg-[#C65D3B] text-white{% else %}bg-[#F5F1E8] text-[#5A5048] hover:bg-[#C65D3B]/10 hover:text-[#C65D3B]{% endif %}">
+                        <i class="fa-solid fa-tag mr-1"></i>{{ tag.name }}
+                    </a>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+        </aside>
+
+        <div class="lg:col-span-3 order-1 lg:order-2">
+
+            {% if search_query or selected_category or selected_tag %}
+            <div class="mb-6 flex flex-wrap items-center gap-2 text-sm text-[#5A5048]">
+                <span class="font-medium">{% trans "Filtrando por:" %}</span>
+                {% if search_query %}
+                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs bg-[#C65D3B]/10 text-[#C65D3B]">
+                    <i class="fa-solid fa-magnifying-glass mr-1"></i>"{{ search_query }}"
+                    <a href="{% url 'blog:article_list' %}{% if selected_category %}?category={{ selected_category }}{% endif %}{% if selected_tag %}{% if selected_category %}&{% else %}?{% endif %}tag={{ selected_tag }}{% endif %}"
+                        class="ml-2 hover:text-[#B54D2B]"><i class="fa-solid fa-xmark"></i></a>
+                </span>
+                {% endif %}
+                {% if selected_category %}
+                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs bg-[#C65D3B]/10 text-[#C65D3B]">
+                    <i class="fa-solid fa-folder mr-1"></i>{{ selected_category }}
+                    <a href="{% url 'blog:article_list' %}{% if search_query %}?q={{ search_query }}{% endif %}{% if selected_tag %}{% if search_query %}&{% else %}?{% endif %}tag={{ selected_tag }}{% endif %}"
+                        class="ml-2 hover:text-[#B54D2B]"><i class="fa-solid fa-xmark"></i></a>
+                </span>
+                {% endif %}
+                {% if selected_tag %}
+                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs bg-[#C65D3B]/10 text-[#C65D3B]">
+                    <i class="fa-solid fa-tag mr-1"></i>{{ selected_tag }}
+                    <a href="{% url 'blog:article_list' %}{% if search_query %}?q={{ search_query }}{% endif %}{% if selected_category %}{% if search_query %}&{% else %}?{% endif %}category={{ selected_category }}{% endif %}"
+                        class="ml-2 hover:text-[#B54D2B]"><i class="fa-solid fa-xmark"></i></a>
+                </span>
+                {% endif %}
+            </div>
+            {% endif %}
+
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5 sm:gap-6">
+                {% for article in articles %}
+                <article
+                    class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-all duration-300 border border-[#E8E0D0] group cursor-pointer article-card flex flex-col"
+                    onclick="openModal('{{ article.id }}')" data-article-id="{{ article.id }}">
+                    <div class="h-48 overflow-hidden relative">
+                        {% if article.featured_image %}
+                        <img src="{{ article.featured_image.url }}" alt="{{ article.title }}"
+                            class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+                        {% else %}
+                        <div
+                            class="w-full h-full bg-gradient-to-br from-[#F5F1E8] to-[#E8E0D0] flex items-center justify-center">
+                            <i class="fa-solid fa-book-open text-4xl text-[#8B7355]"></i>
+                        </div>
+                        {% endif %}
+                        <div class="absolute top-3 right-3">
+                            <span
+                                class="inline-flex items-center gap-1 text-[#C65D3B] font-semibold text-xs bg-white/90 backdrop-blur-sm px-2 py-1 rounded-full">
+                                <i class="fa-solid fa-eye"></i>{{ article.views }}
+                            </span>
+                        </div>
+                    </div>
+                    <div class="p-5 flex flex-col flex-1">
+                        <div class="flex items-center justify-between mb-2">
+                            {% if article.category %}
+                            <span
+                                class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-[#C65D3B]/10 text-[#C65D3B]">
+                                <i class="fa-solid fa-folder mr-1"></i>{{ article.category.name }}
+                            </span>
+                            {% endif %}
+                            <span class="text-[#8B7355] text-xs italic">
+                                {{ article.created_at|timesince }} ago
+                            </span>
+                        </div>
+                        <h3
+                            class="font-serif font-bold text-lg text-[#2C3E50] mb-2 group-hover:text-[#C65D3B] transition-colors line-clamp-2 leading-tight">
+                            {{ article.title }}
+                        </h3>
+                        <p class="text-[#5A5048] text-sm leading-relaxed mb-4 line-clamp-2 flex-1">
+                            {{ article.summary }}
+                        </p>
+                        <div class="flex items-center justify-between pt-3 border-t border-[#F0EAE0] mt-auto">
+                            <div class="flex items-center gap-2">
+                                {% if article.author.user.profile_image %}
+                                <img src="{{ article.author.user.profile_image.url }}"
+                                    class="w-8 h-8 rounded-full object-contain" alt="">
+                                {% else %}
+                                <div class="w-8 h-8 rounded-full bg-[#C65D3B]/10 flex items-center justify-center">
+                                    <i class="fa-solid fa-user text-[#C65D3B] text-xs"></i>
+                                </div>
+                                {% endif %}
+                                <span class="text-xs text-[#8B7355] truncate max-w-[100px]">
+                                    {{ article.author.user.get_full_name|default:article.author.user.email }}
+                                </span>
+                            </div>
+                            <span
+                                class="text-[#C65D3B] font-semibold text-xs flex items-center gap-1 group-hover:gap-2 transition-all">
+                                {% trans "Leer" %} <i class="fa-solid fa-arrow-right"></i>
+                            </span>
+                        </div>
+                    </div>
+                </article>
+                {% empty %}
+                <div class="col-span-full text-center py-16 text-[#8B7355]">
+                    <i class="fa-solid fa-scroll text-4xl mb-4 opacity-40 block"></i>
+                    <p class="text-lg font-serif mb-2">{% trans "No se encontraron artículos." %}</p>
+                    <a href="{% url 'blog:article_list' %}"
+                        class="inline-block text-[#C65D3B] hover:text-[#B54D2B] font-semibold transition-colors">{%
+                        trans "Ver todos los artículos" %}</a>
+                </div>
+                {% endfor %}
+            </div>
+
+            {% if articles.has_other_pages %}
+            <div class="mt-10 flex justify-center items-center gap-2 flex-wrap">
+                {% if articles.has_previous %}
+                <a href="?{% if search_query %}q={{ search_query }}&{% endif %}{% if selected_category %}category={{ selected_category }}&{% endif %}{% if selected_tag %}tag={{ selected_tag }}&{% endif %}page={{ articles.previous_page_number }}"
+                    class="px-4 py-2 bg-white border border-[#E8E0D0] text-[#5A5048] rounded-lg hover:border-[#C65D3B] hover:text-[#C65D3B] transition-colors">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </a>
+                {% endif %}
+
+                {% for num in articles.paginator.page_range %}
+                {% if articles.number == num %}
+                <span class="px-4 py-2 bg-[#C65D3B] text-white rounded-lg font-semibold">{{ num }}</span>
+                {% elif num > articles.number|add:'-3' and num < articles.number|add:'3' %} <a
+                    href="?{% if search_query %}q={{ search_query }}&{% endif %}{% if selected_category %}category={{ selected_category }}&{% endif %}{% if selected_tag %}tag={{ selected_tag }}&{% endif %}page={{ num }}"
+                    class="px-4 py-2 bg-white border border-[#E8E0D0] text-[#5A5048] rounded-lg hover:border-[#C65D3B] hover:text-[#C65D3B] transition-colors">
+                    {{ num }}
+                    </a>
+                    {% endif %}
+                    {% endfor %}
+
+                    {% if articles.has_next %}
+                    <a href="?{% if search_query %}q={{ search_query }}&{% endif %}{% if selected_category %}category={{ selected_category }}&{% endif %}{% if selected_tag %}tag={{ selected_tag }}&{% endif %}page={{ articles.next_page_number }}"
+                        class="px-4 py-2 bg-white border border-[#E8E0D0] text-[#5A5048] rounded-lg hover:border-[#C65D3B] hover:text-[#C65D3B] transition-colors">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </a>
+                    {% endif %}
+            </div>
+            {% endif %}
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

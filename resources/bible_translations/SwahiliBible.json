@@ -1,0 +1,338 @@
+{
+  "language": "Swahili",
+  "code": "sw",
+  "rtl": false,
+  "country_code": "ke",
+  "book-details": [
+    {
+      "id": 1,
+      "title": "Mwanzo",
+      "description": "Inasimulia asili ya ulimwengu na ubinadamu, ikijumuisha uumbaji, anguko, mafuriko, na kutawanywa kwa mataifa. Inaendelea na hadithi ya wazee wa ukoo, Ibrahimu, Isaka, Yakobo, na Yusufu, inayoonyesha mwanzo wa agano la kimungu na kuanzishwa kwa watu wa Israeli huko Misri."
+    },
+    {
+      "id": 2,
+      "title": "Kutoka",
+      "description": "Inasimulia ukandamizaji wa Waisraeli huko Misri, wito wa Musa, mapigo, kutoka, na kuvuka Bahari ya Shamu. Hueleza agano la Sinai, kutolewa kwa Sheria, na ujenzi wa hema la kukutania kuwa ishara ya kuwapo kwa Mungu kati ya watu wake."
+    },
+    {
+      "id": 3,
+      "title": "Mambo ya Walawi",
+      "description": "Hukuza mfumo wa kidini wa Israeli: dhabihu, ukuhani wa Walawi, sheria za usafi, na kanuni za utakatifu. Inathibitisha jinsi watu walipaswa kumkaribia Mungu na kuishi kwa kutengwa kwa ajili yake."
+    },
+    {
+      "id": 4,
+      "title": "Nambari",
+      "description": "Hurekodi sensa ya watu, shirika la kikabila, na safari ya miaka arobaini jangwani. Inasimulia maasi, adhabu, na uaminifu wa Mungu licha ya kutotii."
+    },
+    {
+      "id": 5,
+      "title": "Kumbukumbu la Torati",
+      "description": "Hotuba za mwisho za Musa kabla ya kuingia Kanaani. Hurejea Sheria, huthibitisha tena agano, na hutaka utii, kuonya juu ya baraka na laana."
+    },
+    {
+      "id": 6,
+      "title": "Yoshua",
+      "description": "Hueleza ushindi wa kijeshi wa Kanaani chini ya Yoshua, utimizo wa ahadi zilizotolewa kwa wazee wa ukoo, na kugawanywa kwa eneo kati ya makabila."
+    },
+    {
+      "id": 7,
+      "title": "Waamuzi",
+      "description": "Inawasilisha kipindi cha machafuko ya kiroho na kisiasa ambapo Israeli inaanguka mara kwa mara katika ibada ya sanamu. Mungu huwainua waamuzi kuwa wakombozi katika mzunguko unaorudiwa wa dhambi, ukandamizaji, na urejesho."
+    },
+    {
+      "id": 8,
+      "title": "Ruthu",
+      "description": "Imewekwa wakati wa waamuzi, inasimulia kisa cha mwanamke Mmoabu ambaye, kupitia uaminifu wake, anaunganishwa katika watu wa Mungu na kuwa babu wa Mfalme Daudi."
+    },
+    {
+      "id": 9,
+      "title": "1 Samweli",
+      "description": "Inaashiria mpito wa Israeli hadi ufalme. Inasimulia huduma ya Samweli, utawala wa Sauli, na kuinuka kwa Daudi kama mtu mkuu aliyechaguliwa na Mungu."
+    },
+    {
+      "id": 10,
+      "title": "2 Samweli",
+      "description": "Inafafanua utawala wa Daudi juu ya Israeli iliyounganishwa, ushindi wake, kuanzishwa kwa Yerusalemu kuwa jiji kuu, na kushindwa kwake binafsi ambako kunaleta matokeo ya familia na ya kitaifa."
+    },
+    {
+      "id": 11,
+      "title": "1 Wafalme",
+      "description": "Inasimulia enzi ya Sulemani, ujenzi wa hekalu, na hekima yake. Baada ya kifo chake, ufalme huo uligawanyika na kuwa Israeli (kaskazini) na Yuda (kusini)."
+    },
+    {
+      "id": 12,
+      "title": "2 Wafalme",
+      "description": "Inafuata historia ya falme zote mbili, ikiangazia ibada ya sanamu na kushuka kwa kiroho ambayo ilisababisha anguko la Israeli (722 KK) na Yuda (586 KK), na kuishia uhamishoni."
+    },
+    {
+      "id": 13,
+      "title": "1 Mambo ya Nyakati",
+      "description": "Mapitio ya kitheolojia ya historia kutoka kwa Adamu hadi Daudi, kwa msisitizo juu ya nasaba, hekalu, na ibada."
+    },
+    {
+      "id": 14,
+      "title": "2 Mambo ya Nyakati",
+      "description": "Inasimulia historia ya Yuda kutoka kwa Sulemani hadi uhamishoni, ikilenga uaminifu kwa hekalu na marekebisho ya kidini."
+    },
+    {
+      "id": 15,
+      "title": "Ezra",
+      "description": "Inafafanua kurudi kutoka uhamishoni Babiloni chini ya amri ya Uajemi, kujengwa upya kwa hekalu, na kurudishwa kwa ibada."
+    },
+    {
+      "id": 16,
+      "title": "Nehemia",
+      "description": "Inasimulia kujengwa upya kwa kuta za Yerusalemu na marekebisho ya kijamii na kiroho ili kurejesha utambulisho wa kitaifa."
+    },
+    {
+      "id": 17,
+      "title": "Esta",
+      "description": "Ikiwekwa katika Milki ya Uajemi, inaonyesha jinsi watu wa Kiyahudi wanavyolindwa dhidi ya kuangamizwa kupitia kuingilia kati kwa Esta."
+    },
+    {
+      "id": 18,
+      "title": "Kazi",
+      "description": "Huchunguza mateso ya mtu mwadilifu, ikihoji uhusiano kati ya maumivu, haki, na ukuu wa Mungu kupitia mazungumzo ya kishairi."
+    },
+    {
+      "id": 19,
+      "title": "Zaburi",
+      "description": "Mkusanyiko wa zaburi 150 zinazohusu sifa, maombolezo, dua, na shukrani, zinazoonyesha maisha ya kiroho ya Israeli."
+    },
+    {
+      "id": 20,
+      "title": "Methali",
+      "description": "Hekima inayotumika ambayo kwa kiasi kikubwa ilihusishwa na Sulemani, ikifundisha jinsi ya kuishi kwa busara, haki, na kumwogopa Mungu."
+    },
+    {
+      "id": 21,
+      "title": "Mhubiri",
+      "description": "Tafakari ya kuwepo juu ya ubatili wa maisha bila Mungu na utafutaji wa kusudi la kweli."
+    },
+    {
+      "id": 22,
+      "title": "Wimbo wa Sulemani",
+      "description": "Shairi la sauti la kuadhimisha upendo wa binadamu, shauku, na urafiki ndani ya kujitolea."
+    },
+    {
+      "id": 23,
+      "title": "Isaya",
+      "description": "Unabii wa wakati wa Waashuru ukichanganya maonyo ya hukumu na ahadi za urejesho na Masihi anayekuja."
+    },
+    {
+      "id": 24,
+      "title": "Yeremia",
+      "description": "Huduma ya kinabii wakati wa siku za mwisho za Yuda, kutangaza anguko la Yerusalemu na uhamisho, pamoja na ahadi ya agano jipya."
+    },
+    {
+      "id": 25,
+      "title": "Maombolezo",
+      "description": "Mashairi matano ya kuomboleza uharibifu wa Yerusalemu kufuatia uvamizi wa Wababiloni."
+    },
+    {
+      "id": 26,
+      "title": "Ezekieli",
+      "description": "Unabii na maono ya mfano yaliyotolewa wakiwa uhamishoni, ikijumuisha hukumu, urejesho, na hekalu la siku zijazo."
+    },
+    {
+      "id": 27,
+      "title": "Danieli",
+      "description": "Hadithi za uaminifu katika Babeli na maono ya apocalyptic kuhusu himaya na nyakati za mwisho."
+    },
+    {
+      "id": 28,
+      "title": "Hosea",
+      "description": "Inatumia ndoa ya nabii kama ishara ya ukosefu wa uaminifu wa Israeli na upendo thabiti wa Mungu."
+    },
+    {
+      "id": 29,
+      "title": "Yoeli",
+      "description": "Inaeleza tauni ya nzige kuwa mfano wa hukumu na inahitaji toba."
+    },
+    {
+      "id": 30,
+      "title": "Amosi",
+      "description": "Nabii wa ufalme wa kaskazini anayeshutumu ukosefu wa haki wa kijamii na dini za uwongo."
+    },
+    {
+      "id": 31,
+      "title": "Obadia",
+      "description": "Unabii dhidi ya Edomu kwa jeuri na kiburi chake."
+    },
+    {
+      "id": 32,
+      "title": "Yona",
+      "description": "Inasimulia utume wa nabii kwa Ninawi na rehema ya Mungu kwa Mataifa."
+    },
+    {
+      "id": 33,
+      "title": "Mika",
+      "description": "Inakemea ufisadi wa kijamii na kutangaza urejesho wa siku zijazo na Masihi."
+    },
+    {
+      "id": 34,
+      "title": "Nahumu",
+      "description": "Inatangaza anguko la hakika la Ninawi kama tendo la haki ya kimungu."
+    },
+    {
+      "id": 35,
+      "title": "Habakuki",
+      "description": "Mazungumzo na Mungu kuhusu tatizo la uovu, na kuhitimisha kwamba imani ndiyo jibu."
+    },
+    {
+      "id": 36,
+      "title": "Sefania",
+      "description": "Inaonya juu ya siku ya Bwana na inatoa tumaini la urejesho."
+    },
+    {
+      "id": 37,
+      "title": "Hagai",
+      "description": "Anawahimiza watu kujenga upya hekalu baada ya uhamisho."
+    },
+    {
+      "id": 38,
+      "title": "Zekaria",
+      "description": "Maono ya ishara na ahadi za kimasiya katika kipindi cha baada ya uhamisho."
+    },
+    {
+      "id": 39,
+      "title": "Malaki",
+      "description": "Nabii wa mwisho wa AK, akikemea upotovu wa kiroho na kutangaza kuja kwa mjumbe mtangulizi."
+    },
+    {
+      "id": 40,
+      "title": "Mathayo",
+      "description": "Injili iliyoelekezwa kwa Wayahudi ikimonyesha Yesu kama utimizo wa unabii wa kimasiya."
+    },
+    {
+      "id": 41,
+      "title": "Weka alama",
+      "description": "Injili fupi inayosisitiza matendo, miujiza, na mamlaka ya Yesu."
+    },
+    {
+      "id": 42,
+      "title": "Luka",
+      "description": "Simulizi lenye utaratibu linalokazia huruma ya Yesu na utume wake wa ulimwenguni pote."
+    },
+    {
+      "id": 43,
+      "title": "Yohana",
+      "description": "Injili ya kitheolojia inayomtambulisha Yesu kama Neno aliyefanyika mwili na chanzo cha uzima wa milele."
+    },
+    {
+      "id": 44,
+      "title": "Matendo",
+      "description": "Historia ya kanisa la kwanza, kazi ya Roho Mtakatifu, na kuenea kwa injili kutoka Yerusalemu hadi Rumi."
+    },
+    {
+      "id": 45,
+      "title": "Warumi",
+      "description": "Kitabu cha kitheolojia juu ya dhambi, neema, na kuhesabiwa haki kwa imani."
+    },
+    {
+      "id": 46,
+      "title": "1 Wakorintho",
+      "description": "Hushughulikia migawanyiko, masuala ya kimaadili, na matatizo ya kimafundisho katika kanisa la Korintho."
+    },
+    {
+      "id": 47,
+      "title": "2 Wakorintho",
+      "description": "Ulinzi wa huduma ya kitume na wito wa upatanisho."
+    },
+    {
+      "id": 48,
+      "title": "Wagalatia",
+      "description": "Inasisitiza uhuru katika Kristo juu ya sheria."
+    },
+    {
+      "id": 49,
+      "title": "Waefeso",
+      "description": "Inaelezea kanisa kama mwili wa Kristo na umoja wa waumini."
+    },
+    {
+      "id": 50,
+      "title": "Wafilipi",
+      "description": "Barua ya furaha iliyoandikwa gerezani, yenye kutia moyo uvumilivu."
+    },
+    {
+      "id": 51,
+      "title": "Wakolosai",
+      "description": "Huinua ukuu wa Kristo juu ya vitu vyote."
+    },
+    {
+      "id": 52,
+      "title": "1 Wathesalonike",
+      "description": "Inafundisha juu ya tumaini katika ujio wa pili wa Kristo."
+    },
+    {
+      "id": 53,
+      "title": "2 Wathesalonike",
+      "description": "Inafafanua kutoelewana kuhusu nyakati za mwisho."
+    },
+    {
+      "id": 54,
+      "title": "1 Timotheo",
+      "description": "Maelekezo kwa ajili ya shirika la kanisa."
+    },
+    {
+      "id": 55,
+      "title": "2 Timotheo",
+      "description": "Ujumbe wa mwisho wa Paulo, wito kwa uaminifu."
+    },
+    {
+      "id": 56,
+      "title": "Tito",
+      "description": "Ushauri wa kuanzisha uongozi wenye afya."
+    },
+    {
+      "id": 57,
+      "title": "Filemoni",
+      "description": "Barua ya kibinafsi kuhusu msamaha na upatanisho."
+    },
+    {
+      "id": 58,
+      "title": "Waebrania",
+      "description": "Inamwakilisha Kristo kama utimilifu wa Agano la Kale."
+    },
+    {
+      "id": 59,
+      "title": "James",
+      "description": "Msisitizo juu ya imani tendaji, ya vitendo."
+    },
+    {
+      "id": 60,
+      "title": "1 Petro",
+      "description": "Faraja na mawaidha katikati ya mateso."
+    },
+    {
+      "id": 61,
+      "title": "2 Petro",
+      "description": "Onyo dhidi ya walimu wa uongo."
+    },
+    {
+      "id": 62,
+      "title": "1 Yohana",
+      "description": "Upendo kama ushahidi wa imani ya kweli."
+    },
+    {
+      "id": 63,
+      "title": "2 Yohana",
+      "description": "himizo la kubaki katika kweli."
+    },
+    {
+      "id": 64,
+      "title": "3 Yohana",
+      "description": "Mfano wa ukarimu na ukosoaji wa kiburi."
+    },
+    {
+      "id": 65,
+      "title": "Yuda",
+      "description": "Wito wa kutetea imani."
+    },
+    {
+      "id": 66,
+      "title": "Ufunuo",
+      "description": "Ufunuo wa pambano la mwisho kati ya wema na uovu, hukumu ya Mungu, na ushindi wa hakika wa Kristo na uumbaji upya."
+    }
+  ]
+}

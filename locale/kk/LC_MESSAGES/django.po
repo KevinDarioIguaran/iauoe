@@ -1,0 +1,1269 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-05 09:41-0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n!=1);\n"
+
+#: blog/models.py:59
+msgid "Borrador"
+msgstr "Жоба"
+
+#: blog/models.py:60
+msgid "Publicado"
+msgstr "Жарияланды"
+
+#: blog/models.py:65
+msgid "Titulo"
+msgstr "Біліктілік"
+
+#: blog/models.py:66
+msgid "Ingrese el titulo del articulo"
+msgstr "Мақаланың тақырыбын енгізіңіз"
+
+#: blog/models.py:71
+msgid "Slug"
+msgstr "Слаг"
+
+#: blog/models.py:72
+msgid ""
+"Ingrese el slug del articulo (se generará automáticamente si se deja en "
+"blanco(si no sabe como generar el slug, deje este campo en blanco))"
+msgstr ""
+"Мақаланың слогын енгізіңіз (бос қалдырылған жағдайда ол автоматты түрде "
+"жасалады (егер сіз слагты қалай жасау керектігін білмесеңіз, бұл өрісті бос "
+"қалдырыңыз))"
+
+#: blog/models.py:76
+msgid "Resumen"
+msgstr "Түйіндеме"
+
+#: blog/models.py:77
+msgid "Ingrese el resumen del articulo"
+msgstr "Мақаланың қысқаша мазмұнын енгізіңіз"
+
+#: blog/models.py:80
+msgid "Contenido"
+msgstr "Мазмұны"
+
+#: blog/models.py:81
+msgid "Ingrese el contenido del articulo"
+msgstr "Мақаланың мазмұнын енгізіңіз"
+
+#: blog/models.py:87
+msgid "Categoría"
+msgstr "Санат"
+
+#: blog/models.py:88
+msgid "Seleccione la categoría del articulo"
+msgstr "Мақаланың санатын таңдаңыз"
+
+#: blog/models.py:93 templates/blog/article_list.html:73
+msgid "Etiquetas"
+msgstr "Тегтер"
+
+#: blog/models.py:94
+msgid "Seleccione las etiquetas del articulo"
+msgstr "Мақала тегтерін таңдаңыз"
+
+#: blog/models.py:99
+msgid "Autor"
+msgstr "Автор"
+
+#: blog/models.py:100
+msgid "Seleccione el autor del articulo"
+msgstr "Мақаланың авторын таңдаңыз"
+
+#: blog/models.py:104
+msgid "Imagen destacada"
+msgstr "Таңдаулы сурет"
+
+#: blog/models.py:105
+msgid "Seleccione la imagen destacada del articulo"
+msgstr "Мақаланың таңдаулы суретін таңдаңыз"
+
+#: blog/models.py:109
+msgid "Imagen 2"
+msgstr "Сурет 2"
+
+#: blog/models.py:110
+msgid "Seleccione la imagen 2 del articulo"
+msgstr "Мақаланың 2 суретін таңдаңыз"
+
+#: blog/models.py:114
+msgid "Imagen 3"
+msgstr "Сурет 3"
+
+#: blog/models.py:115
+msgid "Seleccione la imagen 3 del articulo"
+msgstr "Мақаланың 3-суретін таңдаңыз"
+
+#: blog/models.py:119
+msgid "Archivo PDF"
+msgstr "PDF файлы"
+
+#: blog/models.py:120
+msgid "Seleccione el archivo PDF del articulo"
+msgstr "Мақаланың PDF файлын таңдаңыз"
+
+#: blog/models.py:126
+msgid "Estado"
+msgstr "Мемлекет"
+
+#: blog/models.py:127
+msgid "Seleccione el estado del articulo(Borrador o Publicado)"
+msgstr "Мақаланың күйін таңдаңыз (жоба немесе жарияланған)"
+
+#: blog/models.py:132
+msgid "Visualizaciones"
+msgstr "Көрулер"
+
+#: blog/models.py:133
+msgid "Número de veces que se ha visto el articulo"
+msgstr "Мақаланың қаралу саны"
+
+#: blog/models.py:137 blog/models.py:203 dictionaries/models.py:60
+msgid "Creado el"
+msgstr "Құрылған күні"
+
+#: blog/models.py:138
+msgid "Fecha y hora de creación del articulo"
+msgstr "Мақаланың жасалған күні мен уақыты"
+
+#: blog/models.py:142 dictionaries/models.py:61
+msgid "Actualizado el"
+msgstr "Жаңартылған күні"
+
+#: blog/models.py:143
+msgid "Fecha y hora de la última actualización del articulo"
+msgstr "Мақаланың соңғы жаңартылған күні мен уақыты"
+
+#: blog/models.py:148
+msgid "Publicado el"
+msgstr "жарияланған күні"
+
+#: blog/models.py:149
+msgid "Fecha y hora de publicación del articulo"
+msgstr "Мақаланың жарияланған күні мен уақыты"
+
+#: blog/models.py:173
+msgid "Artículo"
+msgstr "Мақала"
+
+#: blog/models.py:174
+msgid "Seleccione el artículo al que pertenece el comentario"
+msgstr "Түсініктеме тиесілі мақаланы таңдаңыз"
+
+#: blog/models.py:182 users/models.py:130
+msgid "Usuario"
+msgstr "Пайдаланушы"
+
+#: blog/models.py:183
+msgid "Seleccione el usuario que realiza el comentario"
+msgstr "Пікір жазған пайдаланушыны таңдаңыз"
+
+#: blog/models.py:192
+msgid "Comentario padre"
+msgstr "Әкенің пікірі"
+
+#: blog/models.py:193
+msgid ""
+"Seleccione el comentario al que responde (dejar en blanco si no es una "
+"respuesta)"
+msgstr ""
+"Жауап беріп жатқан пікіріңізді таңдаңыз (жауап болмаса, бос қалдырыңыз)"
+
+#: blog/models.py:197
+msgid "Contenido del comentario"
+msgstr "Пікір мазмұны"
+
+#: blog/models.py:198
+msgid "Ingrese el contenido del comentario"
+msgstr "Түсініктеме мазмұнын енгізіңіз"
+
+#: blog/models.py:204
+msgid "Fecha y hora de creación del comentario"
+msgstr "Түсініктеме жасау күні мен уақыты"
+
+#: blog/models.py:209
+msgid "Activo"
+msgstr "Актив"
+
+#: blog/models.py:210
+msgid "Indica si el comentario está activo"
+msgstr "Түсініктеменің белсенді екенін көрсетеді"
+
+#: dictionaries/admin.py:34
+msgid "Información Básica"
+msgstr "Негізгі ақпарат"
+
+#: dictionaries/admin.py:37
+msgid "Fuente y Estado"
+msgstr "Дерек және мемлекет"
+
+#: dictionaries/admin.py:40 dictionaries/models.py:18
+#: dictionaries/models.py:140 dictionaries/models.py:197
+#: dictionaries/models.py:256
+msgid "Metadatos"
+msgstr "Метадеректер"
+
+#: dictionaries/admin.py:56 dictionaries/admin.py:68
+#: dictionaries/models.py:139 dictionaries/models.py:189
+#: library/texts/models.py:192
+msgid "Texto"
+msgstr "Мәтін"
+
+#: dictionaries/models.py:9
+msgid "Raíz"
+msgstr "Түбір"
+
+#: dictionaries/models.py:10
+msgid "Lingüística"
+msgstr "Тіл білімі"
+
+#: dictionaries/models.py:11
+msgid "Desconocida"
+msgstr "Белгісіз"
+
+#: dictionaries/models.py:15 library/texts/models.py:71
+#: library/texts/models.py:88 users/forms/register.py:10 utilities/models.py:7
+msgid "Nombre"
+msgstr "Аты"
+
+#: dictionaries/models.py:16
+msgid "Versión"
+msgstr "Нұсқа"
+
+#: dictionaries/models.py:17
+msgid "Importado el"
+msgstr "Импортталған"
+
+#: dictionaries/models.py:21 dictionaries/models.py:54
+msgid "Versión de Fuente"
+msgstr "Қаріп нұсқасы"
+
+#: dictionaries/models.py:22
+msgid "Versiones de Fuente"
+msgstr "Қаріп нұсқалары"
+
+#: dictionaries/models.py:40
+msgid "Hebreo"
+msgstr "иврит"
+
+#: dictionaries/models.py:41 library/texts/models.py:17
+msgid "Griego"
+msgstr "грек"
+
+#: dictionaries/models.py:44
+msgid "Número Strong"
+msgstr "Күшті саны"
+
+#: dictionaries/models.py:45
+msgid "Número Strong (Entero)"
+msgstr "Күшті сан (бүтін)"
+
+#: dictionaries/models.py:46 library/texts/models.py:65
+#: library/texts/models.py:120 library/texts/models.py:158
+#: library/texts/models.py:191 templates/partials/_sidebar.html:88
+#: utilities/models.py:11
+msgid "Idioma"
+msgstr "Тіл"
+
+#: dictionaries/models.py:47
+msgid "Lema"
+msgstr "Ұран"
+
+#: dictionaries/models.py:48
+msgid "Transliteración"
+msgstr "Транслитерация"
+
+#: dictionaries/models.py:49
+msgid "Pronunciación"
+msgstr "Айтылуы"
+
+#: dictionaries/models.py:56
+msgid "Está Activo"
+msgstr "белсенді"
+
+#: dictionaries/models.py:57
+msgid "Válido Desde"
+msgstr "бастап жарамды"
+
+#: dictionaries/models.py:58
+msgid "Válido Hasta"
+msgstr "дейін жарамды"
+
+#: dictionaries/models.py:59
+msgid "Datos Adicionales"
+msgstr "Қосымша деректер"
+
+#: dictionaries/models.py:64
+msgid "Entrada Strong"
+msgstr "Күшті кіру"
+
+#: dictionaries/models.py:65
+msgid "Entradas Strong"
+msgstr "Күшті билеттер"
+
+#: dictionaries/models.py:111
+msgid "El número Strong debe contener al menos un dígito."
+msgstr "Күшті санда кемінде бір цифр болуы керек."
+
+#: dictionaries/models.py:123
+msgid "Ya existe una entrada activa con este número Strong e idioma."
+msgstr "Бұл Күшті нөмірмен және тілмен белсенді жазба әлдеқашан бар."
+
+#: dictionaries/models.py:136 dictionaries/models.py:179
+msgid "Entrada"
+msgstr "Кіру"
+
+#: dictionaries/models.py:138
+msgid "Fuente"
+msgstr "Субұрқақ"
+
+#: dictionaries/models.py:143
+msgid "Definición"
+msgstr "Анықтама"
+
+#: dictionaries/models.py:144
+msgid "Definiciones"
+msgstr "Анықтамалар"
+
+#: dictionaries/models.py:187
+msgid "Entrada Relacionada"
+msgstr "Қатысты жазба"
+
+#: dictionaries/models.py:195
+msgid "Tipo"
+msgstr "Жігіт"
+
+#: dictionaries/models.py:200
+msgid "Derivación"
+msgstr "Туынды"
+
+#: dictionaries/models.py:201
+msgid "Derivaciones"
+msgstr "Туындылар"
+
+#: dictionaries/models.py:228
+msgid "Una derivación debe tener un texto no vacío o una entrada relacionada."
+msgstr "Туындыда бос емес мәтін немесе қатысты жазба болуы керек."
+
+#: dictionaries/models.py:246
+msgid "Entrada Origen"
+msgstr "Бастапқы жазба"
+
+#: dictionaries/models.py:252
+msgid "Entrada Destino"
+msgstr "Мақсатты енгізу"
+
+#: dictionaries/models.py:254
+msgid "Tipo de Relación"
+msgstr "Қарым-қатынас түрі"
+
+#: dictionaries/models.py:255
+msgid "Es Simétrica"
+msgstr "Ол симметриялы"
+
+#: dictionaries/models.py:259
+msgid "Relación Léxica"
+msgstr "Лексикалық қатынас"
+
+#: dictionaries/models.py:260
+msgid "Relaciones Léxicas"
+msgstr "Лексикалық қатынастар"
+
+#: dictionaries/models.py:281
+msgid "El tipo de relación no debe estar vacío ni contener solo espacios."
+msgstr "Қатынас түрі бос болмауы керек немесе тек бос орындарды қамтуы керек."
+
+#: library/texts/models.py:10
+msgid "Hebreo bíblico"
+msgstr "Киелі еврей"
+
+#: library/texts/models.py:11
+msgid "Forma original en hebreo antiguo"
+msgstr "Ежелгі еврей тіліндегі түпнұсқа түрі"
+
+#: library/texts/models.py:18
+msgid "Forma en griego koiné o Septuaginta"
+msgstr "Койн грекше немесе Септуагинтадағы пішін"
+
+#: library/texts/models.py:24
+msgid "Arameo"
+msgstr "арамей"
+
+#: library/texts/models.py:25
+msgid "Arameo bíblico (también llamado arameo imperial tardío)"
+msgstr "Библиялық арамей (сонымен қатар кеш империялық арамей деп те аталады)"
+
+#: library/texts/models.py:31
+msgid "Fenicio"
+msgstr "Финикиялық"
+
+#: library/texts/models.py:32
+msgid "Forma comparativa semítica reconstruida (si existe)"
+msgstr "Қайта құрылған семиттік салыстырмалы пішін (егер бар болса)"
+
+#: library/texts/models.py:36 library/texts/models.py:89
+#: library/texts/models.py:122
+msgid "Descripción"
+msgstr "Сипаттама"
+
+#: library/texts/models.py:37
+msgid ""
+"Describa quién fue este personaje en las Escrituras (no incluya el nombre)"
+msgstr "Жазбаларда бұл кейіпкердің кім болғанын сипаттаңыз (атын көрсетпеңіз)"
+
+#: library/texts/models.py:41
+msgid "Significado"
+msgstr "Мағынасы"
+
+#: library/texts/models.py:42
+msgid "Significado del nombre en español (no incluya el nombre)"
+msgstr "Атаудың испан тіліндегі мағынасы (атын қоспаңыз)"
+
+#: library/texts/models.py:45 library/texts/models.py:58
+msgid "Personaje"
+msgstr "Кейіпкер"
+
+#: library/texts/models.py:46
+msgid "Personajes"
+msgstr "Кейіпкерлер"
+
+#: library/texts/models.py:59
+msgid "Personaje al que pertenece la traducción"
+msgstr "Аударма тиесілі кейіпкер"
+
+#: library/texts/models.py:66
+msgid "Idioma de la traducción"
+msgstr "Аударма тілі"
+
+#: library/texts/models.py:72
+msgid "Nombre del personaje en este idioma"
+msgstr "Бұл тілдегі кейіпкер аты"
+
+#: library/texts/models.py:76
+msgid "Traducción de personaje"
+msgstr "Кейіпкерлерді аудару"
+
+#: library/texts/models.py:77
+msgid "Traducciones de personajes"
+msgstr "Кейіпкерлердің аудармалары"
+
+#: library/texts/models.py:92 library/texts/models.py:103
+msgid "Catálogo"
+msgstr "Каталог"
+
+#: library/texts/models.py:93
+msgid "Catálogos"
+msgstr "Каталогтар"
+
+#: library/texts/models.py:101
+msgid "Título en Español"
+msgstr "Тақырып испан тілінде"
+
+#: library/texts/models.py:104
+msgid "Orden"
+msgstr "Тапсырыс беру"
+
+#: library/texts/models.py:108 library/texts/models.py:118
+#: library/texts/models.py:140
+msgid "Libro"
+msgstr "Кітап"
+
+#: library/texts/models.py:109
+msgid "Libros"
+msgstr "Кітаптар"
+
+#: library/texts/models.py:121 library/texts/models.py:159
+msgid "Título"
+msgstr "Біліктілік"
+
+#: library/texts/models.py:123 library/texts/models.py:145
+#: templates/library/book_detail.html:48
+msgid "Capítulos"
+msgstr "тараулар"
+
+#: library/texts/models.py:125
+msgid "Traducción del libro"
+msgstr "Кітап аудармасы"
+
+#: library/texts/models.py:126
+msgid "Traducciones de los libros"
+msgstr "Кітап аудармалары"
+
+#: library/texts/models.py:141
+msgid "Número"
+msgstr "Сан"
+
+#: library/texts/models.py:144 library/texts/models.py:156
+#: library/texts/models.py:173 templates/library/chapter_detail.html:23
+#: templates/library/chapter_detail.html:62
+#: templates/library/chapter_detail.html:76 templates/library/search.html:90
+msgid "Capítulo"
+msgstr "тарау"
+
+#: library/texts/models.py:162
+msgid "Traducción del capítulo"
+msgstr "Тарау аудармасы"
+
+#: library/texts/models.py:163
+msgid "Traducciones de los capítulos"
+msgstr "Тарау аудармалары"
+
+#: library/texts/models.py:174
+msgid "Versículo"
+msgstr "Өлең"
+
+#: library/texts/models.py:177 library/texts/models.py:189
+msgid "Verso"
+msgstr "Өлең"
+
+#: library/texts/models.py:178
+msgid "Versos"
+msgstr "Өлеңдер"
+
+#: library/texts/models.py:195
+msgid "Traducción del verso"
+msgstr "өлең аудармасы"
+
+#: library/texts/models.py:196
+msgid "Traducciones de los versos"
+msgstr "Өлеңдердің аудармалары"
+
+#: templates/account/base_login.html:9
+msgid "Autenticación"
+msgstr "Аутентификация"
+
+#: templates/account/base_login.html:39
+msgid "Enviar"
+msgstr "Жіберу"
+
+#: templates/account/login.html:18 templates/account/register.html:37
+#: users/forms/login.py:6
+msgid "Correo Electrónico"
+msgstr "Электрондық пошта"
+
+#: templates/account/login.html:22 templates/account/register.html:41
+msgid "tu.correo@proveedor.com"
+msgstr "your.mail@provider.com"
+
+#: templates/account/login.html:29 templates/account/profile.html:85
+#: templates/account/register.html:49 users/forms/change_email.py:20
+#: users/forms/change_email.py:22 users/forms/delete_account.py:25
+#: users/forms/login.py:7 users/forms/register.py:12
+msgid "Contraseña"
+msgstr "Құпия сөз"
+
+#: templates/account/login.html:41 users/forms/login.py:8
+msgid "Recuérdame"
+msgstr "мені ұмытпаңыз"
+
+#: templates/account/login.html:54
+msgid "Cancelar"
+msgstr "Болдырмау"
+
+#: templates/account/login.html:58
+msgid "Iniciar Sesión"
+msgstr "Жүйеге кіру"
+
+#: templates/account/login.html:70
+msgid "¿Olvidaste tu contraseña?"
+msgstr "Құпия сөзіңізді ұмыттыңыз ба?"
+
+#: templates/account/login.html:74
+msgid "¿No tienes cuenta?"
+msgstr "Есептік жазбаңыз жоқ па?"
+
+#: templates/account/login.html:77 templates/account/register.html:80
+msgid "Crear cuenta"
+msgstr "Аккаунт ашу"
+
+#: templates/account/profile.html:5
+msgid "Perfil de Usuario"
+msgstr "Пайдаланушы профилі"
+
+#: templates/account/profile.html:24
+msgid "Tu perfil"
+msgstr "Сіздің профиліңіз"
+
+#: templates/account/profile.html:25
+msgid "Privacidad"
+msgstr "Құпиялық"
+
+#: templates/account/profile.html:34
+msgid " Cambiar foto de perfil"
+msgstr "Профиль фотосуретін өзгерту"
+
+#: templates/account/profile.html:40
+msgid "Información de perfil"
+msgstr "Профиль туралы ақпарат"
+
+#: templates/account/profile.html:43
+msgid "Nombre de usuario"
+msgstr "Пайдаланушы аты"
+
+#: templates/account/profile.html:49
+msgid " Cambiar nombre de usuario"
+msgstr "Пайдаланушы атын өзгерту"
+
+#: templates/account/profile.html:52 templates/account/profile.html:65
+#: templates/account/profile.html:79 templates/account/profile.html:92
+msgid "Editar"
+msgstr "Өңдеу"
+
+#: templates/account/profile.html:57 users/forms/change_bio.py:17
+#: users/models.py:119
+msgid "Biografía"
+msgstr "Өмірбаяны"
+
+#: templates/account/profile.html:62
+msgid " Cambiar biografía"
+msgstr "Өмірбаянды өзгерту"
+
+#: templates/account/profile.html:71 users/forms/register.py:9
+msgid "Correo electrónico"
+msgstr "Электрондық пошта"
+
+#: templates/account/profile.html:76
+msgid " Cambiar correo electrónico"
+msgstr "Электрондық поштаны өзгерту"
+
+#: templates/account/profile.html:90
+msgid " Cambiar contraseña"
+msgstr "Құпия сөзді өзгерту"
+
+#: templates/account/profile.html:102
+msgid "Zona peligrosa"
+msgstr "Қауіпті аймақ"
+
+#: templates/account/profile.html:107 templates/account/profile.html:112
+msgid "Cerrar sesión"
+msgstr "Шығу"
+
+#: templates/account/profile.html:118
+msgid "Desactivar cuenta"
+msgstr "Есептік жазбаны өшіру"
+
+#: templates/account/profile.html:122
+msgid " Desactivar cuenta"
+msgstr "Есептік жазбаны өшіру"
+
+#: templates/account/profile.html:124
+msgid "Desactivar"
+msgstr "Өшіру"
+
+#: templates/account/profile.html:130
+msgid "Eliminar cuenta"
+msgstr "Есептік жазбаны жою"
+
+#: templates/account/profile.html:134
+msgid " Eliminar cuenta"
+msgstr "Есептік жазбаны жою"
+
+#: templates/account/profile.html:136
+msgid "Eliminar"
+msgstr "Жою"
+
+#: templates/account/register.html:4
+msgid "Registro de Cuenta"
+msgstr "Есептік жазбаны тіркеу"
+
+#: templates/account/register.html:14 users/forms/change_name.py:14
+#: users/forms/change_name.py:16 users/models.py:49
+msgid "Primer nombre"
+msgstr "Аты"
+
+#: templates/account/register.html:18
+msgid "Tu primer nombre"
+msgstr "сіздің атыңыз"
+
+#: templates/account/register.html:25 users/forms/register.py:11
+msgid "Apellido"
+msgstr "Фамилия"
+
+#: templates/account/register.html:29
+msgid "Tu apellido"
+msgstr "Сіздің фамилияңыз"
+
+#: templates/account/register.html:59 users/forms/register.py:13
+msgid "Confirmar contraseña"
+msgstr "Құпия сөзді Растау"
+
+#: templates/account/register.html:88
+msgid "¿Ya tienes cuenta?"
+msgstr "Сізде бұрыннан тіркелгі бар ма?"
+
+#: templates/account/register.html:92
+msgid "Iniciar sesión"
+msgstr "Жүйеге кіру"
+
+#: templates/base/base.html:27
+msgid "Toggle sidebar"
+msgstr "Бүйірлік тақтаны ауыстыру"
+
+#: templates/blog/article_list.html:12
+msgid "Explorar Artículos"
+msgstr "Мақалаларды шолу"
+
+#: templates/blog/article_list.html:16
+msgid "Inicio"
+msgstr "Бастау"
+
+#: templates/blog/article_list.html:24
+#: templates/partials/library/_library_navbar.html:30
+msgid "Buscar"
+msgstr "Іздеу"
+
+#: templates/blog/article_list.html:29
+msgid "Buscar artículos..."
+msgstr "Мақалаларды іздеу..."
+
+#: templates/blog/article_list.html:46
+msgid "Categorías"
+msgstr "Санаттар"
+
+#: templates/blog/article_list.html:52
+msgid "Todas"
+msgstr "Барлығы"
+
+#: templates/blog/article_list.html:65
+msgid "Sin categorías."
+msgstr "Санаттар жоқ."
+
+#: templates/blog/article_list.html:91
+msgid "Filtrando por:"
+msgstr "Сүзу:"
+
+#: templates/blog/article_list.html:173
+#: templates/partials/blog/_article_cards.html:49
+#: templates/partials/blog/_hero_article.html:63
+msgid "Leer"
+msgstr "Оқы"
+
+#: templates/blog/article_list.html:181
+msgid "No se encontraron artículos."
+msgstr "Ешбір элемент табылмады."
+
+#: templates/count/index.html:13
+msgid "Conteo"
+msgstr "Санау"
+
+#: templates/count/index.html:20
+msgid "vs. Gregoriano"
+msgstr "Григорианға қарсы"
+
+#: templates/count/index.html:25
+msgid "Descargar PDF"
+msgstr "PDF файлын жүктеп алыңыз"
+
+#: templates/count/index.html:41
+msgid "No hay calendario disponible"
+msgstr "Күнтізбе қолжетімді емес"
+
+#: templates/count/index.html:44
+msgid "El calendario aún no ha sido generado para este año"
+msgstr "Осы жылға арналған күнтізбе әлі жасалмаған"
+
+#: templates/library/book_detail.html:4 templates/library/index.html:5
+#: templates/partials/_sidebar.html:25
+msgid "Biblioteca"
+msgstr "Кітапхана"
+
+#: templates/library/book_detail.html:31
+msgid "cap."
+msgstr "тарау."
+
+#: templates/library/chapter_detail.html:31
+msgid "versos"
+msgstr "өлеңдер"
+
+#: templates/library/search.html:3
+msgid "Búsqueda - Biblioteca"
+msgstr "Іздеу - Кітапхана"
+
+#: templates/library/search.html:18
+msgid "Resultados para"
+msgstr "үшін нәтижелер"
+
+#: templates/library/search.html:48
+msgid "Sin resultados"
+msgstr "Нәтиже жоқ"
+
+#: templates/library/search.html:50
+msgid "No hay coincidencias para"
+msgstr "сәйкестіктері жоқ"
+
+#: templates/library/search.html:53
+msgid "Verifica la ortografía o prueba con otra referencia."
+msgstr "Емлені тексеріңіз немесе басқа сілтемені қолданып көріңіз."
+
+#: templates/library/search.html:65
+msgid "Consejos de búsqueda"
+msgstr "Іздеу кеңестері"
+
+#: templates/library/search.html:75
+msgid "Libro completo"
+msgstr "Толық кітап"
+
+#: templates/library/search.html:77 templates/library/search.html:92
+#: templates/library/search.html:107
+msgid "Escribe"
+msgstr "жазады"
+
+#: templates/library/search.html:105
+msgid "Versículo específico"
+msgstr "Арнайы өлең"
+
+#: templates/partials/_footer.html:7
+msgid "De libre uso"
+msgstr "Қолдану тегін"
+
+#: templates/partials/_footer.html:11
+msgid "Códex"
+msgstr "Кодекс"
+
+#: templates/partials/_footer.html:12
+msgid "Targum"
+msgstr "Таргум"
+
+#: templates/partials/_footer.html:13
+msgid "Biblia"
+msgstr "Киелі кітап"
+
+#: templates/partials/_footer.html:14
+msgid "Blog"
+msgstr "блог"
+
+#: templates/partials/_sidebar.html:34
+msgid "Diccionario"
+msgstr "Сөздік"
+
+#: templates/partials/_sidebar.html:43
+msgid "Estudiar"
+msgstr "Оқу"
+
+#: templates/partials/_sidebar.html:52
+#: templates/partials/blog/_hero_article.html:7
+msgid "Blog & Noticias"
+msgstr "Блог және жаңалықтар"
+
+#: templates/partials/_sidebar.html:61
+msgid "Calendario"
+msgstr "Күнтізбе"
+
+#: templates/partials/_sidebar.html:70
+msgid "Arqueología"
+msgstr "Археология"
+
+#: templates/partials/_sidebar.html:79
+msgid "Mi cuenta"
+msgstr "менің аккаунтым"
+
+#: templates/partials/blog/_article_cards.html:57
+msgid "No hay artículos adicionales para mostrar."
+msgstr "Көрсетілетін қосымша элементтер жоқ."
+
+#: templates/partials/blog/_hero_article.html:11
+msgid "Ver todos"
+msgstr "Барлығын көру"
+
+#: templates/partials/blog/_hero_article.html:73
+msgid "No hay artículos publicados"
+msgstr "Жарияланған мақалалар жоқ"
+
+#: templates/partials/blog/_hero_article.html:74
+msgid "Vuelve pronto para descubrir nuevos hallazgos."
+msgstr "Жаңа табылғандар үшін жақын арада қайта тексеріңіз."
+
+#: templates/partials/blog/_news_list.html:5
+msgid "Últimas Noticias"
+msgstr "Соңғы жаңалықтар"
+
+#: templates/partials/blog/_news_list.html:38
+msgid "No hay noticias recientes."
+msgstr "Соңғы жаңалықтар жоқ."
+
+#: templates/partials/library/_book_list.html:6
+msgid "Todos"
+msgstr "Барлығы"
+
+#: templates/partials/library/_library_navbar.html:12
+msgid "Libro, capítulo:verso (Ej: Génesis 1:1)"
+msgstr "Кітап, тарау: аят (Мыс: Жаратылыс 1:1)"
+
+#: templates/partials/library/_library_navbar.html:19
+msgid "Todos los catálogos"
+msgstr "Барлық каталогтар"
+
+#: templates/partials/library/_library_navbar.html:41
+msgid "Lista de Libros"
+msgstr "Кітап тізімі"
+
+#: users/admin.py:10
+msgid "Aplicación"
+msgstr "Қолданба"
+
+#: users/forms/Change_profile_photo_privacy.py:7
+msgid "Pública"
+msgstr "Қоғамдық"
+
+#: users/forms/Change_profile_photo_privacy.py:8
+msgid "Privada"
+msgstr "Жеке"
+
+#: users/forms/Change_profile_photo_privacy.py:15
+msgid "Privacidad de la foto de perfil"
+msgstr "Профиль фотосының құпиялылығы"
+
+#: users/forms/change_bio.py:15
+msgid "Escribe tu biografía aquí..."
+msgstr "Өмірбаяныңызды осында жазыңыз..."
+
+#: users/forms/change_bio.py:18
+msgid "La biografía debe tener al menos 5 caracteres."
+msgstr "Био кемінде 5 таңбадан тұруы керек."
+
+#: users/forms/change_email.py:13
+msgid "nuevo@email.com"
+msgstr "new@email.com"
+
+#: users/forms/change_email.py:15
+msgid "Nuevo correo electrónico"
+msgstr "Жаңа электрондық пошта"
+
+#: users/forms/change_email.py:24
+msgid "Debes confirmar tu contraseña para cambiar tu correo."
+msgstr "Электрондық поштаңызды өзгерту үшін құпия сөзіңізді растауыңыз керек."
+
+#: users/forms/change_email.py:36
+msgid "Este es tu correo actual. Usa uno diferente."
+msgstr "Бұл сіздің қазіргі электрондық поштаңыз. Басқасын пайдаланыңыз."
+
+#: users/forms/change_email.py:41 users/models.py:43
+msgid "Este correo electrónico ya está registrado."
+msgstr "Бұл электронды пошта бұрын тіркелген."
+
+#: users/forms/change_email.py:50
+msgid "La contraseña es obligatoria."
+msgstr "Құпия сөз қажет."
+
+#: users/forms/change_email.py:53
+msgid "La contraseña es incorrecta."
+msgstr "Құпия сөз дұрыс емес."
+
+#: users/forms/change_name.py:18 users/models.py:52
+msgid "El primer nombre debe tener al menos 2 caracteres."
+msgstr "Аты кемінде 2 таңбадан тұруы керек."
+
+#: users/forms/change_name.py:21
+msgid "El primer nombre solo debe contener letras, espacios y guiones."
+msgstr "Аты тек әріптерден, бос орындардан және сызықшалардан тұруы керек."
+
+#: users/forms/change_name.py:30 users/forms/change_name.py:32
+#: users/models.py:59
+msgid "Primer apellido"
+msgstr "Бірінші тегі"
+
+#: users/forms/change_name.py:34
+msgid "El apellido debe tener al menos 2 caracteres."
+msgstr "Тегі кемінде 2 таңбадан тұруы керек."
+
+#: users/forms/change_name.py:37
+msgid "El apellido solo debe contener letras, espacios y guiones."
+msgstr "Тегі тек әріптерден, бос орындардан және сызықшалардан тұруы керек."
+
+#: users/forms/change_password.py:13 users/forms/change_password.py:15
+msgid "Contraseña actual"
+msgstr "Ағымдағы құпия сөз"
+
+#: users/forms/change_password.py:21 users/forms/change_password.py:23
+msgid "Nueva contraseña"
+msgstr "Жаңа құпия сөз"
+
+#: users/forms/change_password.py:25
+msgid "Mínimo 8 caracteres, debe incluir mayúscula, minúscula y número."
+msgstr "Кемінде 8 таңба, бас әріп, кіші әріп және сан болуы керек."
+
+#: users/forms/change_password.py:30
+msgid "Confirma tu nueva contraseña"
+msgstr "Жаңа құпия сөзіңізді растаңыз"
+
+#: users/forms/change_password.py:32
+msgid "Confirmar nueva contraseña"
+msgstr "Жаңа құпия сөзді растаңыз"
+
+#: users/forms/change_password.py:44
+msgid "La contraseña actual es incorrecta."
+msgstr "Ағымдағы құпия сөз дұрыс емес."
+
+#: users/forms/change_password.py:53
+msgid "La nueva contraseña es igual a la actual."
+msgstr "Жаңа құпия сөз ағымдағымен бірдей."
+
+#: users/forms/change_password.py:60
+msgid "La contraseña no cumple los requisitos de seguridad."
+msgstr "Құпия сөз қауіпсіздік талаптарына сәйкес келмейді."
+
+#: users/forms/change_password.py:70
+msgid "Debes confirmar la nueva contraseña."
+msgstr "Жаңа құпия сөзді растау керек."
+
+#: users/forms/change_password.py:73
+msgid "Las contraseñas no coinciden."
+msgstr "Құпия сөздер сәйкес келмейді."
+
+#: users/forms/change_profile_photo.py:15
+msgid "Foto de perfil"
+msgstr "профиль фотосы"
+
+#: users/forms/deactivate_account.py:10
+msgid "Escribe DESACTIVAR para confirmar"
+msgstr "Растау үшін DEACTIVATE теріңіз"
+
+#: users/forms/deactivate_account.py:12 users/forms/delete_account.py:12
+msgid "Confirmación"
+msgstr "Растау"
+
+#: users/forms/deactivate_account.py:13
+msgid ""
+"Tu cuenta será desactivada pero podrás reactivarla después. Escribe "
+"\"DESACTIVAR\" para confirmar."
+msgstr ""
+"Есептік жазбаңыз өшіріледі, бірақ оны кейінірек қайта қосуға болады. Растау "
+"үшін «ӨШІРУ» деп теріңіз."
+
+#: users/forms/deactivate_account.py:16
+msgid "Debes escribir exactamente \"DESACTIVAR\" para confirmar."
+msgstr "Растау үшін дәл «ӨШІРУ» деп теру керек."
+
+#: users/forms/delete_account.py:10
+msgid "Escribe ELIMINAR CUENTA para confirmar"
+msgstr "Растау үшін ЕСЕПТІК ЖОЮ деп теріңіз"
+
+#: users/forms/delete_account.py:13
+msgid "Esta acción es irreversible. Escribe \"ELIMINAR CUENTA\" para confirmar."
+msgstr "Бұл әрекет қайтымсыз. Растау үшін «Есептік жазбаны жою» деп теріңіз."
+
+#: users/forms/delete_account.py:16
+msgid "Debes escribir exactamente \"ELIMINAR CUENTA\" para confirmar."
+msgstr "Растау үшін дәл «Есептік жазбаны жою» деп теру керек."
+
+#: users/forms/delete_account.py:23
+msgid "Ingresa tu contraseña para confirmar"
+msgstr "Растау үшін құпия сөзіңізді енгізіңіз"
+
+#: users/forms/delete_account.py:39
+msgid "Contraseña incorrecta."
+msgstr "Қате құпия сөз."
+
+#: users/forms/login.py:27
+msgid "Credenciales inválidas"
+msgstr "Жарамсыз тіркелгі деректері"
+
+#: users/forms/register.py:18
+msgid "Este correo ya está registrado"
+msgstr "Бұл электронды пошта бұрын тіркелген"
+
+#: users/forms/register.py:24
+msgid "El nombre debe tener al menos 2 caracteres"
+msgstr "Атау кемінде 2 таңбадан тұруы керек"
+
+#: users/forms/register.py:30
+msgid "El apellido debe tener al menos 2 caracteres"
+msgstr "Тегі кемінде 2 таңбадан тұруы керек"
+
+#: users/forms/register.py:38
+msgid "Las contraseñas no coinciden"
+msgstr "Құпия сөздер сәйкес келмейді"
+
+#: users/models.py:15
+msgid "El usuario debe tener un correo electrónico."
+msgstr "Пайдаланушының электрондық поштасы болуы керек."
+
+#: users/models.py:29
+msgid "El superusuario debe tener is_staff=True."
+msgstr "Суперпайдаланушы болуы керек is_staff=True."
+
+#: users/models.py:31
+msgid "El superusuario debe tener is_superuser=True."
+msgstr "Супер пайдаланушы болуы керек is_superuser=True."
+
+#: users/models.py:37
+msgid "ID"
+msgstr "ID"
+
+#: users/models.py:37
+msgid "ID del usuario"
+msgstr "Пайдаланушы идентификаторы"
+
+#: users/models.py:50
+msgid "Primer nombre del usuario."
+msgstr "Пайдаланушының аты."
+
+#: users/models.py:60
+msgid "Primer apellido del usuario."
+msgstr "Пайдаланушының тегі."
+
+#: users/models.py:62
+msgid "El primer apellido debe tener al menos 2 caracteres."
+msgstr "Тегі кемінде 2 таңбадан тұруы керек."
+
+#: users/models.py:73
+msgid ""
+"El número de teléfono debe ser en el formato: '+999999999'. Hasta 15 dígitos"
+" permitidos."
+msgstr ""
+"Телефон нөмірі келесі форматта болуы керек: '+999999999'. 15 санға дейін "
+"рұқсат етіледі."
+
+#: users/models.py:76
+msgid "Número de teléfono en formato internacional."
+msgstr "Халықаралық форматтағы телефон нөмірі."
+
+#: users/models.py:83
+msgid "Imagen de perfil"
+msgstr "профиль суреті"
+
+#: users/models.py:84
+msgid "Imagen de perfil del usuario."
+msgstr "Пайдаланушы профилінің суреті."
+
+#: users/models.py:89
+msgid "¿Imagen de perfil pública?"
+msgstr "Жалпы профиль суреті ме?"
+
+#: users/models.py:90
+msgid "Determina si la imagen de perfil es visible para otros usuarios."
+msgstr "Профиль суретінің басқа пайдаланушыларға көрінетінін анықтайды."
+
+#: users/models.py:93
+msgid "¿Cuenta verificada?"
+msgstr "Расталған есептік жазба?"
+
+#: users/models.py:95
+msgid "¿Activo?"
+msgstr "Актив?"
+
+#: users/models.py:96
+msgid "¿Es staff?"
+msgstr "Бұл персонал ма?"
+
+#: users/models.py:100
+msgid "groups"
+msgstr "топтар"
+
+#: users/models.py:102
+msgid "The groups this user belongs to."
+msgstr "Бұл пайдаланушы тиесілі топтар."
+
+#: users/models.py:109
+msgid "user permissions"
+msgstr "пайдаланушы рұқсаттары"
+
+#: users/models.py:111
+msgid "Specific permissions for this user."
+msgstr "Осы пайдаланушыға арналған арнайы рұқсаттар."
+
+#: users/models.py:120
+msgid "Una breve descripción sobre el usuario."
+msgstr "Пайдаланушы туралы қысқаша сипаттама."
+
+#: users/models.py:131
+msgid "Usuarios"
+msgstr "Пайдаланушылар"
+
+#: users/models.py:153
+msgid "Usuario pendiente"
+msgstr "Күтудегі пайдаланушы"
+
+#: users/models.py:154
+msgid "Usuarios pendientes"
+msgstr "Күтудегі пайдаланушылар"
+
+#: users/models.py:202
+msgid "Código de cambio de correo electrónico"
+msgstr "Электрондық поштаны өзгерту коды"
+
+#: users/models.py:203
+msgid "Códigos de cambio de correo electrónico"
+msgstr "Электрондық поштаны өзгерту кодтары"
+
+#: users/tasks.py:129
+msgid "Confirm your new email address"
+msgstr "Жаңа электрондық пошта мекенжайыңызды растаңыз"
+
+#: users/views.py:112 users/views.py:118 users/views.py:126 users/views.py:133
+#: users/views.py:150
+msgid "The link is not valid or has already been used."
+msgstr "Сілтеме жарамсыз немесе бұрыннан қолданылған."
+
+#: utilities/models.py:6 utilities/models.py:9
+msgid "Código"
+msgstr "Код"
+
+#: utilities/models.py:8
+msgid "RTL"
+msgstr "RTL"
+
+#: utilities/models.py:12
+msgid "Idiomas"
+msgstr "Тілдер"
+
+#: utilities/validators.py:40
+msgid "Archivo no válido."
+msgstr "Жарамсыз файл."
+
+#: utilities/validators.py:44
+#, python-format
+msgid "%(name)s: Tipo de archivo no permitido."
+msgstr "%(name)s: файл түріне рұқсат етілмейді."
+
+#: utilities/validators.py:49
+#, python-format
+msgid "%(name)s: El archivo no tiene extensión."
+msgstr "%(name)s: файлдың кеңейтімі жоқ."
+
+#: utilities/validators.py:56
+#, python-format
+msgid "%(name)s: Extensión no permitida (%(exts)s)."
+msgstr "%(name)s: ұзартуға рұқсат етілмейді (%(exts)s)."
+
+#: utilities/validators.py:64
+#, python-format
+msgid "%(name)s: Excede el tamaño máximo permitido (%(max)s MB)."
+msgstr "%(name)s: рұқсат етілген ең үлкен өлшемнен (%(max)s МБ) асады."
+
+#: utilities/validators.py:82
+#, python-format
+msgid "%(name)s: Formato no permitido (%(fmt)s)."
+msgstr "%(name)s: пішімге рұқсат етілмейді (%(fmt)s)."
+
+#: utilities/validators.py:91
+#, python-format
+msgid "%(name)s: La extensión no coincide con el formato real (%(fmt)s)."
+msgstr "%(name)s: кеңейтім нақты пішімге сәйкес келмейді (%(fmt)s)."
+
+#: utilities/validators.py:99
+#, python-format
+msgid "%(name)s: Dimensiones demasiado grandes (%(w)sx%(h)s)."
+msgstr "%(name)s: Өлшемдері тым үлкен (%(w)sx%(h)s)."
+
+#: utilities/validators.py:111
+#, python-format
+msgid "%(name)s: Archivo inválido o corrupto."
+msgstr "%(name)s: жарамсыз немесе бүлінген файл."

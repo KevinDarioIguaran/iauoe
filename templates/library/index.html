@@ -1,0 +1,14 @@
+{% extends 'base/base.html' %}
+{% load i18n %}
+{% load static %}
+
+{% block title %}{% trans 'Biblioteca' %}{% endblock %}
+
+{% block content %}
+
+{% include 'partials/library/_library_navbar.html' %}
+
+<div class="max-w-7xl mx-auto px-4 py-6 flex justify-center">
+    <img src="{% static 'assets/images/library_index.webp' %}" alt="{% trans 'Biblioteca' %}" class="max-w-2xl w-full h-auto">
+</div>
+{% endblock %}

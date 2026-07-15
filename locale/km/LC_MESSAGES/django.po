@@ -1,0 +1,1266 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-05 09:41-0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: blog/models.py:59
+msgid "Borrador"
+msgstr "សេចក្តីព្រាង"
+
+#: blog/models.py:60
+msgid "Publicado"
+msgstr "បោះពុម្ពផ្សាយ"
+
+#: blog/models.py:65
+msgid "Titulo"
+msgstr "គុណវុឌ្ឍិ"
+
+#: blog/models.py:66
+msgid "Ingrese el titulo del articulo"
+msgstr "បញ្ចូលចំណងជើងនៃអត្ថបទ"
+
+#: blog/models.py:71
+msgid "Slug"
+msgstr "ស្លក"
+
+#: blog/models.py:72
+msgid ""
+"Ingrese el slug del articulo (se generará automáticamente si se deja en "
+"blanco(si no sabe como generar el slug, deje este campo en blanco))"
+msgstr ""
+"បញ្ចូលអត្ថបទ slug (វានឹងត្រូវបានបង្កើតដោយស្វ័យប្រវត្តិប្រសិនបើទុកទទេ "
+"(ប្រសិនបើអ្នកមិនដឹងពីរបៀបបង្កើត slug សូមទុកវាលនេះឱ្យនៅទទេ))"
+
+#: blog/models.py:76
+msgid "Resumen"
+msgstr "សង្ខេប"
+
+#: blog/models.py:77
+msgid "Ingrese el resumen del articulo"
+msgstr "បញ្ចូលអត្ថបទសង្ខេប"
+
+#: blog/models.py:80
+msgid "Contenido"
+msgstr "មាតិកា"
+
+#: blog/models.py:81
+msgid "Ingrese el contenido del articulo"
+msgstr "បញ្ចូលខ្លឹមសារនៃអត្ថបទ"
+
+#: blog/models.py:87
+msgid "Categoría"
+msgstr "ប្រភេទ"
+
+#: blog/models.py:88
+msgid "Seleccione la categoría del articulo"
+msgstr "ជ្រើសរើសប្រភេទអត្ថបទ"
+
+#: blog/models.py:93 templates/blog/article_list.html:73
+msgid "Etiquetas"
+msgstr "ស្លាក"
+
+#: blog/models.py:94
+msgid "Seleccione las etiquetas del articulo"
+msgstr "ជ្រើសរើសស្លាកអត្ថបទ"
+
+#: blog/models.py:99
+msgid "Autor"
+msgstr "អ្នកនិពន្ធ"
+
+#: blog/models.py:100
+msgid "Seleccione el autor del articulo"
+msgstr "ជ្រើសរើសអ្នកនិពន្ធអត្ថបទ"
+
+#: blog/models.py:104
+msgid "Imagen destacada"
+msgstr "រូបភាពពិសេស"
+
+#: blog/models.py:105
+msgid "Seleccione la imagen destacada del articulo"
+msgstr "ជ្រើសរើសរូបភាពពិសេសនៃអត្ថបទ"
+
+#: blog/models.py:109
+msgid "Imagen 2"
+msgstr "រូបភាព ២"
+
+#: blog/models.py:110
+msgid "Seleccione la imagen 2 del articulo"
+msgstr "ជ្រើសរើសរូបភាពទី 2 នៃអត្ថបទ"
+
+#: blog/models.py:114
+msgid "Imagen 3"
+msgstr "រូបភាព ៣"
+
+#: blog/models.py:115
+msgid "Seleccione la imagen 3 del articulo"
+msgstr "ជ្រើសរើសរូបភាពទី 3 នៃអត្ថបទ"
+
+#: blog/models.py:119
+msgid "Archivo PDF"
+msgstr "ឯកសារ PDF"
+
+#: blog/models.py:120
+msgid "Seleccione el archivo PDF del articulo"
+msgstr "ជ្រើសរើសឯកសារ PDF នៃអត្ថបទ"
+
+#: blog/models.py:126
+msgid "Estado"
+msgstr "រដ្ឋ"
+
+#: blog/models.py:127
+msgid "Seleccione el estado del articulo(Borrador o Publicado)"
+msgstr "ជ្រើសរើសស្ថានភាពនៃអត្ថបទ (សេចក្តីព្រាង ឬបោះពុម្ព)"
+
+#: blog/models.py:132
+msgid "Visualizaciones"
+msgstr "ទិដ្ឋភាព"
+
+#: blog/models.py:133
+msgid "Número de veces que se ha visto el articulo"
+msgstr "ចំនួនដងដែលអត្ថបទត្រូវបានមើល"
+
+#: blog/models.py:137 blog/models.py:203 dictionaries/models.py:60
+msgid "Creado el"
+msgstr "បានបង្កើតនៅលើ"
+
+#: blog/models.py:138
+msgid "Fecha y hora de creación del articulo"
+msgstr "កាលបរិច្ឆេទនិងពេលវេលានៃការបង្កើតអត្ថបទ"
+
+#: blog/models.py:142 dictionaries/models.py:61
+msgid "Actualizado el"
+msgstr "បានធ្វើបច្ចុប្បន្នភាពនៅលើ"
+
+#: blog/models.py:143
+msgid "Fecha y hora de la última actualización del articulo"
+msgstr "កាលបរិច្ឆេទ និងពេលវេលានៃការធ្វើបច្ចុប្បន្នភាពចុងក្រោយនៃអត្ថបទ"
+
+#: blog/models.py:148
+msgid "Publicado el"
+msgstr "បោះពុម្ព​នៅ​លើ"
+
+#: blog/models.py:149
+msgid "Fecha y hora de publicación del articulo"
+msgstr "កាលបរិច្ឆេទ និងពេលវេលានៃការបោះពុម្ពអត្ថបទ"
+
+#: blog/models.py:173
+msgid "Artículo"
+msgstr "អត្ថបទ"
+
+#: blog/models.py:174
+msgid "Seleccione el artículo al que pertenece el comentario"
+msgstr "ជ្រើសរើសអត្ថបទដែលមតិយោបល់ជាកម្មសិទ្ធិ"
+
+#: blog/models.py:182 users/models.py:130
+msgid "Usuario"
+msgstr "អ្នកប្រើប្រាស់"
+
+#: blog/models.py:183
+msgid "Seleccione el usuario que realiza el comentario"
+msgstr "ជ្រើសរើសអ្នកប្រើប្រាស់ដែលបានបញ្ចេញមតិ"
+
+#: blog/models.py:192
+msgid "Comentario padre"
+msgstr "យោបល់របស់ឪពុក"
+
+#: blog/models.py:193
+msgid ""
+"Seleccione el comentario al que responde (dejar en blanco si no es una "
+"respuesta)"
+msgstr "ជ្រើសរើសមតិយោបល់ដែលអ្នកកំពុងឆ្លើយតប (ទុកចោលប្រសិនបើមិនមានការឆ្លើយតប)"
+
+#: blog/models.py:197
+msgid "Contenido del comentario"
+msgstr "មាតិកាមតិ"
+
+#: blog/models.py:198
+msgid "Ingrese el contenido del comentario"
+msgstr "បញ្ចូលមាតិកាមតិ"
+
+#: blog/models.py:204
+msgid "Fecha y hora de creación del comentario"
+msgstr "កាលបរិច្ឆេទ និងពេលវេលាបង្កើតមតិ"
+
+#: blog/models.py:209
+msgid "Activo"
+msgstr "ទ្រព្យសកម្ម"
+
+#: blog/models.py:210
+msgid "Indica si el comentario está activo"
+msgstr "ចង្អុលបង្ហាញប្រសិនបើមតិយោបល់សកម្ម"
+
+#: dictionaries/admin.py:34
+msgid "Información Básica"
+msgstr "ព័ត៌មានមូលដ្ឋាន"
+
+#: dictionaries/admin.py:37
+msgid "Fuente y Estado"
+msgstr "ប្រភព និងរដ្ឋ"
+
+#: dictionaries/admin.py:40 dictionaries/models.py:18
+#: dictionaries/models.py:140 dictionaries/models.py:197
+#: dictionaries/models.py:256
+msgid "Metadatos"
+msgstr "ទិន្នន័យមេតា"
+
+#: dictionaries/admin.py:56 dictionaries/admin.py:68
+#: dictionaries/models.py:139 dictionaries/models.py:189
+#: library/texts/models.py:192
+msgid "Texto"
+msgstr "អត្ថបទ"
+
+#: dictionaries/models.py:9
+msgid "Raíz"
+msgstr "ឫស"
+
+#: dictionaries/models.py:10
+msgid "Lingüística"
+msgstr "ភាសាវិទ្យា"
+
+#: dictionaries/models.py:11
+msgid "Desconocida"
+msgstr "មិនស្គាល់"
+
+#: dictionaries/models.py:15 library/texts/models.py:71
+#: library/texts/models.py:88 users/forms/register.py:10 utilities/models.py:7
+msgid "Nombre"
+msgstr "ឈ្មោះ"
+
+#: dictionaries/models.py:16
+msgid "Versión"
+msgstr "កំណែ"
+
+#: dictionaries/models.py:17
+msgid "Importado el"
+msgstr "បាននាំចូលនៅលើ"
+
+#: dictionaries/models.py:21 dictionaries/models.py:54
+msgid "Versión de Fuente"
+msgstr "កំណែពុម្ពអក្សរ"
+
+#: dictionaries/models.py:22
+msgid "Versiones de Fuente"
+msgstr "កំណែពុម្ពអក្សរ"
+
+#: dictionaries/models.py:40
+msgid "Hebreo"
+msgstr "ភាសាហេព្រើរ"
+
+#: dictionaries/models.py:41 library/texts/models.py:17
+msgid "Griego"
+msgstr "ក្រិក"
+
+#: dictionaries/models.py:44
+msgid "Número Strong"
+msgstr "លេខខ្លាំង"
+
+#: dictionaries/models.py:45
+msgid "Número Strong (Entero)"
+msgstr "លេខខ្លាំង (ចំនួនគត់)"
+
+#: dictionaries/models.py:46 library/texts/models.py:65
+#: library/texts/models.py:120 library/texts/models.py:158
+#: library/texts/models.py:191 templates/partials/_sidebar.html:88
+#: utilities/models.py:11
+msgid "Idioma"
+msgstr "ភាសា"
+
+#: dictionaries/models.py:47
+msgid "Lema"
+msgstr "បាវចនា"
+
+#: dictionaries/models.py:48
+msgid "Transliteración"
+msgstr "ការបកប្រែតាមព្យញ្ជនៈ"
+
+#: dictionaries/models.py:49
+msgid "Pronunciación"
+msgstr "ការបញ្ចេញសំឡេង"
+
+#: dictionaries/models.py:56
+msgid "Está Activo"
+msgstr "គឺសកម្ម"
+
+#: dictionaries/models.py:57
+msgid "Válido Desde"
+msgstr "មានសុពលភាពពី"
+
+#: dictionaries/models.py:58
+msgid "Válido Hasta"
+msgstr "មានសុពលភាពរហូតដល់"
+
+#: dictionaries/models.py:59
+msgid "Datos Adicionales"
+msgstr "ទិន្នន័យបន្ថែម"
+
+#: dictionaries/models.py:64
+msgid "Entrada Strong"
+msgstr "ការចូលខ្លាំង"
+
+#: dictionaries/models.py:65
+msgid "Entradas Strong"
+msgstr "សំបុត្រខ្លាំង"
+
+#: dictionaries/models.py:111
+msgid "El número Strong debe contener al menos un dígito."
+msgstr "លេខខ្លាំងត្រូវតែមានយ៉ាងហោចណាស់មួយខ្ទង់។"
+
+#: dictionaries/models.py:123
+msgid "Ya existe una entrada activa con este número Strong e idioma."
+msgstr "មានធាតុសកម្មជាមួយលេខខ្លាំង និងភាសានេះរួចហើយ។"
+
+#: dictionaries/models.py:136 dictionaries/models.py:179
+msgid "Entrada"
+msgstr "ច្រកចូល"
+
+#: dictionaries/models.py:138
+msgid "Fuente"
+msgstr "ប្រភពទឹក"
+
+#: dictionaries/models.py:143
+msgid "Definición"
+msgstr "និយមន័យ"
+
+#: dictionaries/models.py:144
+msgid "Definiciones"
+msgstr "និយមន័យ"
+
+#: dictionaries/models.py:187
+msgid "Entrada Relacionada"
+msgstr "ធាតុដែលពាក់ព័ន្ធ"
+
+#: dictionaries/models.py:195
+msgid "Tipo"
+msgstr "បុរស"
+
+#: dictionaries/models.py:200
+msgid "Derivación"
+msgstr "ដេរីវេ"
+
+#: dictionaries/models.py:201
+msgid "Derivaciones"
+msgstr "ដេរីវេ"
+
+#: dictionaries/models.py:228
+msgid "Una derivación debe tener un texto no vacío o una entrada relacionada."
+msgstr "ប្រភពដើមត្រូវតែមានអត្ថបទមិនទទេ ឬធាតុដែលពាក់ព័ន្ធ។"
+
+#: dictionaries/models.py:246
+msgid "Entrada Origen"
+msgstr "ធាតុដើម"
+
+#: dictionaries/models.py:252
+msgid "Entrada Destino"
+msgstr "ការចូលគោលដៅ"
+
+#: dictionaries/models.py:254
+msgid "Tipo de Relación"
+msgstr "ប្រភេទទំនាក់ទំនង"
+
+#: dictionaries/models.py:255
+msgid "Es Simétrica"
+msgstr "វាស៊ីមេទ្រី"
+
+#: dictionaries/models.py:259
+msgid "Relación Léxica"
+msgstr "ទំនាក់ទំនង Lexical"
+
+#: dictionaries/models.py:260
+msgid "Relaciones Léxicas"
+msgstr "ទំនាក់ទំនង Lexical"
+
+#: dictionaries/models.py:281
+msgid "El tipo de relación no debe estar vacío ni contener solo espacios."
+msgstr "ប្រភេទទំនាក់ទំនងមិនត្រូវទទេ ឬមានតែចន្លោះ។"
+
+#: library/texts/models.py:10
+msgid "Hebreo bíblico"
+msgstr "ភាសាហេព្រើរព្រះគម្ពីរ"
+
+#: library/texts/models.py:11
+msgid "Forma original en hebreo antiguo"
+msgstr "ទម្រង់ដើមជាភាសាហេព្រើរបុរាណ"
+
+#: library/texts/models.py:18
+msgid "Forma en griego koiné o Septuaginta"
+msgstr "ទម្រង់បែបបទជាភាសាក្រិក Koine ឬ Septuagint"
+
+#: library/texts/models.py:24
+msgid "Arameo"
+msgstr "អារ៉ាមិច"
+
+#: library/texts/models.py:25
+msgid "Arameo bíblico (también llamado arameo imperial tardío)"
+msgstr "ភាសាអារ៉ាមក្នុងព្រះគម្ពីរ (ហៅផងដែរថា អាណាចក្រអារ៉ាមេកចុង)"
+
+#: library/texts/models.py:31
+msgid "Fenicio"
+msgstr "ហ្វូនីសៀន"
+
+#: library/texts/models.py:32
+msgid "Forma comparativa semítica reconstruida (si existe)"
+msgstr "ទម្រង់ប្រៀបធៀប Semitic ស្ថាបនាឡើងវិញ (ប្រសិនបើនៅមាន)"
+
+#: library/texts/models.py:36 library/texts/models.py:89
+#: library/texts/models.py:122
+msgid "Descripción"
+msgstr "ការពិពណ៌នា"
+
+#: library/texts/models.py:37
+msgid ""
+"Describa quién fue este personaje en las Escrituras (no incluya el nombre)"
+msgstr "ពិពណ៌នាថាតើតួអង្គនេះជានរណានៅក្នុងព្រះគម្ពីរ (មិនរួមបញ្ចូលឈ្មោះ)"
+
+#: library/texts/models.py:41
+msgid "Significado"
+msgstr "អត្ថន័យ"
+
+#: library/texts/models.py:42
+msgid "Significado del nombre en español (no incluya el nombre)"
+msgstr "អត្ថន័យនៃឈ្មោះជាភាសាអេស្ប៉ាញ (មិនរួមបញ្ចូលឈ្មោះ)"
+
+#: library/texts/models.py:45 library/texts/models.py:58
+msgid "Personaje"
+msgstr "តួអក្សរ"
+
+#: library/texts/models.py:46
+msgid "Personajes"
+msgstr "តួអក្សរ"
+
+#: library/texts/models.py:59
+msgid "Personaje al que pertenece la traducción"
+msgstr "តួអក្សរដែលការបកប្រែជាកម្មសិទ្ធិ"
+
+#: library/texts/models.py:66
+msgid "Idioma de la traducción"
+msgstr "ភាសាបកប្រែ"
+
+#: library/texts/models.py:72
+msgid "Nombre del personaje en este idioma"
+msgstr "ឈ្មោះតួអក្សរនៅក្នុងភាសានេះ។"
+
+#: library/texts/models.py:76
+msgid "Traducción de personaje"
+msgstr "ការបកប្រែតួអក្សរ"
+
+#: library/texts/models.py:77
+msgid "Traducciones de personajes"
+msgstr "ការបកប្រែតួអក្សរ"
+
+#: library/texts/models.py:92 library/texts/models.py:103
+msgid "Catálogo"
+msgstr "កាតាឡុក"
+
+#: library/texts/models.py:93
+msgid "Catálogos"
+msgstr "កាតាឡុក"
+
+#: library/texts/models.py:101
+msgid "Título en Español"
+msgstr "ចំណងជើងជាភាសាអេស្ប៉ាញ"
+
+#: library/texts/models.py:104
+msgid "Orden"
+msgstr "បញ្ជាទិញ"
+
+#: library/texts/models.py:108 library/texts/models.py:118
+#: library/texts/models.py:140
+msgid "Libro"
+msgstr "សៀវភៅ"
+
+#: library/texts/models.py:109
+msgid "Libros"
+msgstr "សៀវភៅ"
+
+#: library/texts/models.py:121 library/texts/models.py:159
+msgid "Título"
+msgstr "គុណវុឌ្ឍិ"
+
+#: library/texts/models.py:123 library/texts/models.py:145
+#: templates/library/book_detail.html:48
+msgid "Capítulos"
+msgstr "ជំពូក"
+
+#: library/texts/models.py:125
+msgid "Traducción del libro"
+msgstr "ការបកប្រែសៀវភៅ"
+
+#: library/texts/models.py:126
+msgid "Traducciones de los libros"
+msgstr "ការបកប្រែសៀវភៅ"
+
+#: library/texts/models.py:141
+msgid "Número"
+msgstr "លេខ"
+
+#: library/texts/models.py:144 library/texts/models.py:156
+#: library/texts/models.py:173 templates/library/chapter_detail.html:23
+#: templates/library/chapter_detail.html:62
+#: templates/library/chapter_detail.html:76 templates/library/search.html:90
+msgid "Capítulo"
+msgstr "ជំពូក"
+
+#: library/texts/models.py:162
+msgid "Traducción del capítulo"
+msgstr "ការបកប្រែជំពូក"
+
+#: library/texts/models.py:163
+msgid "Traducciones de los capítulos"
+msgstr "ការបកប្រែជំពូក"
+
+#: library/texts/models.py:174
+msgid "Versículo"
+msgstr "ខ"
+
+#: library/texts/models.py:177 library/texts/models.py:189
+msgid "Verso"
+msgstr "ខ"
+
+#: library/texts/models.py:178
+msgid "Versos"
+msgstr "ខគម្ពីរ"
+
+#: library/texts/models.py:195
+msgid "Traducción del verso"
+msgstr "ការបកប្រែខ"
+
+#: library/texts/models.py:196
+msgid "Traducciones de los versos"
+msgstr "ការបកប្រែខ"
+
+#: templates/account/base_login.html:9
+msgid "Autenticación"
+msgstr "ការផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវ"
+
+#: templates/account/base_login.html:39
+msgid "Enviar"
+msgstr "ផ្ញើ"
+
+#: templates/account/login.html:18 templates/account/register.html:37
+#: users/forms/login.py:6
+msgid "Correo Electrónico"
+msgstr "អ៊ីមែល"
+
+#: templates/account/login.html:22 templates/account/register.html:41
+msgid "tu.correo@proveedor.com"
+msgstr "your.mail@provider.com"
+
+#: templates/account/login.html:29 templates/account/profile.html:85
+#: templates/account/register.html:49 users/forms/change_email.py:20
+#: users/forms/change_email.py:22 users/forms/delete_account.py:25
+#: users/forms/login.py:7 users/forms/register.py:12
+msgid "Contraseña"
+msgstr "ពាក្យសម្ងាត់"
+
+#: templates/account/login.html:41 users/forms/login.py:8
+msgid "Recuérdame"
+msgstr "ចងចាំខ្ញុំ"
+
+#: templates/account/login.html:54
+msgid "Cancelar"
+msgstr "បោះបង់"
+
+#: templates/account/login.html:58
+msgid "Iniciar Sesión"
+msgstr "ចូល"
+
+#: templates/account/login.html:70
+msgid "¿Olvidaste tu contraseña?"
+msgstr "ភ្លេចពាក្យសម្ងាត់របស់អ្នក?"
+
+#: templates/account/login.html:74
+msgid "¿No tienes cuenta?"
+msgstr "មិនមានគណនីមែនទេ?"
+
+#: templates/account/login.html:77 templates/account/register.html:80
+msgid "Crear cuenta"
+msgstr "បង្កើតគណនី"
+
+#: templates/account/profile.html:5
+msgid "Perfil de Usuario"
+msgstr "កម្រងព័ត៌មានអ្នកប្រើប្រាស់"
+
+#: templates/account/profile.html:24
+msgid "Tu perfil"
+msgstr "ប្រវត្តិរូបរបស់អ្នក។"
+
+#: templates/account/profile.html:25
+msgid "Privacidad"
+msgstr "ឯកជនភាព"
+
+#: templates/account/profile.html:34
+msgid " Cambiar foto de perfil"
+msgstr "ផ្លាស់ប្តូររូបថតកម្រងព័ត៌មាន"
+
+#: templates/account/profile.html:40
+msgid "Información de perfil"
+msgstr "ព័ត៌មានប្រវត្តិរូប"
+
+#: templates/account/profile.html:43
+msgid "Nombre de usuario"
+msgstr "ឈ្មោះអ្នកប្រើប្រាស់"
+
+#: templates/account/profile.html:49
+msgid " Cambiar nombre de usuario"
+msgstr "ផ្លាស់ប្តូរឈ្មោះអ្នកប្រើប្រាស់"
+
+#: templates/account/profile.html:52 templates/account/profile.html:65
+#: templates/account/profile.html:79 templates/account/profile.html:92
+msgid "Editar"
+msgstr "កែសម្រួល"
+
+#: templates/account/profile.html:57 users/forms/change_bio.py:17
+#: users/models.py:119
+msgid "Biografía"
+msgstr "ជីវប្រវត្តិ"
+
+#: templates/account/profile.html:62
+msgid " Cambiar biografía"
+msgstr "ផ្លាស់ប្តូរជីវប្រវត្តិ"
+
+#: templates/account/profile.html:71 users/forms/register.py:9
+msgid "Correo electrónico"
+msgstr "អ៊ីមែល"
+
+#: templates/account/profile.html:76
+msgid " Cambiar correo electrónico"
+msgstr "ផ្លាស់ប្តូរអ៊ីមែល"
+
+#: templates/account/profile.html:90
+msgid " Cambiar contraseña"
+msgstr "ផ្លាស់ប្តូរពាក្យសម្ងាត់"
+
+#: templates/account/profile.html:102
+msgid "Zona peligrosa"
+msgstr "តំបន់គ្រោះថ្នាក់"
+
+#: templates/account/profile.html:107 templates/account/profile.html:112
+msgid "Cerrar sesión"
+msgstr "ចេញ"
+
+#: templates/account/profile.html:118
+msgid "Desactivar cuenta"
+msgstr "បិទដំណើរការគណនី"
+
+#: templates/account/profile.html:122
+msgid " Desactivar cuenta"
+msgstr "បិទដំណើរការគណនី"
+
+#: templates/account/profile.html:124
+msgid "Desactivar"
+msgstr "អសកម្ម"
+
+#: templates/account/profile.html:130
+msgid "Eliminar cuenta"
+msgstr "លុបគណនី"
+
+#: templates/account/profile.html:134
+msgid " Eliminar cuenta"
+msgstr "លុបគណនី"
+
+#: templates/account/profile.html:136
+msgid "Eliminar"
+msgstr "លុបបំបាត់"
+
+#: templates/account/register.html:4
+msgid "Registro de Cuenta"
+msgstr "ការចុះឈ្មោះគណនី"
+
+#: templates/account/register.html:14 users/forms/change_name.py:14
+#: users/forms/change_name.py:16 users/models.py:49
+msgid "Primer nombre"
+msgstr "ឈ្មោះដំបូង"
+
+#: templates/account/register.html:18
+msgid "Tu primer nombre"
+msgstr "ឈ្មោះដំបូងរបស់អ្នក។"
+
+#: templates/account/register.html:25 users/forms/register.py:11
+msgid "Apellido"
+msgstr "នាមត្រកូល"
+
+#: templates/account/register.html:29
+msgid "Tu apellido"
+msgstr "នាមត្រកូលរបស់អ្នក។"
+
+#: templates/account/register.html:59 users/forms/register.py:13
+msgid "Confirmar contraseña"
+msgstr "បញ្ជាក់ពាក្យសម្ងាត់"
+
+#: templates/account/register.html:88
+msgid "¿Ya tienes cuenta?"
+msgstr "តើអ្នកមានគណនីរួចហើយឬនៅ?"
+
+#: templates/account/register.html:92
+msgid "Iniciar sesión"
+msgstr "ចូល"
+
+#: templates/base/base.html:27
+msgid "Toggle sidebar"
+msgstr "បិទបើករបារចំហៀង"
+
+#: templates/blog/article_list.html:12
+msgid "Explorar Artículos"
+msgstr "រកមើលអត្ថបទ"
+
+#: templates/blog/article_list.html:16
+msgid "Inicio"
+msgstr "ចាប់ផ្តើម"
+
+#: templates/blog/article_list.html:24
+#: templates/partials/library/_library_navbar.html:30
+msgid "Buscar"
+msgstr "រកមើល"
+
+#: templates/blog/article_list.html:29
+msgid "Buscar artículos..."
+msgstr "ស្វែងរកអត្ថបទ..."
+
+#: templates/blog/article_list.html:46
+msgid "Categorías"
+msgstr "ប្រភេទ"
+
+#: templates/blog/article_list.html:52
+msgid "Todas"
+msgstr "ទាំងអស់។"
+
+#: templates/blog/article_list.html:65
+msgid "Sin categorías."
+msgstr "គ្មានប្រភេទទេ។"
+
+#: templates/blog/article_list.html:91
+msgid "Filtrando por:"
+msgstr "ត្រងដោយ៖"
+
+#: templates/blog/article_list.html:173
+#: templates/partials/blog/_article_cards.html:49
+#: templates/partials/blog/_hero_article.html:63
+msgid "Leer"
+msgstr "អាន"
+
+#: templates/blog/article_list.html:181
+msgid "No se encontraron artículos."
+msgstr "រកមិនឃើញធាតុទេ។"
+
+#: templates/count/index.html:13
+msgid "Conteo"
+msgstr "រាប់"
+
+#: templates/count/index.html:20
+msgid "vs. Gregoriano"
+msgstr "ទល់នឹងហ្គ្រេហ្គោរៀន"
+
+#: templates/count/index.html:25
+msgid "Descargar PDF"
+msgstr "ទាញយក PDF"
+
+#: templates/count/index.html:41
+msgid "No hay calendario disponible"
+msgstr "មិនមានប្រតិទិនទេ។"
+
+#: templates/count/index.html:44
+msgid "El calendario aún no ha sido generado para este año"
+msgstr "ប្រតិទិន​មិន​ទាន់​ត្រូវ​បាន​បង្កើត​នៅ​ឡើយ​ទេ​សម្រាប់​ឆ្នាំ​នេះ។"
+
+#: templates/library/book_detail.html:4 templates/library/index.html:5
+#: templates/partials/_sidebar.html:25
+msgid "Biblioteca"
+msgstr "បណ្ណាល័យ"
+
+#: templates/library/book_detail.html:31
+msgid "cap."
+msgstr "ជំពូក"
+
+#: templates/library/chapter_detail.html:31
+msgid "versos"
+msgstr "ខគម្ពីរ"
+
+#: templates/library/search.html:3
+msgid "Búsqueda - Biblioteca"
+msgstr "ស្វែងរក - បណ្ណាល័យ"
+
+#: templates/library/search.html:18
+msgid "Resultados para"
+msgstr "លទ្ធផលសម្រាប់"
+
+#: templates/library/search.html:48
+msgid "Sin resultados"
+msgstr "គ្មានលទ្ធផល"
+
+#: templates/library/search.html:50
+msgid "No hay coincidencias para"
+msgstr "មិនមានការប្រកួតសម្រាប់"
+
+#: templates/library/search.html:53
+msgid "Verifica la ortografía o prueba con otra referencia."
+msgstr "ពិនិត្យអក្ខរាវិរុទ្ធរបស់អ្នក ឬសាកល្បងឯកសារយោងផ្សេងទៀត។"
+
+#: templates/library/search.html:65
+msgid "Consejos de búsqueda"
+msgstr "ស្វែងរកគន្លឹះ"
+
+#: templates/library/search.html:75
+msgid "Libro completo"
+msgstr "សៀវភៅពេញលេញ"
+
+#: templates/library/search.html:77 templates/library/search.html:92
+#: templates/library/search.html:107
+msgid "Escribe"
+msgstr "សរសេរ"
+
+#: templates/library/search.html:105
+msgid "Versículo específico"
+msgstr "ខគម្ពីរជាក់លាក់"
+
+#: templates/partials/_footer.html:7
+msgid "De libre uso"
+msgstr "ប្រើដោយឥតគិតថ្លៃ"
+
+#: templates/partials/_footer.html:11
+msgid "Códex"
+msgstr "កូដឌិច"
+
+#: templates/partials/_footer.html:12
+msgid "Targum"
+msgstr "Targum"
+
+#: templates/partials/_footer.html:13
+msgid "Biblia"
+msgstr "ព្រះគម្ពីរ"
+
+#: templates/partials/_footer.html:14
+msgid "Blog"
+msgstr "ប្លុក"
+
+#: templates/partials/_sidebar.html:34
+msgid "Diccionario"
+msgstr "វចនានុក្រម"
+
+#: templates/partials/_sidebar.html:43
+msgid "Estudiar"
+msgstr "សិក្សា"
+
+#: templates/partials/_sidebar.html:52
+#: templates/partials/blog/_hero_article.html:7
+msgid "Blog & Noticias"
+msgstr "ប្លុក & ព័ត៌មាន"
+
+#: templates/partials/_sidebar.html:61
+msgid "Calendario"
+msgstr "ប្រតិទិន"
+
+#: templates/partials/_sidebar.html:70
+msgid "Arqueología"
+msgstr "បុរាណវិទ្យា"
+
+#: templates/partials/_sidebar.html:79
+msgid "Mi cuenta"
+msgstr "គណនីរបស់ខ្ញុំ"
+
+#: templates/partials/blog/_article_cards.html:57
+msgid "No hay artículos adicionales para mostrar."
+msgstr "មិនមានធាតុបន្ថែមដើម្បីបង្ហាញទេ។"
+
+#: templates/partials/blog/_hero_article.html:11
+msgid "Ver todos"
+msgstr "មើលទាំងអស់គ្នា"
+
+#: templates/partials/blog/_hero_article.html:73
+msgid "No hay artículos publicados"
+msgstr "មិនមានអត្ថបទបោះពុម្ពទេ។"
+
+#: templates/partials/blog/_hero_article.html:74
+msgid "Vuelve pronto para descubrir nuevos hallazgos."
+msgstr "សូមពិនិត្យមើលឡើងវិញក្នុងពេលឆាប់ៗនេះសម្រាប់ការរកឃើញថ្មី។"
+
+#: templates/partials/blog/_news_list.html:5
+msgid "Últimas Noticias"
+msgstr "ព័ត៌មានចុងក្រោយ"
+
+#: templates/partials/blog/_news_list.html:38
+msgid "No hay noticias recientes."
+msgstr "មិនមានព័ត៌មានថ្មីៗទេ។"
+
+#: templates/partials/library/_book_list.html:6
+msgid "Todos"
+msgstr "ទាំងអស់។"
+
+#: templates/partials/library/_library_navbar.html:12
+msgid "Libro, capítulo:verso (Ej: Génesis 1:1)"
+msgstr "សៀវភៅ ជំពូក៖ ខ (ឧ៖ លោកុប្បត្តិ ១:១)"
+
+#: templates/partials/library/_library_navbar.html:19
+msgid "Todos los catálogos"
+msgstr "កាតាឡុកទាំងអស់។"
+
+#: templates/partials/library/_library_navbar.html:41
+msgid "Lista de Libros"
+msgstr "បញ្ជីសៀវភៅ"
+
+#: users/admin.py:10
+msgid "Aplicación"
+msgstr "ការដាក់ពាក្យ"
+
+#: users/forms/Change_profile_photo_privacy.py:7
+msgid "Pública"
+msgstr "សាធារណៈ"
+
+#: users/forms/Change_profile_photo_privacy.py:8
+msgid "Privada"
+msgstr "ឯកជន"
+
+#: users/forms/Change_profile_photo_privacy.py:15
+msgid "Privacidad de la foto de perfil"
+msgstr "រូបថតព័ត៌មានផ្ទាល់ខ្លួនរបស់ ភាពឯកជន"
+
+#: users/forms/change_bio.py:15
+msgid "Escribe tu biografía aquí..."
+msgstr "សរសេរជីវប្រវត្តិរបស់អ្នកនៅទីនេះ..."
+
+#: users/forms/change_bio.py:18
+msgid "La biografía debe tener al menos 5 caracteres."
+msgstr "ជីវប្រវត្តិត្រូវតែមានយ៉ាងហោចណាស់ 5 តួអក្សរ។"
+
+#: users/forms/change_email.py:13
+msgid "nuevo@email.com"
+msgstr "new@email.com"
+
+#: users/forms/change_email.py:15
+msgid "Nuevo correo electrónico"
+msgstr "អ៊ីមែលថ្មី។"
+
+#: users/forms/change_email.py:24
+msgid "Debes confirmar tu contraseña para cambiar tu correo."
+msgstr ""
+"អ្នកត្រូវតែបញ្ជាក់ពាក្យសម្ងាត់របស់អ្នក ដើម្បីផ្លាស់ប្តូរអ៊ីមែលរបស់អ្នក។"
+
+#: users/forms/change_email.py:36
+msgid "Este es tu correo actual. Usa uno diferente."
+msgstr "នេះជាអ៊ីមែលបច្ចុប្បន្នរបស់អ្នក។ ប្រើមួយផ្សេងទៀត។"
+
+#: users/forms/change_email.py:41 users/models.py:43
+msgid "Este correo electrónico ya está registrado."
+msgstr "អ៊ីមែលនេះត្រូវបានចុះឈ្មោះរួចហើយ។"
+
+#: users/forms/change_email.py:50
+msgid "La contraseña es obligatoria."
+msgstr "ទាមទារពាក្យសម្ងាត់។"
+
+#: users/forms/change_email.py:53
+msgid "La contraseña es incorrecta."
+msgstr "ពាក្យ​សម្ងាត់​មិន​ត្រឹមត្រូវ។"
+
+#: users/forms/change_name.py:18 users/models.py:52
+msgid "El primer nombre debe tener al menos 2 caracteres."
+msgstr "ឈ្មោះដំបូងត្រូវតែមានយ៉ាងហោចណាស់ 2 តួអក្សរ។"
+
+#: users/forms/change_name.py:21
+msgid "El primer nombre solo debe contener letras, espacios y guiones."
+msgstr "ឈ្មោះដំបូងគួរតែមានតែអក្សរ ដកឃ្លា និងសហសញ្ញា។"
+
+#: users/forms/change_name.py:30 users/forms/change_name.py:32
+#: users/models.py:59
+msgid "Primer apellido"
+msgstr "នាមត្រកូល"
+
+#: users/forms/change_name.py:34
+msgid "El apellido debe tener al menos 2 caracteres."
+msgstr "នាមត្រកូលត្រូវតែមានយ៉ាងហោចណាស់ 2 តួអក្សរ។"
+
+#: users/forms/change_name.py:37
+msgid "El apellido solo debe contener letras, espacios y guiones."
+msgstr "នាមត្រកូលគួរតែមានតែអក្សរ ដកឃ្លា និងសហសញ្ញា។"
+
+#: users/forms/change_password.py:13 users/forms/change_password.py:15
+msgid "Contraseña actual"
+msgstr "ពាក្យសម្ងាត់បច្ចុប្បន្ន"
+
+#: users/forms/change_password.py:21 users/forms/change_password.py:23
+msgid "Nueva contraseña"
+msgstr "ពាក្យសម្ងាត់ថ្មី។"
+
+#: users/forms/change_password.py:25
+msgid "Mínimo 8 caracteres, debe incluir mayúscula, minúscula y número."
+msgstr "យ៉ាងហោចណាស់ 8 តួអក្សរ ត្រូវតែរួមបញ្ចូលអក្សរធំ អក្សរតូច និងលេខ។"
+
+#: users/forms/change_password.py:30
+msgid "Confirma tu nueva contraseña"
+msgstr "បញ្ជាក់ពាក្យសម្ងាត់ថ្មីរបស់អ្នក។"
+
+#: users/forms/change_password.py:32
+msgid "Confirmar nueva contraseña"
+msgstr "បញ្ជាក់ពាក្យសម្ងាត់ថ្មី។"
+
+#: users/forms/change_password.py:44
+msgid "La contraseña actual es incorrecta."
+msgstr "ពាក្យសម្ងាត់បច្ចុប្បន្នមិនត្រឹមត្រូវទេ។"
+
+#: users/forms/change_password.py:53
+msgid "La nueva contraseña es igual a la actual."
+msgstr "ពាក្យសម្ងាត់ថ្មីគឺដូចគ្នាទៅនឹងពាក្យសម្ងាត់បច្ចុប្បន្ន។"
+
+#: users/forms/change_password.py:60
+msgid "La contraseña no cumple los requisitos de seguridad."
+msgstr "ពាក្យសម្ងាត់មិនបំពេញតាមតម្រូវការសុវត្ថិភាពទេ។"
+
+#: users/forms/change_password.py:70
+msgid "Debes confirmar la nueva contraseña."
+msgstr "អ្នកត្រូវតែបញ្ជាក់ពាក្យសម្ងាត់ថ្មី។"
+
+#: users/forms/change_password.py:73
+msgid "Las contraseñas no coinciden."
+msgstr "ពាក្យសម្ងាត់មិនត្រូវគ្នាទេ។"
+
+#: users/forms/change_profile_photo.py:15
+msgid "Foto de perfil"
+msgstr "រូបថតប្រវត្តិរូប"
+
+#: users/forms/deactivate_account.py:10
+msgid "Escribe DESACTIVAR para confirmar"
+msgstr "វាយ DEACTIVATE ដើម្បីបញ្ជាក់"
+
+#: users/forms/deactivate_account.py:12 users/forms/delete_account.py:12
+msgid "Confirmación"
+msgstr "ការបញ្ជាក់"
+
+#: users/forms/deactivate_account.py:13
+msgid ""
+"Tu cuenta será desactivada pero podrás reactivarla después. Escribe "
+"\"DESACTIVAR\" para confirmar."
+msgstr ""
+"គណនីរបស់អ្នកនឹងត្រូវបានបិទដំណើរការ ប៉ុន្តែអ្នកអាចដំណើរការវាឡើងវិញនៅពេលក្រោយ។"
+" វាយ \"DEACTIVATE\" ដើម្បីបញ្ជាក់។"
+
+#: users/forms/deactivate_account.py:16
+msgid "Debes escribir exactamente \"DESACTIVAR\" para confirmar."
+msgstr "អ្នកត្រូវតែវាយ \"DEACTIVATE\" យ៉ាងពិតប្រាកដ ដើម្បីបញ្ជាក់។"
+
+#: users/forms/delete_account.py:10
+msgid "Escribe ELIMINAR CUENTA para confirmar"
+msgstr "វាយ DELETE ACCOUNT ដើម្បីបញ្ជាក់"
+
+#: users/forms/delete_account.py:13
+msgid "Esta acción es irreversible. Escribe \"ELIMINAR CUENTA\" para confirmar."
+msgstr "សកម្មភាពនេះគឺមិនអាចត្រឡប់វិញបានទេ។ វាយ \"លុបគណនី\" ដើម្បីបញ្ជាក់។"
+
+#: users/forms/delete_account.py:16
+msgid "Debes escribir exactamente \"ELIMINAR CUENTA\" para confirmar."
+msgstr "អ្នកត្រូវតែវាយ \"លុបគណនី\" ដើម្បីបញ្ជាក់។"
+
+#: users/forms/delete_account.py:23
+msgid "Ingresa tu contraseña para confirmar"
+msgstr "បញ្ចូលពាក្យសម្ងាត់របស់អ្នកដើម្បីបញ្ជាក់"
+
+#: users/forms/delete_account.py:39
+msgid "Contraseña incorrecta."
+msgstr "ពាក្យសម្ងាត់មិនត្រឹមត្រូវ។"
+
+#: users/forms/login.py:27
+msgid "Credenciales inválidas"
+msgstr "លិខិតសម្គាល់មិនត្រឹមត្រូវ"
+
+#: users/forms/register.py:18
+msgid "Este correo ya está registrado"
+msgstr "អ៊ីមែលនេះត្រូវបានចុះឈ្មោះរួចហើយ"
+
+#: users/forms/register.py:24
+msgid "El nombre debe tener al menos 2 caracteres"
+msgstr "ឈ្មោះត្រូវតែមានយ៉ាងហោចណាស់ 2 តួអក្សរ"
+
+#: users/forms/register.py:30
+msgid "El apellido debe tener al menos 2 caracteres"
+msgstr "នាមត្រកូលត្រូវតែមានយ៉ាងហោចណាស់ 2 តួអក្សរ"
+
+#: users/forms/register.py:38
+msgid "Las contraseñas no coinciden"
+msgstr "ពាក្យសម្ងាត់មិនត្រូវគ្នាទេ។"
+
+#: users/models.py:15
+msgid "El usuario debe tener un correo electrónico."
+msgstr "អ្នកប្រើប្រាស់ត្រូវតែមានអ៊ីមែល។"
+
+#: users/models.py:29
+msgid "El superusuario debe tener is_staff=True."
+msgstr "superuser ត្រូវតែមាន is_staff=True។"
+
+#: users/models.py:31
+msgid "El superusuario debe tener is_superuser=True."
+msgstr "superuser ត្រូវតែមាន is_superuser=True ។"
+
+#: users/models.py:37
+msgid "ID"
+msgstr "លេខសម្គាល់"
+
+#: users/models.py:37
+msgid "ID del usuario"
+msgstr "លេខសម្គាល់អ្នកប្រើប្រាស់"
+
+#: users/models.py:50
+msgid "Primer nombre del usuario."
+msgstr "ឈ្មោះរបស់អ្នកប្រើ។"
+
+#: users/models.py:60
+msgid "Primer apellido del usuario."
+msgstr "នាមត្រកូលរបស់អ្នកប្រើ។"
+
+#: users/models.py:62
+msgid "El primer apellido debe tener al menos 2 caracteres."
+msgstr "នាមត្រកូលត្រូវតែមានយ៉ាងហោចណាស់ 2 តួអក្សរ។"
+
+#: users/models.py:73
+msgid ""
+"El número de teléfono debe ser en el formato: '+999999999'. Hasta 15 dígitos"
+" permitidos."
+msgstr "លេខទូរស័ព្ទត្រូវតែមានទម្រង់៖ '+999999999'។ អនុញ្ញាតរហូតដល់ 15 ខ្ទង់។"
+
+#: users/models.py:76
+msgid "Número de teléfono en formato internacional."
+msgstr "លេខទូរស័ព្ទជាទម្រង់អន្តរជាតិ។"
+
+#: users/models.py:83
+msgid "Imagen de perfil"
+msgstr "រូបភាពប្រវត្តិរូប"
+
+#: users/models.py:84
+msgid "Imagen de perfil del usuario."
+msgstr "រូបភាពកម្រងព័ត៌មានអ្នកប្រើប្រាស់។"
+
+#: users/models.py:89
+msgid "¿Imagen de perfil pública?"
+msgstr "រូបភាពកម្រងព័ត៌មានសាធារណៈ?"
+
+#: users/models.py:90
+msgid "Determina si la imagen de perfil es visible para otros usuarios."
+msgstr "កំណត់ថាតើរូបភាពកម្រងព័ត៌មានអាចមើលឃើញដោយអ្នកប្រើប្រាស់ផ្សេងទៀតឬអត់។"
+
+#: users/models.py:93
+msgid "¿Cuenta verificada?"
+msgstr "គណនីដែលបានផ្ទៀងផ្ទាត់?"
+
+#: users/models.py:95
+msgid "¿Activo?"
+msgstr "ទ្រព្យសកម្ម?"
+
+#: users/models.py:96
+msgid "¿Es staff?"
+msgstr "តើវាជាបុគ្គលិកទេ?"
+
+#: users/models.py:100
+msgid "groups"
+msgstr "ក្រុម"
+
+#: users/models.py:102
+msgid "The groups this user belongs to."
+msgstr "ក្រុមដែលអ្នកប្រើប្រាស់នេះជាកម្មសិទ្ធិ។"
+
+#: users/models.py:109
+msgid "user permissions"
+msgstr "ការអនុញ្ញាតរបស់អ្នកប្រើ"
+
+#: users/models.py:111
+msgid "Specific permissions for this user."
+msgstr "ការអនុញ្ញាតជាក់លាក់សម្រាប់អ្នកប្រើប្រាស់នេះ។"
+
+#: users/models.py:120
+msgid "Una breve descripción sobre el usuario."
+msgstr "ការពិពណ៌នាសង្ខេបអំពីអ្នកប្រើប្រាស់។"
+
+#: users/models.py:131
+msgid "Usuarios"
+msgstr "អ្នកប្រើប្រាស់"
+
+#: users/models.py:153
+msgid "Usuario pendiente"
+msgstr "អ្នកប្រើប្រាស់ដែលរង់ចាំ"
+
+#: users/models.py:154
+msgid "Usuarios pendientes"
+msgstr "អ្នកប្រើប្រាស់ដែលកំពុងរង់ចាំ"
+
+#: users/models.py:202
+msgid "Código de cambio de correo electrónico"
+msgstr "អ៊ីមែលផ្លាស់ប្តូរលេខកូដ"
+
+#: users/models.py:203
+msgid "Códigos de cambio de correo electrónico"
+msgstr "អ៊ីមែលផ្លាស់ប្តូរលេខកូដ"
+
+#: users/tasks.py:129
+msgid "Confirm your new email address"
+msgstr "បញ្ជាក់អាសយដ្ឋានអ៊ីមែលថ្មីរបស់អ្នក។"
+
+#: users/views.py:112 users/views.py:118 users/views.py:126 users/views.py:133
+#: users/views.py:150
+msgid "The link is not valid or has already been used."
+msgstr "តំណមិនត្រឹមត្រូវ ឬត្រូវបានប្រើប្រាស់រួចហើយ។"
+
+#: utilities/models.py:6 utilities/models.py:9
+msgid "Código"
+msgstr "កូដ"
+
+#: utilities/models.py:8
+msgid "RTL"
+msgstr "RTL"
+
+#: utilities/models.py:12
+msgid "Idiomas"
+msgstr "ភាសា"
+
+#: utilities/validators.py:40
+msgid "Archivo no válido."
+msgstr "ឯកសារមិនត្រឹមត្រូវ។"
+
+#: utilities/validators.py:44
+#, python-format
+msgid "%(name)s: Tipo de archivo no permitido."
+msgstr "%(name)s៖ ប្រភេទឯកសារមិនត្រូវបានអនុញ្ញាតទេ។"
+
+#: utilities/validators.py:49
+#, python-format
+msgid "%(name)s: El archivo no tiene extensión."
+msgstr "%(name)s៖ ឯកសារមិនមានផ្នែកបន្ថែមទេ។"
+
+#: utilities/validators.py:56
+#, python-format
+msgid "%(name)s: Extensión no permitida (%(exts)s)."
+msgstr "%(name)s៖ ផ្នែកបន្ថែមមិនត្រូវបានអនុញ្ញាតទេ (%(exts)s)។"
+
+#: utilities/validators.py:64
+#, python-format
+msgid "%(name)s: Excede el tamaño máximo permitido (%(max)s MB)."
+msgstr "%(name)s៖ លើសពីទំហំអតិបរមាដែលអនុញ្ញាត (%(max)s MB)។"
+
+#: utilities/validators.py:82
+#, python-format
+msgid "%(name)s: Formato no permitido (%(fmt)s)."
+msgstr "%(name)s៖ ទម្រង់មិនត្រូវបានអនុញ្ញាត (%(fmt)s)។"
+
+#: utilities/validators.py:91
+#, python-format
+msgid "%(name)s: La extensión no coincide con el formato real (%(fmt)s)."
+msgstr "%(name)s៖ ផ្នែកបន្ថែមមិនត្រូវគ្នានឹងទម្រង់ជាក់ស្តែង (%(fmt)s)។"
+
+#: utilities/validators.py:99
+#, python-format
+msgid "%(name)s: Dimensiones demasiado grandes (%(w)sx%(h)s)."
+msgstr "%(name)s៖ វិមាត្រធំពេក (%(w)sx%(h)s)។"
+
+#: utilities/validators.py:111
+#, python-format
+msgid "%(name)s: Archivo inválido o corrupto."
+msgstr "%(name)s៖ ឯកសារមិនត្រឹមត្រូវ ឬខូច។"

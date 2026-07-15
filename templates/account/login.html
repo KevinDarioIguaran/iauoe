@@ -1,0 +1,80 @@
+{% extends 'account/base_login.html' %}
+
+{% load static i18n %}
+
+
+
+{% block auth_form %}
+<form method="POST" action="{% url 'users:login' %}" class="space-y-6">
+    {% csrf_token %}
+
+    {% if request.GET.next %}
+    <input type="hidden" name="next" value="{{ request.GET.next }}">
+    {% endif %}
+
+    <div class="space-y-2">
+        <label for="id_login" class="block text-sm font-medium text-deep-blue font-sans">
+            <i class="fa-solid fa-envelope mr-2 text-terracotta"></i>
+            {% trans "Correo Electrónico" %}
+        </label>
+        <input type="email" name="login" id="id_login"
+            class="w-full px-4 py-3 border-2 border-[#E8E0D0] focus:border-[#C65D3B] focus:outline-none rounded-lg text-sm text-[#2C3E50] placeholder-[#8B7355] resize-none transition-colors"
+            placeholder="{% trans 'tu.correo@proveedor.com' %}" required autocomplete="email" aria-required="true"
+            value="{{ form.login.value|default_if_none:'' }}">
+    </div>
+
+    <div class="space-y-2">
+        <label for="id_password" class="block text-sm font-medium text-deep-blue font-sans">
+            <i class="fa-solid fa-lock mr-2 text-terracotta"></i>
+            {% trans "Contraseña" %}
+        </label>
+        <input type="password" name="password" id="id_password"
+            class="w-full px-4 py-3 border-2 border-[#E8E0D0] focus:border-[#C65D3B] focus:outline-none rounded-lg text-sm text-[#2C3E50] placeholder-[#8B7355] resize-none transition-colors"
+            placeholder="••••••••" required autocomplete="current-password" aria-required="true">
+    </div>
+
+    <div class="flex items-center gap-2">
+        <input type="checkbox" name="remember" id="id_remember" class="w-4 h-4 accent-[#C65D3B] border-2 border-[#E8E0D0] rounded 
+                focus:ring-2 focus:ring-[#C65D3B] focus:outline-none cursor-pointer" {% if form.remember.value %}checked{% endif %}>
+        <label for="id_remember" class="text-sm font-medium text-deep-blue font-sans">
+            {% trans "Recuérdame" %}
+        </label>
+    </div>
+
+    {% if form.non_field_errors %}
+    {% for error in form.non_field_errors %}
+    {% include 'partials/messages/django/_error.html' with content=error %}
+    {% endfor %}
+    {% endif %}
+
+    <div class="pt-4 flex gap-4">
+        <a href="{% url 'blog:index' %}"
+            class="flex flex-row justify-center items-center w-full px-5 py-2 border border-gray-300 text-gray-800 rounded-lg hover:bg-gray-100 transition-colors text-sm font-medium flex items-center gap-2">
+            {% trans "Cancelar" %}
+        </a>
+        <button type="submit"
+            class="flex flex-row justify-center items-center w-full px-5 py-2 bg-[#C65D3B] text-white rounded-lg hover:bg-[#B54D2B] transition-colors text-sm font-medium flex items-center gap-2">
+            {% trans "Iniciar Sesión" %}
+        </button>
+    </div>
+</form>
+{% endblock %}
+
+{% block auth_footer %}
+<div class="space-y-4">
+    <div class="text-center">
+        <a href="{% url 'users:reset_password' %}"
+            class="text-deep-blue hover:text-terracotta transition-colors duration-200 font-sans text-sm">
+            <i class="fa-solid fa-key mr-1"></i>
+            {% trans "¿Olvidaste tu contraseña?" %}
+        </a>
+    </div>
+    <div class="text-center text-sm font-sans text-stone">
+        {% trans "¿No tienes cuenta?" %}
+        <a href="{% url 'users:register' %}"
+            class="text-terracotta hover:text-terracotta-light font-semibold transition-colors duration-200">
+            {% trans "Crear cuenta" %}
+        </a>
+    </div>
+</div>
+{% endblock %}

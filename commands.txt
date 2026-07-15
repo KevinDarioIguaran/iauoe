@@ -1,0 +1,4 @@
+python manage.py load_torah: Descarga los 66 libros (rv1960)
+python manage.py load_torah --translation rv1909: Usa Reina Valera 1909
+python manage.py load_torah --clear: Borra todo y reimporta desde cero
+python manage.py load_torah --book GEN: Descarga un solo libro, ejemple Genesis

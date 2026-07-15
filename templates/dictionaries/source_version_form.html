@@ -1,0 +1,78 @@
+{% extends 'base/base.html' %}
+{% load i18n %}
+
+{% block title %}{{ title }}{% endblock %}
+
+{% block content %}
+<div class="container mx-auto px-4 py-8">
+    <div class="mb-6">
+        <a href="{% url 'dictionaries:source_version_list' %}" 
+           class="inline-flex items-center text-[#C65D3B] hover:text-[#B54D2B] transition-colors">
+            <i class="fa-solid fa-arrow-left mr-2"></i>
+            {% trans 'Volver a la lista de versiones' %}
+        </a>
+    </div>
+
+    <div class="max-w-2xl mx-auto">
+        <div class="bg-white rounded-xl shadow-parchment border border-[#E8E0D0] p-6">
+            <h1 class="text-2xl font-bold text-[#2C3E50] mb-6">{{ title }}</h1>
+
+            <form method="post" novalidate>
+                {% csrf_token %}
+                
+                <div class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="{{ form.name.id_for_label }}" class="block text-sm font-medium text-[#2C3E50] mb-2">
+                                {{ form.name.label }} <span class="text-red-500">*</span>
+                            </label>
+                            {{ form.name }}
+                            {% if form.name.errors %}
+                            <div class="mt-1 text-sm text-red-600">
+                                {{ form.name.errors.0 }}
+                            </div>
+                            {% endif %}
+                        </div>
+
+                        <div>
+                            <label for="{{ form.version.id_for_label }}" class="block text-sm font-medium text-[#2C3E50] mb-2">
+                                {{ form.version.label }} <span class="text-red-500">*</span>
+                            </label>
+                            {{ form.version }}
+                            {% if form.version.errors %}
+                            <div class="mt-1 text-sm text-red-600">
+                                {{ form.version.errors.0 }}
+                            </div>
+                            {% endif %}
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="{{ form.metadata.id_for_label }}" class="block text-sm font-medium text-[#2C3E50] mb-2">
+                            {{ form.metadata.label }}
+                        </label>
+                        {{ form.metadata }}
+                        {% if form.metadata.errors %}
+                        <div class="mt-1 text-sm text-red-600">
+                            {{ form.metadata.errors.0 }}
+                        </div>
+                        {% endif %}
+                        <p class="mt-1 text-sm text-[#8B7355]">{% trans 'Metadatos en formato JSON. Ej: {"author": "Nombre", "description": "Descripción"}' %}</p>
+                    </div>
+                </div>
+
+                <div class="mt-8 flex items-center gap-4">
+                    <button type="submit" 
+                            class="px-6 py-3 bg-[#C65D3B] text-white rounded-lg hover:bg-[#B54D2B] transition-colors font-medium">
+                        {% trans 'Guardar versión' %}
+                    </button>
+                    <a href="{% url 'dictionaries:source_version_list' %}" 
+                       class="px-6 py-3 bg-gray-200 text-[#2C3E50] rounded-lg hover:bg-gray-300 transition-colors font-medium">
+                        {% trans 'Cancelar' %}
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}

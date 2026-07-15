@@ -1,0 +1,1273 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-05 09:39-0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n%100>=11 && n%100<=14)? 2 : 3);\n"
+
+#: blog/models.py:59
+msgid "Borrador"
+msgstr "Черновик"
+
+#: blog/models.py:60
+msgid "Publicado"
+msgstr "Опубликовано"
+
+#: blog/models.py:65
+msgid "Titulo"
+msgstr "Квалификация"
+
+#: blog/models.py:66
+msgid "Ingrese el titulo del articulo"
+msgstr "Введите название статьи"
+
+#: blog/models.py:71
+msgid "Slug"
+msgstr "Слизень"
+
+#: blog/models.py:72
+msgid ""
+"Ingrese el slug del articulo (se generará automáticamente si se deja en "
+"blanco(si no sabe como generar el slug, deje este campo en blanco))"
+msgstr ""
+"Введите ярлык статьи (он будет сгенерирован автоматически, если оставить его"
+" пустым (если вы не знаете, как создать ярлык, оставьте это поле пустым))"
+
+#: blog/models.py:76
+msgid "Resumen"
+msgstr "Краткое содержание"
+
+#: blog/models.py:77
+msgid "Ingrese el resumen del articulo"
+msgstr "Введите краткое содержание статьи"
+
+#: blog/models.py:80
+msgid "Contenido"
+msgstr "Содержание"
+
+#: blog/models.py:81
+msgid "Ingrese el contenido del articulo"
+msgstr "Введите содержание статьи"
+
+#: blog/models.py:87
+msgid "Categoría"
+msgstr "Категория"
+
+#: blog/models.py:88
+msgid "Seleccione la categoría del articulo"
+msgstr "Выберите категорию статьи"
+
+#: blog/models.py:93 templates/blog/article_list.html:73
+msgid "Etiquetas"
+msgstr "Теги"
+
+#: blog/models.py:94
+msgid "Seleccione las etiquetas del articulo"
+msgstr "Выберите теги статьи"
+
+#: blog/models.py:99
+msgid "Autor"
+msgstr "Автор"
+
+#: blog/models.py:100
+msgid "Seleccione el autor del articulo"
+msgstr "Выберите автора статьи"
+
+#: blog/models.py:104
+msgid "Imagen destacada"
+msgstr "Рекомендованное изображение"
+
+#: blog/models.py:105
+msgid "Seleccione la imagen destacada del articulo"
+msgstr "Выберите изображение статьи"
+
+#: blog/models.py:109
+msgid "Imagen 2"
+msgstr "Изображение 2"
+
+#: blog/models.py:110
+msgid "Seleccione la imagen 2 del articulo"
+msgstr "Выберите изображение 2 статьи"
+
+#: blog/models.py:114
+msgid "Imagen 3"
+msgstr "Изображение 3"
+
+#: blog/models.py:115
+msgid "Seleccione la imagen 3 del articulo"
+msgstr "Выберите изображение 3 статьи."
+
+#: blog/models.py:119
+msgid "Archivo PDF"
+msgstr "PDF-файл"
+
+#: blog/models.py:120
+msgid "Seleccione el archivo PDF del articulo"
+msgstr "Выберите PDF-файл статьи."
+
+#: blog/models.py:126
+msgid "Estado"
+msgstr "Состояние"
+
+#: blog/models.py:127
+msgid "Seleccione el estado del articulo(Borrador o Publicado)"
+msgstr "Выберите статус статьи (Черновик или Опубликовано)"
+
+#: blog/models.py:132
+msgid "Visualizaciones"
+msgstr "Просмотры"
+
+#: blog/models.py:133
+msgid "Número de veces que se ha visto el articulo"
+msgstr "Сколько раз была просмотрена статья"
+
+#: blog/models.py:137 blog/models.py:203 dictionaries/models.py:60
+msgid "Creado el"
+msgstr "Создано"
+
+#: blog/models.py:138
+msgid "Fecha y hora de creación del articulo"
+msgstr "Дата и время создания статьи"
+
+#: blog/models.py:142 dictionaries/models.py:61
+msgid "Actualizado el"
+msgstr "Обновлено"
+
+#: blog/models.py:143
+msgid "Fecha y hora de la última actualización del articulo"
+msgstr "Дата и время последнего обновления статьи"
+
+#: blog/models.py:148
+msgid "Publicado el"
+msgstr "Опубликовано на"
+
+#: blog/models.py:149
+msgid "Fecha y hora de publicación del articulo"
+msgstr "Дата и время публикации статьи"
+
+#: blog/models.py:173
+msgid "Artículo"
+msgstr "Статья"
+
+#: blog/models.py:174
+msgid "Seleccione el artículo al que pertenece el comentario"
+msgstr "Выберите статью, к которой принадлежит комментарий"
+
+#: blog/models.py:182 users/models.py:130
+msgid "Usuario"
+msgstr "Пользователь"
+
+#: blog/models.py:183
+msgid "Seleccione el usuario que realiza el comentario"
+msgstr "Выберите пользователя, оставившего комментарий"
+
+#: blog/models.py:192
+msgid "Comentario padre"
+msgstr "Комментарий отца"
+
+#: blog/models.py:193
+msgid ""
+"Seleccione el comentario al que responde (dejar en blanco si no es una "
+"respuesta)"
+msgstr ""
+"Выберите комментарий, на который вы отвечаете (оставьте пустым, если нет "
+"ответа)"
+
+#: blog/models.py:197
+msgid "Contenido del comentario"
+msgstr "Содержание комментария"
+
+#: blog/models.py:198
+msgid "Ingrese el contenido del comentario"
+msgstr "Введите содержание комментария"
+
+#: blog/models.py:204
+msgid "Fecha y hora de creación del comentario"
+msgstr "Дата и время создания комментария"
+
+#: blog/models.py:209
+msgid "Activo"
+msgstr "Объект"
+
+#: blog/models.py:210
+msgid "Indica si el comentario está activo"
+msgstr "Указывает, активен ли комментарий"
+
+#: dictionaries/admin.py:34
+msgid "Información Básica"
+msgstr "Основная информация"
+
+#: dictionaries/admin.py:37
+msgid "Fuente y Estado"
+msgstr "Источник и состояние"
+
+#: dictionaries/admin.py:40 dictionaries/models.py:18
+#: dictionaries/models.py:140 dictionaries/models.py:197
+#: dictionaries/models.py:256
+msgid "Metadatos"
+msgstr "Метаданные"
+
+#: dictionaries/admin.py:56 dictionaries/admin.py:68
+#: dictionaries/models.py:139 dictionaries/models.py:189
+#: library/texts/models.py:192
+msgid "Texto"
+msgstr "Текст"
+
+#: dictionaries/models.py:9
+msgid "Raíz"
+msgstr "Корень"
+
+#: dictionaries/models.py:10
+msgid "Lingüística"
+msgstr "Лингвистика"
+
+#: dictionaries/models.py:11
+msgid "Desconocida"
+msgstr "Неизвестный"
+
+#: dictionaries/models.py:15 library/texts/models.py:71
+#: library/texts/models.py:88 users/forms/register.py:10 utilities/models.py:7
+msgid "Nombre"
+msgstr "Имя"
+
+#: dictionaries/models.py:16
+msgid "Versión"
+msgstr "Версия"
+
+#: dictionaries/models.py:17
+msgid "Importado el"
+msgstr "Импортировано"
+
+#: dictionaries/models.py:21 dictionaries/models.py:54
+msgid "Versión de Fuente"
+msgstr "Версия шрифта"
+
+#: dictionaries/models.py:22
+msgid "Versiones de Fuente"
+msgstr "Версии шрифтов"
+
+#: dictionaries/models.py:40
+msgid "Hebreo"
+msgstr "иврит"
+
+#: dictionaries/models.py:41 library/texts/models.py:17
+msgid "Griego"
+msgstr "Греческий"
+
+#: dictionaries/models.py:44
+msgid "Número Strong"
+msgstr "Число Стронга"
+
+#: dictionaries/models.py:45
+msgid "Número Strong (Entero)"
+msgstr "Число Стронга (целое)"
+
+#: dictionaries/models.py:46 library/texts/models.py:65
+#: library/texts/models.py:120 library/texts/models.py:158
+#: library/texts/models.py:191 templates/partials/_sidebar.html:88
+#: utilities/models.py:11
+msgid "Idioma"
+msgstr "Язык"
+
+#: dictionaries/models.py:47
+msgid "Lema"
+msgstr "Девиз"
+
+#: dictionaries/models.py:48
+msgid "Transliteración"
+msgstr "Транслитерация"
+
+#: dictionaries/models.py:49
+msgid "Pronunciación"
+msgstr "Произношение"
+
+#: dictionaries/models.py:56
+msgid "Está Activo"
+msgstr "активен"
+
+#: dictionaries/models.py:57
+msgid "Válido Desde"
+msgstr "Действительно с"
+
+#: dictionaries/models.py:58
+msgid "Válido Hasta"
+msgstr "Действует до"
+
+#: dictionaries/models.py:59
+msgid "Datos Adicionales"
+msgstr "Дополнительные данные"
+
+#: dictionaries/models.py:64
+msgid "Entrada Strong"
+msgstr "Сильный вход"
+
+#: dictionaries/models.py:65
+msgid "Entradas Strong"
+msgstr "Сильные билеты"
+
+#: dictionaries/models.py:111
+msgid "El número Strong debe contener al menos un dígito."
+msgstr "Сильный номер должен содержать хотя бы одну цифру."
+
+#: dictionaries/models.py:123
+msgid "Ya existe una entrada activa con este número Strong e idioma."
+msgstr "Уже есть активная запись с этим строгим номером и языком."
+
+#: dictionaries/models.py:136 dictionaries/models.py:179
+msgid "Entrada"
+msgstr "Вход"
+
+#: dictionaries/models.py:138
+msgid "Fuente"
+msgstr "Фонтан"
+
+#: dictionaries/models.py:143
+msgid "Definición"
+msgstr "Определение"
+
+#: dictionaries/models.py:144
+msgid "Definiciones"
+msgstr "Определения"
+
+#: dictionaries/models.py:187
+msgid "Entrada Relacionada"
+msgstr "Связанная запись"
+
+#: dictionaries/models.py:195
+msgid "Tipo"
+msgstr "Парень"
+
+#: dictionaries/models.py:200
+msgid "Derivación"
+msgstr "Вывод"
+
+#: dictionaries/models.py:201
+msgid "Derivaciones"
+msgstr "Выводы"
+
+#: dictionaries/models.py:228
+msgid "Una derivación debe tener un texto no vacío o una entrada relacionada."
+msgstr "Деривация должна иметь непустой текст или связанную запись."
+
+#: dictionaries/models.py:246
+msgid "Entrada Origen"
+msgstr "Запись происхождения"
+
+#: dictionaries/models.py:252
+msgid "Entrada Destino"
+msgstr "Ввод пункта назначения"
+
+#: dictionaries/models.py:254
+msgid "Tipo de Relación"
+msgstr "Тип отношений"
+
+#: dictionaries/models.py:255
+msgid "Es Simétrica"
+msgstr "Это симметрично"
+
+#: dictionaries/models.py:259
+msgid "Relación Léxica"
+msgstr "Лексические отношения"
+
+#: dictionaries/models.py:260
+msgid "Relaciones Léxicas"
+msgstr "Лексические отношения"
+
+#: dictionaries/models.py:281
+msgid "El tipo de relación no debe estar vacío ni contener solo espacios."
+msgstr "Тип связи не должен быть пустым или содержать только пробелы."
+
+#: library/texts/models.py:10
+msgid "Hebreo bíblico"
+msgstr "Библейский иврит"
+
+#: library/texts/models.py:11
+msgid "Forma original en hebreo antiguo"
+msgstr "Оригинальная форма на древнееврейском языке"
+
+#: library/texts/models.py:18
+msgid "Forma en griego koiné o Septuaginta"
+msgstr "Форма на греческом койне или Септуагинте."
+
+#: library/texts/models.py:24
+msgid "Arameo"
+msgstr "арамейский"
+
+#: library/texts/models.py:25
+msgid "Arameo bíblico (también llamado arameo imperial tardío)"
+msgstr ""
+"Библейский арамейский (также называемый поздним имперским арамейским языком)"
+
+#: library/texts/models.py:31
+msgid "Fenicio"
+msgstr "финикийский"
+
+#: library/texts/models.py:32
+msgid "Forma comparativa semítica reconstruida (si existe)"
+msgstr "Реконструированная семитская сравнительная форма (если существует)"
+
+#: library/texts/models.py:36 library/texts/models.py:89
+#: library/texts/models.py:122
+msgid "Descripción"
+msgstr "Описание"
+
+#: library/texts/models.py:37
+msgid ""
+"Describa quién fue este personaje en las Escrituras (no incluya el nombre)"
+msgstr ""
+"Опишите, кем был этот персонаж в Священных Писаниях (не указывайте имя)"
+
+#: library/texts/models.py:41
+msgid "Significado"
+msgstr "Значение"
+
+#: library/texts/models.py:42
+msgid "Significado del nombre en español (no incluya el nombre)"
+msgstr "Значение имени на испанском языке (не указывайте имя)"
+
+#: library/texts/models.py:45 library/texts/models.py:58
+msgid "Personaje"
+msgstr "Характер"
+
+#: library/texts/models.py:46
+msgid "Personajes"
+msgstr "Персонажи"
+
+#: library/texts/models.py:59
+msgid "Personaje al que pertenece la traducción"
+msgstr "Персонаж, которому принадлежит перевод"
+
+#: library/texts/models.py:66
+msgid "Idioma de la traducción"
+msgstr "Язык перевода"
+
+#: library/texts/models.py:72
+msgid "Nombre del personaje en este idioma"
+msgstr "Имя персонажа на этом языке"
+
+#: library/texts/models.py:76
+msgid "Traducción de personaje"
+msgstr "Перевод символов"
+
+#: library/texts/models.py:77
+msgid "Traducciones de personajes"
+msgstr "Переводы персонажей"
+
+#: library/texts/models.py:92 library/texts/models.py:103
+msgid "Catálogo"
+msgstr "Каталог"
+
+#: library/texts/models.py:93
+msgid "Catálogos"
+msgstr "Каталоги"
+
+#: library/texts/models.py:101
+msgid "Título en Español"
+msgstr "Название на испанском языке"
+
+#: library/texts/models.py:104
+msgid "Orden"
+msgstr "Заказ"
+
+#: library/texts/models.py:108 library/texts/models.py:118
+#: library/texts/models.py:140
+msgid "Libro"
+msgstr "Книга"
+
+#: library/texts/models.py:109
+msgid "Libros"
+msgstr "Книги"
+
+#: library/texts/models.py:121 library/texts/models.py:159
+msgid "Título"
+msgstr "Квалификация"
+
+#: library/texts/models.py:123 library/texts/models.py:145
+#: templates/library/book_detail.html:48
+msgid "Capítulos"
+msgstr "Главы"
+
+#: library/texts/models.py:125
+msgid "Traducción del libro"
+msgstr "Перевод книги"
+
+#: library/texts/models.py:126
+msgid "Traducciones de los libros"
+msgstr "Переводы книг"
+
+#: library/texts/models.py:141
+msgid "Número"
+msgstr "Число"
+
+#: library/texts/models.py:144 library/texts/models.py:156
+#: library/texts/models.py:173 templates/library/chapter_detail.html:23
+#: templates/library/chapter_detail.html:62
+#: templates/library/chapter_detail.html:76 templates/library/search.html:90
+msgid "Capítulo"
+msgstr "Глава"
+
+#: library/texts/models.py:162
+msgid "Traducción del capítulo"
+msgstr "Перевод главы"
+
+#: library/texts/models.py:163
+msgid "Traducciones de los capítulos"
+msgstr "Переводы глав"
+
+#: library/texts/models.py:174
+msgid "Versículo"
+msgstr "Стих"
+
+#: library/texts/models.py:177 library/texts/models.py:189
+msgid "Verso"
+msgstr "Стих"
+
+#: library/texts/models.py:178
+msgid "Versos"
+msgstr "Стихи"
+
+#: library/texts/models.py:195
+msgid "Traducción del verso"
+msgstr "перевод стихов"
+
+#: library/texts/models.py:196
+msgid "Traducciones de los versos"
+msgstr "Переводы стихов"
+
+#: templates/account/base_login.html:9
+msgid "Autenticación"
+msgstr "Аутентификация"
+
+#: templates/account/base_login.html:39
+msgid "Enviar"
+msgstr "Отправлять"
+
+#: templates/account/login.html:18 templates/account/register.html:37
+#: users/forms/login.py:6
+msgid "Correo Electrónico"
+msgstr "Электронная почта"
+
+#: templates/account/login.html:22 templates/account/register.html:41
+msgid "tu.correo@proveedor.com"
+msgstr "ваш.mail@provider.com"
+
+#: templates/account/login.html:29 templates/account/profile.html:85
+#: templates/account/register.html:49 users/forms/change_email.py:20
+#: users/forms/change_email.py:22 users/forms/delete_account.py:25
+#: users/forms/login.py:7 users/forms/register.py:12
+msgid "Contraseña"
+msgstr "Пароль"
+
+#: templates/account/login.html:41 users/forms/login.py:8
+msgid "Recuérdame"
+msgstr "запомнить меня"
+
+#: templates/account/login.html:54
+msgid "Cancelar"
+msgstr "Отмена"
+
+#: templates/account/login.html:58
+msgid "Iniciar Sesión"
+msgstr "Авторизоваться"
+
+#: templates/account/login.html:70
+msgid "¿Olvidaste tu contraseña?"
+msgstr "Забыли пароль?"
+
+#: templates/account/login.html:74
+msgid "¿No tienes cuenta?"
+msgstr "У вас нет учетной записи?"
+
+#: templates/account/login.html:77 templates/account/register.html:80
+msgid "Crear cuenta"
+msgstr "Зарегистрироваться"
+
+#: templates/account/profile.html:5
+msgid "Perfil de Usuario"
+msgstr "Профиль пользователя"
+
+#: templates/account/profile.html:24
+msgid "Tu perfil"
+msgstr "Ваш профиль"
+
+#: templates/account/profile.html:25
+msgid "Privacidad"
+msgstr "Конфиденциальность"
+
+#: templates/account/profile.html:34
+msgid " Cambiar foto de perfil"
+msgstr "Изменить фотографию профиля"
+
+#: templates/account/profile.html:40
+msgid "Información de perfil"
+msgstr "Информация профиля"
+
+#: templates/account/profile.html:43
+msgid "Nombre de usuario"
+msgstr "Имя пользователя"
+
+#: templates/account/profile.html:49
+msgid " Cambiar nombre de usuario"
+msgstr "Изменить имя пользователя"
+
+#: templates/account/profile.html:52 templates/account/profile.html:65
+#: templates/account/profile.html:79 templates/account/profile.html:92
+msgid "Editar"
+msgstr "Редактировать"
+
+#: templates/account/profile.html:57 users/forms/change_bio.py:17
+#: users/models.py:119
+msgid "Biografía"
+msgstr "Биография"
+
+#: templates/account/profile.html:62
+msgid " Cambiar biografía"
+msgstr "Сменить биографию"
+
+#: templates/account/profile.html:71 users/forms/register.py:9
+msgid "Correo electrónico"
+msgstr "Электронная почта"
+
+#: templates/account/profile.html:76
+msgid " Cambiar correo electrónico"
+msgstr "Изменить адрес электронной почты"
+
+#: templates/account/profile.html:90
+msgid " Cambiar contraseña"
+msgstr "Изменить пароль"
+
+#: templates/account/profile.html:102
+msgid "Zona peligrosa"
+msgstr "Опасная зона"
+
+#: templates/account/profile.html:107 templates/account/profile.html:112
+msgid "Cerrar sesión"
+msgstr "выход"
+
+#: templates/account/profile.html:118
+msgid "Desactivar cuenta"
+msgstr "Деактивировать учетную запись"
+
+#: templates/account/profile.html:122
+msgid " Desactivar cuenta"
+msgstr "Деактивировать учетную запись"
+
+#: templates/account/profile.html:124
+msgid "Desactivar"
+msgstr "Деактивировать"
+
+#: templates/account/profile.html:130
+msgid "Eliminar cuenta"
+msgstr "Удалить аккаунт"
+
+#: templates/account/profile.html:134
+msgid " Eliminar cuenta"
+msgstr "Удалить аккаунт"
+
+#: templates/account/profile.html:136
+msgid "Eliminar"
+msgstr "Устранять"
+
+#: templates/account/register.html:4
+msgid "Registro de Cuenta"
+msgstr "Регистрация аккаунта"
+
+#: templates/account/register.html:14 users/forms/change_name.py:14
+#: users/forms/change_name.py:16 users/models.py:49
+msgid "Primer nombre"
+msgstr "Имя"
+
+#: templates/account/register.html:18
+msgid "Tu primer nombre"
+msgstr "твое имя"
+
+#: templates/account/register.html:25 users/forms/register.py:11
+msgid "Apellido"
+msgstr "Фамилия"
+
+#: templates/account/register.html:29
+msgid "Tu apellido"
+msgstr "Ваша фамилия"
+
+#: templates/account/register.html:59 users/forms/register.py:13
+msgid "Confirmar contraseña"
+msgstr "Подтвердите пароль"
+
+#: templates/account/register.html:88
+msgid "¿Ya tienes cuenta?"
+msgstr "У вас уже есть аккаунт?"
+
+#: templates/account/register.html:92
+msgid "Iniciar sesión"
+msgstr "Авторизоваться"
+
+#: templates/base/base.html:27
+msgid "Toggle sidebar"
+msgstr "Переключить боковую панель"
+
+#: templates/blog/article_list.html:12
+msgid "Explorar Artículos"
+msgstr "Просмотр статей"
+
+#: templates/blog/article_list.html:16
+msgid "Inicio"
+msgstr "Начинать"
+
+#: templates/blog/article_list.html:24
+#: templates/partials/library/_library_navbar.html:30
+msgid "Buscar"
+msgstr "Искать"
+
+#: templates/blog/article_list.html:29
+msgid "Buscar artículos..."
+msgstr "Искать статьи..."
+
+#: templates/blog/article_list.html:46
+msgid "Categorías"
+msgstr "Категории"
+
+#: templates/blog/article_list.html:52
+msgid "Todas"
+msgstr "Все"
+
+#: templates/blog/article_list.html:65
+msgid "Sin categorías."
+msgstr "Никаких категорий."
+
+#: templates/blog/article_list.html:91
+msgid "Filtrando por:"
+msgstr "Фильтрация по:"
+
+#: templates/blog/article_list.html:173
+#: templates/partials/blog/_article_cards.html:49
+#: templates/partials/blog/_hero_article.html:63
+msgid "Leer"
+msgstr "Читать"
+
+#: templates/blog/article_list.html:181
+msgid "No se encontraron artículos."
+msgstr "Ничего не найдено."
+
+#: templates/count/index.html:13
+msgid "Conteo"
+msgstr "Считать"
+
+#: templates/count/index.html:20
+msgid "vs. Gregoriano"
+msgstr "против григорианского"
+
+#: templates/count/index.html:25
+msgid "Descargar PDF"
+msgstr "Скачать PDF"
+
+#: templates/count/index.html:41
+msgid "No hay calendario disponible"
+msgstr "Нет доступного календаря"
+
+#: templates/count/index.html:44
+msgid "El calendario aún no ha sido generado para este año"
+msgstr "Календарь на этот год еще не создан"
+
+#: templates/library/book_detail.html:4 templates/library/index.html:5
+#: templates/partials/_sidebar.html:25
+msgid "Biblioteca"
+msgstr "Библиотека"
+
+#: templates/library/book_detail.html:31
+msgid "cap."
+msgstr "глава"
+
+#: templates/library/chapter_detail.html:31
+msgid "versos"
+msgstr "стихи"
+
+#: templates/library/search.html:3
+msgid "Búsqueda - Biblioteca"
+msgstr "Поиск — Библиотека"
+
+#: templates/library/search.html:18
+msgid "Resultados para"
+msgstr "Результаты для"
+
+#: templates/library/search.html:48
+msgid "Sin resultados"
+msgstr "Нет результатов"
+
+#: templates/library/search.html:50
+msgid "No hay coincidencias para"
+msgstr "Нет совпадений для"
+
+#: templates/library/search.html:53
+msgid "Verifica la ortografía o prueba con otra referencia."
+msgstr "Проверьте правильность написания или попробуйте другую ссылку."
+
+#: templates/library/search.html:65
+msgid "Consejos de búsqueda"
+msgstr "Советы по поиску"
+
+#: templates/library/search.html:75
+msgid "Libro completo"
+msgstr "Полная книга"
+
+#: templates/library/search.html:77 templates/library/search.html:92
+#: templates/library/search.html:107
+msgid "Escribe"
+msgstr "Пишет"
+
+#: templates/library/search.html:105
+msgid "Versículo específico"
+msgstr "Конкретный стих"
+
+#: templates/partials/_footer.html:7
+msgid "De libre uso"
+msgstr "Бесплатное использование"
+
+#: templates/partials/_footer.html:11
+msgid "Códex"
+msgstr "Кодекс"
+
+#: templates/partials/_footer.html:12
+msgid "Targum"
+msgstr "Таргум"
+
+#: templates/partials/_footer.html:13
+msgid "Biblia"
+msgstr "Библия"
+
+#: templates/partials/_footer.html:14
+msgid "Blog"
+msgstr "блог"
+
+#: templates/partials/_sidebar.html:34
+msgid "Diccionario"
+msgstr "Словарь"
+
+#: templates/partials/_sidebar.html:43
+msgid "Estudiar"
+msgstr "Изучать"
+
+#: templates/partials/_sidebar.html:52
+#: templates/partials/blog/_hero_article.html:7
+msgid "Blog & Noticias"
+msgstr "Блог и новости"
+
+#: templates/partials/_sidebar.html:61
+msgid "Calendario"
+msgstr "Календарь"
+
+#: templates/partials/_sidebar.html:70
+msgid "Arqueología"
+msgstr "Археология"
+
+#: templates/partials/_sidebar.html:79
+msgid "Mi cuenta"
+msgstr "мой счет"
+
+#: templates/partials/blog/_article_cards.html:57
+msgid "No hay artículos adicionales para mostrar."
+msgstr "Нет дополнительных элементов для отображения."
+
+#: templates/partials/blog/_hero_article.html:11
+msgid "Ver todos"
+msgstr "Посмотреть все"
+
+#: templates/partials/blog/_hero_article.html:73
+msgid "No hay artículos publicados"
+msgstr "Нет опубликованных статей"
+
+#: templates/partials/blog/_hero_article.html:74
+msgid "Vuelve pronto para descubrir nuevos hallazgos."
+msgstr "Загляните сюда позже, чтобы увидеть новые находки."
+
+#: templates/partials/blog/_news_list.html:5
+msgid "Últimas Noticias"
+msgstr "Последние новости"
+
+#: templates/partials/blog/_news_list.html:38
+msgid "No hay noticias recientes."
+msgstr "Свежих новостей нет."
+
+#: templates/partials/library/_book_list.html:6
+msgid "Todos"
+msgstr "Все"
+
+#: templates/partials/library/_library_navbar.html:12
+msgid "Libro, capítulo:verso (Ej: Génesis 1:1)"
+msgstr "Книга, глава:стих (Пример: Бытие 1:1)"
+
+#: templates/partials/library/_library_navbar.html:19
+msgid "Todos los catálogos"
+msgstr "Все каталоги"
+
+#: templates/partials/library/_library_navbar.html:41
+msgid "Lista de Libros"
+msgstr "Список книг"
+
+#: users/admin.py:10
+msgid "Aplicación"
+msgstr "Приложение"
+
+#: users/forms/Change_profile_photo_privacy.py:7
+msgid "Pública"
+msgstr "Общественный"
+
+#: users/forms/Change_profile_photo_privacy.py:8
+msgid "Privada"
+msgstr "Частный"
+
+#: users/forms/Change_profile_photo_privacy.py:15
+msgid "Privacidad de la foto de perfil"
+msgstr "Конфиденциальность фотографий профиля"
+
+#: users/forms/change_bio.py:15
+msgid "Escribe tu biografía aquí..."
+msgstr "Напишите здесь свою биографию..."
+
+#: users/forms/change_bio.py:18
+msgid "La biografía debe tener al menos 5 caracteres."
+msgstr "Биография должна содержать не менее 5 символов."
+
+#: users/forms/change_email.py:13
+msgid "nuevo@email.com"
+msgstr "новый@email.com"
+
+#: users/forms/change_email.py:15
+msgid "Nuevo correo electrónico"
+msgstr "Новое письмо"
+
+#: users/forms/change_email.py:24
+msgid "Debes confirmar tu contraseña para cambiar tu correo."
+msgstr ""
+"Вы должны подтвердить свой пароль, чтобы изменить адрес электронной почты."
+
+#: users/forms/change_email.py:36
+msgid "Este es tu correo actual. Usa uno diferente."
+msgstr "Это ваш текущий адрес электронной почты. Используйте другой."
+
+#: users/forms/change_email.py:41 users/models.py:43
+msgid "Este correo electrónico ya está registrado."
+msgstr "Этот адрес уже зарегистрирован."
+
+#: users/forms/change_email.py:50
+msgid "La contraseña es obligatoria."
+msgstr "Требуется пароль."
+
+#: users/forms/change_email.py:53
+msgid "La contraseña es incorrecta."
+msgstr "Пароль неверен."
+
+#: users/forms/change_name.py:18 users/models.py:52
+msgid "El primer nombre debe tener al menos 2 caracteres."
+msgstr "Имя должно состоять как минимум из 2 символов."
+
+#: users/forms/change_name.py:21
+msgid "El primer nombre solo debe contener letras, espacios y guiones."
+msgstr "Имя должно содержать только буквы, пробелы и дефисы."
+
+#: users/forms/change_name.py:30 users/forms/change_name.py:32
+#: users/models.py:59
+msgid "Primer apellido"
+msgstr "Первая фамилия"
+
+#: users/forms/change_name.py:34
+msgid "El apellido debe tener al menos 2 caracteres."
+msgstr "Фамилия должна состоять минимум из 2 символов."
+
+#: users/forms/change_name.py:37
+msgid "El apellido solo debe contener letras, espacios y guiones."
+msgstr "Фамилия должна содержать только буквы, пробелы и дефисы."
+
+#: users/forms/change_password.py:13 users/forms/change_password.py:15
+msgid "Contraseña actual"
+msgstr "Текущий пароль"
+
+#: users/forms/change_password.py:21 users/forms/change_password.py:23
+msgid "Nueva contraseña"
+msgstr "Новый пароль"
+
+#: users/forms/change_password.py:25
+msgid "Mínimo 8 caracteres, debe incluir mayúscula, minúscula y número."
+msgstr ""
+"Минимум 8 символов, включая прописные и строчные буквы, а также цифры."
+
+#: users/forms/change_password.py:30
+msgid "Confirma tu nueva contraseña"
+msgstr "Подтвердите новый пароль"
+
+#: users/forms/change_password.py:32
+msgid "Confirmar nueva contraseña"
+msgstr "Подтвердите новый пароль"
+
+#: users/forms/change_password.py:44
+msgid "La contraseña actual es incorrecta."
+msgstr "Текущий пароль неверен."
+
+#: users/forms/change_password.py:53
+msgid "La nueva contraseña es igual a la actual."
+msgstr "Новый пароль такой же, как текущий."
+
+#: users/forms/change_password.py:60
+msgid "La contraseña no cumple los requisitos de seguridad."
+msgstr "Пароль не соответствует требованиям безопасности."
+
+#: users/forms/change_password.py:70
+msgid "Debes confirmar la nueva contraseña."
+msgstr "Вы должны подтвердить новый пароль."
+
+#: users/forms/change_password.py:73
+msgid "Las contraseñas no coinciden."
+msgstr "Пароли не совпадают."
+
+#: users/forms/change_profile_photo.py:15
+msgid "Foto de perfil"
+msgstr "фото профиля"
+
+#: users/forms/deactivate_account.py:10
+msgid "Escribe DESACTIVAR para confirmar"
+msgstr "Введите DEACTIVATE для подтверждения."
+
+#: users/forms/deactivate_account.py:12 users/forms/delete_account.py:12
+msgid "Confirmación"
+msgstr "Подтверждение"
+
+#: users/forms/deactivate_account.py:13
+msgid ""
+"Tu cuenta será desactivada pero podrás reactivarla después. Escribe "
+"\"DESACTIVAR\" para confirmar."
+msgstr ""
+"Ваша учетная запись будет деактивирована, но вы сможете повторно "
+"активировать ее позже. Введите «ДЕАКТИВИРОВАТЬ» для подтверждения."
+
+#: users/forms/deactivate_account.py:16
+msgid "Debes escribir exactamente \"DESACTIVAR\" para confirmar."
+msgstr "Для подтверждения необходимо ввести именно «ДЕАКТИВИРОВАТЬ»."
+
+#: users/forms/delete_account.py:10
+msgid "Escribe ELIMINAR CUENTA para confirmar"
+msgstr "Введите УДАЛИТЬ АККАУНТ для подтверждения."
+
+#: users/forms/delete_account.py:13
+msgid "Esta acción es irreversible. Escribe \"ELIMINAR CUENTA\" para confirmar."
+msgstr ""
+"Это действие необратимо. Введите «УДАЛЕНИЕ АККАУНТА» для подтверждения."
+
+#: users/forms/delete_account.py:16
+msgid "Debes escribir exactamente \"ELIMINAR CUENTA\" para confirmar."
+msgstr "Для подтверждения необходимо ввести именно «УДАЛИТЬ АККАУНТ»."
+
+#: users/forms/delete_account.py:23
+msgid "Ingresa tu contraseña para confirmar"
+msgstr "Введите свой пароль для подтверждения"
+
+#: users/forms/delete_account.py:39
+msgid "Contraseña incorrecta."
+msgstr "Неправильный пароль."
+
+#: users/forms/login.py:27
+msgid "Credenciales inválidas"
+msgstr "Неверные учетные данные"
+
+#: users/forms/register.py:18
+msgid "Este correo ya está registrado"
+msgstr "Этот адрес уже зарегистрирован"
+
+#: users/forms/register.py:24
+msgid "El nombre debe tener al menos 2 caracteres"
+msgstr "Имя должно состоять минимум из 2 символов"
+
+#: users/forms/register.py:30
+msgid "El apellido debe tener al menos 2 caracteres"
+msgstr "Фамилия должна состоять минимум из 2 символов"
+
+#: users/forms/register.py:38
+msgid "Las contraseñas no coinciden"
+msgstr "Пароли не совпадают"
+
+#: users/models.py:15
+msgid "El usuario debe tener un correo electrónico."
+msgstr "У пользователя должна быть электронная почта."
+
+#: users/models.py:29
+msgid "El superusuario debe tener is_staff=True."
+msgstr "Суперпользователь должен иметь is_staff=True."
+
+#: users/models.py:31
+msgid "El superusuario debe tener is_superuser=True."
+msgstr "Суперпользователь должен иметь is_superuser=True."
+
+#: users/models.py:37
+msgid "ID"
+msgstr "ИДЕНТИФИКАТОР"
+
+#: users/models.py:37
+msgid "ID del usuario"
+msgstr "ID пользователя"
+
+#: users/models.py:50
+msgid "Primer nombre del usuario."
+msgstr "Имя пользователя."
+
+#: users/models.py:60
+msgid "Primer apellido del usuario."
+msgstr "Имя и фамилия пользователя."
+
+#: users/models.py:62
+msgid "El primer apellido debe tener al menos 2 caracteres."
+msgstr "Первая фамилия должна состоять минимум из 2 символов."
+
+#: users/models.py:73
+msgid ""
+"El número de teléfono debe ser en el formato: '+999999999'. Hasta 15 dígitos"
+" permitidos."
+msgstr ""
+"Номер телефона должен быть в формате: «+999999999». Допускается до 15 цифр."
+
+#: users/models.py:76
+msgid "Número de teléfono en formato internacional."
+msgstr "Номер телефона в международном формате."
+
+#: users/models.py:83
+msgid "Imagen de perfil"
+msgstr "изображение профиля"
+
+#: users/models.py:84
+msgid "Imagen de perfil del usuario."
+msgstr "Изображение профиля пользователя."
+
+#: users/models.py:89
+msgid "¿Imagen de perfil pública?"
+msgstr "Общедоступное изображение профиля?"
+
+#: users/models.py:90
+msgid "Determina si la imagen de perfil es visible para otros usuarios."
+msgstr "Определяет, видно ли изображение профиля другим пользователям."
+
+#: users/models.py:93
+msgid "¿Cuenta verificada?"
+msgstr "Подтвержденный аккаунт?"
+
+#: users/models.py:95
+msgid "¿Activo?"
+msgstr "Объект?"
+
+#: users/models.py:96
+msgid "¿Es staff?"
+msgstr "Это персонал?"
+
+#: users/models.py:100
+msgid "groups"
+msgstr "группы"
+
+#: users/models.py:102
+msgid "The groups this user belongs to."
+msgstr "Группы, к которым принадлежит этот пользователь."
+
+#: users/models.py:109
+msgid "user permissions"
+msgstr "права пользователя"
+
+#: users/models.py:111
+msgid "Specific permissions for this user."
+msgstr "Особые разрешения для этого пользователя."
+
+#: users/models.py:120
+msgid "Una breve descripción sobre el usuario."
+msgstr "Краткое описание о пользователе."
+
+#: users/models.py:131
+msgid "Usuarios"
+msgstr "Пользователи"
+
+#: users/models.py:153
+msgid "Usuario pendiente"
+msgstr "Ожидающий пользователь"
+
+#: users/models.py:154
+msgid "Usuarios pendientes"
+msgstr "Ожидающие пользователи"
+
+#: users/models.py:202
+msgid "Código de cambio de correo electrónico"
+msgstr "Код изменения электронной почты"
+
+#: users/models.py:203
+msgid "Códigos de cambio de correo electrónico"
+msgstr "Коды изменения электронной почты"
+
+#: users/tasks.py:129
+msgid "Confirm your new email address"
+msgstr "Подтвердите свой новый адрес электронной почты"
+
+#: users/views.py:112 users/views.py:118 users/views.py:126 users/views.py:133
+#: users/views.py:150
+msgid "The link is not valid or has already been used."
+msgstr "Ссылка недействительна или уже использовалась."
+
+#: utilities/models.py:6 utilities/models.py:9
+msgid "Código"
+msgstr "Код"
+
+#: utilities/models.py:8
+msgid "RTL"
+msgstr "РТЛ"
+
+#: utilities/models.py:12
+msgid "Idiomas"
+msgstr "Языки"
+
+#: utilities/validators.py:40
+msgid "Archivo no válido."
+msgstr "Неверный файл."
+
+#: utilities/validators.py:44
+#, python-format
+msgid "%(name)s: Tipo de archivo no permitido."
+msgstr "%(name)s: Тип файла недопустим."
+
+#: utilities/validators.py:49
+#, python-format
+msgid "%(name)s: El archivo no tiene extensión."
+msgstr "%(name)s: файл не имеет расширения."
+
+#: utilities/validators.py:56
+#, python-format
+msgid "%(name)s: Extensión no permitida (%(exts)s)."
+msgstr "%(name)s: Расширение не разрешено (%(exts)s)."
+
+#: utilities/validators.py:64
+#, python-format
+msgid "%(name)s: Excede el tamaño máximo permitido (%(max)s MB)."
+msgstr "%(name)s: Превышает максимально допустимый размер (%(max)s МБ)."
+
+#: utilities/validators.py:82
+#, python-format
+msgid "%(name)s: Formato no permitido (%(fmt)s)."
+msgstr "%(name)s: формат не разрешен (%(fmt)s)."
+
+#: utilities/validators.py:91
+#, python-format
+msgid "%(name)s: La extensión no coincide con el formato real (%(fmt)s)."
+msgstr "%(name)s: расширение не соответствует фактическому формату (%(fmt)s)."
+
+#: utilities/validators.py:99
+#, python-format
+msgid "%(name)s: Dimensiones demasiado grandes (%(w)sx%(h)s)."
+msgstr "%(name)s: Слишком большие размеры (%(w)sx%(h)s)."
+
+#: utilities/validators.py:111
+#, python-format
+msgid "%(name)s: Archivo inválido o corrupto."
+msgstr "%(name)s: Неверный или поврежденный файл."

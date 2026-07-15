@@ -1,0 +1,3 @@
+function submitRegisterForm(form) {
+
+}

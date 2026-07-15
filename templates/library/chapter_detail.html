@@ -1,0 +1,150 @@
+{% extends 'base/base.html' %}
+{% load i18n %}
+{% load static %}
+
+{% block title %}{{ book_translation.title }} {{ chapter.number }} - Biblioteca{% endblock %}
+
+{% block content %}
+
+{% include 'partials/library/_library_navbar.html' %}
+
+<div class="max-w-4xl mx-auto m-5">
+
+    <div class="bg-white border border-[#E8E0D0] rounded-xl overflow-hidden mb-6">
+        <div class="bg-[#3D3530] px-6 py-5">
+            <div class="flex items-center gap-4">
+                <a href="{% url 'library:book_detail' order=book.order %}"
+                    class="w-12 h-12 rounded-xl bg-[#C65D3B] flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-scroll text-white text-lg"></i>
+                </a>
+                <div class="flex-1 min-w-0">
+                    <h1 class="text-[#F5F1E8] font-bold text-xl leading-tight">{{ book_translation.title }}</h1>
+                    <div class="flex items-center gap-3 mt-1">
+                        <span class="text-[#C65D3B] text-xs font-semibold uppercase tracking-wider">
+                            {% trans "Capítulo" %} {{ chapter.number }}
+                        </span>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3 shrink-0">
+                    <button id="toggle-strongs" onclick="toggleStrongs()"
+                        class="flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-bold transition-colors
+                        bg-[#4A423C] text-[#F5F1E8] hover:bg-[#C65D3B]">
+                        <i class="fa-solid fa-language"></i>
+                        <span id="strongs-label">Strong's</span>
+                    </button>
+                    {% if verses %}
+                    <span class="inline-flex items-center gap-2 bg-[#C65D3B]/20 border border-[#C65D3B]/40 text-[#F5F1E8] text-xs font-bold px-3 py-1.5 rounded-lg">
+                        <i class="fa-solid fa-align-left"></i>
+                        {{ verses|length }} {% trans "versos" %}
+                    </span>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="space-y-3 mb-5">
+        {% for verse in verses %}
+        <article class="bg-white border border-[#E8E0D0] rounded-xl p-5 hover:border-[#C65D3B]/100 hover:shadow-sm transition-all">
+            <div class="flex items-start gap-4">
+                <div class="shrink-0 mt-0.5">
+                    <div class="inline-flex items-center gap-1.5 bg-[#FDF0EB] border border-[#C65D3B]/30 text-[#C65D3B] text-xs font-bold px-3 py-1.5 rounded-lg whitespace-nowrap hover:bg-[#C65D3B] hover:text-white transition-colors">
+                        <i class="fa-solid fa-bookmark text-[10px]"></i>
+                        {{ book_translation.title }} {{ chapter.number }}:{{ verse.verse.number }}
+                    </div>
+                </div>
+                <div class="flex-1">
+                    <p class="text-[#2C3E50] leading-relaxed text-sm" id="verse-text-{{ verse.verse.number }}">{{ verse.text }}</p>
+                    {% if verse.words %}
+                    <p class="text-[#2C3E50] leading-relaxed text-sm hidden" id="verse-interlinear-{{ verse.verse.number }}">
+                        {% for w in verse.words %}<span class="word-group" data-word="{{ w.original }}" data-strongs="{{ w.strongs_number }}" data-translation="{{ w.translation }}"><span class="original-word">{{ w.original }}</span><sup class="strongs-tag hidden text-[10px] text-[#C65D3B] font-bold ml-0.5 cursor-pointer" title="{{ w.translation }} ({{ w.strongs_number }})" onclick="goToCodex('{{ w.strongs_number }}', '{{ language_code }}')">{{ w.strongs_number }}</sup> </span>{% endfor %}
+                    </p>
+                    {% endif %}
+                </div>
+            </div>
+        </article>
+        {% endfor %}
+    </div>
+
+    <div class="flex items-center gap-3 mb-6">
+        {% if prev_chapter %}
+        <a href="{% url 'library:chapter_detail' order=book.order chapter_number=prev_chapter.number %}"
+            class="flex-1 flex items-center justify-center gap-2 px-4 py-3 bg-white border-2 border-[#E8E0D0] rounded-lg text-[#5C4A2A] text-sm font-medium hover:border-[#C65D3B] hover:text-[#C65D3B] hover:bg-[#FDF0EB] transition-all">
+            <i class="fa-solid fa-chevron-left text-xs"></i>
+            <span>{% trans "Capítulo" %} {{ prev_chapter.number }}</span>
+        </a>
+        {% else %}
+        <div class="flex-1"></div>
+        {% endif %}
+
+        <a href="{% url 'library:book_detail' order=book.order %}"
+            class="flex items-center justify-center w-10 h-10 bg-white border-2 border-[#E8E0D0] rounded-lg text-[#8B7355] hover:border-[#C65D3B] hover:text-[#C65D3B] hover:bg-[#FDF0EB] transition-all shrink-0">
+            <i class="fa-solid fa-list text-sm"></i>
+        </a>
+
+        {% if next_chapter %}
+        <a href="{% url 'library:chapter_detail' order=book.order chapter_number=next_chapter.number %}"
+            class="flex-1 flex items-center justify-center gap-2 px-4 py-3 bg-white border-2 border-[#E8E0D0] rounded-lg text-[#5C4A2A] text-sm font-medium hover:border-[#C65D3B] hover:text-[#C65D3B] hover:bg-[#FDF0EB] transition-all">
+            <span>{% trans "Capítulo" %} {{ next_chapter.number }}</span>
+            <i class="fa-solid fa-chevron-right text-xs"></i>
+        </a>
+        {% else %}
+        <div class="flex-1"></div>
+        {% endif %}
+    </div>
+
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+(function () {
+    var strongsVisible = false;
+    window.toggleStrongs = function () {
+        strongsVisible = !strongsVisible;
+        var tags = document.querySelectorAll('.strongs-tag');
+        var translations = document.querySelectorAll('[id^="verse-text-"]');
+        var interlinears = document.querySelectorAll('[id^="verse-interlinear-"]');
+        var label = document.getElementById('strongs-label');
+        var btn = document.getElementById('toggle-strongs');
+        for (var i = 0; i < tags.length; i++) {
+            if (strongsVisible) {
+                tags[i].classList.remove('hidden');
+            } else {
+                tags[i].classList.add('hidden');
+            }
+        }
+        for (var i = 0; i < translations.length; i++) {
+            if (strongsVisible) {
+                translations[i].classList.add('hidden');
+            } else {
+                translations[i].classList.remove('hidden');
+            }
+        }
+        for (var i = 0; i < interlinears.length; i++) {
+            if (strongsVisible) {
+                interlinears[i].classList.remove('hidden');
+            } else {
+                interlinears[i].classList.add('hidden');
+            }
+        }
+        if (strongsVisible) {
+            label.textContent = "Strong's ON";
+            btn.classList.add('bg-[#C65D3B]');
+            btn.classList.remove('bg-[#4A423C]');
+        } else {
+            label.textContent = "Strong's";
+            btn.classList.remove('bg-[#C65D3B]');
+            btn.classList.add('bg-[#4A423C]');
+        }
+    };
+    window.goToCodex = function (strongsNumber, langCode) {
+        var url = '/dictionaries/strongs/by-number/' + encodeURIComponent(strongsNumber.toUpperCase()) + '/';
+        if (langCode) {
+            url += '?lang=' + encodeURIComponent(langCode);
+        }
+        window.location.href = url;
+    };
+})();
+</script>
+{% endblock %}

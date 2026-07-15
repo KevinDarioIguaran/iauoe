@@ -1,0 +1,1277 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-05 09:40-0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: blog/models.py:59
+msgid "Borrador"
+msgstr "Προσχέδιο"
+
+#: blog/models.py:60
+msgid "Publicado"
+msgstr "Δημοσιεύθηκε"
+
+#: blog/models.py:65
+msgid "Titulo"
+msgstr "Προσόν"
+
+#: blog/models.py:66
+msgid "Ingrese el titulo del articulo"
+msgstr "Εισαγάγετε τον τίτλο του άρθρου"
+
+#: blog/models.py:71
+msgid "Slug"
+msgstr "Γυμνοσάλιαγκας"
+
+#: blog/models.py:72
+msgid ""
+"Ingrese el slug del articulo (se generará automáticamente si se deja en "
+"blanco(si no sabe como generar el slug, deje este campo en blanco))"
+msgstr ""
+"Εισαγάγετε το γυμνοσάλιαγκο του άρθρου (θα δημιουργηθεί αυτόματα εάν αφεθεί "
+"κενό (αν δεν γνωρίζετε πώς να δημιουργήσετε τον γυμνοσάλιαγκα, αφήστε αυτό "
+"το πεδίο κενό)"
+
+#: blog/models.py:76
+msgid "Resumen"
+msgstr "Περίληψη"
+
+#: blog/models.py:77
+msgid "Ingrese el resumen del articulo"
+msgstr "Εισαγάγετε τη σύνοψη του άρθρου"
+
+#: blog/models.py:80
+msgid "Contenido"
+msgstr "Περιεχόμενο"
+
+#: blog/models.py:81
+msgid "Ingrese el contenido del articulo"
+msgstr "Εισαγάγετε το περιεχόμενο του άρθρου"
+
+#: blog/models.py:87
+msgid "Categoría"
+msgstr "Κατηγορία"
+
+#: blog/models.py:88
+msgid "Seleccione la categoría del articulo"
+msgstr "Επιλέξτε την κατηγορία του άρθρου"
+
+#: blog/models.py:93 templates/blog/article_list.html:73
+msgid "Etiquetas"
+msgstr "Ετικέτες"
+
+#: blog/models.py:94
+msgid "Seleccione las etiquetas del articulo"
+msgstr "Επιλέξτε ετικέτες άρθρων"
+
+#: blog/models.py:99
+msgid "Autor"
+msgstr "Συγγραφέας"
+
+#: blog/models.py:100
+msgid "Seleccione el autor del articulo"
+msgstr "Επιλέξτε τον συγγραφέα του άρθρου"
+
+#: blog/models.py:104
+msgid "Imagen destacada"
+msgstr "Επιλεγμένη εικόνα"
+
+#: blog/models.py:105
+msgid "Seleccione la imagen destacada del articulo"
+msgstr "Επιλέξτε την επιλεγμένη εικόνα του άρθρου"
+
+#: blog/models.py:109
+msgid "Imagen 2"
+msgstr "Εικόνα 2"
+
+#: blog/models.py:110
+msgid "Seleccione la imagen 2 del articulo"
+msgstr "Επιλέξτε την εικόνα 2 του άρθρου"
+
+#: blog/models.py:114
+msgid "Imagen 3"
+msgstr "Εικόνα 3"
+
+#: blog/models.py:115
+msgid "Seleccione la imagen 3 del articulo"
+msgstr "Επιλέξτε την εικόνα 3 του άρθρου"
+
+#: blog/models.py:119
+msgid "Archivo PDF"
+msgstr "αρχείο PDF"
+
+#: blog/models.py:120
+msgid "Seleccione el archivo PDF del articulo"
+msgstr "Επιλέξτε το αρχείο PDF του άρθρου"
+
+#: blog/models.py:126
+msgid "Estado"
+msgstr "Κατάσταση"
+
+#: blog/models.py:127
+msgid "Seleccione el estado del articulo(Borrador o Publicado)"
+msgstr "Επιλέξτε την κατάσταση του άρθρου (Πρόχειρο ή Δημοσιευμένο)"
+
+#: blog/models.py:132
+msgid "Visualizaciones"
+msgstr "Απόψεις"
+
+#: blog/models.py:133
+msgid "Número de veces que se ha visto el articulo"
+msgstr "Ο αριθμός των φορών που έχει προβληθεί το άρθρο"
+
+#: blog/models.py:137 blog/models.py:203 dictionaries/models.py:60
+msgid "Creado el"
+msgstr "Δημιουργήθηκε στις"
+
+#: blog/models.py:138
+msgid "Fecha y hora de creación del articulo"
+msgstr "Ημερομηνία και ώρα δημιουργίας του άρθρου"
+
+#: blog/models.py:142 dictionaries/models.py:61
+msgid "Actualizado el"
+msgstr "Ενημερώθηκε στις"
+
+#: blog/models.py:143
+msgid "Fecha y hora de la última actualización del articulo"
+msgstr "Ημερομηνία και ώρα τελευταίας ενημέρωσης του άρθρου"
+
+#: blog/models.py:148
+msgid "Publicado el"
+msgstr "Δημοσιεύθηκε στις"
+
+#: blog/models.py:149
+msgid "Fecha y hora de publicación del articulo"
+msgstr "Ημερομηνία και ώρα δημοσίευσης του άρθρου"
+
+#: blog/models.py:173
+msgid "Artículo"
+msgstr "Αρθρο"
+
+#: blog/models.py:174
+msgid "Seleccione el artículo al que pertenece el comentario"
+msgstr "Επιλέξτε το άρθρο στο οποίο ανήκει το σχόλιο"
+
+#: blog/models.py:182 users/models.py:130
+msgid "Usuario"
+msgstr "Μεταχειριζόμενος"
+
+#: blog/models.py:183
+msgid "Seleccione el usuario que realiza el comentario"
+msgstr "Επιλέξτε τον χρήστη που έκανε το σχόλιο"
+
+#: blog/models.py:192
+msgid "Comentario padre"
+msgstr "Σχόλιο του πατέρα"
+
+#: blog/models.py:193
+msgid ""
+"Seleccione el comentario al que responde (dejar en blanco si no es una "
+"respuesta)"
+msgstr "Επιλέξτε το σχόλιο στο οποίο απαντάτε (αφήστε κενό αν όχι απάντηση)"
+
+#: blog/models.py:197
+msgid "Contenido del comentario"
+msgstr "Περιεχόμενο σχολίου"
+
+#: blog/models.py:198
+msgid "Ingrese el contenido del comentario"
+msgstr "Εισαγάγετε περιεχόμενο σχολίου"
+
+#: blog/models.py:204
+msgid "Fecha y hora de creación del comentario"
+msgstr "Ημερομηνία και ώρα δημιουργίας σχολίου"
+
+#: blog/models.py:209
+msgid "Activo"
+msgstr "Κεφάλαιο"
+
+#: blog/models.py:210
+msgid "Indica si el comentario está activo"
+msgstr "Υποδεικνύει εάν το σχόλιο είναι ενεργό"
+
+#: dictionaries/admin.py:34
+msgid "Información Básica"
+msgstr "Βασικές Πληροφορίες"
+
+#: dictionaries/admin.py:37
+msgid "Fuente y Estado"
+msgstr "Πηγή και Πολιτεία"
+
+#: dictionaries/admin.py:40 dictionaries/models.py:18
+#: dictionaries/models.py:140 dictionaries/models.py:197
+#: dictionaries/models.py:256
+msgid "Metadatos"
+msgstr "Μεταδεδομένα"
+
+#: dictionaries/admin.py:56 dictionaries/admin.py:68
+#: dictionaries/models.py:139 dictionaries/models.py:189
+#: library/texts/models.py:192
+msgid "Texto"
+msgstr "Κείμενο"
+
+#: dictionaries/models.py:9
+msgid "Raíz"
+msgstr "Ρίζα"
+
+#: dictionaries/models.py:10
+msgid "Lingüística"
+msgstr "Γλωσσολογία"
+
+#: dictionaries/models.py:11
+msgid "Desconocida"
+msgstr "Αγνωστος"
+
+#: dictionaries/models.py:15 library/texts/models.py:71
+#: library/texts/models.py:88 users/forms/register.py:10 utilities/models.py:7
+msgid "Nombre"
+msgstr "Ονομα"
+
+#: dictionaries/models.py:16
+msgid "Versión"
+msgstr "Εκδοχή"
+
+#: dictionaries/models.py:17
+msgid "Importado el"
+msgstr "Εισήχθη σε"
+
+#: dictionaries/models.py:21 dictionaries/models.py:54
+msgid "Versión de Fuente"
+msgstr "Έκδοση γραμματοσειράς"
+
+#: dictionaries/models.py:22
+msgid "Versiones de Fuente"
+msgstr "Εκδόσεις γραμματοσειράς"
+
+#: dictionaries/models.py:40
+msgid "Hebreo"
+msgstr "Εβραϊκά"
+
+#: dictionaries/models.py:41 library/texts/models.py:17
+msgid "Griego"
+msgstr "ελληνικά"
+
+#: dictionaries/models.py:44
+msgid "Número Strong"
+msgstr "Αριθμός Strong"
+
+#: dictionaries/models.py:45
+msgid "Número Strong (Entero)"
+msgstr "Αριθμός Strong (Ακέραιος)"
+
+#: dictionaries/models.py:46 library/texts/models.py:65
+#: library/texts/models.py:120 library/texts/models.py:158
+#: library/texts/models.py:191 templates/partials/_sidebar.html:88
+#: utilities/models.py:11
+msgid "Idioma"
+msgstr "Γλώσσα"
+
+#: dictionaries/models.py:47
+msgid "Lema"
+msgstr "Ρητό"
+
+#: dictionaries/models.py:48
+msgid "Transliteración"
+msgstr "Μεταγραφή"
+
+#: dictionaries/models.py:49
+msgid "Pronunciación"
+msgstr "Προφορά"
+
+#: dictionaries/models.py:56
+msgid "Está Activo"
+msgstr "είναι ενεργό"
+
+#: dictionaries/models.py:57
+msgid "Válido Desde"
+msgstr "Ισχύει από"
+
+#: dictionaries/models.py:58
+msgid "Válido Hasta"
+msgstr "Ισχύει μέχρι"
+
+#: dictionaries/models.py:59
+msgid "Datos Adicionales"
+msgstr "Πρόσθετα Δεδομένα"
+
+#: dictionaries/models.py:64
+msgid "Entrada Strong"
+msgstr "Ισχυρή Είσοδος"
+
+#: dictionaries/models.py:65
+msgid "Entradas Strong"
+msgstr "Δυνατά εισιτήρια"
+
+#: dictionaries/models.py:111
+msgid "El número Strong debe contener al menos un dígito."
+msgstr "Ο Ισχυρός αριθμός πρέπει να περιέχει τουλάχιστον ένα ψηφίο."
+
+#: dictionaries/models.py:123
+msgid "Ya existe una entrada activa con este número Strong e idioma."
+msgstr ""
+"Υπάρχει ήδη μια ενεργή καταχώριση με αυτόν τον Ισχυρό αριθμό και γλώσσα."
+
+#: dictionaries/models.py:136 dictionaries/models.py:179
+msgid "Entrada"
+msgstr "Είσοδος"
+
+#: dictionaries/models.py:138
+msgid "Fuente"
+msgstr "Κρήνη"
+
+#: dictionaries/models.py:143
+msgid "Definición"
+msgstr "Ορισμός"
+
+#: dictionaries/models.py:144
+msgid "Definiciones"
+msgstr "Ορισμοί"
+
+#: dictionaries/models.py:187
+msgid "Entrada Relacionada"
+msgstr "Σχετική Καταχώριση"
+
+#: dictionaries/models.py:195
+msgid "Tipo"
+msgstr "Ανθρωπος"
+
+#: dictionaries/models.py:200
+msgid "Derivación"
+msgstr "Παραγωγή"
+
+#: dictionaries/models.py:201
+msgid "Derivaciones"
+msgstr "Παραγωγές"
+
+#: dictionaries/models.py:228
+msgid "Una derivación debe tener un texto no vacío o una entrada relacionada."
+msgstr "Μια παραγωγή πρέπει να έχει μη κενό κείμενο ή σχετική καταχώρηση."
+
+#: dictionaries/models.py:246
+msgid "Entrada Origen"
+msgstr "Εισαγωγή Προέλευσης"
+
+#: dictionaries/models.py:252
+msgid "Entrada Destino"
+msgstr "Είσοδος Προορισμού"
+
+#: dictionaries/models.py:254
+msgid "Tipo de Relación"
+msgstr "Τύπος σχέσης"
+
+#: dictionaries/models.py:255
+msgid "Es Simétrica"
+msgstr "Είναι συμμετρικό"
+
+#: dictionaries/models.py:259
+msgid "Relación Léxica"
+msgstr "Λεξική Σχέση"
+
+#: dictionaries/models.py:260
+msgid "Relaciones Léxicas"
+msgstr "Λεξιλογικές σχέσεις"
+
+#: dictionaries/models.py:281
+msgid "El tipo de relación no debe estar vacío ni contener solo espacios."
+msgstr "Ο τύπος σχέσης δεν πρέπει να είναι κενός ή να περιέχει μόνο κενά."
+
+#: library/texts/models.py:10
+msgid "Hebreo bíblico"
+msgstr "Βιβλική Εβραϊκή"
+
+#: library/texts/models.py:11
+msgid "Forma original en hebreo antiguo"
+msgstr "Πρωτότυπη μορφή στα αρχαία εβραϊκά"
+
+#: library/texts/models.py:18
+msgid "Forma en griego koiné o Septuaginta"
+msgstr "Μορφή σε Κοινά Ελληνικά ή Εβδομήκοντα"
+
+#: library/texts/models.py:24
+msgid "Arameo"
+msgstr "Αραμαϊκή"
+
+#: library/texts/models.py:25
+msgid "Arameo bíblico (también llamado arameo imperial tardío)"
+msgstr "Βιβλική Αραμαϊκή (ονομάζεται επίσης Ύστερη Αυτοκρατορική Αραμαϊκή)"
+
+#: library/texts/models.py:31
+msgid "Fenicio"
+msgstr "φοινικικός"
+
+#: library/texts/models.py:32
+msgid "Forma comparativa semítica reconstruida (si existe)"
+msgstr "Ανακατασκευασμένη Σημιτική Συγκριτική Μορφή (αν υπάρχει)"
+
+#: library/texts/models.py:36 library/texts/models.py:89
+#: library/texts/models.py:122
+msgid "Descripción"
+msgstr "Περιγραφή"
+
+#: library/texts/models.py:37
+msgid ""
+"Describa quién fue este personaje en las Escrituras (no incluya el nombre)"
+msgstr ""
+"Περιγράψτε ποιος ήταν αυτός ο χαρακτήρας στις γραφές (μην συμπεριλάβετε το "
+"όνομα)"
+
+#: library/texts/models.py:41
+msgid "Significado"
+msgstr "Εννοια"
+
+#: library/texts/models.py:42
+msgid "Significado del nombre en español (no incluya el nombre)"
+msgstr "Έννοια του ονόματος στα Ισπανικά (δεν περιλαμβάνει το όνομα)"
+
+#: library/texts/models.py:45 library/texts/models.py:58
+msgid "Personaje"
+msgstr "Χαρακτήρας"
+
+#: library/texts/models.py:46
+msgid "Personajes"
+msgstr "Χαρακτήρες"
+
+#: library/texts/models.py:59
+msgid "Personaje al que pertenece la traducción"
+msgstr "Χαρακτήρας στον οποίο ανήκει η μετάφραση"
+
+#: library/texts/models.py:66
+msgid "Idioma de la traducción"
+msgstr "Γλώσσα μετάφρασης"
+
+#: library/texts/models.py:72
+msgid "Nombre del personaje en este idioma"
+msgstr "Όνομα χαρακτήρα σε αυτή τη γλώσσα"
+
+#: library/texts/models.py:76
+msgid "Traducción de personaje"
+msgstr "Μετάφραση χαρακτήρων"
+
+#: library/texts/models.py:77
+msgid "Traducciones de personajes"
+msgstr "Μεταφράσεις χαρακτήρων"
+
+#: library/texts/models.py:92 library/texts/models.py:103
+msgid "Catálogo"
+msgstr "Κατάλογος"
+
+#: library/texts/models.py:93
+msgid "Catálogos"
+msgstr "Κατάλογοι"
+
+#: library/texts/models.py:101
+msgid "Título en Español"
+msgstr "Τίτλος στα Ισπανικά"
+
+#: library/texts/models.py:104
+msgid "Orden"
+msgstr "Παραγγελία"
+
+#: library/texts/models.py:108 library/texts/models.py:118
+#: library/texts/models.py:140
+msgid "Libro"
+msgstr "Βιβλίο"
+
+#: library/texts/models.py:109
+msgid "Libros"
+msgstr "Βιβλία"
+
+#: library/texts/models.py:121 library/texts/models.py:159
+msgid "Título"
+msgstr "Προσόν"
+
+#: library/texts/models.py:123 library/texts/models.py:145
+#: templates/library/book_detail.html:48
+msgid "Capítulos"
+msgstr "Κεφάλαια"
+
+#: library/texts/models.py:125
+msgid "Traducción del libro"
+msgstr "Μετάφραση βιβλίου"
+
+#: library/texts/models.py:126
+msgid "Traducciones de los libros"
+msgstr "Μεταφράσεις βιβλίων"
+
+#: library/texts/models.py:141
+msgid "Número"
+msgstr "Αριθμός"
+
+#: library/texts/models.py:144 library/texts/models.py:156
+#: library/texts/models.py:173 templates/library/chapter_detail.html:23
+#: templates/library/chapter_detail.html:62
+#: templates/library/chapter_detail.html:76 templates/library/search.html:90
+msgid "Capítulo"
+msgstr "Κεφάλαιο"
+
+#: library/texts/models.py:162
+msgid "Traducción del capítulo"
+msgstr "Μετάφραση κεφαλαίου"
+
+#: library/texts/models.py:163
+msgid "Traducciones de los capítulos"
+msgstr "Μεταφράσεις κεφαλαίων"
+
+#: library/texts/models.py:174
+msgid "Versículo"
+msgstr "Στίχος"
+
+#: library/texts/models.py:177 library/texts/models.py:189
+msgid "Verso"
+msgstr "Στίχος"
+
+#: library/texts/models.py:178
+msgid "Versos"
+msgstr "Στίχοι"
+
+#: library/texts/models.py:195
+msgid "Traducción del verso"
+msgstr "μετάφραση στίχων"
+
+#: library/texts/models.py:196
+msgid "Traducciones de los versos"
+msgstr "Μεταφράσεις των στίχων"
+
+#: templates/account/base_login.html:9
+msgid "Autenticación"
+msgstr "Πιστοποίηση"
+
+#: templates/account/base_login.html:39
+msgid "Enviar"
+msgstr "Στέλνω"
+
+#: templates/account/login.html:18 templates/account/register.html:37
+#: users/forms/login.py:6
+msgid "Correo Electrónico"
+msgstr "E-mail"
+
+#: templates/account/login.html:22 templates/account/register.html:41
+msgid "tu.correo@proveedor.com"
+msgstr "your.mail@provider.com"
+
+#: templates/account/login.html:29 templates/account/profile.html:85
+#: templates/account/register.html:49 users/forms/change_email.py:20
+#: users/forms/change_email.py:22 users/forms/delete_account.py:25
+#: users/forms/login.py:7 users/forms/register.py:12
+msgid "Contraseña"
+msgstr "Σύνθημα"
+
+#: templates/account/login.html:41 users/forms/login.py:8
+msgid "Recuérdame"
+msgstr "θυμήσου με"
+
+#: templates/account/login.html:54
+msgid "Cancelar"
+msgstr "Ματαίωση"
+
+#: templates/account/login.html:58
+msgid "Iniciar Sesión"
+msgstr "Σύνδεση"
+
+#: templates/account/login.html:70
+msgid "¿Olvidaste tu contraseña?"
+msgstr "Ξεχάσατε τον κωδικό σας;"
+
+#: templates/account/login.html:74
+msgid "¿No tienes cuenta?"
+msgstr "Δεν έχετε λογαριασμό;"
+
+#: templates/account/login.html:77 templates/account/register.html:80
+msgid "Crear cuenta"
+msgstr "Δημιουργία λογαριασμού"
+
+#: templates/account/profile.html:5
+msgid "Perfil de Usuario"
+msgstr "Προφίλ χρήστη"
+
+#: templates/account/profile.html:24
+msgid "Tu perfil"
+msgstr "Το προφίλ σας"
+
+#: templates/account/profile.html:25
+msgid "Privacidad"
+msgstr "Μυστικότητα"
+
+#: templates/account/profile.html:34
+msgid " Cambiar foto de perfil"
+msgstr "Αλλαγή φωτογραφίας προφίλ"
+
+#: templates/account/profile.html:40
+msgid "Información de perfil"
+msgstr "Πληροφορίες προφίλ"
+
+#: templates/account/profile.html:43
+msgid "Nombre de usuario"
+msgstr "Ονομα χρήστη"
+
+#: templates/account/profile.html:49
+msgid " Cambiar nombre de usuario"
+msgstr "Αλλαγή ονόματος χρήστη"
+
+#: templates/account/profile.html:52 templates/account/profile.html:65
+#: templates/account/profile.html:79 templates/account/profile.html:92
+msgid "Editar"
+msgstr "Εκδίδω"
+
+#: templates/account/profile.html:57 users/forms/change_bio.py:17
+#: users/models.py:119
+msgid "Biografía"
+msgstr "Βιογραφία"
+
+#: templates/account/profile.html:62
+msgid " Cambiar biografía"
+msgstr "Αλλαγή βιογραφίας"
+
+#: templates/account/profile.html:71 users/forms/register.py:9
+msgid "Correo electrónico"
+msgstr "E-mail"
+
+#: templates/account/profile.html:76
+msgid " Cambiar correo electrónico"
+msgstr "Αλλαγή email"
+
+#: templates/account/profile.html:90
+msgid " Cambiar contraseña"
+msgstr "Αλλαγή κωδικού πρόσβασης"
+
+#: templates/account/profile.html:102
+msgid "Zona peligrosa"
+msgstr "Επικίνδυνη περιοχή"
+
+#: templates/account/profile.html:107 templates/account/profile.html:112
+msgid "Cerrar sesión"
+msgstr "Αποσυνδεθείτε"
+
+#: templates/account/profile.html:118
+msgid "Desactivar cuenta"
+msgstr "Απενεργοποίηση λογαριασμού"
+
+#: templates/account/profile.html:122
+msgid " Desactivar cuenta"
+msgstr "Απενεργοποίηση λογαριασμού"
+
+#: templates/account/profile.html:124
+msgid "Desactivar"
+msgstr "Απενεργοποίηση"
+
+#: templates/account/profile.html:130
+msgid "Eliminar cuenta"
+msgstr "Διαγραφή λογαριασμού"
+
+#: templates/account/profile.html:134
+msgid " Eliminar cuenta"
+msgstr "Διαγραφή λογαριασμού"
+
+#: templates/account/profile.html:136
+msgid "Eliminar"
+msgstr "Εξαλείφω"
+
+#: templates/account/register.html:4
+msgid "Registro de Cuenta"
+msgstr "Εγγραφή Λογαριασμού"
+
+#: templates/account/register.html:14 users/forms/change_name.py:14
+#: users/forms/change_name.py:16 users/models.py:49
+msgid "Primer nombre"
+msgstr "Ονομα"
+
+#: templates/account/register.html:18
+msgid "Tu primer nombre"
+msgstr "το μικρό σου όνομα"
+
+#: templates/account/register.html:25 users/forms/register.py:11
+msgid "Apellido"
+msgstr "Επώνυμο"
+
+#: templates/account/register.html:29
+msgid "Tu apellido"
+msgstr "Το επώνυμό σου"
+
+#: templates/account/register.html:59 users/forms/register.py:13
+msgid "Confirmar contraseña"
+msgstr "Επιβεβαίωση κωδικού πρόσβασης"
+
+#: templates/account/register.html:88
+msgid "¿Ya tienes cuenta?"
+msgstr "Έχετε ήδη λογαριασμό;"
+
+#: templates/account/register.html:92
+msgid "Iniciar sesión"
+msgstr "Σύνδεση"
+
+#: templates/base/base.html:27
+msgid "Toggle sidebar"
+msgstr "Εναλλαγή πλευρικής γραμμής"
+
+#: templates/blog/article_list.html:12
+msgid "Explorar Artículos"
+msgstr "Περιηγηθείτε στα άρθρα"
+
+#: templates/blog/article_list.html:16
+msgid "Inicio"
+msgstr "Αρχή"
+
+#: templates/blog/article_list.html:24
+#: templates/partials/library/_library_navbar.html:30
+msgid "Buscar"
+msgstr "Αναζητώ"
+
+#: templates/blog/article_list.html:29
+msgid "Buscar artículos..."
+msgstr "Αναζήτηση άρθρων..."
+
+#: templates/blog/article_list.html:46
+msgid "Categorías"
+msgstr "Κατηγορίες"
+
+#: templates/blog/article_list.html:52
+msgid "Todas"
+msgstr "Ολοι"
+
+#: templates/blog/article_list.html:65
+msgid "Sin categorías."
+msgstr "Δεν υπάρχουν κατηγορίες."
+
+#: templates/blog/article_list.html:91
+msgid "Filtrando por:"
+msgstr "Φιλτράρισμα κατά:"
+
+#: templates/blog/article_list.html:173
+#: templates/partials/blog/_article_cards.html:49
+#: templates/partials/blog/_hero_article.html:63
+msgid "Leer"
+msgstr "Ανάγνωση"
+
+#: templates/blog/article_list.html:181
+msgid "No se encontraron artículos."
+msgstr "Δεν βρέθηκαν στοιχεία."
+
+#: templates/count/index.html:13
+msgid "Conteo"
+msgstr "Κόμης"
+
+#: templates/count/index.html:20
+msgid "vs. Gregoriano"
+msgstr "εναντίον Γρηγοριανού"
+
+#: templates/count/index.html:25
+msgid "Descargar PDF"
+msgstr "Λήψη PDF"
+
+#: templates/count/index.html:41
+msgid "No hay calendario disponible"
+msgstr "Δεν υπάρχει διαθέσιμο ημερολόγιο"
+
+#: templates/count/index.html:44
+msgid "El calendario aún no ha sido generado para este año"
+msgstr "Το ημερολόγιο δεν έχει δημιουργηθεί ακόμη για φέτος"
+
+#: templates/library/book_detail.html:4 templates/library/index.html:5
+#: templates/partials/_sidebar.html:25
+msgid "Biblioteca"
+msgstr "Βιβλιοθήκη"
+
+#: templates/library/book_detail.html:31
+msgid "cap."
+msgstr "σκάσιμο."
+
+#: templates/library/chapter_detail.html:31
+msgid "versos"
+msgstr "στίχους"
+
+#: templates/library/search.html:3
+msgid "Búsqueda - Biblioteca"
+msgstr "Αναζήτηση - Βιβλιοθήκη"
+
+#: templates/library/search.html:18
+msgid "Resultados para"
+msgstr "Αποτελέσματα για"
+
+#: templates/library/search.html:48
+msgid "Sin resultados"
+msgstr "Κανένα αποτέλεσμα"
+
+#: templates/library/search.html:50
+msgid "No hay coincidencias para"
+msgstr "Δεν υπάρχουν αγώνες για"
+
+#: templates/library/search.html:53
+msgid "Verifica la ortografía o prueba con otra referencia."
+msgstr "Ελέγξτε την ορθογραφία σας ή δοκιμάστε άλλη αναφορά."
+
+#: templates/library/search.html:65
+msgid "Consejos de búsqueda"
+msgstr "Συμβουλές αναζήτησης"
+
+#: templates/library/search.html:75
+msgid "Libro completo"
+msgstr "Ολοκληρωμένο βιβλίο"
+
+#: templates/library/search.html:77 templates/library/search.html:92
+#: templates/library/search.html:107
+msgid "Escribe"
+msgstr "Γράφει"
+
+#: templates/library/search.html:105
+msgid "Versículo específico"
+msgstr "Συγκεκριμένος στίχος"
+
+#: templates/partials/_footer.html:7
+msgid "De libre uso"
+msgstr "Δωρεάν για χρήση"
+
+#: templates/partials/_footer.html:11
+msgid "Códex"
+msgstr "Κώδιξ"
+
+#: templates/partials/_footer.html:12
+msgid "Targum"
+msgstr "Targum"
+
+#: templates/partials/_footer.html:13
+msgid "Biblia"
+msgstr "βίβλος"
+
+#: templates/partials/_footer.html:14
+msgid "Blog"
+msgstr "blog"
+
+#: templates/partials/_sidebar.html:34
+msgid "Diccionario"
+msgstr "Λεξικό"
+
+#: templates/partials/_sidebar.html:43
+msgid "Estudiar"
+msgstr "Μελέτη"
+
+#: templates/partials/_sidebar.html:52
+#: templates/partials/blog/_hero_article.html:7
+msgid "Blog & Noticias"
+msgstr "Ιστολόγιο & Νέα"
+
+#: templates/partials/_sidebar.html:61
+msgid "Calendario"
+msgstr "Ημερολόγιο"
+
+#: templates/partials/_sidebar.html:70
+msgid "Arqueología"
+msgstr "Αρχαιολογία"
+
+#: templates/partials/_sidebar.html:79
+msgid "Mi cuenta"
+msgstr "ο λογαριασμός μου"
+
+#: templates/partials/blog/_article_cards.html:57
+msgid "No hay artículos adicionales para mostrar."
+msgstr "Δεν υπάρχουν επιπλέον στοιχεία για εμφάνιση."
+
+#: templates/partials/blog/_hero_article.html:11
+msgid "Ver todos"
+msgstr "Δείτε όλα"
+
+#: templates/partials/blog/_hero_article.html:73
+msgid "No hay artículos publicados"
+msgstr "Δεν υπάρχουν δημοσιευμένα άρθρα"
+
+#: templates/partials/blog/_hero_article.html:74
+msgid "Vuelve pronto para descubrir nuevos hallazgos."
+msgstr "Ελέγξτε ξανά σύντομα για νέα ευρήματα."
+
+#: templates/partials/blog/_news_list.html:5
+msgid "Últimas Noticias"
+msgstr "Τελευταία Νέα"
+
+#: templates/partials/blog/_news_list.html:38
+msgid "No hay noticias recientes."
+msgstr "Δεν υπάρχουν πρόσφατες ειδήσεις."
+
+#: templates/partials/library/_book_list.html:6
+msgid "Todos"
+msgstr "Ολοι"
+
+#: templates/partials/library/_library_navbar.html:12
+msgid "Libro, capítulo:verso (Ej: Génesis 1:1)"
+msgstr "Βιβλίο, κεφάλαιο: εδάφιο (Παρ.: Γένεση 1:1)"
+
+#: templates/partials/library/_library_navbar.html:19
+msgid "Todos los catálogos"
+msgstr "Όλοι οι κατάλογοι"
+
+#: templates/partials/library/_library_navbar.html:41
+msgid "Lista de Libros"
+msgstr "Λίστα βιβλίων"
+
+#: users/admin.py:10
+msgid "Aplicación"
+msgstr "Εφαρμογή"
+
+#: users/forms/Change_profile_photo_privacy.py:7
+msgid "Pública"
+msgstr "Κοινό"
+
+#: users/forms/Change_profile_photo_privacy.py:8
+msgid "Privada"
+msgstr "Ιδιωτικός"
+
+#: users/forms/Change_profile_photo_privacy.py:15
+msgid "Privacidad de la foto de perfil"
+msgstr "Απόρρητο φωτογραφίας προφίλ"
+
+#: users/forms/change_bio.py:15
+msgid "Escribe tu biografía aquí..."
+msgstr "Γράψε το βιογραφικό σου εδώ..."
+
+#: users/forms/change_bio.py:18
+msgid "La biografía debe tener al menos 5 caracteres."
+msgstr "Το βιογραφικό πρέπει να αποτελείται από τουλάχιστον 5 χαρακτήρες."
+
+#: users/forms/change_email.py:13
+msgid "nuevo@email.com"
+msgstr "new@email.com"
+
+#: users/forms/change_email.py:15
+msgid "Nuevo correo electrónico"
+msgstr "Νέο email"
+
+#: users/forms/change_email.py:24
+msgid "Debes confirmar tu contraseña para cambiar tu correo."
+msgstr ""
+"Πρέπει να επιβεβαιώσετε τον κωδικό πρόσβασής σας για να αλλάξετε το email "
+"σας."
+
+#: users/forms/change_email.py:36
+msgid "Este es tu correo actual. Usa uno diferente."
+msgstr "Αυτό είναι το τρέχον email σας. Χρησιμοποιήστε ένα διαφορετικό."
+
+#: users/forms/change_email.py:41 users/models.py:43
+msgid "Este correo electrónico ya está registrado."
+msgstr "Αυτό το email είναι ήδη καταχωρημένο."
+
+#: users/forms/change_email.py:50
+msgid "La contraseña es obligatoria."
+msgstr "Απαιτείται ο κωδικός πρόσβασης."
+
+#: users/forms/change_email.py:53
+msgid "La contraseña es incorrecta."
+msgstr "Ο κωδικός πρόσβασης είναι λανθασμένος."
+
+#: users/forms/change_name.py:18 users/models.py:52
+msgid "El primer nombre debe tener al menos 2 caracteres."
+msgstr "Το πρώτο όνομα πρέπει να αποτελείται από τουλάχιστον 2 χαρακτήρες."
+
+#: users/forms/change_name.py:21
+msgid "El primer nombre solo debe contener letras, espacios y guiones."
+msgstr "Το πρώτο όνομα πρέπει να περιέχει μόνο γράμματα, κενά και παύλες."
+
+#: users/forms/change_name.py:30 users/forms/change_name.py:32
+#: users/models.py:59
+msgid "Primer apellido"
+msgstr "Πρώτο επώνυμο"
+
+#: users/forms/change_name.py:34
+msgid "El apellido debe tener al menos 2 caracteres."
+msgstr "Το επώνυμο πρέπει να αποτελείται από τουλάχιστον 2 χαρακτήρες."
+
+#: users/forms/change_name.py:37
+msgid "El apellido solo debe contener letras, espacios y guiones."
+msgstr "Το επώνυμο πρέπει να περιέχει μόνο γράμματα, κενά και παύλες."
+
+#: users/forms/change_password.py:13 users/forms/change_password.py:15
+msgid "Contraseña actual"
+msgstr "Τρέχων κωδικός πρόσβασης"
+
+#: users/forms/change_password.py:21 users/forms/change_password.py:23
+msgid "Nueva contraseña"
+msgstr "Νέος κωδικός πρόσβασης"
+
+#: users/forms/change_password.py:25
+msgid "Mínimo 8 caracteres, debe incluir mayúscula, minúscula y número."
+msgstr ""
+"Τουλάχιστον 8 χαρακτήρες, πρέπει να περιλαμβάνουν κεφαλαία, πεζά και αριθμό."
+
+#: users/forms/change_password.py:30
+msgid "Confirma tu nueva contraseña"
+msgstr "Επιβεβαιώστε τον νέο σας κωδικό πρόσβασης"
+
+#: users/forms/change_password.py:32
+msgid "Confirmar nueva contraseña"
+msgstr "Επιβεβαίωση νέου κωδικού πρόσβασης"
+
+#: users/forms/change_password.py:44
+msgid "La contraseña actual es incorrecta."
+msgstr "Ο τρέχων κωδικός πρόσβασης είναι λανθασμένος."
+
+#: users/forms/change_password.py:53
+msgid "La nueva contraseña es igual a la actual."
+msgstr "Ο νέος κωδικός πρόσβασης είναι ο ίδιος με τον τρέχοντα."
+
+#: users/forms/change_password.py:60
+msgid "La contraseña no cumple los requisitos de seguridad."
+msgstr "Ο κωδικός πρόσβασης δεν πληροί τις απαιτήσεις ασφαλείας."
+
+#: users/forms/change_password.py:70
+msgid "Debes confirmar la nueva contraseña."
+msgstr "Πρέπει να επιβεβαιώσετε τον νέο κωδικό πρόσβασης."
+
+#: users/forms/change_password.py:73
+msgid "Las contraseñas no coinciden."
+msgstr "Οι κωδικοί πρόσβασης δεν ταιριάζουν."
+
+#: users/forms/change_profile_photo.py:15
+msgid "Foto de perfil"
+msgstr "φωτογραφία προφίλ"
+
+#: users/forms/deactivate_account.py:10
+msgid "Escribe DESACTIVAR para confirmar"
+msgstr "Πληκτρολογήστε ΑΠΕΝΕΡΓΟΠΟΙΗΣΗ για επιβεβαίωση"
+
+#: users/forms/deactivate_account.py:12 users/forms/delete_account.py:12
+msgid "Confirmación"
+msgstr "Επιβεβαίωση"
+
+#: users/forms/deactivate_account.py:13
+msgid ""
+"Tu cuenta será desactivada pero podrás reactivarla después. Escribe "
+"\"DESACTIVAR\" para confirmar."
+msgstr ""
+"Ο λογαριασμός σας θα απενεργοποιηθεί, αλλά μπορείτε να τον ενεργοποιήσετε "
+"ξανά αργότερα. Πληκτρολογήστε \"DEACTIVATE\" για επιβεβαίωση."
+
+#: users/forms/deactivate_account.py:16
+msgid "Debes escribir exactamente \"DESACTIVAR\" para confirmar."
+msgstr "Πρέπει να πληκτρολογήσετε ακριβώς \"DEACTIVATE\" για επιβεβαίωση."
+
+#: users/forms/delete_account.py:10
+msgid "Escribe ELIMINAR CUENTA para confirmar"
+msgstr "Πληκτρολογήστε DELETE ACCOUNT για επιβεβαίωση"
+
+#: users/forms/delete_account.py:13
+msgid "Esta acción es irreversible. Escribe \"ELIMINAR CUENTA\" para confirmar."
+msgstr ""
+"Αυτή η ενέργεια είναι μη αναστρέψιμη. Πληκτρολογήστε \"ΔΙΑΓΡΑΦΗ "
+"ΛΟΓΑΡΙΑΣΜΟΥ\" για επιβεβαίωση."
+
+#: users/forms/delete_account.py:16
+msgid "Debes escribir exactamente \"ELIMINAR CUENTA\" para confirmar."
+msgstr ""
+"Πρέπει να πληκτρολογήσετε ακριβώς \"ΔΙΑΓΡΑΦΗ ΛΟΓΑΡΙΑΣΜΟΥ\" για επιβεβαίωση."
+
+#: users/forms/delete_account.py:23
+msgid "Ingresa tu contraseña para confirmar"
+msgstr "Εισαγάγετε τον κωδικό πρόσβασής σας για επιβεβαίωση"
+
+#: users/forms/delete_account.py:39
+msgid "Contraseña incorrecta."
+msgstr "Λανθασμένος κωδικός πρόσβασης."
+
+#: users/forms/login.py:27
+msgid "Credenciales inválidas"
+msgstr "Μη έγκυρα διαπιστευτήρια"
+
+#: users/forms/register.py:18
+msgid "Este correo ya está registrado"
+msgstr "Αυτό το email είναι ήδη καταχωρημένο"
+
+#: users/forms/register.py:24
+msgid "El nombre debe tener al menos 2 caracteres"
+msgstr "Το όνομα πρέπει να αποτελείται από τουλάχιστον 2 χαρακτήρες"
+
+#: users/forms/register.py:30
+msgid "El apellido debe tener al menos 2 caracteres"
+msgstr "Το επώνυμο πρέπει να αποτελείται από τουλάχιστον 2 χαρακτήρες"
+
+#: users/forms/register.py:38
+msgid "Las contraseñas no coinciden"
+msgstr "Οι κωδικοί πρόσβασης δεν ταιριάζουν"
+
+#: users/models.py:15
+msgid "El usuario debe tener un correo electrónico."
+msgstr "Ο χρήστης πρέπει να έχει email."
+
+#: users/models.py:29
+msgid "El superusuario debe tener is_staff=True."
+msgstr "Ο υπερχρήστης πρέπει να έχει is_staff=True."
+
+#: users/models.py:31
+msgid "El superusuario debe tener is_superuser=True."
+msgstr "Ο υπερχρήστης πρέπει να έχει is_superuser=True."
+
+#: users/models.py:37
+msgid "ID"
+msgstr "ταυτότητα"
+
+#: users/models.py:37
+msgid "ID del usuario"
+msgstr "Αναγνωριστικό χρήστη"
+
+#: users/models.py:50
+msgid "Primer nombre del usuario."
+msgstr "Όνομα χρήστη."
+
+#: users/models.py:60
+msgid "Primer apellido del usuario."
+msgstr "Όνομα χρήστη."
+
+#: users/models.py:62
+msgid "El primer apellido debe tener al menos 2 caracteres."
+msgstr "Το επώνυμο πρέπει να αποτελείται από τουλάχιστον 2 χαρακτήρες."
+
+#: users/models.py:73
+msgid ""
+"El número de teléfono debe ser en el formato: '+999999999'. Hasta 15 dígitos"
+" permitidos."
+msgstr ""
+"Ο αριθμός τηλεφώνου πρέπει να έχει τη μορφή: «+999999999». Επιτρέπονται έως "
+"και 15 ψηφία."
+
+#: users/models.py:76
+msgid "Número de teléfono en formato internacional."
+msgstr "Αριθμός τηλεφώνου σε διεθνή μορφή."
+
+#: users/models.py:83
+msgid "Imagen de perfil"
+msgstr "φωτογραφία προφίλ"
+
+#: users/models.py:84
+msgid "Imagen de perfil del usuario."
+msgstr "Εικόνα προφίλ χρήστη."
+
+#: users/models.py:89
+msgid "¿Imagen de perfil pública?"
+msgstr "Δημόσια φωτογραφία προφίλ;"
+
+#: users/models.py:90
+msgid "Determina si la imagen de perfil es visible para otros usuarios."
+msgstr "Καθορίζει εάν η εικόνα προφίλ είναι ορατή σε άλλους χρήστες."
+
+#: users/models.py:93
+msgid "¿Cuenta verificada?"
+msgstr "Επαληθευμένος λογαριασμός;"
+
+#: users/models.py:95
+msgid "¿Activo?"
+msgstr "Κεφάλαιο;"
+
+#: users/models.py:96
+msgid "¿Es staff?"
+msgstr "Είναι προσωπικό;"
+
+#: users/models.py:100
+msgid "groups"
+msgstr "ομάδες"
+
+#: users/models.py:102
+msgid "The groups this user belongs to."
+msgstr "Οι ομάδες στις οποίες ανήκει αυτός ο χρήστης."
+
+#: users/models.py:109
+msgid "user permissions"
+msgstr "δικαιώματα χρήστη"
+
+#: users/models.py:111
+msgid "Specific permissions for this user."
+msgstr "Συγκεκριμένα δικαιώματα για αυτόν τον χρήστη."
+
+#: users/models.py:120
+msgid "Una breve descripción sobre el usuario."
+msgstr "Μια σύντομη περιγραφή για τον χρήστη."
+
+#: users/models.py:131
+msgid "Usuarios"
+msgstr "Χρήστες"
+
+#: users/models.py:153
+msgid "Usuario pendiente"
+msgstr "Χρήστης σε εκκρεμότητα"
+
+#: users/models.py:154
+msgid "Usuarios pendientes"
+msgstr "Εκκρεμείς χρήστες"
+
+#: users/models.py:202
+msgid "Código de cambio de correo electrónico"
+msgstr "Κωδικός αλλαγής email"
+
+#: users/models.py:203
+msgid "Códigos de cambio de correo electrónico"
+msgstr "Κωδικοί αλλαγής email"
+
+#: users/tasks.py:129
+msgid "Confirm your new email address"
+msgstr "Επιβεβαιώστε τη νέα σας διεύθυνση email"
+
+#: users/views.py:112 users/views.py:118 users/views.py:126 users/views.py:133
+#: users/views.py:150
+msgid "The link is not valid or has already been used."
+msgstr "Ο σύνδεσμος δεν είναι έγκυρος ή έχει ήδη χρησιμοποιηθεί."
+
+#: utilities/models.py:6 utilities/models.py:9
+msgid "Código"
+msgstr "Κώδικας"
+
+#: utilities/models.py:8
+msgid "RTL"
+msgstr "RTL"
+
+#: utilities/models.py:12
+msgid "Idiomas"
+msgstr "Γλώσσες"
+
+#: utilities/validators.py:40
+msgid "Archivo no válido."
+msgstr "Μη έγκυρο αρχείο."
+
+#: utilities/validators.py:44
+#, python-format
+msgid "%(name)s: Tipo de archivo no permitido."
+msgstr "%(name)s: Δεν επιτρέπεται ο τύπος αρχείου."
+
+#: utilities/validators.py:49
+#, python-format
+msgid "%(name)s: El archivo no tiene extensión."
+msgstr "%(name)s: Το αρχείο δεν έχει επέκταση."
+
+#: utilities/validators.py:56
+#, python-format
+msgid "%(name)s: Extensión no permitida (%(exts)s)."
+msgstr "%(name)s: Δεν επιτρέπεται η επέκταση (%(exts)s)."
+
+#: utilities/validators.py:64
+#, python-format
+msgid "%(name)s: Excede el tamaño máximo permitido (%(max)s MB)."
+msgstr "%(name)s: Υπερβαίνει το μέγιστο επιτρεπόμενο μέγεθος (%(max)s MB)."
+
+#: utilities/validators.py:82
+#, python-format
+msgid "%(name)s: Formato no permitido (%(fmt)s)."
+msgstr "%(name)s: Δεν επιτρέπεται η μορφή (%(fmt)s)."
+
+#: utilities/validators.py:91
+#, python-format
+msgid "%(name)s: La extensión no coincide con el formato real (%(fmt)s)."
+msgstr "%(name)s: Η επέκταση δεν ταιριάζει με την πραγματική μορφή (%(fmt)s)."
+
+#: utilities/validators.py:99
+#, python-format
+msgid "%(name)s: Dimensiones demasiado grandes (%(w)sx%(h)s)."
+msgstr "%(name)s: Διαστάσεις πολύ μεγάλες (%(w)sx%(h)s)."
+
+#: utilities/validators.py:111
+#, python-format
+msgid "%(name)s: Archivo inválido o corrupto."
+msgstr "%(name)s: Μη έγκυρο ή κατεστραμμένο αρχείο."

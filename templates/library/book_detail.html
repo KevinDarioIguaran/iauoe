@@ -1,0 +1,86 @@
+{% extends 'base/base.html' %}
+{% load i18n %}
+
+{% block title %}{{ book.title_es }} - {% trans 'Biblioteca' %}{% endblock %}
+
+{% block content %}
+
+{% include 'partials/library/_library_navbar.html' %}
+
+<div class="max-w-4xl mx-auto m-5">
+
+    <div class="bg-white border border-[#E8E0D0] rounded-xl overflow-hidden mb-6">
+        <div class="bg-[#3D3530] px-6 py-5">
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-xl bg-[#C65D3B] flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-book text-white text-lg"></i>
+                </div>
+                <div class="flex-1 min-w-0">
+                    <h1 class="text-[#F5F1E8] font-bold text-xl leading-tight">{{ book_translation.title }}</h1>
+                    {% if book.catalog %}
+                    <span
+                        class="inline-flex items-center gap-1.5 mt-1 text-[#C65D3B] text-xs font-semibold uppercase tracking-wider">
+                        {{ book.catalog.name }}
+                    </span>
+                    {% endif %}
+                </div>
+                <div class="shrink-0">
+                    <span
+                        class="inline-flex items-center gap-2 bg-[#C65D3B]/20 border border-[#C65D3B]/40 text-[#F5F1E8] text-xs font-bold px-3 py-1.5 rounded-lg">
+                        <i class="fa-solid fa-layer-group"></i>
+                        {{ book_translation.chapter_count }} {% trans 'cap.' %}
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        {% if book_translation.description %}
+        <div class="px-6 py-5 border-b border-[#E8E0D0] bg-[#FDFAF6]">
+            <p class="text-[#5C4A2A] text-sm leading-relaxed">{{ book_translation.description }}</p>
+        </div>
+        {% endif %}
+    </div>
+
+    <div class="bg-white border border-[#E8E0D0] rounded-xl overflow-hidden">
+        <div class="bg-[#F5F1E8] px-6 py-4 border-b border-[#E8E0D0] flex items-center justify-between">
+            <h2 class="text-[#3D3530] font-semibold text-sm flex items-center gap-2">
+                <i class="fa-solid fa-list text-[#C65D3B]"></i>
+                {% trans 'Capítulos' %}
+            </h2>
+        </div>
+
+        <div class="grid grid-cols-4 sm:grid-cols-6 md:grid-cols-8 lg:grid-cols-10 gap-2 p-5">
+            {% for chapter in chapters %}
+            <a href="{% url 'library:chapter_detail' order=book.order chapter_number=chapter.number %}"
+                class="flex items-center justify-center py-3 rounded-lg border-2 border-[#E8E0D0] bg-white text-[#5C4A2A] text-sm font-bold hover:border-[#C65D3B] hover:text-[#C65D3B] hover:bg-[#FDF0EB] transition-all">
+                {{ chapter.number }}
+            </a>
+            {% endfor %}
+        </div>
+    </div>
+
+    <div class="flex items-center gap-3 mt-5">
+        {% if prev_book %}
+        <a href="{% url 'library:book_detail' order=prev_book.order %}"
+            class="flex-1 flex items-center justify-center gap-2 px-4 py-3 bg-white border-2 border-[#E8E0D0] rounded-lg text-[#5C4A2A] text-sm font-medium hover:border-[#C65D3B] hover:text-[#C65D3B] hover:bg-[#FDF0EB] transition-all">
+            <i class="fa-solid fa-book text-xs"></i>
+            <span>{% if prev_trans %}{{ prev_trans.title }}{% else %}{{ prev_book.title_es }}{% endif %}</span>
+        </a>
+        {% else %}
+        <div class="flex-1"></div>
+        {% endif %}
+
+        {% if next_book %}
+        <a href="{% url 'library:book_detail' order=next_book.order %}"
+            class="flex-1 flex items-center justify-center gap-2 px-4 py-3 bg-white border-2 border-[#E8E0D0] rounded-lg text-[#5C4A2A] text-sm font-medium hover:border-[#C65D3B] hover:text-[#C65D3B] hover:bg-[#FDF0EB] transition-all">
+            <span>{% if next_trans %}{{ next_trans.title }}{% else %}{{ next_book.title_es }}{% endif %}</span>
+            <i class="fa-solid fa-book text-xs"></i>
+        </a>
+        {% else %}
+        <div class="flex-1"></div>
+        {% endif %}
+    </div>
+
+</div>
+
+{% endblock %}

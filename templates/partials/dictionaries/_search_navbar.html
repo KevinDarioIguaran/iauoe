@@ -1,0 +1,97 @@
+{% load i18n %}
+<header class="bg-[#F5F1E8] shadow-parchment border-b-4 border-[#C65D3B]">
+    <div class="px-5 sm:px-8 py-4 sm:py-5">
+
+        <form method="get" action="{% url 'dictionaries:strongs_entry_list' %}" id="search-form">
+            <div class="flex items-center gap-4">
+                <div class="flex-1 flex flex-col sm:flex-row gap-3">
+
+                    <div class="relative flex-1">
+                        <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-[#8B7355]"></i>
+                        <input type="text" name="query" value="{{ form.query.value|default:'' }}"
+                            placeholder="{% trans 'Número Strong, lema o transliteración (Ej: H1, Dios, Theos)' %}"
+                            class="w-full pl-12 pr-4 py-3 border-2 border-[#E8E0D0] focus:border-[#C65D3B] focus:outline-none rounded-lg text-sm text-[#2C3E50] placeholder-[#8B7355] transition-colors bg-white"
+                            autocomplete="off"
+                            id="search-input">
+                    </div>
+
+                    <select name="language"
+                        class="px-4 py-3 bg-white border-2 border-[#E8E0D0] focus:border-[#C65D3B] focus:outline-none rounded-lg text-sm text-[#2C3E50] cursor-pointer hover:border-[#C65D3B]/50 transition-colors">
+                        <option value="">{% trans 'Todos los idiomas' %}</option>
+                        {% for value, label in form.language.field.choices %}
+                        {% if value %}
+                        <option value="{{ value }}" {% if form.language.value == value %}selected{% endif %}>
+                            {{ label }}
+                        </option>
+                        {% endif %}
+                        {% endfor %}
+                    </select>
+
+                    <button type="submit"
+                        class="flex flex-row justify-center items-center px-5 py-2 bg-[#C65D3B] text-white rounded-lg hover:bg-[#B54D2B] transition-colors text-sm font-medium gap-2">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <span>{% trans 'Buscar' %}</span>
+                    </button>
+
+                </div>
+            </div>
+        </form>
+
+    </div>
+</header>
+
+<div id="search-suggestions" class="hidden absolute z-50 w-full max-w-2xl bg-white border-2 border-[#E8E0D0] rounded-lg shadow-lg mt-1">
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const searchInput = document.getElementById('search-input');
+    const suggestionsContainer = document.getElementById('search-suggestions');
+    let debounceTimer;
+
+    searchInput.addEventListener('input', function() {
+        const query = this.value.trim();
+        
+        clearTimeout(debounceTimer);
+        
+        if (query.length < 2) {
+            suggestionsContainer.classList.add('hidden');
+            return;
+        }
+
+        debounceTimer = setTimeout(function() {
+            fetch(`/dictionaries/search-suggestions/?q=${encodeURIComponent(query)}`)
+                .then(response => response.json())
+                .then(data => {
+                    if (data.suggestions && data.suggestions.length > 0) {
+                        suggestionsContainer.innerHTML = data.suggestions.map(suggestion => `
+                            <a href="${suggestion.url}" class="block px-4 py-3 hover:bg-[#F5F1E8] border-b border-[#E8E0D0] last:border-b-0 transition-colors">
+                                <div class="flex items-center justify-between">
+                                    <div>
+                                        <span class="font-semibold text-[#2C3E50]">${suggestion.strong_number}</span>
+                                        <span class="ml-2 text-[#8B7355]">${suggestion.language}</span>
+                                    </div>
+                                </div>
+                                <div class="text-sm text-[#5A5048] mt-1">${suggestion.lemma}</div>
+                                ${suggestion.transliteration ? `<div class="text-xs text-[#8B7355] mt-1 italic">${suggestion.transliteration}</div>` : ''}
+                            </a>
+                        `).join('');
+                        suggestionsContainer.classList.remove('hidden');
+                    } else {
+                        suggestionsContainer.classList.add('hidden');
+                    }
+                })
+                .catch(error => {
+                    console.error('Error fetching suggestions:', error);
+                    suggestionsContainer.classList.add('hidden');
+                });
+        }, 300);
+    });
+
+    document.addEventListener('click', function(e) {
+        if (!searchInput.contains(e.target) && !suggestionsContainer.contains(e.target)) {
+            suggestionsContainer.classList.add('hidden');
+        }
+    });
+});
+</script>

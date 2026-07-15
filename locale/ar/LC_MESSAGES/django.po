@@ -1,0 +1,1266 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-05 09:39-0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#: blog/models.py:59
+msgid "Borrador"
+msgstr "مسودة"
+
+#: blog/models.py:60
+msgid "Publicado"
+msgstr "تم النشر"
+
+#: blog/models.py:65
+msgid "Titulo"
+msgstr "مؤهل"
+
+#: blog/models.py:66
+msgid "Ingrese el titulo del articulo"
+msgstr "أدخل عنوان المقال"
+
+#: blog/models.py:71
+msgid "Slug"
+msgstr "سبيكة"
+
+#: blog/models.py:72
+msgid ""
+"Ingrese el slug del articulo (se generará automáticamente si se deja en "
+"blanco(si no sabe como generar el slug, deje este campo en blanco))"
+msgstr ""
+"أدخل سبيكة المقالة (سيتم إنشاؤها تلقائيًا إذا تركت فارغة (إذا كنت لا تعرف "
+"كيفية إنشاء سبيكة ثابتة، فاترك هذا الحقل فارغًا))"
+
+#: blog/models.py:76
+msgid "Resumen"
+msgstr "ملخص"
+
+#: blog/models.py:77
+msgid "Ingrese el resumen del articulo"
+msgstr "أدخل ملخص المقال"
+
+#: blog/models.py:80
+msgid "Contenido"
+msgstr "محتوى"
+
+#: blog/models.py:81
+msgid "Ingrese el contenido del articulo"
+msgstr "أدخل محتوى المقال"
+
+#: blog/models.py:87
+msgid "Categoría"
+msgstr "فئة"
+
+#: blog/models.py:88
+msgid "Seleccione la categoría del articulo"
+msgstr "حدد فئة المقال"
+
+#: blog/models.py:93 templates/blog/article_list.html:73
+msgid "Etiquetas"
+msgstr "العلامات"
+
+#: blog/models.py:94
+msgid "Seleccione las etiquetas del articulo"
+msgstr "حدد علامات المقالة"
+
+#: blog/models.py:99
+msgid "Autor"
+msgstr "مؤلف"
+
+#: blog/models.py:100
+msgid "Seleccione el autor del articulo"
+msgstr "اختر كاتب المقال"
+
+#: blog/models.py:104
+msgid "Imagen destacada"
+msgstr "صورة مميزة"
+
+#: blog/models.py:105
+msgid "Seleccione la imagen destacada del articulo"
+msgstr "اختر الصورة المميزة للمقال"
+
+#: blog/models.py:109
+msgid "Imagen 2"
+msgstr "الصورة 2"
+
+#: blog/models.py:110
+msgid "Seleccione la imagen 2 del articulo"
+msgstr "اختر الصورة 2 من المقال"
+
+#: blog/models.py:114
+msgid "Imagen 3"
+msgstr "الصورة 3"
+
+#: blog/models.py:115
+msgid "Seleccione la imagen 3 del articulo"
+msgstr "اختر الصورة 3 من المقال"
+
+#: blog/models.py:119
+msgid "Archivo PDF"
+msgstr "ملف بي دي اف"
+
+#: blog/models.py:120
+msgid "Seleccione el archivo PDF del articulo"
+msgstr "حدد ملف PDF الخاص بالمقالة"
+
+#: blog/models.py:126
+msgid "Estado"
+msgstr "ولاية"
+
+#: blog/models.py:127
+msgid "Seleccione el estado del articulo(Borrador o Publicado)"
+msgstr "حدد حالة المقالة (مسودة أو منشورة)"
+
+#: blog/models.py:132
+msgid "Visualizaciones"
+msgstr "وجهات النظر"
+
+#: blog/models.py:133
+msgid "Número de veces que se ha visto el articulo"
+msgstr "عدد مرات مشاهدة المقال"
+
+#: blog/models.py:137 blog/models.py:203 dictionaries/models.py:60
+msgid "Creado el"
+msgstr "تم الإنشاء بتاريخ"
+
+#: blog/models.py:138
+msgid "Fecha y hora de creación del articulo"
+msgstr "تاريخ ووقت إنشاء المقال"
+
+#: blog/models.py:142 dictionaries/models.py:61
+msgid "Actualizado el"
+msgstr "تم التحديث بتاريخ"
+
+#: blog/models.py:143
+msgid "Fecha y hora de la última actualización del articulo"
+msgstr "تاريخ ووقت آخر تحديث للمقالة"
+
+#: blog/models.py:148
+msgid "Publicado el"
+msgstr "تم النشر بتاريخ"
+
+#: blog/models.py:149
+msgid "Fecha y hora de publicación del articulo"
+msgstr "تاريخ ووقت نشر المقال"
+
+#: blog/models.py:173
+msgid "Artículo"
+msgstr "شرط"
+
+#: blog/models.py:174
+msgid "Seleccione el artículo al que pertenece el comentario"
+msgstr "حدد المقالة التي ينتمي إليها التعليق"
+
+#: blog/models.py:182 users/models.py:130
+msgid "Usuario"
+msgstr "مستخدم"
+
+#: blog/models.py:183
+msgid "Seleccione el usuario que realiza el comentario"
+msgstr "حدد المستخدم الذي قام بالتعليق"
+
+#: blog/models.py:192
+msgid "Comentario padre"
+msgstr "تعليق الأب"
+
+#: blog/models.py:193
+msgid ""
+"Seleccione el comentario al que responde (dejar en blanco si no es una "
+"respuesta)"
+msgstr "حدد التعليق الذي ترد عليه (اتركه فارغًا في حالة عدم الرد)"
+
+#: blog/models.py:197
+msgid "Contenido del comentario"
+msgstr "محتوى التعليق"
+
+#: blog/models.py:198
+msgid "Ingrese el contenido del comentario"
+msgstr "أدخل محتوى التعليق"
+
+#: blog/models.py:204
+msgid "Fecha y hora de creación del comentario"
+msgstr "تاريخ ووقت إنشاء التعليق"
+
+#: blog/models.py:209
+msgid "Activo"
+msgstr "أصل"
+
+#: blog/models.py:210
+msgid "Indica si el comentario está activo"
+msgstr "يشير إلى ما إذا كان التعليق نشطا"
+
+#: dictionaries/admin.py:34
+msgid "Información Básica"
+msgstr "المعلومات الأساسية"
+
+#: dictionaries/admin.py:37
+msgid "Fuente y Estado"
+msgstr "المصدر والدولة"
+
+#: dictionaries/admin.py:40 dictionaries/models.py:18
+#: dictionaries/models.py:140 dictionaries/models.py:197
+#: dictionaries/models.py:256
+msgid "Metadatos"
+msgstr "البيانات الوصفية"
+
+#: dictionaries/admin.py:56 dictionaries/admin.py:68
+#: dictionaries/models.py:139 dictionaries/models.py:189
+#: library/texts/models.py:192
+msgid "Texto"
+msgstr "نص"
+
+#: dictionaries/models.py:9
+msgid "Raíz"
+msgstr "جذر"
+
+#: dictionaries/models.py:10
+msgid "Lingüística"
+msgstr "اللغويات"
+
+#: dictionaries/models.py:11
+msgid "Desconocida"
+msgstr "مجهول"
+
+#: dictionaries/models.py:15 library/texts/models.py:71
+#: library/texts/models.py:88 users/forms/register.py:10 utilities/models.py:7
+msgid "Nombre"
+msgstr "اسم"
+
+#: dictionaries/models.py:16
+msgid "Versión"
+msgstr "إصدار"
+
+#: dictionaries/models.py:17
+msgid "Importado el"
+msgstr "مستورد على"
+
+#: dictionaries/models.py:21 dictionaries/models.py:54
+msgid "Versión de Fuente"
+msgstr "نسخة الخط"
+
+#: dictionaries/models.py:22
+msgid "Versiones de Fuente"
+msgstr "إصدارات الخطوط"
+
+#: dictionaries/models.py:40
+msgid "Hebreo"
+msgstr "العبرية"
+
+#: dictionaries/models.py:41 library/texts/models.py:17
+msgid "Griego"
+msgstr "اليونانية"
+
+#: dictionaries/models.py:44
+msgid "Número Strong"
+msgstr "رقم القوي"
+
+#: dictionaries/models.py:45
+msgid "Número Strong (Entero)"
+msgstr "رقم القوي (عدد صحيح)"
+
+#: dictionaries/models.py:46 library/texts/models.py:65
+#: library/texts/models.py:120 library/texts/models.py:158
+#: library/texts/models.py:191 templates/partials/_sidebar.html:88
+#: utilities/models.py:11
+msgid "Idioma"
+msgstr "لغة"
+
+#: dictionaries/models.py:47
+msgid "Lema"
+msgstr "شعار"
+
+#: dictionaries/models.py:48
+msgid "Transliteración"
+msgstr "الترجمة الصوتية"
+
+#: dictionaries/models.py:49
+msgid "Pronunciación"
+msgstr "نطق"
+
+#: dictionaries/models.py:56
+msgid "Está Activo"
+msgstr "نشط"
+
+#: dictionaries/models.py:57
+msgid "Válido Desde"
+msgstr "صالح من"
+
+#: dictionaries/models.py:58
+msgid "Válido Hasta"
+msgstr "صالحة حتى"
+
+#: dictionaries/models.py:59
+msgid "Datos Adicionales"
+msgstr "بيانات إضافية"
+
+#: dictionaries/models.py:64
+msgid "Entrada Strong"
+msgstr "دخول قوي"
+
+#: dictionaries/models.py:65
+msgid "Entradas Strong"
+msgstr "تذاكر قوية"
+
+#: dictionaries/models.py:111
+msgid "El número Strong debe contener al menos un dígito."
+msgstr "يجب أن يحتوي الرقم القوي على رقم واحد على الأقل."
+
+#: dictionaries/models.py:123
+msgid "Ya existe una entrada activa con este número Strong e idioma."
+msgstr "يوجد بالفعل إدخال نشط بهذا الرقم القوي واللغة القوية."
+
+#: dictionaries/models.py:136 dictionaries/models.py:179
+msgid "Entrada"
+msgstr "مدخل"
+
+#: dictionaries/models.py:138
+msgid "Fuente"
+msgstr "نافورة"
+
+#: dictionaries/models.py:143
+msgid "Definición"
+msgstr "تعريف"
+
+#: dictionaries/models.py:144
+msgid "Definiciones"
+msgstr "التعاريف"
+
+#: dictionaries/models.py:187
+msgid "Entrada Relacionada"
+msgstr "الدخول ذات الصلة"
+
+#: dictionaries/models.py:195
+msgid "Tipo"
+msgstr "رجل"
+
+#: dictionaries/models.py:200
+msgid "Derivación"
+msgstr "الاشتقاق"
+
+#: dictionaries/models.py:201
+msgid "Derivaciones"
+msgstr "الاشتقاقات"
+
+#: dictionaries/models.py:228
+msgid "Una derivación debe tener un texto no vacío o una entrada relacionada."
+msgstr "يجب أن يحتوي الاشتقاق على نص غير فارغ أو إدخال ذي صلة."
+
+#: dictionaries/models.py:246
+msgid "Entrada Origen"
+msgstr "دخول الأصل"
+
+#: dictionaries/models.py:252
+msgid "Entrada Destino"
+msgstr "دخول الوجهة"
+
+#: dictionaries/models.py:254
+msgid "Tipo de Relación"
+msgstr "نوع العلاقة"
+
+#: dictionaries/models.py:255
+msgid "Es Simétrica"
+msgstr "إنه متماثل"
+
+#: dictionaries/models.py:259
+msgid "Relación Léxica"
+msgstr "العلاقة المعجمية"
+
+#: dictionaries/models.py:260
+msgid "Relaciones Léxicas"
+msgstr "العلاقات المعجمية"
+
+#: dictionaries/models.py:281
+msgid "El tipo de relación no debe estar vacío ni contener solo espacios."
+msgstr "يجب ألا يكون نوع العلاقة فارغًا أو يحتوي على مسافات فقط."
+
+#: library/texts/models.py:10
+msgid "Hebreo bíblico"
+msgstr "العبرية الكتاب المقدس"
+
+#: library/texts/models.py:11
+msgid "Forma original en hebreo antiguo"
+msgstr "الشكل الأصلي باللغة العبرية القديمة"
+
+#: library/texts/models.py:18
+msgid "Forma en griego koiné o Septuaginta"
+msgstr "النموذج باللغة الكوينية اليونانية أو السبعينية"
+
+#: library/texts/models.py:24
+msgid "Arameo"
+msgstr "الآرامية"
+
+#: library/texts/models.py:25
+msgid "Arameo bíblico (también llamado arameo imperial tardío)"
+msgstr "الآرامية الكتابية (وتسمى أيضًا الآرامية الإمبراطورية المتأخرة)"
+
+#: library/texts/models.py:31
+msgid "Fenicio"
+msgstr "فينيقي"
+
+#: library/texts/models.py:32
+msgid "Forma comparativa semítica reconstruida (si existe)"
+msgstr "نموذج مقارن سامي مُعاد بناؤه (إن وجد)"
+
+#: library/texts/models.py:36 library/texts/models.py:89
+#: library/texts/models.py:122
+msgid "Descripción"
+msgstr "وصف"
+
+#: library/texts/models.py:37
+msgid ""
+"Describa quién fue este personaje en las Escrituras (no incluya el nombre)"
+msgstr "صف من كانت هذه الشخصية في الكتب المقدسة (لا تذكر الاسم)"
+
+#: library/texts/models.py:41
+msgid "Significado"
+msgstr "معنى"
+
+#: library/texts/models.py:42
+msgid "Significado del nombre en español (no incluya el nombre)"
+msgstr "معنى الاسم بالإسبانية (لا تذكر الاسم)"
+
+#: library/texts/models.py:45 library/texts/models.py:58
+msgid "Personaje"
+msgstr "شخصية"
+
+#: library/texts/models.py:46
+msgid "Personajes"
+msgstr "الشخصيات"
+
+#: library/texts/models.py:59
+msgid "Personaje al que pertenece la traducción"
+msgstr "الشخصية التي تنتمي إليها الترجمة"
+
+#: library/texts/models.py:66
+msgid "Idioma de la traducción"
+msgstr "لغة الترجمة"
+
+#: library/texts/models.py:72
+msgid "Nombre del personaje en este idioma"
+msgstr "اسم الشخصية في هذه اللغة"
+
+#: library/texts/models.py:76
+msgid "Traducción de personaje"
+msgstr "ترجمة الشخصيات"
+
+#: library/texts/models.py:77
+msgid "Traducciones de personajes"
+msgstr "ترجمات الشخصيات"
+
+#: library/texts/models.py:92 library/texts/models.py:103
+msgid "Catálogo"
+msgstr "كتالوج"
+
+#: library/texts/models.py:93
+msgid "Catálogos"
+msgstr "الكتالوجات"
+
+#: library/texts/models.py:101
+msgid "Título en Español"
+msgstr "العنوان باللغة الاسبانية"
+
+#: library/texts/models.py:104
+msgid "Orden"
+msgstr "طلب"
+
+#: library/texts/models.py:108 library/texts/models.py:118
+#: library/texts/models.py:140
+msgid "Libro"
+msgstr "كتاب"
+
+#: library/texts/models.py:109
+msgid "Libros"
+msgstr "كتب"
+
+#: library/texts/models.py:121 library/texts/models.py:159
+msgid "Título"
+msgstr "مؤهل"
+
+#: library/texts/models.py:123 library/texts/models.py:145
+#: templates/library/book_detail.html:48
+msgid "Capítulos"
+msgstr "فصول"
+
+#: library/texts/models.py:125
+msgid "Traducción del libro"
+msgstr "ترجمة الكتاب"
+
+#: library/texts/models.py:126
+msgid "Traducciones de los libros"
+msgstr "ترجمات الكتب"
+
+#: library/texts/models.py:141
+msgid "Número"
+msgstr "رقم"
+
+#: library/texts/models.py:144 library/texts/models.py:156
+#: library/texts/models.py:173 templates/library/chapter_detail.html:23
+#: templates/library/chapter_detail.html:62
+#: templates/library/chapter_detail.html:76 templates/library/search.html:90
+msgid "Capítulo"
+msgstr "الفصل"
+
+#: library/texts/models.py:162
+msgid "Traducción del capítulo"
+msgstr "ترجمة الفصل"
+
+#: library/texts/models.py:163
+msgid "Traducciones de los capítulos"
+msgstr "ترجمات الفصل"
+
+#: library/texts/models.py:174
+msgid "Versículo"
+msgstr "الآية"
+
+#: library/texts/models.py:177 library/texts/models.py:189
+msgid "Verso"
+msgstr "الآية"
+
+#: library/texts/models.py:178
+msgid "Versos"
+msgstr "آيات"
+
+#: library/texts/models.py:195
+msgid "Traducción del verso"
+msgstr "ترجمة الآية"
+
+#: library/texts/models.py:196
+msgid "Traducciones de los versos"
+msgstr "ترجمات الآيات"
+
+#: templates/account/base_login.html:9
+msgid "Autenticación"
+msgstr "المصادقة"
+
+#: templates/account/base_login.html:39
+msgid "Enviar"
+msgstr "يرسل"
+
+#: templates/account/login.html:18 templates/account/register.html:37
+#: users/forms/login.py:6
+msgid "Correo Electrónico"
+msgstr "بريد إلكتروني"
+
+#: templates/account/login.html:22 templates/account/register.html:41
+msgid "tu.correo@proveedor.com"
+msgstr "your.mail@provider.com"
+
+#: templates/account/login.html:29 templates/account/profile.html:85
+#: templates/account/register.html:49 users/forms/change_email.py:20
+#: users/forms/change_email.py:22 users/forms/delete_account.py:25
+#: users/forms/login.py:7 users/forms/register.py:12
+msgid "Contraseña"
+msgstr "كلمة المرور"
+
+#: templates/account/login.html:41 users/forms/login.py:8
+msgid "Recuérdame"
+msgstr "تذكرنى"
+
+#: templates/account/login.html:54
+msgid "Cancelar"
+msgstr "يلغي"
+
+#: templates/account/login.html:58
+msgid "Iniciar Sesión"
+msgstr "تسجيل الدخول"
+
+#: templates/account/login.html:70
+msgid "¿Olvidaste tu contraseña?"
+msgstr "نسيت كلمة السر؟"
+
+#: templates/account/login.html:74
+msgid "¿No tienes cuenta?"
+msgstr "ليس لديك حساب؟"
+
+#: templates/account/login.html:77 templates/account/register.html:80
+msgid "Crear cuenta"
+msgstr "إنشاء حساب"
+
+#: templates/account/profile.html:5
+msgid "Perfil de Usuario"
+msgstr "ملف تعريف المستخدم"
+
+#: templates/account/profile.html:24
+msgid "Tu perfil"
+msgstr "ملفك الشخصي"
+
+#: templates/account/profile.html:25
+msgid "Privacidad"
+msgstr "خصوصية"
+
+#: templates/account/profile.html:34
+msgid " Cambiar foto de perfil"
+msgstr "تغيير الصورة الشخصية"
+
+#: templates/account/profile.html:40
+msgid "Información de perfil"
+msgstr "معلومات الملف الشخصي"
+
+#: templates/account/profile.html:43
+msgid "Nombre de usuario"
+msgstr "اسم المستخدم"
+
+#: templates/account/profile.html:49
+msgid " Cambiar nombre de usuario"
+msgstr "تغيير اسم المستخدم"
+
+#: templates/account/profile.html:52 templates/account/profile.html:65
+#: templates/account/profile.html:79 templates/account/profile.html:92
+msgid "Editar"
+msgstr "يحرر"
+
+#: templates/account/profile.html:57 users/forms/change_bio.py:17
+#: users/models.py:119
+msgid "Biografía"
+msgstr "سيرة"
+
+#: templates/account/profile.html:62
+msgid " Cambiar biografía"
+msgstr "تغيير السيرة الذاتية"
+
+#: templates/account/profile.html:71 users/forms/register.py:9
+msgid "Correo electrónico"
+msgstr "بريد إلكتروني"
+
+#: templates/account/profile.html:76
+msgid " Cambiar correo electrónico"
+msgstr "تغيير البريد الإلكتروني"
+
+#: templates/account/profile.html:90
+msgid " Cambiar contraseña"
+msgstr "تغيير كلمة المرور"
+
+#: templates/account/profile.html:102
+msgid "Zona peligrosa"
+msgstr "منطقة خطيرة"
+
+#: templates/account/profile.html:107 templates/account/profile.html:112
+msgid "Cerrar sesión"
+msgstr "تسجيل الخروج"
+
+#: templates/account/profile.html:118
+msgid "Desactivar cuenta"
+msgstr "تعطيل الحساب"
+
+#: templates/account/profile.html:122
+msgid " Desactivar cuenta"
+msgstr "تعطيل الحساب"
+
+#: templates/account/profile.html:124
+msgid "Desactivar"
+msgstr "إلغاء التنشيط"
+
+#: templates/account/profile.html:130
+msgid "Eliminar cuenta"
+msgstr "حذف الحساب"
+
+#: templates/account/profile.html:134
+msgid " Eliminar cuenta"
+msgstr "حذف الحساب"
+
+#: templates/account/profile.html:136
+msgid "Eliminar"
+msgstr "اِسْتَبْعَد"
+
+#: templates/account/register.html:4
+msgid "Registro de Cuenta"
+msgstr "تسجيل الحساب"
+
+#: templates/account/register.html:14 users/forms/change_name.py:14
+#: users/forms/change_name.py:16 users/models.py:49
+msgid "Primer nombre"
+msgstr "الاسم الأول"
+
+#: templates/account/register.html:18
+msgid "Tu primer nombre"
+msgstr "اسمك الأول"
+
+#: templates/account/register.html:25 users/forms/register.py:11
+msgid "Apellido"
+msgstr "اسم العائلة"
+
+#: templates/account/register.html:29
+msgid "Tu apellido"
+msgstr "اسمك الأخير"
+
+#: templates/account/register.html:59 users/forms/register.py:13
+msgid "Confirmar contraseña"
+msgstr "تأكيد كلمة المرور"
+
+#: templates/account/register.html:88
+msgid "¿Ya tienes cuenta?"
+msgstr "هل لديك حساب بالفعل؟"
+
+#: templates/account/register.html:92
+msgid "Iniciar sesión"
+msgstr "تسجيل الدخول"
+
+#: templates/base/base.html:27
+msgid "Toggle sidebar"
+msgstr "تبديل الشريط الجانبي"
+
+#: templates/blog/article_list.html:12
+msgid "Explorar Artículos"
+msgstr "تصفح المقالات"
+
+#: templates/blog/article_list.html:16
+msgid "Inicio"
+msgstr "يبدأ"
+
+#: templates/blog/article_list.html:24
+#: templates/partials/library/_library_navbar.html:30
+msgid "Buscar"
+msgstr "بحث"
+
+#: templates/blog/article_list.html:29
+msgid "Buscar artículos..."
+msgstr "بحث في المقالات..."
+
+#: templates/blog/article_list.html:46
+msgid "Categorías"
+msgstr "فئات"
+
+#: templates/blog/article_list.html:52
+msgid "Todas"
+msgstr "الجميع"
+
+#: templates/blog/article_list.html:65
+msgid "Sin categorías."
+msgstr "لا توجد فئات."
+
+#: templates/blog/article_list.html:91
+msgid "Filtrando por:"
+msgstr "التصفية حسب:"
+
+#: templates/blog/article_list.html:173
+#: templates/partials/blog/_article_cards.html:49
+#: templates/partials/blog/_hero_article.html:63
+msgid "Leer"
+msgstr "يقرأ"
+
+#: templates/blog/article_list.html:181
+msgid "No se encontraron artículos."
+msgstr "لم يتم العثور على أي عناصر."
+
+#: templates/count/index.html:13
+msgid "Conteo"
+msgstr "عدد"
+
+#: templates/count/index.html:20
+msgid "vs. Gregoriano"
+msgstr "مقابل الغريغوري"
+
+#: templates/count/index.html:25
+msgid "Descargar PDF"
+msgstr "تحميل قوات الدفاع الشعبي"
+
+#: templates/count/index.html:41
+msgid "No hay calendario disponible"
+msgstr "لا يوجد تقويم متاح"
+
+#: templates/count/index.html:44
+msgid "El calendario aún no ha sido generado para este año"
+msgstr "لم يتم إنشاء التقويم لهذا العام بعد"
+
+#: templates/library/book_detail.html:4 templates/library/index.html:5
+#: templates/partials/_sidebar.html:25
+msgid "Biblioteca"
+msgstr "مكتبة"
+
+#: templates/library/book_detail.html:31
+msgid "cap."
+msgstr "الفصل."
+
+#: templates/library/chapter_detail.html:31
+msgid "versos"
+msgstr "الآيات"
+
+#: templates/library/search.html:3
+msgid "Búsqueda - Biblioteca"
+msgstr "بحث - المكتبة"
+
+#: templates/library/search.html:18
+msgid "Resultados para"
+msgstr "نتائج ل"
+
+#: templates/library/search.html:48
+msgid "Sin resultados"
+msgstr "لا توجد نتائج"
+
+#: templates/library/search.html:50
+msgid "No hay coincidencias para"
+msgstr "لا توجد مباريات ل"
+
+#: templates/library/search.html:53
+msgid "Verifica la ortografía o prueba con otra referencia."
+msgstr "تحقق من كتابتك الإملائية أو حاول استخدام مرجع آخر."
+
+#: templates/library/search.html:65
+msgid "Consejos de búsqueda"
+msgstr "نصائح البحث"
+
+#: templates/library/search.html:75
+msgid "Libro completo"
+msgstr "كتاب كامل"
+
+#: templates/library/search.html:77 templates/library/search.html:92
+#: templates/library/search.html:107
+msgid "Escribe"
+msgstr "يكتب"
+
+#: templates/library/search.html:105
+msgid "Versículo específico"
+msgstr "آية محددة"
+
+#: templates/partials/_footer.html:7
+msgid "De libre uso"
+msgstr "مجاني للاستخدام"
+
+#: templates/partials/_footer.html:11
+msgid "Códex"
+msgstr "الدستور الغذائي"
+
+#: templates/partials/_footer.html:12
+msgid "Targum"
+msgstr "تارغوم"
+
+#: templates/partials/_footer.html:13
+msgid "Biblia"
+msgstr "الكتاب المقدس"
+
+#: templates/partials/_footer.html:14
+msgid "Blog"
+msgstr "مدونة"
+
+#: templates/partials/_sidebar.html:34
+msgid "Diccionario"
+msgstr "قاموس"
+
+#: templates/partials/_sidebar.html:43
+msgid "Estudiar"
+msgstr "يذاكر"
+
+#: templates/partials/_sidebar.html:52
+#: templates/partials/blog/_hero_article.html:7
+msgid "Blog & Noticias"
+msgstr "المدونة والأخبار"
+
+#: templates/partials/_sidebar.html:61
+msgid "Calendario"
+msgstr "تقويم"
+
+#: templates/partials/_sidebar.html:70
+msgid "Arqueología"
+msgstr "علم الآثار"
+
+#: templates/partials/_sidebar.html:79
+msgid "Mi cuenta"
+msgstr "حسابي"
+
+#: templates/partials/blog/_article_cards.html:57
+msgid "No hay artículos adicionales para mostrar."
+msgstr "لا توجد عناصر إضافية لعرضها."
+
+#: templates/partials/blog/_hero_article.html:11
+msgid "Ver todos"
+msgstr "شاهد الكل"
+
+#: templates/partials/blog/_hero_article.html:73
+msgid "No hay artículos publicados"
+msgstr "لا توجد مقالات منشورة"
+
+#: templates/partials/blog/_hero_article.html:74
+msgid "Vuelve pronto para descubrir nuevos hallazgos."
+msgstr "التحقق مرة أخرى قريبا للاكتشافات الجديدة."
+
+#: templates/partials/blog/_news_list.html:5
+msgid "Últimas Noticias"
+msgstr "آخر الأخبار"
+
+#: templates/partials/blog/_news_list.html:38
+msgid "No hay noticias recientes."
+msgstr "لا توجد أخبار حديثة."
+
+#: templates/partials/library/_book_list.html:6
+msgid "Todos"
+msgstr "الجميع"
+
+#: templates/partials/library/_library_navbar.html:12
+msgid "Libro, capítulo:verso (Ej: Génesis 1:1)"
+msgstr "الكتاب، الفصل: الآية (مثال: تكوين 1: 1)"
+
+#: templates/partials/library/_library_navbar.html:19
+msgid "Todos los catálogos"
+msgstr "جميع الكتالوجات"
+
+#: templates/partials/library/_library_navbar.html:41
+msgid "Lista de Libros"
+msgstr "قائمة الكتب"
+
+#: users/admin.py:10
+msgid "Aplicación"
+msgstr "طلب"
+
+#: users/forms/Change_profile_photo_privacy.py:7
+msgid "Pública"
+msgstr "عام"
+
+#: users/forms/Change_profile_photo_privacy.py:8
+msgid "Privada"
+msgstr "خاص"
+
+#: users/forms/Change_profile_photo_privacy.py:15
+msgid "Privacidad de la foto de perfil"
+msgstr "خصوصية الصورة الشخصية"
+
+#: users/forms/change_bio.py:15
+msgid "Escribe tu biografía aquí..."
+msgstr "أكتب سيرتك الذاتية هنا..."
+
+#: users/forms/change_bio.py:18
+msgid "La biografía debe tener al menos 5 caracteres."
+msgstr "يجب أن تتكون السيرة الذاتية من 5 أحرف على الأقل."
+
+#: users/forms/change_email.py:13
+msgid "nuevo@email.com"
+msgstr "new@email.com"
+
+#: users/forms/change_email.py:15
+msgid "Nuevo correo electrónico"
+msgstr "البريد الإلكتروني الجديد"
+
+#: users/forms/change_email.py:24
+msgid "Debes confirmar tu contraseña para cambiar tu correo."
+msgstr "يجب عليك تأكيد كلمة المرور الخاصة بك لتغيير بريدك الإلكتروني."
+
+#: users/forms/change_email.py:36
+msgid "Este es tu correo actual. Usa uno diferente."
+msgstr "هذا هو بريدك الإلكتروني الحالي. استخدم واحدة مختلفة."
+
+#: users/forms/change_email.py:41 users/models.py:43
+msgid "Este correo electrónico ya está registrado."
+msgstr "عنوان البريد الإلكترونى هذا مسجل بالفعل."
+
+#: users/forms/change_email.py:50
+msgid "La contraseña es obligatoria."
+msgstr "كلمة المرور مطلوبة."
+
+#: users/forms/change_email.py:53
+msgid "La contraseña es incorrecta."
+msgstr "كلمة المرور غير صحيحة."
+
+#: users/forms/change_name.py:18 users/models.py:52
+msgid "El primer nombre debe tener al menos 2 caracteres."
+msgstr "يجب أن يتكون الاسم الأول من حرفين على الأقل."
+
+#: users/forms/change_name.py:21
+msgid "El primer nombre solo debe contener letras, espacios y guiones."
+msgstr "يجب أن يحتوي الاسم الأول على أحرف ومسافات وواصلات فقط."
+
+#: users/forms/change_name.py:30 users/forms/change_name.py:32
+#: users/models.py:59
+msgid "Primer apellido"
+msgstr "اللقب الأول"
+
+#: users/forms/change_name.py:34
+msgid "El apellido debe tener al menos 2 caracteres."
+msgstr "يجب أن يتكون الاسم الأخير من حرفين على الأقل."
+
+#: users/forms/change_name.py:37
+msgid "El apellido solo debe contener letras, espacios y guiones."
+msgstr "يجب أن يحتوي الاسم الأخير على أحرف ومسافات وواصلات فقط."
+
+#: users/forms/change_password.py:13 users/forms/change_password.py:15
+msgid "Contraseña actual"
+msgstr "كلمة المرور الحالية"
+
+#: users/forms/change_password.py:21 users/forms/change_password.py:23
+msgid "Nueva contraseña"
+msgstr "كلمة المرور الجديدة"
+
+#: users/forms/change_password.py:25
+msgid "Mínimo 8 caracteres, debe incluir mayúscula, minúscula y número."
+msgstr "الحد الأدنى 8 أحرف، ويجب أن تتضمن أحرفًا كبيرة وصغيرة ورقمًا."
+
+#: users/forms/change_password.py:30
+msgid "Confirma tu nueva contraseña"
+msgstr "قم بتأكيد كلمة المرور الجديدة"
+
+#: users/forms/change_password.py:32
+msgid "Confirmar nueva contraseña"
+msgstr "تأكيد كلمة المرور الجديدة"
+
+#: users/forms/change_password.py:44
+msgid "La contraseña actual es incorrecta."
+msgstr "كلمة المرور الحالية غير صحيحة."
+
+#: users/forms/change_password.py:53
+msgid "La nueva contraseña es igual a la actual."
+msgstr "كلمة المرور الجديدة هي نفس كلمة المرور الحالية."
+
+#: users/forms/change_password.py:60
+msgid "La contraseña no cumple los requisitos de seguridad."
+msgstr "كلمة المرور لا تلبي متطلبات الأمان."
+
+#: users/forms/change_password.py:70
+msgid "Debes confirmar la nueva contraseña."
+msgstr "يجب عليك تأكيد كلمة المرور الجديدة."
+
+#: users/forms/change_password.py:73
+msgid "Las contraseñas no coinciden."
+msgstr "كلمات المرور غير متطابقة."
+
+#: users/forms/change_profile_photo.py:15
+msgid "Foto de perfil"
+msgstr "صورة الملف الشخصي"
+
+#: users/forms/deactivate_account.py:10
+msgid "Escribe DESACTIVAR para confirmar"
+msgstr "اكتب إلغاء التنشيط للتأكيد"
+
+#: users/forms/deactivate_account.py:12 users/forms/delete_account.py:12
+msgid "Confirmación"
+msgstr "تأكيد"
+
+#: users/forms/deactivate_account.py:13
+msgid ""
+"Tu cuenta será desactivada pero podrás reactivarla después. Escribe "
+"\"DESACTIVAR\" para confirmar."
+msgstr ""
+"سيتم إلغاء تنشيط حسابك ولكن يمكنك إعادة تنشيطه لاحقًا. اكتب \"إلغاء "
+"التنشيط\" للتأكيد."
+
+#: users/forms/deactivate_account.py:16
+msgid "Debes escribir exactamente \"DESACTIVAR\" para confirmar."
+msgstr "يجب عليك كتابة \"DEACTIVATE\" بالضبط للتأكيد."
+
+#: users/forms/delete_account.py:10
+msgid "Escribe ELIMINAR CUENTA para confirmar"
+msgstr "اكتب حذف الحساب للتأكيد"
+
+#: users/forms/delete_account.py:13
+msgid "Esta acción es irreversible. Escribe \"ELIMINAR CUENTA\" para confirmar."
+msgstr "هذا الإجراء لا رجعة فيه. اكتب \"حذف الحساب\" للتأكيد."
+
+#: users/forms/delete_account.py:16
+msgid "Debes escribir exactamente \"ELIMINAR CUENTA\" para confirmar."
+msgstr "يجب عليك كتابة \"حذف الحساب\" بالضبط للتأكيد."
+
+#: users/forms/delete_account.py:23
+msgid "Ingresa tu contraseña para confirmar"
+msgstr "أدخل كلمة المرور الخاصة بك للتأكيد"
+
+#: users/forms/delete_account.py:39
+msgid "Contraseña incorrecta."
+msgstr "كلمة مرور غير صحيحة."
+
+#: users/forms/login.py:27
+msgid "Credenciales inválidas"
+msgstr "بيانات اعتماد غير صالحة"
+
+#: users/forms/register.py:18
+msgid "Este correo ya está registrado"
+msgstr "عنوان البريد الإلكترونى هذا مسجل بالفعل"
+
+#: users/forms/register.py:24
+msgid "El nombre debe tener al menos 2 caracteres"
+msgstr "يجب أن يتكون الاسم من حرفين على الأقل"
+
+#: users/forms/register.py:30
+msgid "El apellido debe tener al menos 2 caracteres"
+msgstr "يجب أن يتكون الاسم الأخير من حرفين على الأقل"
+
+#: users/forms/register.py:38
+msgid "Las contraseñas no coinciden"
+msgstr "كلمات المرور غير متطابقة"
+
+#: users/models.py:15
+msgid "El usuario debe tener un correo electrónico."
+msgstr "يجب أن يكون لدى المستخدم بريد إلكتروني."
+
+#: users/models.py:29
+msgid "El superusuario debe tener is_staff=True."
+msgstr "يجب أن يكون لدى المستخدم المتميز is_staff=True."
+
+#: users/models.py:31
+msgid "El superusuario debe tener is_superuser=True."
+msgstr "يجب أن يكون لدى المستخدم المتميز is_superuser=True."
+
+#: users/models.py:37
+msgid "ID"
+msgstr "بطاقة تعريف"
+
+#: users/models.py:37
+msgid "ID del usuario"
+msgstr "معرف المستخدم"
+
+#: users/models.py:50
+msgid "Primer nombre del usuario."
+msgstr "الاسم الأول للمستخدم."
+
+#: users/models.py:60
+msgid "Primer apellido del usuario."
+msgstr "الاسم الأخير للمستخدم."
+
+#: users/models.py:62
+msgid "El primer apellido debe tener al menos 2 caracteres."
+msgstr "يجب أن يتكون الاسم الأخير من حرفين على الأقل."
+
+#: users/models.py:73
+msgid ""
+"El número de teléfono debe ser en el formato: '+999999999'. Hasta 15 dígitos"
+" permitidos."
+msgstr ""
+"يجب أن يكون رقم الهاتف بالتنسيق: \"+999999999\". مسموح بما يصل إلى 15 رقمًا."
+
+#: users/models.py:76
+msgid "Número de teléfono en formato internacional."
+msgstr "رقم الهاتف بالصيغة الدولية."
+
+#: users/models.py:83
+msgid "Imagen de perfil"
+msgstr "صورة الملف الشخصي"
+
+#: users/models.py:84
+msgid "Imagen de perfil del usuario."
+msgstr "صورة الملف الشخصي للمستخدم."
+
+#: users/models.py:89
+msgid "¿Imagen de perfil pública?"
+msgstr "الصورة الشخصية العامة؟"
+
+#: users/models.py:90
+msgid "Determina si la imagen de perfil es visible para otros usuarios."
+msgstr "يحدد ما إذا كانت صورة الملف الشخصي مرئية للمستخدمين الآخرين."
+
+#: users/models.py:93
+msgid "¿Cuenta verificada?"
+msgstr "حساب مؤكد؟"
+
+#: users/models.py:95
+msgid "¿Activo?"
+msgstr "أصل؟"
+
+#: users/models.py:96
+msgid "¿Es staff?"
+msgstr "هل هو الموظفين؟"
+
+#: users/models.py:100
+msgid "groups"
+msgstr "المجموعات"
+
+#: users/models.py:102
+msgid "The groups this user belongs to."
+msgstr "المجموعات التي ينتمي إليها هذا المستخدم."
+
+#: users/models.py:109
+msgid "user permissions"
+msgstr "أذونات المستخدم"
+
+#: users/models.py:111
+msgid "Specific permissions for this user."
+msgstr "أذونات محددة لهذا المستخدم."
+
+#: users/models.py:120
+msgid "Una breve descripción sobre el usuario."
+msgstr "وصف موجز عن المستخدم."
+
+#: users/models.py:131
+msgid "Usuarios"
+msgstr "المستخدمين"
+
+#: users/models.py:153
+msgid "Usuario pendiente"
+msgstr "في انتظار المستخدم"
+
+#: users/models.py:154
+msgid "Usuarios pendientes"
+msgstr "في انتظار المستخدمين"
+
+#: users/models.py:202
+msgid "Código de cambio de correo electrónico"
+msgstr "رمز تغيير البريد الإلكتروني"
+
+#: users/models.py:203
+msgid "Códigos de cambio de correo electrónico"
+msgstr "رموز تغيير البريد الإلكتروني"
+
+#: users/tasks.py:129
+msgid "Confirm your new email address"
+msgstr "قم بتأكيد عنوان بريدك الإلكتروني الجديد"
+
+#: users/views.py:112 users/views.py:118 users/views.py:126 users/views.py:133
+#: users/views.py:150
+msgid "The link is not valid or has already been used."
+msgstr "الرابط غير صالح أو تم استخدامه بالفعل."
+
+#: utilities/models.py:6 utilities/models.py:9
+msgid "Código"
+msgstr "شفرة"
+
+#: utilities/models.py:8
+msgid "RTL"
+msgstr "من اليمين إلى اليسار"
+
+#: utilities/models.py:12
+msgid "Idiomas"
+msgstr "اللغات"
+
+#: utilities/validators.py:40
+msgid "Archivo no válido."
+msgstr "ملف غير صالح."
+
+#: utilities/validators.py:44
+#, python-format
+msgid "%(name)s: Tipo de archivo no permitido."
+msgstr "%(name)s: نوع الملف غير مسموح به."
+
+#: utilities/validators.py:49
+#, python-format
+msgid "%(name)s: El archivo no tiene extensión."
+msgstr "%(name)s: الملف ليس له امتداد."
+
+#: utilities/validators.py:56
+#, python-format
+msgid "%(name)s: Extensión no permitida (%(exts)s)."
+msgstr "%(name)s: الامتداد غير مسموح به (%(exts)s)."
+
+#: utilities/validators.py:64
+#, python-format
+msgid "%(name)s: Excede el tamaño máximo permitido (%(max)s MB)."
+msgstr "%(name)s: يتجاوز الحد الأقصى للحجم المسموح به (%(max)s ميغابايت)."
+
+#: utilities/validators.py:82
+#, python-format
+msgid "%(name)s: Formato no permitido (%(fmt)s)."
+msgstr "%(name)s: التنسيق غير مسموح به (%(fmt)s)."
+
+#: utilities/validators.py:91
+#, python-format
+msgid "%(name)s: La extensión no coincide con el formato real (%(fmt)s)."
+msgstr "%(name)s: الامتداد لا يتطابق مع التنسيق الفعلي (%(fmt)s)."
+
+#: utilities/validators.py:99
+#, python-format
+msgid "%(name)s: Dimensiones demasiado grandes (%(w)sx%(h)s)."
+msgstr "%(name)s: الأبعاد كبيرة جدًا (%(w)sx%(h)s)."
+
+#: utilities/validators.py:111
+#, python-format
+msgid "%(name)s: Archivo inválido o corrupto."
+msgstr "%(name)s: ملف غير صالح أو تالف."

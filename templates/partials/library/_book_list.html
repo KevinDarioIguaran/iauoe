@@ -1,0 +1,27 @@
+{% load i18n %}
+<div class="flex gap-2 flex-wrap mb-3" id="catalog-tabs">
+    <button type="button" onclick="filterCatalog(null)"
+        class="catalog-tab active-tab px-3 py-1.5 rounded-full text-xs font-medium border-2 border-[#C65D3B] bg-[#C65D3B] text-white transition-all"
+        data-catalog="all">
+        {% trans 'Todos'%}
+    </button>
+    {% for cat in catalogs %}
+    <button type="button" onclick="filterCatalog('{{ cat.id }}')"
+        class="catalog-tab px-3 py-1.5 rounded-full text-xs font-medium border-2 border-[#E8E0D0] text-[#8B7355] hover:border-[#C65D3B] transition-all"
+        data-catalog="{{ cat.id }}">
+        {{ cat.name }}
+    </button>
+    {% endfor %}
+</div>
+
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-2" id="books-grid">
+    {% for cat in catalogs %}
+    {% for book in cat.translated_books %}
+    <a href="{% url 'library:book_detail' order=book.order %}"
+        class="book-chip text-left px-3 py-2 rounded-lg border-2 border-[#E8E0D0] bg-white text-[#5C4A2A] text-xs hover:border-[#C65D3B] hover:text-[#C65D3B] hover:bg-[#FDF0EB] transition-all truncate"
+        data-catalog="{{ cat.id }}">
+        {{ book.user_translation.0.title }}
+    </a>
+    {% endfor %}
+    {% endfor %}
+</div>

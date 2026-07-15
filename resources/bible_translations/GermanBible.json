@@ -1,0 +1,338 @@
+{
+  "language": "German",
+  "code": "de",
+  "rtl": false,
+  "country_code": "de",
+  "book-details": [
+    {
+      "id": 1,
+      "title": "Genesis",
+      "description": "Erzählt die Ursprünge des Universums und der Menschheit, einschließlich der Schöpfung, des Sündenfalls, der Flut und der Zerstreuung der Nationen. Fortsetzung der Geschichte der Patriarchen Abraham, Isaak, Jakob und Josef, die den Beginn des göttlichen Bundes und die Gründung des israelischen Volkes in Ägypten zeigt."
+    },
+    {
+      "id": 2,
+      "title": "Exodus",
+      "description": "Erzählt von der Unterdrückung Israels in Ägypten, der Berufung Moses, den Plagen, dem Auszug und der Überquerung des Roten Meeres. Beschreibt den Bund am Sinai, die Erteilung des Gesetzes und den Bau der Stiftshütte als Symbol der Gegenwart Gottes unter seinem Volk."
+    },
+    {
+      "id": 3,
+      "title": "Levitikus",
+      "description": "Entwickelt das religiöse System Israels: Opfer, das levitische Priestertum, Reinheitsgesetze und Heiligkeitskodizes. Legt fest, wie sich die Menschen Gott nähern und für ihn getrennt leben sollten."
+    },
+    {
+      "id": 4,
+      "title": "Zahlen",
+      "description": "Zeichnet die Volkszählung, die Stammesorganisation und die vierzigjährige Reise durch die Wildnis auf. Erzählt von Aufständen, Strafen und Gottes Treue trotz Ungehorsam."
+    },
+    {
+      "id": 5,
+      "title": "Deuteronomium",
+      "description": "Moses' letzte Reden vor dem Einzug in Kanaan. Fasst das Gesetz zusammen, bekräftigt den Bund und ruft zum Gehorsam auf, warnt vor Segen und Fluch."
+    },
+    {
+      "id": 6,
+      "title": "Joshua",
+      "description": "Beschreibt die militärische Eroberung Kanaans unter Josua, die Erfüllung der den Patriarchen gegebenen Versprechen und die Verteilung des Territoriums unter den Stämmen."
+    },
+    {
+      "id": 7,
+      "title": "Richter",
+      "description": "Stellt eine Zeit spiritueller und politischer Anarchie dar, in der Israel wiederholt in Götzendienst verfällt. Gott erweckt Richter als Befreier in einem wiederkehrenden Kreislauf von Sünde, Unterdrückung und Wiederherstellung."
+    },
+    {
+      "id": 8,
+      "title": "Ruth",
+      "description": "Es spielt in der Zeit der Richter und erzählt die Geschichte einer Moabiterin, die durch ihre Treue in das Volk Gottes integriert und eine Vorfahrin von König David wird."
+    },
+    {
+      "id": 9,
+      "title": "1 Samuel",
+      "description": "Markiert den Übergang Israels zur Monarchie. Erzählt von Samuels Dienst, Sauls Herrschaft und dem Aufstieg Davids als von Gott auserwählter zentraler Figur."
+    },
+    {
+      "id": 10,
+      "title": "2 Samuel",
+      "description": "Beschreibt Davids Herrschaft über ein geeintes Israel, seine Eroberungen, die Errichtung Jerusalems als Hauptstadt und sein persönliches Versagen, das familiäre und nationale Konsequenzen nach sich zieht."
+    },
+    {
+      "id": 11,
+      "title": "1 Könige",
+      "description": "Erzählt von Salomos Herrschaft, dem Bau des Tempels und seiner Weisheit. Nach seinem Tod spaltet sich das Königreich in Israel (Norden) und Juda (Süden)."
+    },
+    {
+      "id": 12,
+      "title": "2 Könige",
+      "description": "Verfolgt die Geschichte beider Königreiche und beleuchtet den Götzendienst und den spirituellen Niedergang, die zum Fall Israels (722 v. Chr.) und Judas (586 v. Chr.) führten und im Exil gipfelten."
+    },
+    {
+      "id": 13,
+      "title": "1 Chroniken",
+      "description": "Ein theologischer Rückblick auf die Geschichte von Adam bis David mit Schwerpunkt auf Genealogie, Tempel und Anbetung."
+    },
+    {
+      "id": 14,
+      "title": "2 Chroniken",
+      "description": "Erzählt die Geschichte Judas von Salomo bis zum Exil und konzentriert sich dabei auf die Treue zum Tempel und religiöse Reformen."
+    },
+    {
+      "id": 15,
+      "title": "Esra",
+      "description": "Beschreibt die Rückkehr aus dem babylonischen Exil aufgrund eines persischen Dekrets, den Wiederaufbau des Tempels und die Wiederherstellung des Gottesdienstes."
+    },
+    {
+      "id": 16,
+      "title": "Nehemia",
+      "description": "Erzählt vom Wiederaufbau der Mauern Jerusalems und den sozialen und spirituellen Reformen zur Wiederherstellung der nationalen Identität."
+    },
+    {
+      "id": 17,
+      "title": "Esther",
+      "description": "Es spielt im Persischen Reich und zeigt, wie das jüdische Volk durch Esthers Eingreifen vor der Ausrottung bewahrt wird."
+    },
+    {
+      "id": 18,
+      "title": "Arbeit",
+      "description": "Erforscht das Leiden eines gerechten Mannes und hinterfragt anhand poetischer Dialoge die Beziehung zwischen Schmerz, Gerechtigkeit und Gottes Souveränität."
+    },
+    {
+      "id": 19,
+      "title": "Psalmen",
+      "description": "Eine Sammlung von 150 Psalmen über Lob, Klage, Bitte und Dank, die das spirituelle Leben Israels widerspiegeln."
+    },
+    {
+      "id": 20,
+      "title": "Sprichwörter",
+      "description": "Praktische Weisheit, die größtenteils Salomo zugeschrieben wird und lehrt, wie man mit Klugheit, Gerechtigkeit und Gottesfurcht lebt."
+    },
+    {
+      "id": 21,
+      "title": "Geistliche",
+      "description": "Eine existentielle Reflexion über die Eitelkeit eines Lebens ohne Gott und die Suche nach dem wahren Sinn."
+    },
+    {
+      "id": 22,
+      "title": "Lied Salomos",
+      "description": "Ein lyrisches Gedicht, das menschliche Liebe, Leidenschaft und Intimität in Verbindung mit Hingabe feiert."
+    },
+    {
+      "id": 23,
+      "title": "Jesaja",
+      "description": "Prophezeiungen während der assyrischen Zeit, die Warnungen vor dem Gericht mit Verheißungen der Wiederherstellung und des kommenden Messias verbinden."
+    },
+    {
+      "id": 24,
+      "title": "Jeremia",
+      "description": "Prophetischer Dienst während der letzten Tage Judas, bei dem der Fall Jerusalems und das Exil sowie die Verheißung eines neuen Bundes angekündigt wurden."
+    },
+    {
+      "id": 25,
+      "title": "Klagelieder",
+      "description": "Fünf Gedichte, die die Zerstörung Jerusalems nach der babylonischen Invasion beklagen."
+    },
+    {
+      "id": 26,
+      "title": "Hesekiel",
+      "description": "Prophezeiungen und symbolische Visionen im Exil, darunter Gericht, Wiederherstellung und ein zukünftiger Tempel."
+    },
+    {
+      "id": 27,
+      "title": "Daniel",
+      "description": "Geschichten über die Treue in Babylon und apokalyptische Visionen über Imperien und die Endzeit."
+    },
+    {
+      "id": 28,
+      "title": "Hosea",
+      "description": "Benutzt die Hochzeit des Propheten als Symbol für die Untreue Israels und die unerschütterliche Liebe Gottes."
+    },
+    {
+      "id": 29,
+      "title": "Joel",
+      "description": "Beschreibt eine Heuschreckenplage als Bild des Gerichts und ruft zur Umkehr auf."
+    },
+    {
+      "id": 30,
+      "title": "Amos",
+      "description": "Ein Prophet des Nordreichs, der soziale Ungerechtigkeit und falsche Religiosität anprangert."
+    },
+    {
+      "id": 31,
+      "title": "Obadja",
+      "description": "Eine Prophezeiung gegen Edom wegen seiner Gewalt und seines Stolzes."
+    },
+    {
+      "id": 32,
+      "title": "Jona",
+      "description": "Erzählt von der Mission des Propheten in Ninive und von der Barmherzigkeit Gottes gegenüber den Heiden."
+    },
+    {
+      "id": 33,
+      "title": "Micha",
+      "description": "Prangert soziale Korruption an und kündigt die zukünftige Wiederherstellung und den Messias an."
+    },
+    {
+      "id": 34,
+      "title": "Nahum",
+      "description": "Kündigt den endgültigen Fall von Ninive als einen Akt der göttlichen Gerechtigkeit an."
+    },
+    {
+      "id": 35,
+      "title": "Habakuk",
+      "description": "Ein Dialog mit Gott über das Problem des Bösen, der zu dem Schluss kommt, dass der Glaube die Antwort ist."
+    },
+    {
+      "id": 36,
+      "title": "Zefanja",
+      "description": "Warnt vor dem Tag des Herrn und bietet Hoffnung auf Wiederherstellung."
+    },
+    {
+      "id": 37,
+      "title": "Haggai",
+      "description": "Fordert die Menschen auf, den Tempel nach dem Exil wieder aufzubauen."
+    },
+    {
+      "id": 38,
+      "title": "Sacharja",
+      "description": "Symbolische Visionen und messianische Versprechen in der nachexilischen Zeit."
+    },
+    {
+      "id": 39,
+      "title": "Maleachi",
+      "description": "Der letzte Prophet des Alten Testaments, der spirituelle Korruption anprangert und das Kommen eines Vorboten ankündigt."
+    },
+    {
+      "id": 40,
+      "title": "Matthäus",
+      "description": "Ein an Juden gerichtetes Evangelium, das Jesus als die Erfüllung messianischer Prophezeiungen darstellt."
+    },
+    {
+      "id": 41,
+      "title": "Markieren",
+      "description": "Ein kurzes Evangelium, das die Taten, Wunder und Autorität Jesu hervorhebt."
+    },
+    {
+      "id": 42,
+      "title": "Lukas",
+      "description": "Ein geordneter Bericht, der das Mitgefühl Jesu und seine universelle Mission hervorhebt."
+    },
+    {
+      "id": 43,
+      "title": "John",
+      "description": "Ein theologisches Evangelium, das Jesus als das fleischgewordene Wort und die Quelle des ewigen Lebens darstellt."
+    },
+    {
+      "id": 44,
+      "title": "Handlungen",
+      "description": "Geschichte der frühen Kirche, das Wirken des Heiligen Geistes und die Verbreitung des Evangeliums von Jerusalem nach Rom."
+    },
+    {
+      "id": 45,
+      "title": "Römer",
+      "description": "Eine theologische Abhandlung über Sünde, Gnade und Rechtfertigung durch Glauben."
+    },
+    {
+      "id": 46,
+      "title": "1 Korinther",
+      "description": "Behandelt Spaltungen, moralische Fragen und Lehrprobleme in der Kirche in Korinth."
+    },
+    {
+      "id": 47,
+      "title": "2. Korinther",
+      "description": "Verteidigung des apostolischen Amtes und Aufruf zur Versöhnung."
+    },
+    {
+      "id": 48,
+      "title": "Galater",
+      "description": "Betont die Freiheit in Christus gegenüber dem Legalismus."
+    },
+    {
+      "id": 49,
+      "title": "Epheser",
+      "description": "Beschreibt die Kirche als den Leib Christi und die Einheit der Gläubigen."
+    },
+    {
+      "id": 50,
+      "title": "Philipper",
+      "description": "Ein im Gefängnis geschriebener Freudenbrief, der zum Durchhalten ermutigt."
+    },
+    {
+      "id": 51,
+      "title": "Kolosser",
+      "description": "Erhebt die Vorherrschaft Christi über alle Dinge."
+    },
+    {
+      "id": 52,
+      "title": "1. Thessalonicher",
+      "description": "Lehrt über die Hoffnung auf das zweite Kommen Christi."
+    },
+    {
+      "id": 53,
+      "title": "2 Thessalonicher",
+      "description": "Klärt Missverständnisse über die Endzeit."
+    },
+    {
+      "id": 54,
+      "title": "1. Timotheus",
+      "description": "Anleitung zur Organisation der Kirche."
+    },
+    {
+      "id": 55,
+      "title": "2. Timotheus",
+      "description": "Die letzte Botschaft des Paulus, in der er zur Treue aufruft."
+    },
+    {
+      "id": 56,
+      "title": "Titus",
+      "description": "Ratschläge für den Aufbau einer gesunden Führung."
+    },
+    {
+      "id": 57,
+      "title": "Philemon",
+      "description": "Ein persönlicher Brief über Vergebung und Versöhnung."
+    },
+    {
+      "id": 58,
+      "title": "Hebräer",
+      "description": "Stellt Christus als die Erfüllung des Alten Bundes dar."
+    },
+    {
+      "id": 59,
+      "title": "James",
+      "description": "Betonung des aktiven, praktischen Glaubens."
+    },
+    {
+      "id": 60,
+      "title": "1 Petrus",
+      "description": "Trost und Ermahnung inmitten des Leidens."
+    },
+    {
+      "id": 61,
+      "title": "2. Petrus",
+      "description": "Warnung vor falschen Lehrern."
+    },
+    {
+      "id": 62,
+      "title": "1 Johannes",
+      "description": "Liebe als Beweis wahren Glaubens."
+    },
+    {
+      "id": 63,
+      "title": "2. Johannes",
+      "description": "Ermahnung, in der Wahrheit zu bleiben."
+    },
+    {
+      "id": 64,
+      "title": "3 Johannes",
+      "description": "Ein Beispiel für Gastfreundschaft und eine Kritik des Stolzes."
+    },
+    {
+      "id": 65,
+      "title": "Jude",
+      "description": "Ein Aufruf, den Glauben zu verteidigen."
+    },
+    {
+      "id": 66,
+      "title": "Offenbarungen",
+      "description": "Offenbarungen des letzten Konflikts zwischen Gut und Böse, Gottes Gericht und der endgültige Sieg Christi mit einer erneuerten Schöpfung."
+    }
+  ]
+}

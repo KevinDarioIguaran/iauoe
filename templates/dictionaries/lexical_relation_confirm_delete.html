@@ -1,0 +1,42 @@
+{% extends 'base/base.html' %}
+{% load i18n %}
+
+{% block title %}{% trans 'Eliminar Relación Léxica' %}{% endblock %}
+
+{% block content %}
+<div class="container mx-auto px-4 py-8">
+    <div class="max-w-2xl mx-auto">
+        <div class="bg-white rounded-xl shadow-parchment border border-[#E8E0D0] p-6">
+            <div class="text-center mb-6">
+                <i class="fa-solid fa-exclamation-triangle text-6xl text-red-500 mb-4"></i>
+                <h1 class="text-2xl font-bold text-[#2C3E50] mb-2">{% trans '¿Estás seguro?' %}</h1>
+                <p class="text-[#8B7355]">{% trans 'Esta acción no se puede deshacer.' %}</p>
+            </div>
+
+            <div class="bg-red-50 border border-red-200 rounded-lg p-4 mb-6">
+                <h2 class="text-lg font-semibold text-red-800 mb-2">{% trans 'Relación léxica a eliminar:' %}</h2>
+                <div class="space-y-1">
+                    <p class="text-red-700"><strong>{% trans 'Desde:' %}</strong> {{ relation.from_entry.strong_number }} - {{ relation.from_entry.lemma }}</p>
+                    <p class="text-red-700"><strong>{% trans 'Hacia:' %}</strong> {{ relation.to_entry.strong_number }} - {{ relation.to_entry.lemma }}</p>
+                    <p class="text-red-700"><strong>{% trans 'Tipo de relación:' %}</strong> {{ relation.relation_type }}</p>
+                    {% if relation.is_symmetric %}
+                    <p class="text-red-700"><strong>{% trans 'Simétrica:' %}</strong> {% trans 'Sí' %}</p>
+                    {% endif %}
+                </div>
+            </div>
+
+            <form method="post" class="flex items-center justify-center gap-4">
+                {% csrf_token %}
+                <button type="submit" 
+                        class="px-6 py-3 bg-red-600 text-white rounded-lg hover:bg-red-700 transition-colors font-medium">
+                    <i class="fa-solid fa-trash mr-2"></i>{% trans 'Sí, eliminar' %}
+                </button>
+                <a href="{% url 'dictionaries:strongs_entry_detail' relation.from_entry.pk %}" 
+                   class="px-6 py-3 bg-gray-200 text-[#2C3E50] rounded-lg hover:bg-gray-300 transition-colors font-medium">
+                    {% trans 'Cancelar' %}
+                </a>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}

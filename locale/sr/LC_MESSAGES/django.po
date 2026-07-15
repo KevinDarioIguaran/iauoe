@@ -1,0 +1,1267 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-05 09:41-0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: blog/models.py:59
+msgid "Borrador"
+msgstr "Нацрт"
+
+#: blog/models.py:60
+msgid "Publicado"
+msgstr "Објављено"
+
+#: blog/models.py:65
+msgid "Titulo"
+msgstr "Квалификација"
+
+#: blog/models.py:66
+msgid "Ingrese el titulo del articulo"
+msgstr "Унесите наслов чланка"
+
+#: blog/models.py:71
+msgid "Slug"
+msgstr "Слуг"
+
+#: blog/models.py:72
+msgid ""
+"Ingrese el slug del articulo (se generará automáticamente si se deja en "
+"blanco(si no sabe como generar el slug, deje este campo en blanco))"
+msgstr ""
+"Унесите ознаку чланка (аутоматски ће се генерисати ако оставите празно (ако "
+"не знате како да генеришете ознаку, оставите ово поље празним))"
+
+#: blog/models.py:76
+msgid "Resumen"
+msgstr "Резиме"
+
+#: blog/models.py:77
+msgid "Ingrese el resumen del articulo"
+msgstr "Унесите резиме чланка"
+
+#: blog/models.py:80
+msgid "Contenido"
+msgstr "Садржај"
+
+#: blog/models.py:81
+msgid "Ingrese el contenido del articulo"
+msgstr "Унесите садржај чланка"
+
+#: blog/models.py:87
+msgid "Categoría"
+msgstr "Категорија"
+
+#: blog/models.py:88
+msgid "Seleccione la categoría del articulo"
+msgstr "Изаберите категорију чланка"
+
+#: blog/models.py:93 templates/blog/article_list.html:73
+msgid "Etiquetas"
+msgstr "Ознаке"
+
+#: blog/models.py:94
+msgid "Seleccione las etiquetas del articulo"
+msgstr "Изаберите ознаке чланака"
+
+#: blog/models.py:99
+msgid "Autor"
+msgstr "Аутор"
+
+#: blog/models.py:100
+msgid "Seleccione el autor del articulo"
+msgstr "Изаберите аутора чланка"
+
+#: blog/models.py:104
+msgid "Imagen destacada"
+msgstr "Истакнута слика"
+
+#: blog/models.py:105
+msgid "Seleccione la imagen destacada del articulo"
+msgstr "Изаберите истакнуту слику чланка"
+
+#: blog/models.py:109
+msgid "Imagen 2"
+msgstr "Слика 2"
+
+#: blog/models.py:110
+msgid "Seleccione la imagen 2 del articulo"
+msgstr "Изаберите слику 2 у чланку"
+
+#: blog/models.py:114
+msgid "Imagen 3"
+msgstr "Слика 3"
+
+#: blog/models.py:115
+msgid "Seleccione la imagen 3 del articulo"
+msgstr "Изаберите слику 3 у чланку"
+
+#: blog/models.py:119
+msgid "Archivo PDF"
+msgstr "ПДФ фајл"
+
+#: blog/models.py:120
+msgid "Seleccione el archivo PDF del articulo"
+msgstr "Изаберите ПДФ датотеку чланка"
+
+#: blog/models.py:126
+msgid "Estado"
+msgstr "Држава"
+
+#: blog/models.py:127
+msgid "Seleccione el estado del articulo(Borrador o Publicado)"
+msgstr "Изаберите статус чланка (нацрт или објављен)"
+
+#: blog/models.py:132
+msgid "Visualizaciones"
+msgstr "Погледи"
+
+#: blog/models.py:133
+msgid "Número de veces que se ha visto el articulo"
+msgstr "Колико пута је чланак прегледан"
+
+#: blog/models.py:137 blog/models.py:203 dictionaries/models.py:60
+msgid "Creado el"
+msgstr "Цреатед он"
+
+#: blog/models.py:138
+msgid "Fecha y hora de creación del articulo"
+msgstr "Датум и време настанка чланка"
+
+#: blog/models.py:142 dictionaries/models.py:61
+msgid "Actualizado el"
+msgstr "Ажурирано на"
+
+#: blog/models.py:143
+msgid "Fecha y hora de la última actualización del articulo"
+msgstr "Датум и време последњег ажурирања чланка"
+
+#: blog/models.py:148
+msgid "Publicado el"
+msgstr "Објављено на"
+
+#: blog/models.py:149
+msgid "Fecha y hora de publicación del articulo"
+msgstr "Датум и време објављивања чланка"
+
+#: blog/models.py:173
+msgid "Artículo"
+msgstr "Чланак"
+
+#: blog/models.py:174
+msgid "Seleccione el artículo al que pertenece el comentario"
+msgstr "Изаберите чланак коме коментар припада"
+
+#: blog/models.py:182 users/models.py:130
+msgid "Usuario"
+msgstr "Корисник"
+
+#: blog/models.py:183
+msgid "Seleccione el usuario que realiza el comentario"
+msgstr "Изаберите корисника који је оставио коментар"
+
+#: blog/models.py:192
+msgid "Comentario padre"
+msgstr "Очев коментар"
+
+#: blog/models.py:193
+msgid ""
+"Seleccione el comentario al que responde (dejar en blanco si no es una "
+"respuesta)"
+msgstr ""
+"Изаберите коментар на који одговарате (оставите празно ако није одговор)"
+
+#: blog/models.py:197
+msgid "Contenido del comentario"
+msgstr "Садржај коментара"
+
+#: blog/models.py:198
+msgid "Ingrese el contenido del comentario"
+msgstr "Унесите садржај коментара"
+
+#: blog/models.py:204
+msgid "Fecha y hora de creación del comentario"
+msgstr "Датум и време креирања коментара"
+
+#: blog/models.py:209
+msgid "Activo"
+msgstr "Ассет"
+
+#: blog/models.py:210
+msgid "Indica si el comentario está activo"
+msgstr "Означава да ли је коментар активан"
+
+#: dictionaries/admin.py:34
+msgid "Información Básica"
+msgstr "Основне информације"
+
+#: dictionaries/admin.py:37
+msgid "Fuente y Estado"
+msgstr "Извор и држава"
+
+#: dictionaries/admin.py:40 dictionaries/models.py:18
+#: dictionaries/models.py:140 dictionaries/models.py:197
+#: dictionaries/models.py:256
+msgid "Metadatos"
+msgstr "Метаподаци"
+
+#: dictionaries/admin.py:56 dictionaries/admin.py:68
+#: dictionaries/models.py:139 dictionaries/models.py:189
+#: library/texts/models.py:192
+msgid "Texto"
+msgstr "Текст"
+
+#: dictionaries/models.py:9
+msgid "Raíz"
+msgstr "Роот"
+
+#: dictionaries/models.py:10
+msgid "Lingüística"
+msgstr "Лингвистика"
+
+#: dictionaries/models.py:11
+msgid "Desconocida"
+msgstr "Непознато"
+
+#: dictionaries/models.py:15 library/texts/models.py:71
+#: library/texts/models.py:88 users/forms/register.py:10 utilities/models.py:7
+msgid "Nombre"
+msgstr "Име"
+
+#: dictionaries/models.py:16
+msgid "Versión"
+msgstr "Верзија"
+
+#: dictionaries/models.py:17
+msgid "Importado el"
+msgstr "Увезено на"
+
+#: dictionaries/models.py:21 dictionaries/models.py:54
+msgid "Versión de Fuente"
+msgstr "Верзија фонта"
+
+#: dictionaries/models.py:22
+msgid "Versiones de Fuente"
+msgstr "Верзије фонта"
+
+#: dictionaries/models.py:40
+msgid "Hebreo"
+msgstr "хебрејски"
+
+#: dictionaries/models.py:41 library/texts/models.py:17
+msgid "Griego"
+msgstr "грчки"
+
+#: dictionaries/models.py:44
+msgid "Número Strong"
+msgstr "Стронгов број"
+
+#: dictionaries/models.py:45
+msgid "Número Strong (Entero)"
+msgstr "Стронгов број (цео број)"
+
+#: dictionaries/models.py:46 library/texts/models.py:65
+#: library/texts/models.py:120 library/texts/models.py:158
+#: library/texts/models.py:191 templates/partials/_sidebar.html:88
+#: utilities/models.py:11
+msgid "Idioma"
+msgstr "Језик"
+
+#: dictionaries/models.py:47
+msgid "Lema"
+msgstr "Мото"
+
+#: dictionaries/models.py:48
+msgid "Transliteración"
+msgstr "Транслитерација"
+
+#: dictionaries/models.py:49
+msgid "Pronunciación"
+msgstr "Пронунциатион"
+
+#: dictionaries/models.py:56
+msgid "Está Activo"
+msgstr "је активан"
+
+#: dictionaries/models.py:57
+msgid "Válido Desde"
+msgstr "Валид Фром"
+
+#: dictionaries/models.py:58
+msgid "Válido Hasta"
+msgstr "Важи до"
+
+#: dictionaries/models.py:59
+msgid "Datos Adicionales"
+msgstr "Додатни подаци"
+
+#: dictionaries/models.py:64
+msgid "Entrada Strong"
+msgstr "Стронг Ентри"
+
+#: dictionaries/models.py:65
+msgid "Entradas Strong"
+msgstr "Стронг Тицкетс"
+
+#: dictionaries/models.py:111
+msgid "El número Strong debe contener al menos un dígito."
+msgstr "Јаки број мора да садржи најмање једну цифру."
+
+#: dictionaries/models.py:123
+msgid "Ya existe una entrada activa con este número Strong e idioma."
+msgstr "Већ постоји активан унос са овим Стронг бројем и језиком."
+
+#: dictionaries/models.py:136 dictionaries/models.py:179
+msgid "Entrada"
+msgstr "Улаз"
+
+#: dictionaries/models.py:138
+msgid "Fuente"
+msgstr "Фонтана"
+
+#: dictionaries/models.py:143
+msgid "Definición"
+msgstr "Дефиниција"
+
+#: dictionaries/models.py:144
+msgid "Definiciones"
+msgstr "Дефиниције"
+
+#: dictionaries/models.py:187
+msgid "Entrada Relacionada"
+msgstr "Повезани унос"
+
+#: dictionaries/models.py:195
+msgid "Tipo"
+msgstr "Гуи"
+
+#: dictionaries/models.py:200
+msgid "Derivación"
+msgstr "Деривација"
+
+#: dictionaries/models.py:201
+msgid "Derivaciones"
+msgstr "Деривације"
+
+#: dictionaries/models.py:228
+msgid "Una derivación debe tener un texto no vacío o una entrada relacionada."
+msgstr "Извод мора имати непразан текст или повезан унос."
+
+#: dictionaries/models.py:246
+msgid "Entrada Origen"
+msgstr "Оригин Ентри"
+
+#: dictionaries/models.py:252
+msgid "Entrada Destino"
+msgstr "Дестинатион Ентри"
+
+#: dictionaries/models.py:254
+msgid "Tipo de Relación"
+msgstr "Релатионсхип Типе"
+
+#: dictionaries/models.py:255
+msgid "Es Simétrica"
+msgstr "То је симетрично"
+
+#: dictionaries/models.py:259
+msgid "Relación Léxica"
+msgstr "Лексички однос"
+
+#: dictionaries/models.py:260
+msgid "Relaciones Léxicas"
+msgstr "Лексичке релације"
+
+#: dictionaries/models.py:281
+msgid "El tipo de relación no debe estar vacío ni contener solo espacios."
+msgstr "Тип односа не сме да буде празан или да садржи само размаке."
+
+#: library/texts/models.py:10
+msgid "Hebreo bíblico"
+msgstr "библијски хебрејски"
+
+#: library/texts/models.py:11
+msgid "Forma original en hebreo antiguo"
+msgstr "Оригинални облик на старохебрејском"
+
+#: library/texts/models.py:18
+msgid "Forma en griego koiné o Septuaginta"
+msgstr "Форма на грчком језику Коине или Септуагинта"
+
+#: library/texts/models.py:24
+msgid "Arameo"
+msgstr "арамејски"
+
+#: library/texts/models.py:25
+msgid "Arameo bíblico (también llamado arameo imperial tardío)"
+msgstr "библијски арамејски (такође назван касни царски арамејски)"
+
+#: library/texts/models.py:31
+msgid "Fenicio"
+msgstr "феничански"
+
+#: library/texts/models.py:32
+msgid "Forma comparativa semítica reconstruida (si existe)"
+msgstr "Реконструисани семитски упоредни облик (ако постоји)"
+
+#: library/texts/models.py:36 library/texts/models.py:89
+#: library/texts/models.py:122
+msgid "Descripción"
+msgstr "Опис"
+
+#: library/texts/models.py:37
+msgid ""
+"Describa quién fue este personaje en las Escrituras (no incluya el nombre)"
+msgstr "Опишите ко је био овај лик у Светим писмима (не укључујте име)"
+
+#: library/texts/models.py:41
+msgid "Significado"
+msgstr "Значење"
+
+#: library/texts/models.py:42
+msgid "Significado del nombre en español (no incluya el nombre)"
+msgstr "Значење имена на шпанском (не укључити име)"
+
+#: library/texts/models.py:45 library/texts/models.py:58
+msgid "Personaje"
+msgstr "карактер"
+
+#: library/texts/models.py:46
+msgid "Personajes"
+msgstr "ликови"
+
+#: library/texts/models.py:59
+msgid "Personaje al que pertenece la traducción"
+msgstr "Лик коме превод припада"
+
+#: library/texts/models.py:66
+msgid "Idioma de la traducción"
+msgstr "Језик превода"
+
+#: library/texts/models.py:72
+msgid "Nombre del personaje en este idioma"
+msgstr "Име лика на овом језику"
+
+#: library/texts/models.py:76
+msgid "Traducción de personaje"
+msgstr "Превод карактера"
+
+#: library/texts/models.py:77
+msgid "Traducciones de personajes"
+msgstr "Преводи знакова"
+
+#: library/texts/models.py:92 library/texts/models.py:103
+msgid "Catálogo"
+msgstr "Каталог"
+
+#: library/texts/models.py:93
+msgid "Catálogos"
+msgstr "Каталози"
+
+#: library/texts/models.py:101
+msgid "Título en Español"
+msgstr "Наслов на шпанском"
+
+#: library/texts/models.py:104
+msgid "Orden"
+msgstr "Ред"
+
+#: library/texts/models.py:108 library/texts/models.py:118
+#: library/texts/models.py:140
+msgid "Libro"
+msgstr "Боок"
+
+#: library/texts/models.py:109
+msgid "Libros"
+msgstr "Књиге"
+
+#: library/texts/models.py:121 library/texts/models.py:159
+msgid "Título"
+msgstr "Квалификација"
+
+#: library/texts/models.py:123 library/texts/models.py:145
+#: templates/library/book_detail.html:48
+msgid "Capítulos"
+msgstr "поглавља"
+
+#: library/texts/models.py:125
+msgid "Traducción del libro"
+msgstr "Превод књиге"
+
+#: library/texts/models.py:126
+msgid "Traducciones de los libros"
+msgstr "Преводи књига"
+
+#: library/texts/models.py:141
+msgid "Número"
+msgstr "Број"
+
+#: library/texts/models.py:144 library/texts/models.py:156
+#: library/texts/models.py:173 templates/library/chapter_detail.html:23
+#: templates/library/chapter_detail.html:62
+#: templates/library/chapter_detail.html:76 templates/library/search.html:90
+msgid "Capítulo"
+msgstr "Поглавље"
+
+#: library/texts/models.py:162
+msgid "Traducción del capítulo"
+msgstr "Превод поглавља"
+
+#: library/texts/models.py:163
+msgid "Traducciones de los capítulos"
+msgstr "Преводи поглавља"
+
+#: library/texts/models.py:174
+msgid "Versículo"
+msgstr "Стих"
+
+#: library/texts/models.py:177 library/texts/models.py:189
+msgid "Verso"
+msgstr "Стих"
+
+#: library/texts/models.py:178
+msgid "Versos"
+msgstr "Стихови"
+
+#: library/texts/models.py:195
+msgid "Traducción del verso"
+msgstr "превод стихова"
+
+#: library/texts/models.py:196
+msgid "Traducciones de los versos"
+msgstr "Преводи стихова"
+
+#: templates/account/base_login.html:9
+msgid "Autenticación"
+msgstr "Аутентификација"
+
+#: templates/account/base_login.html:39
+msgid "Enviar"
+msgstr "Пошаљи"
+
+#: templates/account/login.html:18 templates/account/register.html:37
+#: users/forms/login.py:6
+msgid "Correo Electrónico"
+msgstr "Емаил"
+
+#: templates/account/login.html:22 templates/account/register.html:41
+msgid "tu.correo@proveedor.com"
+msgstr "ваша.маил@провидер.цом"
+
+#: templates/account/login.html:29 templates/account/profile.html:85
+#: templates/account/register.html:49 users/forms/change_email.py:20
+#: users/forms/change_email.py:22 users/forms/delete_account.py:25
+#: users/forms/login.py:7 users/forms/register.py:12
+msgid "Contraseña"
+msgstr "Лозинка"
+
+#: templates/account/login.html:41 users/forms/login.py:8
+msgid "Recuérdame"
+msgstr "запамти ме"
+
+#: templates/account/login.html:54
+msgid "Cancelar"
+msgstr "Откажи"
+
+#: templates/account/login.html:58
+msgid "Iniciar Sesión"
+msgstr "Логин"
+
+#: templates/account/login.html:70
+msgid "¿Olvidaste tu contraseña?"
+msgstr "Заборавили сте лозинку?"
+
+#: templates/account/login.html:74
+msgid "¿No tienes cuenta?"
+msgstr "Немате налог?"
+
+#: templates/account/login.html:77 templates/account/register.html:80
+msgid "Crear cuenta"
+msgstr "Креирајте налог"
+
+#: templates/account/profile.html:5
+msgid "Perfil de Usuario"
+msgstr "Кориснички профил"
+
+#: templates/account/profile.html:24
+msgid "Tu perfil"
+msgstr "Ваш профил"
+
+#: templates/account/profile.html:25
+msgid "Privacidad"
+msgstr "Приватност"
+
+#: templates/account/profile.html:34
+msgid " Cambiar foto de perfil"
+msgstr "Промените слику профила"
+
+#: templates/account/profile.html:40
+msgid "Información de perfil"
+msgstr "Информације о профилу"
+
+#: templates/account/profile.html:43
+msgid "Nombre de usuario"
+msgstr "Корисничко име"
+
+#: templates/account/profile.html:49
+msgid " Cambiar nombre de usuario"
+msgstr "Промените корисничко име"
+
+#: templates/account/profile.html:52 templates/account/profile.html:65
+#: templates/account/profile.html:79 templates/account/profile.html:92
+msgid "Editar"
+msgstr "Уреди"
+
+#: templates/account/profile.html:57 users/forms/change_bio.py:17
+#: users/models.py:119
+msgid "Biografía"
+msgstr "Биографија"
+
+#: templates/account/profile.html:62
+msgid " Cambiar biografía"
+msgstr "Промените биографију"
+
+#: templates/account/profile.html:71 users/forms/register.py:9
+msgid "Correo electrónico"
+msgstr "Емаил"
+
+#: templates/account/profile.html:76
+msgid " Cambiar correo electrónico"
+msgstr "Промените е-пошту"
+
+#: templates/account/profile.html:90
+msgid " Cambiar contraseña"
+msgstr "Промени лозинку"
+
+#: templates/account/profile.html:102
+msgid "Zona peligrosa"
+msgstr "Опасно подручје"
+
+#: templates/account/profile.html:107 templates/account/profile.html:112
+msgid "Cerrar sesión"
+msgstr "Одјави се"
+
+#: templates/account/profile.html:118
+msgid "Desactivar cuenta"
+msgstr "Деактивирајте налог"
+
+#: templates/account/profile.html:122
+msgid " Desactivar cuenta"
+msgstr "Деактивирајте налог"
+
+#: templates/account/profile.html:124
+msgid "Desactivar"
+msgstr "Деактивирај"
+
+#: templates/account/profile.html:130
+msgid "Eliminar cuenta"
+msgstr "Избриши налог"
+
+#: templates/account/profile.html:134
+msgid " Eliminar cuenta"
+msgstr "Избриши налог"
+
+#: templates/account/profile.html:136
+msgid "Eliminar"
+msgstr "Елиминисати"
+
+#: templates/account/register.html:4
+msgid "Registro de Cuenta"
+msgstr "Регистрација налога"
+
+#: templates/account/register.html:14 users/forms/change_name.py:14
+#: users/forms/change_name.py:16 users/models.py:49
+msgid "Primer nombre"
+msgstr "Име"
+
+#: templates/account/register.html:18
+msgid "Tu primer nombre"
+msgstr "твоје име"
+
+#: templates/account/register.html:25 users/forms/register.py:11
+msgid "Apellido"
+msgstr "Презиме"
+
+#: templates/account/register.html:29
+msgid "Tu apellido"
+msgstr "Ваше презиме"
+
+#: templates/account/register.html:59 users/forms/register.py:13
+msgid "Confirmar contraseña"
+msgstr "Потврдите лозинку"
+
+#: templates/account/register.html:88
+msgid "¿Ya tienes cuenta?"
+msgstr "Да ли већ имате налог?"
+
+#: templates/account/register.html:92
+msgid "Iniciar sesión"
+msgstr "Логин"
+
+#: templates/base/base.html:27
+msgid "Toggle sidebar"
+msgstr "Укључите бочну траку"
+
+#: templates/blog/article_list.html:12
+msgid "Explorar Artículos"
+msgstr "Прегледајте чланке"
+
+#: templates/blog/article_list.html:16
+msgid "Inicio"
+msgstr "Почни"
+
+#: templates/blog/article_list.html:24
+#: templates/partials/library/_library_navbar.html:30
+msgid "Buscar"
+msgstr "Тражи"
+
+#: templates/blog/article_list.html:29
+msgid "Buscar artículos..."
+msgstr "Претражи чланке..."
+
+#: templates/blog/article_list.html:46
+msgid "Categorías"
+msgstr "Категорије"
+
+#: templates/blog/article_list.html:52
+msgid "Todas"
+msgstr "Све"
+
+#: templates/blog/article_list.html:65
+msgid "Sin categorías."
+msgstr "Нема категорија."
+
+#: templates/blog/article_list.html:91
+msgid "Filtrando por:"
+msgstr "Филтрирање према:"
+
+#: templates/blog/article_list.html:173
+#: templates/partials/blog/_article_cards.html:49
+#: templates/partials/blog/_hero_article.html:63
+msgid "Leer"
+msgstr "Читај"
+
+#: templates/blog/article_list.html:181
+msgid "No se encontraron artículos."
+msgstr "Нема пронађених ставки."
+
+#: templates/count/index.html:13
+msgid "Conteo"
+msgstr "Цоунт"
+
+#: templates/count/index.html:20
+msgid "vs. Gregoriano"
+msgstr "против грегоријанског"
+
+#: templates/count/index.html:25
+msgid "Descargar PDF"
+msgstr "Преузмите ПДФ"
+
+#: templates/count/index.html:41
+msgid "No hay calendario disponible"
+msgstr "Календар није доступан"
+
+#: templates/count/index.html:44
+msgid "El calendario aún no ha sido generado para este año"
+msgstr "Календар још није направљен за ову годину"
+
+#: templates/library/book_detail.html:4 templates/library/index.html:5
+#: templates/partials/_sidebar.html:25
+msgid "Biblioteca"
+msgstr "Библиотека"
+
+#: templates/library/book_detail.html:31
+msgid "cap."
+msgstr "погл."
+
+#: templates/library/chapter_detail.html:31
+msgid "versos"
+msgstr "стихови"
+
+#: templates/library/search.html:3
+msgid "Búsqueda - Biblioteca"
+msgstr "Претрага - Библиотека"
+
+#: templates/library/search.html:18
+msgid "Resultados para"
+msgstr "Резултати за"
+
+#: templates/library/search.html:48
+msgid "Sin resultados"
+msgstr "Нема резултата"
+
+#: templates/library/search.html:50
+msgid "No hay coincidencias para"
+msgstr "Нема подударања за"
+
+#: templates/library/search.html:53
+msgid "Verifica la ortografía o prueba con otra referencia."
+msgstr "Проверите правопис или покушајте са другом референцом."
+
+#: templates/library/search.html:65
+msgid "Consejos de búsqueda"
+msgstr "Сеарцх Типс"
+
+#: templates/library/search.html:75
+msgid "Libro completo"
+msgstr "Комплетна књига"
+
+#: templates/library/search.html:77 templates/library/search.html:92
+#: templates/library/search.html:107
+msgid "Escribe"
+msgstr "Пише"
+
+#: templates/library/search.html:105
+msgid "Versículo específico"
+msgstr "Специфичан стих"
+
+#: templates/partials/_footer.html:7
+msgid "De libre uso"
+msgstr "Бесплатно за коришћење"
+
+#: templates/partials/_footer.html:11
+msgid "Códex"
+msgstr "Цодек"
+
+#: templates/partials/_footer.html:12
+msgid "Targum"
+msgstr "Таргум"
+
+#: templates/partials/_footer.html:13
+msgid "Biblia"
+msgstr "Библија"
+
+#: templates/partials/_footer.html:14
+msgid "Blog"
+msgstr "блог"
+
+#: templates/partials/_sidebar.html:34
+msgid "Diccionario"
+msgstr "Речник"
+
+#: templates/partials/_sidebar.html:43
+msgid "Estudiar"
+msgstr "Студија"
+
+#: templates/partials/_sidebar.html:52
+#: templates/partials/blog/_hero_article.html:7
+msgid "Blog & Noticias"
+msgstr "Блог & Вести"
+
+#: templates/partials/_sidebar.html:61
+msgid "Calendario"
+msgstr "Календар"
+
+#: templates/partials/_sidebar.html:70
+msgid "Arqueología"
+msgstr "археологија"
+
+#: templates/partials/_sidebar.html:79
+msgid "Mi cuenta"
+msgstr "мој налог"
+
+#: templates/partials/blog/_article_cards.html:57
+msgid "No hay artículos adicionales para mostrar."
+msgstr "Нема додатних ставки за приказ."
+
+#: templates/partials/blog/_hero_article.html:11
+msgid "Ver todos"
+msgstr "Види све"
+
+#: templates/partials/blog/_hero_article.html:73
+msgid "No hay artículos publicados"
+msgstr "Нема објављених чланака"
+
+#: templates/partials/blog/_hero_article.html:74
+msgid "Vuelve pronto para descubrir nuevos hallazgos."
+msgstr "Проверите поново ускоро за нова открића."
+
+#: templates/partials/blog/_news_list.html:5
+msgid "Últimas Noticias"
+msgstr "Најновије вести"
+
+#: templates/partials/blog/_news_list.html:38
+msgid "No hay noticias recientes."
+msgstr "Нема скорашњих вести."
+
+#: templates/partials/library/_book_list.html:6
+msgid "Todos"
+msgstr "Све"
+
+#: templates/partials/library/_library_navbar.html:12
+msgid "Libro, capítulo:verso (Ej: Génesis 1:1)"
+msgstr "Књига, поглавље: стих (Пр: Постање 1:1)"
+
+#: templates/partials/library/_library_navbar.html:19
+msgid "Todos los catálogos"
+msgstr "Сви каталози"
+
+#: templates/partials/library/_library_navbar.html:41
+msgid "Lista de Libros"
+msgstr "Листа књига"
+
+#: users/admin.py:10
+msgid "Aplicación"
+msgstr "Апликација"
+
+#: users/forms/Change_profile_photo_privacy.py:7
+msgid "Pública"
+msgstr "Јавно"
+
+#: users/forms/Change_profile_photo_privacy.py:8
+msgid "Privada"
+msgstr "Приватно"
+
+#: users/forms/Change_profile_photo_privacy.py:15
+msgid "Privacidad de la foto de perfil"
+msgstr "Приватност фотографија профила"
+
+#: users/forms/change_bio.py:15
+msgid "Escribe tu biografía aquí..."
+msgstr "Напишите своју биографију овде..."
+
+#: users/forms/change_bio.py:18
+msgid "La biografía debe tener al menos 5 caracteres."
+msgstr "Биографија мора имати најмање 5 знакова."
+
+#: users/forms/change_email.py:13
+msgid "nuevo@email.com"
+msgstr "нев@емаил.цом"
+
+#: users/forms/change_email.py:15
+msgid "Nuevo correo electrónico"
+msgstr "Нови емаил"
+
+#: users/forms/change_email.py:24
+msgid "Debes confirmar tu contraseña para cambiar tu correo."
+msgstr "Морате потврдити своју лозинку да бисте променили своју е-пошту."
+
+#: users/forms/change_email.py:36
+msgid "Este es tu correo actual. Usa uno diferente."
+msgstr "Ово је ваша тренутна адреса е-поште. Користите другу."
+
+#: users/forms/change_email.py:41 users/models.py:43
+msgid "Este correo electrónico ya está registrado."
+msgstr "Овај емаил је већ регистрован."
+
+#: users/forms/change_email.py:50
+msgid "La contraseña es obligatoria."
+msgstr "Лозинка је обавезна."
+
+#: users/forms/change_email.py:53
+msgid "La contraseña es incorrecta."
+msgstr "Лозинка је нетачна."
+
+#: users/forms/change_name.py:18 users/models.py:52
+msgid "El primer nombre debe tener al menos 2 caracteres."
+msgstr "Име мора имати најмање 2 знака."
+
+#: users/forms/change_name.py:21
+msgid "El primer nombre solo debe contener letras, espacios y guiones."
+msgstr "Име треба да садржи само слова, размаке и цртице."
+
+#: users/forms/change_name.py:30 users/forms/change_name.py:32
+#: users/models.py:59
+msgid "Primer apellido"
+msgstr "Прво презиме"
+
+#: users/forms/change_name.py:34
+msgid "El apellido debe tener al menos 2 caracteres."
+msgstr "Презиме мора имати најмање 2 знака."
+
+#: users/forms/change_name.py:37
+msgid "El apellido solo debe contener letras, espacios y guiones."
+msgstr "Презиме треба да садржи само слова, размаке и цртице."
+
+#: users/forms/change_password.py:13 users/forms/change_password.py:15
+msgid "Contraseña actual"
+msgstr "Тренутна лозинка"
+
+#: users/forms/change_password.py:21 users/forms/change_password.py:23
+msgid "Nueva contraseña"
+msgstr "Нова лозинка"
+
+#: users/forms/change_password.py:25
+msgid "Mínimo 8 caracteres, debe incluir mayúscula, minúscula y número."
+msgstr "Најмање 8 знакова, мора да садржи велика, мала слова и број."
+
+#: users/forms/change_password.py:30
+msgid "Confirma tu nueva contraseña"
+msgstr "Потврдите своју нову лозинку"
+
+#: users/forms/change_password.py:32
+msgid "Confirmar nueva contraseña"
+msgstr "Потврдите нову лозинку"
+
+#: users/forms/change_password.py:44
+msgid "La contraseña actual es incorrecta."
+msgstr "Тренутна лозинка је нетачна."
+
+#: users/forms/change_password.py:53
+msgid "La nueva contraseña es igual a la actual."
+msgstr "Нова лозинка је иста као и тренутна."
+
+#: users/forms/change_password.py:60
+msgid "La contraseña no cumple los requisitos de seguridad."
+msgstr "Лозинка не испуњава безбедносне захтеве."
+
+#: users/forms/change_password.py:70
+msgid "Debes confirmar la nueva contraseña."
+msgstr "Морате потврдити нову лозинку."
+
+#: users/forms/change_password.py:73
+msgid "Las contraseñas no coinciden."
+msgstr "Лозинке се не поклапају."
+
+#: users/forms/change_profile_photo.py:15
+msgid "Foto de perfil"
+msgstr "профилна фотографија"
+
+#: users/forms/deactivate_account.py:10
+msgid "Escribe DESACTIVAR para confirmar"
+msgstr "Унесите ДЕАЦТИВАТЕ да бисте потврдили"
+
+#: users/forms/deactivate_account.py:12 users/forms/delete_account.py:12
+msgid "Confirmación"
+msgstr "Потврда"
+
+#: users/forms/deactivate_account.py:13
+msgid ""
+"Tu cuenta será desactivada pero podrás reactivarla después. Escribe "
+"\"DESACTIVAR\" para confirmar."
+msgstr ""
+"Ваш налог ће бити деактивиран, али га касније можете поново активирати. "
+"Унесите „ДЕАКТИВИРАЈ“ да бисте потврдили."
+
+#: users/forms/deactivate_account.py:16
+msgid "Debes escribir exactamente \"DESACTIVAR\" para confirmar."
+msgstr "Морате тачно да откуцате „ДЕАКТИВИРАЈ“ да бисте потврдили."
+
+#: users/forms/delete_account.py:10
+msgid "Escribe ELIMINAR CUENTA para confirmar"
+msgstr "Унесите ДЕЛЕТЕ АЦЦОУНТ да потврдите"
+
+#: users/forms/delete_account.py:13
+msgid "Esta acción es irreversible. Escribe \"ELIMINAR CUENTA\" para confirmar."
+msgstr "Ова акција је неповратна. Унесите „ИЗБРИШИ НАЛОГ“ да бисте потврдили."
+
+#: users/forms/delete_account.py:16
+msgid "Debes escribir exactamente \"ELIMINAR CUENTA\" para confirmar."
+msgstr "Морате тачно да откуцате „ИЗБРИШИ НАЛОГ“ да бисте потврдили."
+
+#: users/forms/delete_account.py:23
+msgid "Ingresa tu contraseña para confirmar"
+msgstr "Унесите лозинку за потврду"
+
+#: users/forms/delete_account.py:39
+msgid "Contraseña incorrecta."
+msgstr "Нетачна лозинка."
+
+#: users/forms/login.py:27
+msgid "Credenciales inválidas"
+msgstr "Неважећи акредитиви"
+
+#: users/forms/register.py:18
+msgid "Este correo ya está registrado"
+msgstr "Овај емаил је већ регистрован"
+
+#: users/forms/register.py:24
+msgid "El nombre debe tener al menos 2 caracteres"
+msgstr "Име мора да има најмање 2 знака"
+
+#: users/forms/register.py:30
+msgid "El apellido debe tener al menos 2 caracteres"
+msgstr "Презиме мора да има најмање 2 знака"
+
+#: users/forms/register.py:38
+msgid "Las contraseñas no coinciden"
+msgstr "Лозинке се не поклапају"
+
+#: users/models.py:15
+msgid "El usuario debe tener un correo electrónico."
+msgstr "Корисник мора имати е-пошту."
+
+#: users/models.py:29
+msgid "El superusuario debe tener is_staff=True."
+msgstr "Суперкорисник мора имати ис_стафф=Труе."
+
+#: users/models.py:31
+msgid "El superusuario debe tener is_superuser=True."
+msgstr "Суперкорисник мора имати ис_суперусер=Тачно."
+
+#: users/models.py:37
+msgid "ID"
+msgstr "ИД"
+
+#: users/models.py:37
+msgid "ID del usuario"
+msgstr "ИД корисника"
+
+#: users/models.py:50
+msgid "Primer nombre del usuario."
+msgstr "Име корисника."
+
+#: users/models.py:60
+msgid "Primer apellido del usuario."
+msgstr "Име корисника."
+
+#: users/models.py:62
+msgid "El primer apellido debe tener al menos 2 caracteres."
+msgstr "Презиме мора имати најмање 2 знака."
+
+#: users/models.py:73
+msgid ""
+"El número de teléfono debe ser en el formato: '+999999999'. Hasta 15 dígitos"
+" permitidos."
+msgstr ""
+"Број телефона мора бити у формату: „+999999999“. Дозвољено је до 15 цифара."
+
+#: users/models.py:76
+msgid "Número de teléfono en formato internacional."
+msgstr "Број телефона у међународном формату."
+
+#: users/models.py:83
+msgid "Imagen de perfil"
+msgstr "профилна слика"
+
+#: users/models.py:84
+msgid "Imagen de perfil del usuario."
+msgstr "Слика корисничког профила."
+
+#: users/models.py:89
+msgid "¿Imagen de perfil pública?"
+msgstr "Јавна слика профила?"
+
+#: users/models.py:90
+msgid "Determina si la imagen de perfil es visible para otros usuarios."
+msgstr "Одређује да ли је слика профила видљива другим корисницима."
+
+#: users/models.py:93
+msgid "¿Cuenta verificada?"
+msgstr "Верификован налог?"
+
+#: users/models.py:95
+msgid "¿Activo?"
+msgstr "Ассет?"
+
+#: users/models.py:96
+msgid "¿Es staff?"
+msgstr "Да ли је то особље?"
+
+#: users/models.py:100
+msgid "groups"
+msgstr "групе"
+
+#: users/models.py:102
+msgid "The groups this user belongs to."
+msgstr "Групе којима овај корисник припада."
+
+#: users/models.py:109
+msgid "user permissions"
+msgstr "корисничке дозволе"
+
+#: users/models.py:111
+msgid "Specific permissions for this user."
+msgstr "Посебне дозволе за овог корисника."
+
+#: users/models.py:120
+msgid "Una breve descripción sobre el usuario."
+msgstr "Кратак опис корисника."
+
+#: users/models.py:131
+msgid "Usuarios"
+msgstr "Корисници"
+
+#: users/models.py:153
+msgid "Usuario pendiente"
+msgstr "Корисник на чекању"
+
+#: users/models.py:154
+msgid "Usuarios pendientes"
+msgstr "Корисници на чекању"
+
+#: users/models.py:202
+msgid "Código de cambio de correo electrónico"
+msgstr "Шифра за промену е-поште"
+
+#: users/models.py:203
+msgid "Códigos de cambio de correo electrónico"
+msgstr "Пошаљите кодове за промену е-поште"
+
+#: users/tasks.py:129
+msgid "Confirm your new email address"
+msgstr "Потврдите своју нову адресу е-поште"
+
+#: users/views.py:112 users/views.py:118 users/views.py:126 users/views.py:133
+#: users/views.py:150
+msgid "The link is not valid or has already been used."
+msgstr "Веза није важећа или је већ коришћена."
+
+#: utilities/models.py:6 utilities/models.py:9
+msgid "Código"
+msgstr "Код"
+
+#: utilities/models.py:8
+msgid "RTL"
+msgstr "РТЛ"
+
+#: utilities/models.py:12
+msgid "Idiomas"
+msgstr "Језици"
+
+#: utilities/validators.py:40
+msgid "Archivo no válido."
+msgstr "Неважећа датотека."
+
+#: utilities/validators.py:44
+#, python-format
+msgid "%(name)s: Tipo de archivo no permitido."
+msgstr "%(name)s: Тип датотеке није дозвољен."
+
+#: utilities/validators.py:49
+#, python-format
+msgid "%(name)s: El archivo no tiene extensión."
+msgstr "%(name)s: Датотека нема екстензију."
+
+#: utilities/validators.py:56
+#, python-format
+msgid "%(name)s: Extensión no permitida (%(exts)s)."
+msgstr "%(name)s: Проширење није дозвољено (%(exts)s)."
+
+#: utilities/validators.py:64
+#, python-format
+msgid "%(name)s: Excede el tamaño máximo permitido (%(max)s MB)."
+msgstr "%(name)s: Премашује максималну дозвољену величину (%(max)s МБ)."
+
+#: utilities/validators.py:82
+#, python-format
+msgid "%(name)s: Formato no permitido (%(fmt)s)."
+msgstr "%(name)s: Формат није дозвољен (%(fmt)s)."
+
+#: utilities/validators.py:91
+#, python-format
+msgid "%(name)s: La extensión no coincide con el formato real (%(fmt)s)."
+msgstr "%(name)s: Екстензија не одговара стварном формату (%(fmt)s)."
+
+#: utilities/validators.py:99
+#, python-format
+msgid "%(name)s: Dimensiones demasiado grandes (%(w)sx%(h)s)."
+msgstr "%(name)s: Димензије су превелике (%(w)sк%(h)s)."
+
+#: utilities/validators.py:111
+#, python-format
+msgid "%(name)s: Archivo inválido o corrupto."
+msgstr "%(name)s: Неважећа или оштећена датотека."

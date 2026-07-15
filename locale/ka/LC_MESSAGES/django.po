@@ -1,0 +1,1268 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-05 09:41-0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n!=1);\n"
+
+#: blog/models.py:59
+msgid "Borrador"
+msgstr "პროექტი"
+
+#: blog/models.py:60
+msgid "Publicado"
+msgstr "გამოქვეყნდა"
+
+#: blog/models.py:65
+msgid "Titulo"
+msgstr "კვალიფიკაცია"
+
+#: blog/models.py:66
+msgid "Ingrese el titulo del articulo"
+msgstr "შეიყვანეთ სტატიის სათაური"
+
+#: blog/models.py:71
+msgid "Slug"
+msgstr "შლაგი"
+
+#: blog/models.py:72
+msgid ""
+"Ingrese el slug del articulo (se generará automáticamente si se deja en "
+"blanco(si no sabe como generar el slug, deje este campo en blanco))"
+msgstr ""
+"შეიყვანეთ სტატიის შლაგები (ის გენერირდება ავტომატურად, თუ ცარიელი დარჩება "
+"(თუ არ იცით როგორ გენერირებათ შლაგ, დატოვეთ ეს ველი ცარიელი))"
+
+#: blog/models.py:76
+msgid "Resumen"
+msgstr "რეზიუმე"
+
+#: blog/models.py:77
+msgid "Ingrese el resumen del articulo"
+msgstr "შეიყვანეთ სტატიის შეჯამება"
+
+#: blog/models.py:80
+msgid "Contenido"
+msgstr "შინაარსი"
+
+#: blog/models.py:81
+msgid "Ingrese el contenido del articulo"
+msgstr "შეიყვანეთ სტატიის შინაარსი"
+
+#: blog/models.py:87
+msgid "Categoría"
+msgstr "კატეგორია"
+
+#: blog/models.py:88
+msgid "Seleccione la categoría del articulo"
+msgstr "აირჩიეთ სტატიის კატეგორია"
+
+#: blog/models.py:93 templates/blog/article_list.html:73
+msgid "Etiquetas"
+msgstr "ტეგები"
+
+#: blog/models.py:94
+msgid "Seleccione las etiquetas del articulo"
+msgstr "აირჩიეთ სტატიის ტეგები"
+
+#: blog/models.py:99
+msgid "Autor"
+msgstr "ავტორი"
+
+#: blog/models.py:100
+msgid "Seleccione el autor del articulo"
+msgstr "აირჩიეთ სტატიის ავტორი"
+
+#: blog/models.py:104
+msgid "Imagen destacada"
+msgstr "გამორჩეული სურათი"
+
+#: blog/models.py:105
+msgid "Seleccione la imagen destacada del articulo"
+msgstr "აირჩიეთ სტატიის გამორჩეული სურათი"
+
+#: blog/models.py:109
+msgid "Imagen 2"
+msgstr "სურათი 2"
+
+#: blog/models.py:110
+msgid "Seleccione la imagen 2 del articulo"
+msgstr "აირჩიეთ სტატიის სურათი 2"
+
+#: blog/models.py:114
+msgid "Imagen 3"
+msgstr "სურათი 3"
+
+#: blog/models.py:115
+msgid "Seleccione la imagen 3 del articulo"
+msgstr "აირჩიეთ სტატიის სურათი 3"
+
+#: blog/models.py:119
+msgid "Archivo PDF"
+msgstr "PDF ფაილი"
+
+#: blog/models.py:120
+msgid "Seleccione el archivo PDF del articulo"
+msgstr "აირჩიეთ სტატიის PDF ფაილი"
+
+#: blog/models.py:126
+msgid "Estado"
+msgstr "სახელმწიფო"
+
+#: blog/models.py:127
+msgid "Seleccione el estado del articulo(Borrador o Publicado)"
+msgstr "აირჩიეთ სტატიის სტატუსი (პროექტი ან გამოქვეყნებული)"
+
+#: blog/models.py:132
+msgid "Visualizaciones"
+msgstr "ნახვები"
+
+#: blog/models.py:133
+msgid "Número de veces que se ha visto el articulo"
+msgstr "რამდენჯერ იქნა ნანახი სტატია"
+
+#: blog/models.py:137 blog/models.py:203 dictionaries/models.py:60
+msgid "Creado el"
+msgstr "შექმნილია"
+
+#: blog/models.py:138
+msgid "Fecha y hora de creación del articulo"
+msgstr "სტატიის შექმნის თარიღი და დრო"
+
+#: blog/models.py:142 dictionaries/models.py:61
+msgid "Actualizado el"
+msgstr "განახლებულია"
+
+#: blog/models.py:143
+msgid "Fecha y hora de la última actualización del articulo"
+msgstr "სტატიის ბოლო განახლების თარიღი და დრო"
+
+#: blog/models.py:148
+msgid "Publicado el"
+msgstr "გამოქვეყნდა"
+
+#: blog/models.py:149
+msgid "Fecha y hora de publicación del articulo"
+msgstr "სტატიის გამოქვეყნების თარიღი და დრო"
+
+#: blog/models.py:173
+msgid "Artículo"
+msgstr "სტატია"
+
+#: blog/models.py:174
+msgid "Seleccione el artículo al que pertenece el comentario"
+msgstr "აირჩიეთ სტატია, რომელსაც ეკუთვნის კომენტარი"
+
+#: blog/models.py:182 users/models.py:130
+msgid "Usuario"
+msgstr "მომხმარებელი"
+
+#: blog/models.py:183
+msgid "Seleccione el usuario que realiza el comentario"
+msgstr "აირჩიეთ მომხმარებელი, რომელმაც კომენტარი გააკეთა"
+
+#: blog/models.py:192
+msgid "Comentario padre"
+msgstr "მამის კომენტარი"
+
+#: blog/models.py:193
+msgid ""
+"Seleccione el comentario al que responde (dejar en blanco si no es una "
+"respuesta)"
+msgstr ""
+"აირჩიეთ კომენტარი, რომელზეც პასუხობთ (დატოვეთ ცარიელი, თუ პასუხი არ არის)"
+
+#: blog/models.py:197
+msgid "Contenido del comentario"
+msgstr "კომენტარის შინაარსი"
+
+#: blog/models.py:198
+msgid "Ingrese el contenido del comentario"
+msgstr "შეიყვანეთ კომენტარის შინაარსი"
+
+#: blog/models.py:204
+msgid "Fecha y hora de creación del comentario"
+msgstr "კომენტარის შექმნის თარიღი და დრო"
+
+#: blog/models.py:209
+msgid "Activo"
+msgstr "აქტივი"
+
+#: blog/models.py:210
+msgid "Indica si el comentario está activo"
+msgstr "მიუთითებს, არის თუ არა კომენტარი აქტიური"
+
+#: dictionaries/admin.py:34
+msgid "Información Básica"
+msgstr "ძირითადი ინფორმაცია"
+
+#: dictionaries/admin.py:37
+msgid "Fuente y Estado"
+msgstr "წყარო და სახელმწიფო"
+
+#: dictionaries/admin.py:40 dictionaries/models.py:18
+#: dictionaries/models.py:140 dictionaries/models.py:197
+#: dictionaries/models.py:256
+msgid "Metadatos"
+msgstr "მეტამონაცემები"
+
+#: dictionaries/admin.py:56 dictionaries/admin.py:68
+#: dictionaries/models.py:139 dictionaries/models.py:189
+#: library/texts/models.py:192
+msgid "Texto"
+msgstr "ტექსტი"
+
+#: dictionaries/models.py:9
+msgid "Raíz"
+msgstr "ფესვი"
+
+#: dictionaries/models.py:10
+msgid "Lingüística"
+msgstr "ლინგვისტიკა"
+
+#: dictionaries/models.py:11
+msgid "Desconocida"
+msgstr "უცნობი"
+
+#: dictionaries/models.py:15 library/texts/models.py:71
+#: library/texts/models.py:88 users/forms/register.py:10 utilities/models.py:7
+msgid "Nombre"
+msgstr "სახელი"
+
+#: dictionaries/models.py:16
+msgid "Versión"
+msgstr "ვერსია"
+
+#: dictionaries/models.py:17
+msgid "Importado el"
+msgstr "იმპორტირებულია"
+
+#: dictionaries/models.py:21 dictionaries/models.py:54
+msgid "Versión de Fuente"
+msgstr "შრიფტის ვერსია"
+
+#: dictionaries/models.py:22
+msgid "Versiones de Fuente"
+msgstr "შრიფტის ვერსიები"
+
+#: dictionaries/models.py:40
+msgid "Hebreo"
+msgstr "ებრაული"
+
+#: dictionaries/models.py:41 library/texts/models.py:17
+msgid "Griego"
+msgstr "ბერძენი"
+
+#: dictionaries/models.py:44
+msgid "Número Strong"
+msgstr "სტრონგის ნომერი"
+
+#: dictionaries/models.py:45
+msgid "Número Strong (Entero)"
+msgstr "სტრონგის რიცხვი (მთლიანი)"
+
+#: dictionaries/models.py:46 library/texts/models.py:65
+#: library/texts/models.py:120 library/texts/models.py:158
+#: library/texts/models.py:191 templates/partials/_sidebar.html:88
+#: utilities/models.py:11
+msgid "Idioma"
+msgstr "ენა"
+
+#: dictionaries/models.py:47
+msgid "Lema"
+msgstr "დევიზი"
+
+#: dictionaries/models.py:48
+msgid "Transliteración"
+msgstr "ტრანსლიტერაცია"
+
+#: dictionaries/models.py:49
+msgid "Pronunciación"
+msgstr "გამოთქმა"
+
+#: dictionaries/models.py:56
+msgid "Está Activo"
+msgstr "აქტიურია"
+
+#: dictionaries/models.py:57
+msgid "Válido Desde"
+msgstr "ძალაშია მდებარეობა"
+
+#: dictionaries/models.py:58
+msgid "Válido Hasta"
+msgstr "ძალაშია სანამ"
+
+#: dictionaries/models.py:59
+msgid "Datos Adicionales"
+msgstr "დამატებითი მონაცემები"
+
+#: dictionaries/models.py:64
+msgid "Entrada Strong"
+msgstr "ძლიერი შესვლა"
+
+#: dictionaries/models.py:65
+msgid "Entradas Strong"
+msgstr "ძლიერი ბილეთები"
+
+#: dictionaries/models.py:111
+msgid "El número Strong debe contener al menos un dígito."
+msgstr "ძლიერი რიცხვი უნდა შეიცავდეს მინიმუმ ერთ ციფრს."
+
+#: dictionaries/models.py:123
+msgid "Ya existe una entrada activa con este número Strong e idioma."
+msgstr "უკვე არის აქტიური ჩანაწერი ამ ძლიერი ნომრით და ენით."
+
+#: dictionaries/models.py:136 dictionaries/models.py:179
+msgid "Entrada"
+msgstr "შესასვლელი"
+
+#: dictionaries/models.py:138
+msgid "Fuente"
+msgstr "შადრევანი"
+
+#: dictionaries/models.py:143
+msgid "Definición"
+msgstr "განმარტება"
+
+#: dictionaries/models.py:144
+msgid "Definiciones"
+msgstr "განმარტებები"
+
+#: dictionaries/models.py:187
+msgid "Entrada Relacionada"
+msgstr "დაკავშირებული ჩანაწერი"
+
+#: dictionaries/models.py:195
+msgid "Tipo"
+msgstr "ბიჭი"
+
+#: dictionaries/models.py:200
+msgid "Derivación"
+msgstr "დერივაცია"
+
+#: dictionaries/models.py:201
+msgid "Derivaciones"
+msgstr "წარმოებულები"
+
+#: dictionaries/models.py:228
+msgid "Una derivación debe tener un texto no vacío o una entrada relacionada."
+msgstr "წარმოებულს უნდა ჰქონდეს არა ცარიელი ტექსტი ან დაკავშირებული ჩანაწერი."
+
+#: dictionaries/models.py:246
+msgid "Entrada Origen"
+msgstr "წარმოშობის ჩანაწერი"
+
+#: dictionaries/models.py:252
+msgid "Entrada Destino"
+msgstr "დანიშნულების შესვლა"
+
+#: dictionaries/models.py:254
+msgid "Tipo de Relación"
+msgstr "ურთიერთობის ტიპი"
+
+#: dictionaries/models.py:255
+msgid "Es Simétrica"
+msgstr "სიმეტრიულია"
+
+#: dictionaries/models.py:259
+msgid "Relación Léxica"
+msgstr "ლექსიკური ურთიერთობა"
+
+#: dictionaries/models.py:260
+msgid "Relaciones Léxicas"
+msgstr "ლექსიკური ურთიერთობები"
+
+#: dictionaries/models.py:281
+msgid "El tipo de relación no debe estar vacío ni contener solo espacios."
+msgstr "ურთიერთობის ტიპი არ უნდა იყოს ცარიელი ან შეიცავდეს მხოლოდ სივრცეებს."
+
+#: library/texts/models.py:10
+msgid "Hebreo bíblico"
+msgstr "ბიბლიური ებრაული"
+
+#: library/texts/models.py:11
+msgid "Forma original en hebreo antiguo"
+msgstr "ორიგინალური ფორმა ძველ ებრაულში"
+
+#: library/texts/models.py:18
+msgid "Forma en griego koiné o Septuaginta"
+msgstr "ფორმა კოინე ბერძნულ ან სეპტუაგინტაში"
+
+#: library/texts/models.py:24
+msgid "Arameo"
+msgstr "არამეული"
+
+#: library/texts/models.py:25
+msgid "Arameo bíblico (también llamado arameo imperial tardío)"
+msgstr "ბიბლიური არამეული (ასევე უწოდებენ გვიან იმპერიულ არამეულს)"
+
+#: library/texts/models.py:31
+msgid "Fenicio"
+msgstr "ფინიკიელი"
+
+#: library/texts/models.py:32
+msgid "Forma comparativa semítica reconstruida (si existe)"
+msgstr "რეკონსტრუირებული სემიტური შედარებითი ფორმა (თუ არსებობს)"
+
+#: library/texts/models.py:36 library/texts/models.py:89
+#: library/texts/models.py:122
+msgid "Descripción"
+msgstr "აღწერა"
+
+#: library/texts/models.py:37
+msgid ""
+"Describa quién fue este personaje en las Escrituras (no incluya el nombre)"
+msgstr "აღწერეთ ვინ იყო ეს პერსონაჟი წმინდა წერილებში (სახელი არ შეიტანოთ)"
+
+#: library/texts/models.py:41
+msgid "Significado"
+msgstr "მნიშვნელობა"
+
+#: library/texts/models.py:42
+msgid "Significado del nombre en español (no incluya el nombre)"
+msgstr "სახელის მნიშვნელობა ესპანურად (არ შეიცავს სახელს)"
+
+#: library/texts/models.py:45 library/texts/models.py:58
+msgid "Personaje"
+msgstr "პერსონაჟი"
+
+#: library/texts/models.py:46
+msgid "Personajes"
+msgstr "პერსონაჟები"
+
+#: library/texts/models.py:59
+msgid "Personaje al que pertenece la traducción"
+msgstr "პერსონაჟი, რომელსაც ეკუთვნის თარგმანი"
+
+#: library/texts/models.py:66
+msgid "Idioma de la traducción"
+msgstr "მთარგმნელობითი ენა"
+
+#: library/texts/models.py:72
+msgid "Nombre del personaje en este idioma"
+msgstr "პერსონაჟის სახელი ამ ენაზე"
+
+#: library/texts/models.py:76
+msgid "Traducción de personaje"
+msgstr "პერსონაჟების თარგმანი"
+
+#: library/texts/models.py:77
+msgid "Traducciones de personajes"
+msgstr "პერსონაჟების თარგმანები"
+
+#: library/texts/models.py:92 library/texts/models.py:103
+msgid "Catálogo"
+msgstr "კატალოგი"
+
+#: library/texts/models.py:93
+msgid "Catálogos"
+msgstr "კატალოგები"
+
+#: library/texts/models.py:101
+msgid "Título en Español"
+msgstr "სათაური ესპანურად"
+
+#: library/texts/models.py:104
+msgid "Orden"
+msgstr "შეკვეთა"
+
+#: library/texts/models.py:108 library/texts/models.py:118
+#: library/texts/models.py:140
+msgid "Libro"
+msgstr "წიგნი"
+
+#: library/texts/models.py:109
+msgid "Libros"
+msgstr "წიგნები"
+
+#: library/texts/models.py:121 library/texts/models.py:159
+msgid "Título"
+msgstr "კვალიფიკაცია"
+
+#: library/texts/models.py:123 library/texts/models.py:145
+#: templates/library/book_detail.html:48
+msgid "Capítulos"
+msgstr "თავები"
+
+#: library/texts/models.py:125
+msgid "Traducción del libro"
+msgstr "წიგნის თარგმანი"
+
+#: library/texts/models.py:126
+msgid "Traducciones de los libros"
+msgstr "წიგნების თარგმანები"
+
+#: library/texts/models.py:141
+msgid "Número"
+msgstr "ნომერი"
+
+#: library/texts/models.py:144 library/texts/models.py:156
+#: library/texts/models.py:173 templates/library/chapter_detail.html:23
+#: templates/library/chapter_detail.html:62
+#: templates/library/chapter_detail.html:76 templates/library/search.html:90
+msgid "Capítulo"
+msgstr "თავი"
+
+#: library/texts/models.py:162
+msgid "Traducción del capítulo"
+msgstr "თავის თარგმანი"
+
+#: library/texts/models.py:163
+msgid "Traducciones de los capítulos"
+msgstr "თავების თარგმანები"
+
+#: library/texts/models.py:174
+msgid "Versículo"
+msgstr "ლექსი"
+
+#: library/texts/models.py:177 library/texts/models.py:189
+msgid "Verso"
+msgstr "ლექსი"
+
+#: library/texts/models.py:178
+msgid "Versos"
+msgstr "ლექსები"
+
+#: library/texts/models.py:195
+msgid "Traducción del verso"
+msgstr "ლექსის თარგმანი"
+
+#: library/texts/models.py:196
+msgid "Traducciones de los versos"
+msgstr "ლექსების თარგმანები"
+
+#: templates/account/base_login.html:9
+msgid "Autenticación"
+msgstr "ავთენტიფიკაცია"
+
+#: templates/account/base_login.html:39
+msgid "Enviar"
+msgstr "გაგზავნა"
+
+#: templates/account/login.html:18 templates/account/register.html:37
+#: users/forms/login.py:6
+msgid "Correo Electrónico"
+msgstr "ელფოსტა"
+
+#: templates/account/login.html:22 templates/account/register.html:41
+msgid "tu.correo@proveedor.com"
+msgstr "your.mail@provider.com"
+
+#: templates/account/login.html:29 templates/account/profile.html:85
+#: templates/account/register.html:49 users/forms/change_email.py:20
+#: users/forms/change_email.py:22 users/forms/delete_account.py:25
+#: users/forms/login.py:7 users/forms/register.py:12
+msgid "Contraseña"
+msgstr "პაროლი"
+
+#: templates/account/login.html:41 users/forms/login.py:8
+msgid "Recuérdame"
+msgstr "დაიმახსოვრე"
+
+#: templates/account/login.html:54
+msgid "Cancelar"
+msgstr "გაუქმება"
+
+#: templates/account/login.html:58
+msgid "Iniciar Sesión"
+msgstr "შესვლა"
+
+#: templates/account/login.html:70
+msgid "¿Olvidaste tu contraseña?"
+msgstr "დაგავიწყდათ პაროლი?"
+
+#: templates/account/login.html:74
+msgid "¿No tienes cuenta?"
+msgstr "არ გაქვთ ანგარიში?"
+
+#: templates/account/login.html:77 templates/account/register.html:80
+msgid "Crear cuenta"
+msgstr "ანგარიშის შექმნა"
+
+#: templates/account/profile.html:5
+msgid "Perfil de Usuario"
+msgstr "მომხმარებლის პროფილი"
+
+#: templates/account/profile.html:24
+msgid "Tu perfil"
+msgstr "შენი პროფილი"
+
+#: templates/account/profile.html:25
+msgid "Privacidad"
+msgstr "კონფიდენციალურობა"
+
+#: templates/account/profile.html:34
+msgid " Cambiar foto de perfil"
+msgstr "პროფილის ფოტოს შეცვლა"
+
+#: templates/account/profile.html:40
+msgid "Información de perfil"
+msgstr "პროფილის ინფორმაცია"
+
+#: templates/account/profile.html:43
+msgid "Nombre de usuario"
+msgstr "მომხმარებლის სახელი"
+
+#: templates/account/profile.html:49
+msgid " Cambiar nombre de usuario"
+msgstr "მომხმარებლის სახელის შეცვლა"
+
+#: templates/account/profile.html:52 templates/account/profile.html:65
+#: templates/account/profile.html:79 templates/account/profile.html:92
+msgid "Editar"
+msgstr "რედაქტირება"
+
+#: templates/account/profile.html:57 users/forms/change_bio.py:17
+#: users/models.py:119
+msgid "Biografía"
+msgstr "ბიოგრაფია"
+
+#: templates/account/profile.html:62
+msgid " Cambiar biografía"
+msgstr "ბიოგრაფიის შეცვლა"
+
+#: templates/account/profile.html:71 users/forms/register.py:9
+msgid "Correo electrónico"
+msgstr "ელფოსტა"
+
+#: templates/account/profile.html:76
+msgid " Cambiar correo electrónico"
+msgstr "ელ.ფოსტის შეცვლა"
+
+#: templates/account/profile.html:90
+msgid " Cambiar contraseña"
+msgstr "პაროლის შეცვლა"
+
+#: templates/account/profile.html:102
+msgid "Zona peligrosa"
+msgstr "საშიში ტერიტორია"
+
+#: templates/account/profile.html:107 templates/account/profile.html:112
+msgid "Cerrar sesión"
+msgstr "გასვლა"
+
+#: templates/account/profile.html:118
+msgid "Desactivar cuenta"
+msgstr "ანგარიშის დეაქტივაცია"
+
+#: templates/account/profile.html:122
+msgid " Desactivar cuenta"
+msgstr "ანგარიშის დეაქტივაცია"
+
+#: templates/account/profile.html:124
+msgid "Desactivar"
+msgstr "დეაქტივაცია"
+
+#: templates/account/profile.html:130
+msgid "Eliminar cuenta"
+msgstr "ანგარიშის წაშლა"
+
+#: templates/account/profile.html:134
+msgid " Eliminar cuenta"
+msgstr "ანგარიშის წაშლა"
+
+#: templates/account/profile.html:136
+msgid "Eliminar"
+msgstr "აღმოფხვრა"
+
+#: templates/account/register.html:4
+msgid "Registro de Cuenta"
+msgstr "ანგარიშის რეგისტრაცია"
+
+#: templates/account/register.html:14 users/forms/change_name.py:14
+#: users/forms/change_name.py:16 users/models.py:49
+msgid "Primer nombre"
+msgstr "სახელი"
+
+#: templates/account/register.html:18
+msgid "Tu primer nombre"
+msgstr "შენი სახელი"
+
+#: templates/account/register.html:25 users/forms/register.py:11
+msgid "Apellido"
+msgstr "გვარი"
+
+#: templates/account/register.html:29
+msgid "Tu apellido"
+msgstr "შენი გვარი"
+
+#: templates/account/register.html:59 users/forms/register.py:13
+msgid "Confirmar contraseña"
+msgstr "დაადასტურეთ პაროლი"
+
+#: templates/account/register.html:88
+msgid "¿Ya tienes cuenta?"
+msgstr "უკვე გაქვთ ანგარიში?"
+
+#: templates/account/register.html:92
+msgid "Iniciar sesión"
+msgstr "შესვლა"
+
+#: templates/base/base.html:27
+msgid "Toggle sidebar"
+msgstr "გვერდითი ზოლის გადართვა"
+
+#: templates/blog/article_list.html:12
+msgid "Explorar Artículos"
+msgstr "სტატიების დათვალიერება"
+
+#: templates/blog/article_list.html:16
+msgid "Inicio"
+msgstr "დაწყება"
+
+#: templates/blog/article_list.html:24
+#: templates/partials/library/_library_navbar.html:30
+msgid "Buscar"
+msgstr "ეძებეთ"
+
+#: templates/blog/article_list.html:29
+msgid "Buscar artículos..."
+msgstr "სტატიების ძიება..."
+
+#: templates/blog/article_list.html:46
+msgid "Categorías"
+msgstr "კატეგორიები"
+
+#: templates/blog/article_list.html:52
+msgid "Todas"
+msgstr "ყველა"
+
+#: templates/blog/article_list.html:65
+msgid "Sin categorías."
+msgstr "კატეგორიები არ არის."
+
+#: templates/blog/article_list.html:91
+msgid "Filtrando por:"
+msgstr "გაფილტვრა:"
+
+#: templates/blog/article_list.html:173
+#: templates/partials/blog/_article_cards.html:49
+#: templates/partials/blog/_hero_article.html:63
+msgid "Leer"
+msgstr "წაიკითხეთ"
+
+#: templates/blog/article_list.html:181
+msgid "No se encontraron artículos."
+msgstr "ელემენტი ვერ მოიძებნა."
+
+#: templates/count/index.html:13
+msgid "Conteo"
+msgstr "დათვალეთ"
+
+#: templates/count/index.html:20
+msgid "vs. Gregoriano"
+msgstr "გრიგორიანეს წინააღმდეგ"
+
+#: templates/count/index.html:25
+msgid "Descargar PDF"
+msgstr "ჩამოტვირთეთ PDF"
+
+#: templates/count/index.html:41
+msgid "No hay calendario disponible"
+msgstr "კალენდარი არ არის ხელმისაწვდომი"
+
+#: templates/count/index.html:44
+msgid "El calendario aún no ha sido generado para este año"
+msgstr "ამ წლის კალენდარი ჯერ არ შექმნილა"
+
+#: templates/library/book_detail.html:4 templates/library/index.html:5
+#: templates/partials/_sidebar.html:25
+msgid "Biblioteca"
+msgstr "ბიბლიოთეკა"
+
+#: templates/library/book_detail.html:31
+msgid "cap."
+msgstr "თავ."
+
+#: templates/library/chapter_detail.html:31
+msgid "versos"
+msgstr "ლექსები"
+
+#: templates/library/search.html:3
+msgid "Búsqueda - Biblioteca"
+msgstr "ძიება - ბიბლიოთეკა"
+
+#: templates/library/search.html:18
+msgid "Resultados para"
+msgstr "შედეგები"
+
+#: templates/library/search.html:48
+msgid "Sin resultados"
+msgstr "არანაირი შედეგი"
+
+#: templates/library/search.html:50
+msgid "No hay coincidencias para"
+msgstr "ამისთვის მატჩები არ არის"
+
+#: templates/library/search.html:53
+msgid "Verifica la ortografía o prueba con otra referencia."
+msgstr "შეამოწმეთ თქვენი მართლწერა ან სცადეთ სხვა მითითება."
+
+#: templates/library/search.html:65
+msgid "Consejos de búsqueda"
+msgstr "საძიებო რჩევები"
+
+#: templates/library/search.html:75
+msgid "Libro completo"
+msgstr "სრული წიგნი"
+
+#: templates/library/search.html:77 templates/library/search.html:92
+#: templates/library/search.html:107
+msgid "Escribe"
+msgstr "წერს"
+
+#: templates/library/search.html:105
+msgid "Versículo específico"
+msgstr "კონკრეტული ლექსი"
+
+#: templates/partials/_footer.html:7
+msgid "De libre uso"
+msgstr "უფასო გამოყენება"
+
+#: templates/partials/_footer.html:11
+msgid "Códex"
+msgstr "კოდექსი"
+
+#: templates/partials/_footer.html:12
+msgid "Targum"
+msgstr "ტარგუმი"
+
+#: templates/partials/_footer.html:13
+msgid "Biblia"
+msgstr "ბიბლია"
+
+#: templates/partials/_footer.html:14
+msgid "Blog"
+msgstr "ბლოგი"
+
+#: templates/partials/_sidebar.html:34
+msgid "Diccionario"
+msgstr "ლექსიკონი"
+
+#: templates/partials/_sidebar.html:43
+msgid "Estudiar"
+msgstr "სწავლა"
+
+#: templates/partials/_sidebar.html:52
+#: templates/partials/blog/_hero_article.html:7
+msgid "Blog & Noticias"
+msgstr "ბლოგი და სიახლეები"
+
+#: templates/partials/_sidebar.html:61
+msgid "Calendario"
+msgstr "კალენდარი"
+
+#: templates/partials/_sidebar.html:70
+msgid "Arqueología"
+msgstr "არქეოლოგია"
+
+#: templates/partials/_sidebar.html:79
+msgid "Mi cuenta"
+msgstr "ჩემი ანგარიში"
+
+#: templates/partials/blog/_article_cards.html:57
+msgid "No hay artículos adicionales para mostrar."
+msgstr "საჩვენებელი დამატებითი ელემენტები არ არის."
+
+#: templates/partials/blog/_hero_article.html:11
+msgid "Ver todos"
+msgstr "იხილეთ ყველა"
+
+#: templates/partials/blog/_hero_article.html:73
+msgid "No hay artículos publicados"
+msgstr "არ არის გამოქვეყნებული სტატიები"
+
+#: templates/partials/blog/_hero_article.html:74
+msgid "Vuelve pronto para descubrir nuevos hallazgos."
+msgstr "შეამოწმეთ მალე ახალი აღმოჩენებისთვის."
+
+#: templates/partials/blog/_news_list.html:5
+msgid "Últimas Noticias"
+msgstr "უახლესი ამბები"
+
+#: templates/partials/blog/_news_list.html:38
+msgid "No hay noticias recientes."
+msgstr "ბოლო სიახლე არ არის."
+
+#: templates/partials/library/_book_list.html:6
+msgid "Todos"
+msgstr "ყველა"
+
+#: templates/partials/library/_library_navbar.html:12
+msgid "Libro, capítulo:verso (Ej: Génesis 1:1)"
+msgstr "წიგნი, თავი: ლექსი (მაგ. დაბადება 1:1)"
+
+#: templates/partials/library/_library_navbar.html:19
+msgid "Todos los catálogos"
+msgstr "ყველა კატალოგი"
+
+#: templates/partials/library/_library_navbar.html:41
+msgid "Lista de Libros"
+msgstr "წიგნების სია"
+
+#: users/admin.py:10
+msgid "Aplicación"
+msgstr "განაცხადი"
+
+#: users/forms/Change_profile_photo_privacy.py:7
+msgid "Pública"
+msgstr "საჯარო"
+
+#: users/forms/Change_profile_photo_privacy.py:8
+msgid "Privada"
+msgstr "პირადი"
+
+#: users/forms/Change_profile_photo_privacy.py:15
+msgid "Privacidad de la foto de perfil"
+msgstr "პროფილის ფოტოს კონფიდენციალურობა"
+
+#: users/forms/change_bio.py:15
+msgid "Escribe tu biografía aquí..."
+msgstr "დაწერე შენი ბიოგრაფია აქ..."
+
+#: users/forms/change_bio.py:18
+msgid "La biografía debe tener al menos 5 caracteres."
+msgstr "ბიო უნდა შედგებოდეს მინიმუმ 5 სიმბოლოსგან."
+
+#: users/forms/change_email.py:13
+msgid "nuevo@email.com"
+msgstr "new@email.com"
+
+#: users/forms/change_email.py:15
+msgid "Nuevo correo electrónico"
+msgstr "ახალი ელფოსტა"
+
+#: users/forms/change_email.py:24
+msgid "Debes confirmar tu contraseña para cambiar tu correo."
+msgstr "თქვენ უნდა დაადასტუროთ თქვენი პაროლი თქვენი ელფოსტის შესაცვლელად."
+
+#: users/forms/change_email.py:36
+msgid "Este es tu correo actual. Usa uno diferente."
+msgstr "ეს არის თქვენი მიმდინარე ელფოსტა. გამოიყენეთ განსხვავებული."
+
+#: users/forms/change_email.py:41 users/models.py:43
+msgid "Este correo electrónico ya está registrado."
+msgstr "ეს ელფოსტა უკვე რეგისტრირებულია."
+
+#: users/forms/change_email.py:50
+msgid "La contraseña es obligatoria."
+msgstr "პაროლი საჭიროა."
+
+#: users/forms/change_email.py:53
+msgid "La contraseña es incorrecta."
+msgstr "პაროლი არასწორია."
+
+#: users/forms/change_name.py:18 users/models.py:52
+msgid "El primer nombre debe tener al menos 2 caracteres."
+msgstr "სახელი უნდა შედგებოდეს მინიმუმ 2 სიმბოლოსგან."
+
+#: users/forms/change_name.py:21
+msgid "El primer nombre solo debe contener letras, espacios y guiones."
+msgstr "სახელი უნდა შეიცავდეს მხოლოდ ასოებს, შუალედებს და დეფისებს."
+
+#: users/forms/change_name.py:30 users/forms/change_name.py:32
+#: users/models.py:59
+msgid "Primer apellido"
+msgstr "პირველი გვარი"
+
+#: users/forms/change_name.py:34
+msgid "El apellido debe tener al menos 2 caracteres."
+msgstr "გვარი უნდა იყოს მინიმუმ 2 სიმბოლო."
+
+#: users/forms/change_name.py:37
+msgid "El apellido solo debe contener letras, espacios y guiones."
+msgstr "გვარი უნდა შეიცავდეს მხოლოდ ასოებს, შუალედებს და დეფისებს."
+
+#: users/forms/change_password.py:13 users/forms/change_password.py:15
+msgid "Contraseña actual"
+msgstr "მიმდინარე პაროლი"
+
+#: users/forms/change_password.py:21 users/forms/change_password.py:23
+msgid "Nueva contraseña"
+msgstr "ახალი პაროლი"
+
+#: users/forms/change_password.py:25
+msgid "Mínimo 8 caracteres, debe incluir mayúscula, minúscula y número."
+msgstr "მინიმუმ 8 სიმბოლო, უნდა შეიცავდეს დიდ, პატარა და რიცხვს."
+
+#: users/forms/change_password.py:30
+msgid "Confirma tu nueva contraseña"
+msgstr "დაადასტურეთ თქვენი ახალი პაროლი"
+
+#: users/forms/change_password.py:32
+msgid "Confirmar nueva contraseña"
+msgstr "დაადასტურეთ ახალი პაროლი"
+
+#: users/forms/change_password.py:44
+msgid "La contraseña actual es incorrecta."
+msgstr "მიმდინარე პაროლი არასწორია."
+
+#: users/forms/change_password.py:53
+msgid "La nueva contraseña es igual a la actual."
+msgstr "ახალი პაროლი იგივეა რაც მიმდინარე."
+
+#: users/forms/change_password.py:60
+msgid "La contraseña no cumple los requisitos de seguridad."
+msgstr "პაროლი არ აკმაყოფილებს უსაფრთხოების მოთხოვნებს."
+
+#: users/forms/change_password.py:70
+msgid "Debes confirmar la nueva contraseña."
+msgstr "თქვენ უნდა დაადასტუროთ ახალი პაროლი."
+
+#: users/forms/change_password.py:73
+msgid "Las contraseñas no coinciden."
+msgstr "პაროლები არ ემთხვევა."
+
+#: users/forms/change_profile_photo.py:15
+msgid "Foto de perfil"
+msgstr "პროფილის ფოტო"
+
+#: users/forms/deactivate_account.py:10
+msgid "Escribe DESACTIVAR para confirmar"
+msgstr "დასადასტურებლად აკრიფეთ DEACTIVATE"
+
+#: users/forms/deactivate_account.py:12 users/forms/delete_account.py:12
+msgid "Confirmación"
+msgstr "დადასტურება"
+
+#: users/forms/deactivate_account.py:13
+msgid ""
+"Tu cuenta será desactivada pero podrás reactivarla después. Escribe "
+"\"DESACTIVAR\" para confirmar."
+msgstr ""
+"თქვენი ანგარიში გაუქმდება, მაგრამ მოგვიანებით შეგიძლიათ მისი ხელახლა "
+"გააქტიურება. აკრიფეთ \"DEACTIVATE\" დასადასტურებლად."
+
+#: users/forms/deactivate_account.py:16
+msgid "Debes escribir exactamente \"DESACTIVAR\" para confirmar."
+msgstr "თქვენ უნდა აკრიფოთ ზუსტად \"DEACTIVATE\" დასადასტურებლად."
+
+#: users/forms/delete_account.py:10
+msgid "Escribe ELIMINAR CUENTA para confirmar"
+msgstr "დასადასტურებლად ჩაწერეთ DELETE ACCOUNT"
+
+#: users/forms/delete_account.py:13
+msgid "Esta acción es irreversible. Escribe \"ELIMINAR CUENTA\" para confirmar."
+msgstr "ეს ქმედება შეუქცევადია. აკრიფეთ \"DELETE ACCOUNT\" დასადასტურებლად."
+
+#: users/forms/delete_account.py:16
+msgid "Debes escribir exactamente \"ELIMINAR CUENTA\" para confirmar."
+msgstr "დასადასტურებლად უნდა აკრიფოთ ზუსტად „DELETE ACCOUNT“."
+
+#: users/forms/delete_account.py:23
+msgid "Ingresa tu contraseña para confirmar"
+msgstr "შეიყვანეთ თქვენი პაროლი დასადასტურებლად"
+
+#: users/forms/delete_account.py:39
+msgid "Contraseña incorrecta."
+msgstr "არასწორი პაროლი."
+
+#: users/forms/login.py:27
+msgid "Credenciales inválidas"
+msgstr "არასწორი სერთიფიკატები"
+
+#: users/forms/register.py:18
+msgid "Este correo ya está registrado"
+msgstr "ეს ელფოსტა უკვე რეგისტრირებულია"
+
+#: users/forms/register.py:24
+msgid "El nombre debe tener al menos 2 caracteres"
+msgstr "სახელი უნდა შედგებოდეს მინიმუმ 2 სიმბოლოსგან"
+
+#: users/forms/register.py:30
+msgid "El apellido debe tener al menos 2 caracteres"
+msgstr "გვარი უნდა იყოს მინიმუმ 2 სიმბოლო"
+
+#: users/forms/register.py:38
+msgid "Las contraseñas no coinciden"
+msgstr "პაროლები არ ემთხვევა"
+
+#: users/models.py:15
+msgid "El usuario debe tener un correo electrónico."
+msgstr "მომხმარებელს უნდა ჰქონდეს ელ.წერილი."
+
+#: users/models.py:29
+msgid "El superusuario debe tener is_staff=True."
+msgstr "სუპერმომხმარებელს უნდა ჰქონდეს is_staff=True."
+
+#: users/models.py:31
+msgid "El superusuario debe tener is_superuser=True."
+msgstr "სუპერმომხმარებელს უნდა ჰქონდეს is_superuser=True."
+
+#: users/models.py:37
+msgid "ID"
+msgstr "ID"
+
+#: users/models.py:37
+msgid "ID del usuario"
+msgstr "მომხმარებლის ID"
+
+#: users/models.py:50
+msgid "Primer nombre del usuario."
+msgstr "მომხმარებლის სახელი."
+
+#: users/models.py:60
+msgid "Primer apellido del usuario."
+msgstr "მომხმარებლის სახელი."
+
+#: users/models.py:62
+msgid "El primer apellido debe tener al menos 2 caracteres."
+msgstr "პირველი გვარი უნდა იყოს მინიმუმ 2 სიმბოლო."
+
+#: users/models.py:73
+msgid ""
+"El número de teléfono debe ser en el formato: '+999999999'. Hasta 15 dígitos"
+" permitidos."
+msgstr ""
+"ტელეფონის ნომერი უნდა იყოს ფორმატში: „+999999999“. დასაშვებია 15-მდე ციფრი."
+
+#: users/models.py:76
+msgid "Número de teléfono en formato internacional."
+msgstr "ტელეფონის ნომერი საერთაშორისო ფორმატში."
+
+#: users/models.py:83
+msgid "Imagen de perfil"
+msgstr "პროფილის სურათი"
+
+#: users/models.py:84
+msgid "Imagen de perfil del usuario."
+msgstr "მომხმარებლის პროფილის სურათი."
+
+#: users/models.py:89
+msgid "¿Imagen de perfil pública?"
+msgstr "საჯარო პროფილის სურათი?"
+
+#: users/models.py:90
+msgid "Determina si la imagen de perfil es visible para otros usuarios."
+msgstr ""
+"განსაზღვრავს არის თუ არა პროფილის სურათი ხილული სხვა მომხმარებლებისთვის."
+
+#: users/models.py:93
+msgid "¿Cuenta verificada?"
+msgstr "დადასტურებული ანგარიში?"
+
+#: users/models.py:95
+msgid "¿Activo?"
+msgstr "აქტივი?"
+
+#: users/models.py:96
+msgid "¿Es staff?"
+msgstr "პერსონალია?"
+
+#: users/models.py:100
+msgid "groups"
+msgstr "ჯგუფები"
+
+#: users/models.py:102
+msgid "The groups this user belongs to."
+msgstr "ჯგუფები, რომლებსაც ეს მომხმარებელი ეკუთვნის."
+
+#: users/models.py:109
+msgid "user permissions"
+msgstr "მომხმარებლის ნებართვები"
+
+#: users/models.py:111
+msgid "Specific permissions for this user."
+msgstr "კონკრეტული ნებართვები ამ მომხმარებლისთვის."
+
+#: users/models.py:120
+msgid "Una breve descripción sobre el usuario."
+msgstr "მოკლე აღწერა მომხმარებლის შესახებ."
+
+#: users/models.py:131
+msgid "Usuarios"
+msgstr "მომხმარებლები"
+
+#: users/models.py:153
+msgid "Usuario pendiente"
+msgstr "მომლოდინე მომხმარებელი"
+
+#: users/models.py:154
+msgid "Usuarios pendientes"
+msgstr "მომლოდინე მომხმარებლები"
+
+#: users/models.py:202
+msgid "Código de cambio de correo electrónico"
+msgstr "ელ.ფოსტის შეცვლის კოდი"
+
+#: users/models.py:203
+msgid "Códigos de cambio de correo electrónico"
+msgstr "ელ.ფოსტის შეცვლის კოდები"
+
+#: users/tasks.py:129
+msgid "Confirm your new email address"
+msgstr "დაადასტურეთ თქვენი ახალი ელფოსტის მისამართი"
+
+#: users/views.py:112 users/views.py:118 users/views.py:126 users/views.py:133
+#: users/views.py:150
+msgid "The link is not valid or has already been used."
+msgstr "ბმული არასწორია ან უკვე გამოყენებულია."
+
+#: utilities/models.py:6 utilities/models.py:9
+msgid "Código"
+msgstr "კოდი"
+
+#: utilities/models.py:8
+msgid "RTL"
+msgstr "RTL"
+
+#: utilities/models.py:12
+msgid "Idiomas"
+msgstr "ენები"
+
+#: utilities/validators.py:40
+msgid "Archivo no válido."
+msgstr "არასწორი ფაილი."
+
+#: utilities/validators.py:44
+#, python-format
+msgid "%(name)s: Tipo de archivo no permitido."
+msgstr "%(name)s: ფაილის ტიპი დაუშვებელია."
+
+#: utilities/validators.py:49
+#, python-format
+msgid "%(name)s: El archivo no tiene extensión."
+msgstr "%(name)s: ფაილს არ აქვს გაფართოება."
+
+#: utilities/validators.py:56
+#, python-format
+msgid "%(name)s: Extensión no permitida (%(exts)s)."
+msgstr "%(name)s: გაფართოება დაუშვებელია (%(exts)s)."
+
+#: utilities/validators.py:64
+#, python-format
+msgid "%(name)s: Excede el tamaño máximo permitido (%(max)s MB)."
+msgstr "%(name)s: აჭარბებს დაშვებულ მაქსიმალურ ზომას (%(max)s MB)."
+
+#: utilities/validators.py:82
+#, python-format
+msgid "%(name)s: Formato no permitido (%(fmt)s)."
+msgstr "%(name)s: ფორმატი დაუშვებელია (%(fmt)s)."
+
+#: utilities/validators.py:91
+#, python-format
+msgid "%(name)s: La extensión no coincide con el formato real (%(fmt)s)."
+msgstr "%(name)s: გაფართოება არ ემთხვევა რეალურ ფორმატს (%(fmt)s)."
+
+#: utilities/validators.py:99
+#, python-format
+msgid "%(name)s: Dimensiones demasiado grandes (%(w)sx%(h)s)."
+msgstr "%(name)s: ზომები ძალიან დიდი (%(w)sx%(h)s)."
+
+#: utilities/validators.py:111
+#, python-format
+msgid "%(name)s: Archivo inválido o corrupto."
+msgstr "%(name)s: არასწორი ან დაზიანებული ფაილი."

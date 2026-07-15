@@ -1,0 +1,1262 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-05 09:39-0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: blog/models.py:59
+msgid "Borrador"
+msgstr "下書き"
+
+#: blog/models.py:60
+msgid "Publicado"
+msgstr "発行済み"
+
+#: blog/models.py:65
+msgid "Titulo"
+msgstr "資格"
+
+#: blog/models.py:66
+msgid "Ingrese el titulo del articulo"
+msgstr "記事のタイトルを入力してください"
+
+#: blog/models.py:71
+msgid "Slug"
+msgstr "ナメクジ"
+
+#: blog/models.py:72
+msgid ""
+"Ingrese el slug del articulo (se generará automáticamente si se deja en "
+"blanco(si no sabe como generar el slug, deje este campo en blanco))"
+msgstr ""
+"記事のスラッグを入力します（空白のままにすると自動的に生成されます（スラッグの生成方法がわからない場合は、このフィールドを空白のままにしてください））"
+
+#: blog/models.py:76
+msgid "Resumen"
+msgstr "まとめ"
+
+#: blog/models.py:77
+msgid "Ingrese el resumen del articulo"
+msgstr "記事の概要を入力します"
+
+#: blog/models.py:80
+msgid "Contenido"
+msgstr "コンテンツ"
+
+#: blog/models.py:81
+msgid "Ingrese el contenido del articulo"
+msgstr "記事の内容を入力してください"
+
+#: blog/models.py:87
+msgid "Categoría"
+msgstr "カテゴリ"
+
+#: blog/models.py:88
+msgid "Seleccione la categoría del articulo"
+msgstr "記事のカテゴリーを選択してください"
+
+#: blog/models.py:93 templates/blog/article_list.html:73
+msgid "Etiquetas"
+msgstr "タグ"
+
+#: blog/models.py:94
+msgid "Seleccione las etiquetas del articulo"
+msgstr "記事タグを選択してください"
+
+#: blog/models.py:99
+msgid "Autor"
+msgstr "著者"
+
+#: blog/models.py:100
+msgid "Seleccione el autor del articulo"
+msgstr "記事の著者を選択してください"
+
+#: blog/models.py:104
+msgid "Imagen destacada"
+msgstr "アイキャッチ画像"
+
+#: blog/models.py:105
+msgid "Seleccione la imagen destacada del articulo"
+msgstr "記事のアイキャッチ画像を選択します"
+
+#: blog/models.py:109
+msgid "Imagen 2"
+msgstr "画像2"
+
+#: blog/models.py:110
+msgid "Seleccione la imagen 2 del articulo"
+msgstr "記事の画像2を選択してください"
+
+#: blog/models.py:114
+msgid "Imagen 3"
+msgstr "画像3"
+
+#: blog/models.py:115
+msgid "Seleccione la imagen 3 del articulo"
+msgstr "記事の画像3を選択してください"
+
+#: blog/models.py:119
+msgid "Archivo PDF"
+msgstr "PDFファイル"
+
+#: blog/models.py:120
+msgid "Seleccione el archivo PDF del articulo"
+msgstr "記事のPDFファイルを選択してください"
+
+#: blog/models.py:126
+msgid "Estado"
+msgstr "州"
+
+#: blog/models.py:127
+msgid "Seleccione el estado del articulo(Borrador o Publicado)"
+msgstr "記事のステータス (ドラフトまたは公開済み) を選択します。"
+
+#: blog/models.py:132
+msgid "Visualizaciones"
+msgstr "ビュー"
+
+#: blog/models.py:133
+msgid "Número de veces que se ha visto el articulo"
+msgstr "記事が閲覧された回数"
+
+#: blog/models.py:137 blog/models.py:203 dictionaries/models.py:60
+msgid "Creado el"
+msgstr "作成日"
+
+#: blog/models.py:138
+msgid "Fecha y hora de creación del articulo"
+msgstr "記事作成日時"
+
+#: blog/models.py:142 dictionaries/models.py:61
+msgid "Actualizado el"
+msgstr "更新日"
+
+#: blog/models.py:143
+msgid "Fecha y hora de la última actualización del articulo"
+msgstr "記事の最終更新日時"
+
+#: blog/models.py:148
+msgid "Publicado el"
+msgstr "公開日"
+
+#: blog/models.py:149
+msgid "Fecha y hora de publicación del articulo"
+msgstr "記事の公開日時"
+
+#: blog/models.py:173
+msgid "Artículo"
+msgstr "記事"
+
+#: blog/models.py:174
+msgid "Seleccione el artículo al que pertenece el comentario"
+msgstr "コメントが属する記事を選択してください"
+
+#: blog/models.py:182 users/models.py:130
+msgid "Usuario"
+msgstr "ユーザー"
+
+#: blog/models.py:183
+msgid "Seleccione el usuario que realiza el comentario"
+msgstr "コメントを投稿したユーザーを選択します"
+
+#: blog/models.py:192
+msgid "Comentario padre"
+msgstr "お父さんのコメント"
+
+#: blog/models.py:193
+msgid ""
+"Seleccione el comentario al que responde (dejar en blanco si no es una "
+"respuesta)"
+msgstr "返信するコメントを選択します（返信しない場合は空白のままにしてください）"
+
+#: blog/models.py:197
+msgid "Contenido del comentario"
+msgstr "コメント内容"
+
+#: blog/models.py:198
+msgid "Ingrese el contenido del comentario"
+msgstr "コメント内容を入力してください"
+
+#: blog/models.py:204
+msgid "Fecha y hora de creación del comentario"
+msgstr "コメント作成日時"
+
+#: blog/models.py:209
+msgid "Activo"
+msgstr "資産"
+
+#: blog/models.py:210
+msgid "Indica si el comentario está activo"
+msgstr "コメントがアクティブかどうかを示します"
+
+#: dictionaries/admin.py:34
+msgid "Información Básica"
+msgstr "基本情報"
+
+#: dictionaries/admin.py:37
+msgid "Fuente y Estado"
+msgstr "ソースと状態"
+
+#: dictionaries/admin.py:40 dictionaries/models.py:18
+#: dictionaries/models.py:140 dictionaries/models.py:197
+#: dictionaries/models.py:256
+msgid "Metadatos"
+msgstr "メタデータ"
+
+#: dictionaries/admin.py:56 dictionaries/admin.py:68
+#: dictionaries/models.py:139 dictionaries/models.py:189
+#: library/texts/models.py:192
+msgid "Texto"
+msgstr "文章"
+
+#: dictionaries/models.py:9
+msgid "Raíz"
+msgstr "根"
+
+#: dictionaries/models.py:10
+msgid "Lingüística"
+msgstr "言語学"
+
+#: dictionaries/models.py:11
+msgid "Desconocida"
+msgstr "未知"
+
+#: dictionaries/models.py:15 library/texts/models.py:71
+#: library/texts/models.py:88 users/forms/register.py:10 utilities/models.py:7
+msgid "Nombre"
+msgstr "名前"
+
+#: dictionaries/models.py:16
+msgid "Versión"
+msgstr "バージョン"
+
+#: dictionaries/models.py:17
+msgid "Importado el"
+msgstr "輸入日"
+
+#: dictionaries/models.py:21 dictionaries/models.py:54
+msgid "Versión de Fuente"
+msgstr "フォントバージョン"
+
+#: dictionaries/models.py:22
+msgid "Versiones de Fuente"
+msgstr "フォントのバージョン"
+
+#: dictionaries/models.py:40
+msgid "Hebreo"
+msgstr "ヘブライ語"
+
+#: dictionaries/models.py:41 library/texts/models.py:17
+msgid "Griego"
+msgstr "ギリシャ語"
+
+#: dictionaries/models.py:44
+msgid "Número Strong"
+msgstr "ストロングの数"
+
+#: dictionaries/models.py:45
+msgid "Número Strong (Entero)"
+msgstr "ストロング数（整数）"
+
+#: dictionaries/models.py:46 library/texts/models.py:65
+#: library/texts/models.py:120 library/texts/models.py:158
+#: library/texts/models.py:191 templates/partials/_sidebar.html:88
+#: utilities/models.py:11
+msgid "Idioma"
+msgstr "言語"
+
+#: dictionaries/models.py:47
+msgid "Lema"
+msgstr "モットー"
+
+#: dictionaries/models.py:48
+msgid "Transliteración"
+msgstr "音訳"
+
+#: dictionaries/models.py:49
+msgid "Pronunciación"
+msgstr "発音"
+
+#: dictionaries/models.py:56
+msgid "Está Activo"
+msgstr "アクティブです"
+
+#: dictionaries/models.py:57
+msgid "Válido Desde"
+msgstr "有効開始日"
+
+#: dictionaries/models.py:58
+msgid "Válido Hasta"
+msgstr "有効期限"
+
+#: dictionaries/models.py:59
+msgid "Datos Adicionales"
+msgstr "追加データ"
+
+#: dictionaries/models.py:64
+msgid "Entrada Strong"
+msgstr "強力なエントリー"
+
+#: dictionaries/models.py:65
+msgid "Entradas Strong"
+msgstr "強力なチケット"
+
+#: dictionaries/models.py:111
+msgid "El número Strong debe contener al menos un dígito."
+msgstr "厳密な数値には少なくとも 1 つの数字が含まれている必要があります。"
+
+#: dictionaries/models.py:123
+msgid "Ya existe una entrada activa con este número Strong e idioma."
+msgstr "この Strong 番号と言語を使用したアクティブなエントリがすでに存在します。"
+
+#: dictionaries/models.py:136 dictionaries/models.py:179
+msgid "Entrada"
+msgstr "入り口"
+
+#: dictionaries/models.py:138
+msgid "Fuente"
+msgstr "噴水"
+
+#: dictionaries/models.py:143
+msgid "Definición"
+msgstr "意味"
+
+#: dictionaries/models.py:144
+msgid "Definiciones"
+msgstr "定義"
+
+#: dictionaries/models.py:187
+msgid "Entrada Relacionada"
+msgstr "関連エントリ"
+
+#: dictionaries/models.py:195
+msgid "Tipo"
+msgstr "男"
+
+#: dictionaries/models.py:200
+msgid "Derivación"
+msgstr "導出"
+
+#: dictionaries/models.py:201
+msgid "Derivaciones"
+msgstr "派生"
+
+#: dictionaries/models.py:228
+msgid "Una derivación debe tener un texto no vacío o una entrada relacionada."
+msgstr "派生には空ではないテキストまたは関連エントリが必要です。"
+
+#: dictionaries/models.py:246
+msgid "Entrada Origen"
+msgstr "原点エントリ"
+
+#: dictionaries/models.py:252
+msgid "Entrada Destino"
+msgstr "目的地エントリ"
+
+#: dictionaries/models.py:254
+msgid "Tipo de Relación"
+msgstr "関係タイプ"
+
+#: dictionaries/models.py:255
+msgid "Es Simétrica"
+msgstr "左右対称です"
+
+#: dictionaries/models.py:259
+msgid "Relación Léxica"
+msgstr "語彙関係"
+
+#: dictionaries/models.py:260
+msgid "Relaciones Léxicas"
+msgstr "語彙関係"
+
+#: dictionaries/models.py:281
+msgid "El tipo de relación no debe estar vacío ni contener solo espacios."
+msgstr "関係タイプを空にしたり、スペースのみを含めたりすることはできません。"
+
+#: library/texts/models.py:10
+msgid "Hebreo bíblico"
+msgstr "聖書のヘブライ語"
+
+#: library/texts/models.py:11
+msgid "Forma original en hebreo antiguo"
+msgstr "古代ヘブライ語の原形"
+
+#: library/texts/models.py:18
+msgid "Forma en griego koiné o Septuaginta"
+msgstr "コイネギリシャ語または七十人訳のフォーム"
+
+#: library/texts/models.py:24
+msgid "Arameo"
+msgstr "アラム語"
+
+#: library/texts/models.py:25
+msgid "Arameo bíblico (también llamado arameo imperial tardío)"
+msgstr "聖書アラム語 (後期帝国アラム語とも呼ばれる)"
+
+#: library/texts/models.py:31
+msgid "Fenicio"
+msgstr "フェニキア人"
+
+#: library/texts/models.py:32
+msgid "Forma comparativa semítica reconstruida (si existe)"
+msgstr "復元されたセム語の比較形式 (存在する場合)"
+
+#: library/texts/models.py:36 library/texts/models.py:89
+#: library/texts/models.py:122
+msgid "Descripción"
+msgstr "説明"
+
+#: library/texts/models.py:37
+msgid ""
+"Describa quién fue este personaje en las Escrituras (no incluya el nombre)"
+msgstr "経典の中でこの人物が誰であるかを説明してください (名前は含めないでください)"
+
+#: library/texts/models.py:41
+msgid "Significado"
+msgstr "意味"
+
+#: library/texts/models.py:42
+msgid "Significado del nombre en español (no incluya el nombre)"
+msgstr "スペイン語での名前の意味（名前は含めないでください）"
+
+#: library/texts/models.py:45 library/texts/models.py:58
+msgid "Personaje"
+msgstr "キャラクター"
+
+#: library/texts/models.py:46
+msgid "Personajes"
+msgstr "キャラクター"
+
+#: library/texts/models.py:59
+msgid "Personaje al que pertenece la traducción"
+msgstr "翻訳が属するキャラクター"
+
+#: library/texts/models.py:66
+msgid "Idioma de la traducción"
+msgstr "翻訳言語"
+
+#: library/texts/models.py:72
+msgid "Nombre del personaje en este idioma"
+msgstr "この言語でのキャラクター名"
+
+#: library/texts/models.py:76
+msgid "Traducción de personaje"
+msgstr "文字翻訳"
+
+#: library/texts/models.py:77
+msgid "Traducciones de personajes"
+msgstr "文字の翻訳"
+
+#: library/texts/models.py:92 library/texts/models.py:103
+msgid "Catálogo"
+msgstr "カタログ"
+
+#: library/texts/models.py:93
+msgid "Catálogos"
+msgstr "カタログ"
+
+#: library/texts/models.py:101
+msgid "Título en Español"
+msgstr "スペイン語でのタイトル"
+
+#: library/texts/models.py:104
+msgid "Orden"
+msgstr "注文"
+
+#: library/texts/models.py:108 library/texts/models.py:118
+#: library/texts/models.py:140
+msgid "Libro"
+msgstr "本"
+
+#: library/texts/models.py:109
+msgid "Libros"
+msgstr "本"
+
+#: library/texts/models.py:121 library/texts/models.py:159
+msgid "Título"
+msgstr "資格"
+
+#: library/texts/models.py:123 library/texts/models.py:145
+#: templates/library/book_detail.html:48
+msgid "Capítulos"
+msgstr "章"
+
+#: library/texts/models.py:125
+msgid "Traducción del libro"
+msgstr "書籍の翻訳"
+
+#: library/texts/models.py:126
+msgid "Traducciones de los libros"
+msgstr "書籍の翻訳"
+
+#: library/texts/models.py:141
+msgid "Número"
+msgstr "番号"
+
+#: library/texts/models.py:144 library/texts/models.py:156
+#: library/texts/models.py:173 templates/library/chapter_detail.html:23
+#: templates/library/chapter_detail.html:62
+#: templates/library/chapter_detail.html:76 templates/library/search.html:90
+msgid "Capítulo"
+msgstr "章"
+
+#: library/texts/models.py:162
+msgid "Traducción del capítulo"
+msgstr "章の翻訳"
+
+#: library/texts/models.py:163
+msgid "Traducciones de los capítulos"
+msgstr "章の翻訳"
+
+#: library/texts/models.py:174
+msgid "Versículo"
+msgstr "詩"
+
+#: library/texts/models.py:177 library/texts/models.py:189
+msgid "Verso"
+msgstr "詩"
+
+#: library/texts/models.py:178
+msgid "Versos"
+msgstr "詩"
+
+#: library/texts/models.py:195
+msgid "Traducción del verso"
+msgstr "詩の翻訳"
+
+#: library/texts/models.py:196
+msgid "Traducciones de los versos"
+msgstr "詩の翻訳"
+
+#: templates/account/base_login.html:9
+msgid "Autenticación"
+msgstr "認証"
+
+#: templates/account/base_login.html:39
+msgid "Enviar"
+msgstr "送信"
+
+#: templates/account/login.html:18 templates/account/register.html:37
+#: users/forms/login.py:6
+msgid "Correo Electrónico"
+msgstr "電子メール"
+
+#: templates/account/login.html:22 templates/account/register.html:41
+msgid "tu.correo@proveedor.com"
+msgstr "your.mail@provider.com"
+
+#: templates/account/login.html:29 templates/account/profile.html:85
+#: templates/account/register.html:49 users/forms/change_email.py:20
+#: users/forms/change_email.py:22 users/forms/delete_account.py:25
+#: users/forms/login.py:7 users/forms/register.py:12
+msgid "Contraseña"
+msgstr "パスワード"
+
+#: templates/account/login.html:41 users/forms/login.py:8
+msgid "Recuérdame"
+msgstr "私を覚えてますか"
+
+#: templates/account/login.html:54
+msgid "Cancelar"
+msgstr "キャンセル"
+
+#: templates/account/login.html:58
+msgid "Iniciar Sesión"
+msgstr "ログイン"
+
+#: templates/account/login.html:70
+msgid "¿Olvidaste tu contraseña?"
+msgstr "パスワードをお忘れですか？"
+
+#: templates/account/login.html:74
+msgid "¿No tienes cuenta?"
+msgstr "アカウントをお持ちでない場合は、"
+
+#: templates/account/login.html:77 templates/account/register.html:80
+msgid "Crear cuenta"
+msgstr "アカウントを作成する"
+
+#: templates/account/profile.html:5
+msgid "Perfil de Usuario"
+msgstr "ユーザープロフィール"
+
+#: templates/account/profile.html:24
+msgid "Tu perfil"
+msgstr "あなたのプロフィール"
+
+#: templates/account/profile.html:25
+msgid "Privacidad"
+msgstr "プライバシー"
+
+#: templates/account/profile.html:34
+msgid " Cambiar foto de perfil"
+msgstr "プロフィール写真を変更する"
+
+#: templates/account/profile.html:40
+msgid "Información de perfil"
+msgstr "プロフィール情報"
+
+#: templates/account/profile.html:43
+msgid "Nombre de usuario"
+msgstr "ユーザー名"
+
+#: templates/account/profile.html:49
+msgid " Cambiar nombre de usuario"
+msgstr "ユーザー名の変更"
+
+#: templates/account/profile.html:52 templates/account/profile.html:65
+#: templates/account/profile.html:79 templates/account/profile.html:92
+msgid "Editar"
+msgstr "編集"
+
+#: templates/account/profile.html:57 users/forms/change_bio.py:17
+#: users/models.py:119
+msgid "Biografía"
+msgstr "バイオグラフィー"
+
+#: templates/account/profile.html:62
+msgid " Cambiar biografía"
+msgstr "経歴を変更する"
+
+#: templates/account/profile.html:71 users/forms/register.py:9
+msgid "Correo electrónico"
+msgstr "電子メール"
+
+#: templates/account/profile.html:76
+msgid " Cambiar correo electrónico"
+msgstr "メールアドレスを変更する"
+
+#: templates/account/profile.html:90
+msgid " Cambiar contraseña"
+msgstr "パスワードを変更する"
+
+#: templates/account/profile.html:102
+msgid "Zona peligrosa"
+msgstr "危険区域"
+
+#: templates/account/profile.html:107 templates/account/profile.html:112
+msgid "Cerrar sesión"
+msgstr "サインアウト"
+
+#: templates/account/profile.html:118
+msgid "Desactivar cuenta"
+msgstr "アカウントを無効化する"
+
+#: templates/account/profile.html:122
+msgid " Desactivar cuenta"
+msgstr "アカウントを無効化する"
+
+#: templates/account/profile.html:124
+msgid "Desactivar"
+msgstr "非アクティブ化"
+
+#: templates/account/profile.html:130
+msgid "Eliminar cuenta"
+msgstr "アカウントを削除する"
+
+#: templates/account/profile.html:134
+msgid " Eliminar cuenta"
+msgstr "アカウントを削除する"
+
+#: templates/account/profile.html:136
+msgid "Eliminar"
+msgstr "なくす"
+
+#: templates/account/register.html:4
+msgid "Registro de Cuenta"
+msgstr "アカウント登録"
+
+#: templates/account/register.html:14 users/forms/change_name.py:14
+#: users/forms/change_name.py:16 users/models.py:49
+msgid "Primer nombre"
+msgstr "ファーストネーム"
+
+#: templates/account/register.html:18
+msgid "Tu primer nombre"
+msgstr "あなたの名前"
+
+#: templates/account/register.html:25 users/forms/register.py:11
+msgid "Apellido"
+msgstr "苗字"
+
+#: templates/account/register.html:29
+msgid "Tu apellido"
+msgstr "あなたの姓"
+
+#: templates/account/register.html:59 users/forms/register.py:13
+msgid "Confirmar contraseña"
+msgstr "パスワードを認証する"
+
+#: templates/account/register.html:88
+msgid "¿Ya tienes cuenta?"
+msgstr "すでにアカウントをお持ちですか?"
+
+#: templates/account/register.html:92
+msgid "Iniciar sesión"
+msgstr "ログイン"
+
+#: templates/base/base.html:27
+msgid "Toggle sidebar"
+msgstr "サイドバーの切り替え"
+
+#: templates/blog/article_list.html:12
+msgid "Explorar Artículos"
+msgstr "記事を閲覧する"
+
+#: templates/blog/article_list.html:16
+msgid "Inicio"
+msgstr "始める"
+
+#: templates/blog/article_list.html:24
+#: templates/partials/library/_library_navbar.html:30
+msgid "Buscar"
+msgstr "探す"
+
+#: templates/blog/article_list.html:29
+msgid "Buscar artículos..."
+msgstr "記事を検索..."
+
+#: templates/blog/article_list.html:46
+msgid "Categorías"
+msgstr "カテゴリー"
+
+#: templates/blog/article_list.html:52
+msgid "Todas"
+msgstr "全て"
+
+#: templates/blog/article_list.html:65
+msgid "Sin categorías."
+msgstr "カテゴリはありません。"
+
+#: templates/blog/article_list.html:91
+msgid "Filtrando por:"
+msgstr "フィルタリング:"
+
+#: templates/blog/article_list.html:173
+#: templates/partials/blog/_article_cards.html:49
+#: templates/partials/blog/_hero_article.html:63
+msgid "Leer"
+msgstr "読む"
+
+#: templates/blog/article_list.html:181
+msgid "No se encontraron artículos."
+msgstr "項目が見つかりませんでした。"
+
+#: templates/count/index.html:13
+msgid "Conteo"
+msgstr "カウント"
+
+#: templates/count/index.html:20
+msgid "vs. Gregoriano"
+msgstr "対グレゴリオ暦"
+
+#: templates/count/index.html:25
+msgid "Descargar PDF"
+msgstr "PDFをダウンロード"
+
+#: templates/count/index.html:41
+msgid "No hay calendario disponible"
+msgstr "利用可能なカレンダーはありません"
+
+#: templates/count/index.html:44
+msgid "El calendario aún no ha sido generado para este año"
+msgstr "今年のカレンダーはまだ作成されていません"
+
+#: templates/library/book_detail.html:4 templates/library/index.html:5
+#: templates/partials/_sidebar.html:25
+msgid "Biblioteca"
+msgstr "図書館"
+
+#: templates/library/book_detail.html:31
+msgid "cap."
+msgstr "章。"
+
+#: templates/library/chapter_detail.html:31
+msgid "versos"
+msgstr "詩"
+
+#: templates/library/search.html:3
+msgid "Búsqueda - Biblioteca"
+msgstr "検索 - ライブラリ"
+
+#: templates/library/search.html:18
+msgid "Resultados para"
+msgstr "の結果"
+
+#: templates/library/search.html:48
+msgid "Sin resultados"
+msgstr "結果はありません"
+
+#: templates/library/search.html:50
+msgid "No hay coincidencias para"
+msgstr "一致するものはありません"
+
+#: templates/library/search.html:53
+msgid "Verifica la ortografía o prueba con otra referencia."
+msgstr "スペルを確認するか、別の参照を試してください。"
+
+#: templates/library/search.html:65
+msgid "Consejos de búsqueda"
+msgstr "検索のヒント"
+
+#: templates/library/search.html:75
+msgid "Libro completo"
+msgstr "完全な本"
+
+#: templates/library/search.html:77 templates/library/search.html:92
+#: templates/library/search.html:107
+msgid "Escribe"
+msgstr "書き込みます"
+
+#: templates/library/search.html:105
+msgid "Versículo específico"
+msgstr "特定の詩"
+
+#: templates/partials/_footer.html:7
+msgid "De libre uso"
+msgstr "無料で使用できます"
+
+#: templates/partials/_footer.html:11
+msgid "Códex"
+msgstr "コーデックス"
+
+#: templates/partials/_footer.html:12
+msgid "Targum"
+msgstr "ターガム"
+
+#: templates/partials/_footer.html:13
+msgid "Biblia"
+msgstr "聖書"
+
+#: templates/partials/_footer.html:14
+msgid "Blog"
+msgstr "ブログ"
+
+#: templates/partials/_sidebar.html:34
+msgid "Diccionario"
+msgstr "辞書"
+
+#: templates/partials/_sidebar.html:43
+msgid "Estudiar"
+msgstr "勉強"
+
+#: templates/partials/_sidebar.html:52
+#: templates/partials/blog/_hero_article.html:7
+msgid "Blog & Noticias"
+msgstr "ブログとニュース"
+
+#: templates/partials/_sidebar.html:61
+msgid "Calendario"
+msgstr "カレンダー"
+
+#: templates/partials/_sidebar.html:70
+msgid "Arqueología"
+msgstr "考古学"
+
+#: templates/partials/_sidebar.html:79
+msgid "Mi cuenta"
+msgstr "私のアカウント"
+
+#: templates/partials/blog/_article_cards.html:57
+msgid "No hay artículos adicionales para mostrar."
+msgstr "追加で表示する項目はありません。"
+
+#: templates/partials/blog/_hero_article.html:11
+msgid "Ver todos"
+msgstr "全て見る"
+
+#: templates/partials/blog/_hero_article.html:73
+msgid "No hay artículos publicados"
+msgstr "公開された記事はありません"
+
+#: templates/partials/blog/_hero_article.html:74
+msgid "Vuelve pronto para descubrir nuevos hallazgos."
+msgstr "新しい発見がないか、すぐにチェックしてください。"
+
+#: templates/partials/blog/_news_list.html:5
+msgid "Últimas Noticias"
+msgstr "最新ニュース"
+
+#: templates/partials/blog/_news_list.html:38
+msgid "No hay noticias recientes."
+msgstr "最近のニュースはありません。"
+
+#: templates/partials/library/_book_list.html:6
+msgid "Todos"
+msgstr "全て"
+
+#: templates/partials/library/_library_navbar.html:12
+msgid "Libro, capítulo:verso (Ej: Génesis 1:1)"
+msgstr "本、章:節 (例: 創世記 1:1)"
+
+#: templates/partials/library/_library_navbar.html:19
+msgid "Todos los catálogos"
+msgstr "すべてのカタログ"
+
+#: templates/partials/library/_library_navbar.html:41
+msgid "Lista de Libros"
+msgstr "書籍リスト"
+
+#: users/admin.py:10
+msgid "Aplicación"
+msgstr "応用"
+
+#: users/forms/Change_profile_photo_privacy.py:7
+msgid "Pública"
+msgstr "公共"
+
+#: users/forms/Change_profile_photo_privacy.py:8
+msgid "Privada"
+msgstr "プライベート"
+
+#: users/forms/Change_profile_photo_privacy.py:15
+msgid "Privacidad de la foto de perfil"
+msgstr "プロフィール写真のプライバシー"
+
+#: users/forms/change_bio.py:15
+msgid "Escribe tu biografía aquí..."
+msgstr "ここにあなたの経歴を書いてください..."
+
+#: users/forms/change_bio.py:18
+msgid "La biografía debe tener al menos 5 caracteres."
+msgstr "自己紹介は 5 文字以上である必要があります。"
+
+#: users/forms/change_email.py:13
+msgid "nuevo@email.com"
+msgstr "new@email.com"
+
+#: users/forms/change_email.py:15
+msgid "Nuevo correo electrónico"
+msgstr "新しいメール"
+
+#: users/forms/change_email.py:24
+msgid "Debes confirmar tu contraseña para cambiar tu correo."
+msgstr "メールアドレスを変更するには、パスワードを確認する必要があります。"
+
+#: users/forms/change_email.py:36
+msgid "Este es tu correo actual. Usa uno diferente."
+msgstr "これが現在のメールアドレスです。別のものを使用してください。"
+
+#: users/forms/change_email.py:41 users/models.py:43
+msgid "Este correo electrónico ya está registrado."
+msgstr "このEメールはすでに登録されています。"
+
+#: users/forms/change_email.py:50
+msgid "La contraseña es obligatoria."
+msgstr "パスワードは必須です。"
+
+#: users/forms/change_email.py:53
+msgid "La contraseña es incorrecta."
+msgstr "パスワードが間違っています。"
+
+#: users/forms/change_name.py:18 users/models.py:52
+msgid "El primer nombre debe tener al menos 2 caracteres."
+msgstr "名は少なくとも 2 文字である必要があります。"
+
+#: users/forms/change_name.py:21
+msgid "El primer nombre solo debe contener letras, espacios y guiones."
+msgstr "名には文字、スペース、ハイフンのみを含めてください。"
+
+#: users/forms/change_name.py:30 users/forms/change_name.py:32
+#: users/models.py:59
+msgid "Primer apellido"
+msgstr "名字"
+
+#: users/forms/change_name.py:34
+msgid "El apellido debe tener al menos 2 caracteres."
+msgstr "姓は少なくとも 2 文字である必要があります。"
+
+#: users/forms/change_name.py:37
+msgid "El apellido solo debe contener letras, espacios y guiones."
+msgstr "姓には文字、スペース、ハイフンのみを含めてください。"
+
+#: users/forms/change_password.py:13 users/forms/change_password.py:15
+msgid "Contraseña actual"
+msgstr "現在のパスワード"
+
+#: users/forms/change_password.py:21 users/forms/change_password.py:23
+msgid "Nueva contraseña"
+msgstr "新しいパスワード"
+
+#: users/forms/change_password.py:25
+msgid "Mínimo 8 caracteres, debe incluir mayúscula, minúscula y número."
+msgstr "最低 8 文字で、大文字、小文字、数字を含める必要があります。"
+
+#: users/forms/change_password.py:30
+msgid "Confirma tu nueva contraseña"
+msgstr "新しいパスワードを確認します"
+
+#: users/forms/change_password.py:32
+msgid "Confirmar nueva contraseña"
+msgstr "新しいパスワードを確認します"
+
+#: users/forms/change_password.py:44
+msgid "La contraseña actual es incorrecta."
+msgstr "現在のパスワードが間違っています。"
+
+#: users/forms/change_password.py:53
+msgid "La nueva contraseña es igual a la actual."
+msgstr "新しいパスワードは現在のパスワードと同じです。"
+
+#: users/forms/change_password.py:60
+msgid "La contraseña no cumple los requisitos de seguridad."
+msgstr "パスワードはセキュリティ要件を満たしていません。"
+
+#: users/forms/change_password.py:70
+msgid "Debes confirmar la nueva contraseña."
+msgstr "新しいパスワードを確認する必要があります。"
+
+#: users/forms/change_password.py:73
+msgid "Las contraseñas no coinciden."
+msgstr "パスワードが一致しません。"
+
+#: users/forms/change_profile_photo.py:15
+msgid "Foto de perfil"
+msgstr "プロフィール写真"
+
+#: users/forms/deactivate_account.py:10
+msgid "Escribe DESACTIVAR para confirmar"
+msgstr "「DEACTIVATE」と入力して確認します"
+
+#: users/forms/deactivate_account.py:12 users/forms/delete_account.py:12
+msgid "Confirmación"
+msgstr "確認"
+
+#: users/forms/deactivate_account.py:13
+msgid ""
+"Tu cuenta será desactivada pero podrás reactivarla después. Escribe "
+"\"DESACTIVAR\" para confirmar."
+msgstr "アカウントは無効化されますが、後で再度有効化することができます。 「DEACTIVATE」と入力して確定します。"
+
+#: users/forms/deactivate_account.py:16
+msgid "Debes escribir exactamente \"DESACTIVAR\" para confirmar."
+msgstr "確認するには「DEACTIVATE」と正確に入力する必要があります。"
+
+#: users/forms/delete_account.py:10
+msgid "Escribe ELIMINAR CUENTA para confirmar"
+msgstr "「DELETE ACCOUNT」と入力して確認します"
+
+#: users/forms/delete_account.py:13
+msgid "Esta acción es irreversible. Escribe \"ELIMINAR CUENTA\" para confirmar."
+msgstr "この操作は元に戻せません。 「アカウントの削除」と入力して確認します。"
+
+#: users/forms/delete_account.py:16
+msgid "Debes escribir exactamente \"ELIMINAR CUENTA\" para confirmar."
+msgstr "確認するには「DELETE ACCOUNT」と正確に入力する必要があります。"
+
+#: users/forms/delete_account.py:23
+msgid "Ingresa tu contraseña para confirmar"
+msgstr "確認のためにパスワードを入力してください"
+
+#: users/forms/delete_account.py:39
+msgid "Contraseña incorrecta."
+msgstr "パスワードが間違っています。"
+
+#: users/forms/login.py:27
+msgid "Credenciales inválidas"
+msgstr "無効な認証情報"
+
+#: users/forms/register.py:18
+msgid "Este correo ya está registrado"
+msgstr "このEメールはすでに登録されています"
+
+#: users/forms/register.py:24
+msgid "El nombre debe tener al menos 2 caracteres"
+msgstr "名前は少なくとも 2 文字である必要があります"
+
+#: users/forms/register.py:30
+msgid "El apellido debe tener al menos 2 caracteres"
+msgstr "姓は少なくとも 2 文字である必要があります"
+
+#: users/forms/register.py:38
+msgid "Las contraseñas no coinciden"
+msgstr "パスワードが一致しません"
+
+#: users/models.py:15
+msgid "El usuario debe tener un correo electrónico."
+msgstr "ユーザーは電子メールを持っている必要があります。"
+
+#: users/models.py:29
+msgid "El superusuario debe tener is_staff=True."
+msgstr "スーパーユーザーは is_staff=True でなければなりません。"
+
+#: users/models.py:31
+msgid "El superusuario debe tener is_superuser=True."
+msgstr "スーパーユーザーは is_superuser=True でなければなりません。"
+
+#: users/models.py:37
+msgid "ID"
+msgstr "ID"
+
+#: users/models.py:37
+msgid "ID del usuario"
+msgstr "ユーザーID"
+
+#: users/models.py:50
+msgid "Primer nombre del usuario."
+msgstr "ユーザーの名。"
+
+#: users/models.py:60
+msgid "Primer apellido del usuario."
+msgstr "ユーザーの姓。"
+
+#: users/models.py:62
+msgid "El primer apellido debe tener al menos 2 caracteres."
+msgstr "最初の姓は少なくとも 2 文字である必要があります。"
+
+#: users/models.py:73
+msgid ""
+"El número de teléfono debe ser en el formato: '+999999999'. Hasta 15 dígitos"
+" permitidos."
+msgstr "電話番号は「+999999999」の形式にする必要があります。最大 15 桁まで入力できます。"
+
+#: users/models.py:76
+msgid "Número de teléfono en formato internacional."
+msgstr "国際形式の電話番号。"
+
+#: users/models.py:83
+msgid "Imagen de perfil"
+msgstr "プロフィール写真"
+
+#: users/models.py:84
+msgid "Imagen de perfil del usuario."
+msgstr "ユーザープロフィール画像。"
+
+#: users/models.py:89
+msgid "¿Imagen de perfil pública?"
+msgstr "公開プロフィール写真?"
+
+#: users/models.py:90
+msgid "Determina si la imagen de perfil es visible para otros usuarios."
+msgstr "プロフィール画像を他のユーザーに表示するかどうかを決定します。"
+
+#: users/models.py:93
+msgid "¿Cuenta verificada?"
+msgstr "認証済みアカウント?"
+
+#: users/models.py:95
+msgid "¿Activo?"
+msgstr "資産？"
+
+#: users/models.py:96
+msgid "¿Es staff?"
+msgstr "スタッフですか？"
+
+#: users/models.py:100
+msgid "groups"
+msgstr "グループ"
+
+#: users/models.py:102
+msgid "The groups this user belongs to."
+msgstr "このユーザーが所属するグループ。"
+
+#: users/models.py:109
+msgid "user permissions"
+msgstr "ユーザー権限"
+
+#: users/models.py:111
+msgid "Specific permissions for this user."
+msgstr "このユーザーに対する特定の権限。"
+
+#: users/models.py:120
+msgid "Una breve descripción sobre el usuario."
+msgstr "ユーザーに関する簡単な説明。"
+
+#: users/models.py:131
+msgid "Usuarios"
+msgstr "ユーザー"
+
+#: users/models.py:153
+msgid "Usuario pendiente"
+msgstr "保留中のユーザー"
+
+#: users/models.py:154
+msgid "Usuarios pendientes"
+msgstr "保留中のユーザー"
+
+#: users/models.py:202
+msgid "Código de cambio de correo electrónico"
+msgstr "メール変更コード"
+
+#: users/models.py:203
+msgid "Códigos de cambio de correo electrónico"
+msgstr "電子メール変更コード"
+
+#: users/tasks.py:129
+msgid "Confirm your new email address"
+msgstr "新しいメールアドレスを確認してください"
+
+#: users/views.py:112 users/views.py:118 users/views.py:126 users/views.py:133
+#: users/views.py:150
+msgid "The link is not valid or has already been used."
+msgstr "リンクは無効であるか、すでに使用されています。"
+
+#: utilities/models.py:6 utilities/models.py:9
+msgid "Código"
+msgstr "コード"
+
+#: utilities/models.py:8
+msgid "RTL"
+msgstr "RTL"
+
+#: utilities/models.py:12
+msgid "Idiomas"
+msgstr "言語"
+
+#: utilities/validators.py:40
+msgid "Archivo no válido."
+msgstr "無効なファイルです。"
+
+#: utilities/validators.py:44
+#, python-format
+msgid "%(name)s: Tipo de archivo no permitido."
+msgstr "%(name)s: 許可されていないファイル タイプ。"
+
+#: utilities/validators.py:49
+#, python-format
+msgid "%(name)s: El archivo no tiene extensión."
+msgstr "%(name)s: ファイルには拡張子がありません。"
+
+#: utilities/validators.py:56
+#, python-format
+msgid "%(name)s: Extensión no permitida (%(exts)s)."
+msgstr "%(name)s: 拡張は許可されません (%(exts)s)。"
+
+#: utilities/validators.py:64
+#, python-format
+msgid "%(name)s: Excede el tamaño máximo permitido (%(max)s MB)."
+msgstr "%(name)s: 許可される最大サイズ (%(max)s MB) を超えています。"
+
+#: utilities/validators.py:82
+#, python-format
+msgid "%(name)s: Formato no permitido (%(fmt)s)."
+msgstr "%(name)s: フォーマットは許可されていません (%(fmt)s)。"
+
+#: utilities/validators.py:91
+#, python-format
+msgid "%(name)s: La extensión no coincide con el formato real (%(fmt)s)."
+msgstr "%(name)s: 拡張子が実際の形式 (%(fmt)s) と一致しません。"
+
+#: utilities/validators.py:99
+#, python-format
+msgid "%(name)s: Dimensiones demasiado grandes (%(w)sx%(h)s)."
+msgstr "%(name)s: 寸法が大きすぎます (%(w)sx%(h)s)。"
+
+#: utilities/validators.py:111
+#, python-format
+msgid "%(name)s: Archivo inválido o corrupto."
+msgstr "%(name)s: ファイルが無効または破損しています。"

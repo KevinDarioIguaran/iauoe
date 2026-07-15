@@ -1,0 +1,338 @@
+{
+  "language": "Polish",
+  "code": "pl",
+  "rtl": false,
+  "country_code": "pl",
+  "book-details": [
+    {
+      "id": 1,
+      "title": "Geneza",
+      "description": "Opowiada o początkach wszechświata i ludzkości, włączając w to stworzenie, upadek, powódź i rozproszenie narodów. Kontynuacja historii patriarchów, Abrahama, Izaaka, Jakuba i Józefa, ukazująca początek Bożego przymierza i osiedlenie się ludu Izraela w Egipcie."
+    },
+    {
+      "id": 2,
+      "title": "Exodus",
+      "description": "Opowiada ucisk Izraela w Egipcie, powołanie Mojżesza, plagi, exodus i przeprawę przez Morze Czerwone. Opisuje przymierze na Synaju, nadanie Prawa i budowę przybytku jako symbolu obecności Boga wśród swego ludu."
+    },
+    {
+      "id": 3,
+      "title": "Księga Kapłańska",
+      "description": "Rozwija system religijny Izraela: ofiary, kapłaństwo lewickie, prawa czystości i kodeksy świętości. Ustala, w jaki sposób ludzie mieli zbliżyć się do Boga i żyć w oddzieleniu dla Niego."
+    },
+    {
+      "id": 4,
+      "title": "Takty muzyczne",
+      "description": "Rejestruje spis ludności, organizację plemienną i czterdziestoletnią podróż przez pustynię. Opowiada o buntach, karach i Bożej wierności pomimo nieposłuszeństwa."
+    },
+    {
+      "id": 5,
+      "title": "Powtórzonego Prawa",
+      "description": "Ostatnie przemówienia Mojżesza przed wejściem do Kanaanu. Przypomina Prawo, potwierdza przymierze i wzywa do posłuszeństwa, ostrzegając przed błogosławieństwami i przekleństwami."
+    },
+    {
+      "id": 6,
+      "title": "Jozue",
+      "description": "Opisuje militarny podbój Kanaanu pod rządami Jozuego, wypełnienie obietnic danych patriarchom i podział terytorium między plemiona."
+    },
+    {
+      "id": 7,
+      "title": "Sędziowie",
+      "description": "Przedstawia okres duchowej i politycznej anarchii, w którym Izrael wielokrotnie popada w bałwochwalstwo. Bóg wzbudza sędziów jako wybawicieli w powtarzającym się cyklu grzechu, ucisku i odnowy."
+    },
+    {
+      "id": 8,
+      "title": "Litość",
+      "description": "Akcja rozgrywa się w czasach sędziów i opowiada historię Moabitki, która dzięki swojej wierności zostaje zintegrowana z ludem Bożym i staje się przodkiem króla Dawida."
+    },
+    {
+      "id": 9,
+      "title": "1 Samuela",
+      "description": "Oznacza przejście Izraela do monarchii. Opowiada o służbie Samuela, panowaniu Saula i powstaniu Dawida jako centralnej postaci wybranej przez Boga."
+    },
+    {
+      "id": 10,
+      "title": "2 Samuela",
+      "description": "Opisuje panowanie Dawida nad zjednoczonym Izraelem, jego podboje, ustanowienie Jerozolimy jako stolicy i jego osobiste niepowodzenia, które niosą ze sobą konsekwencje rodzinne i narodowe."
+    },
+    {
+      "id": 11,
+      "title": "1 Królowie",
+      "description": "Opowiada o panowaniu Salomona, budowie świątyni i jego mądrości. Po jego śmierci królestwo rozpada się na Izrael (północ) i Judę (południe)."
+    },
+    {
+      "id": 12,
+      "title": "2 Królowie",
+      "description": "Śledzi historię obu królestw, podkreślając bałwochwalstwo i upadek duchowy, które doprowadziły do ​​upadku Izraela (722 p.n.e.) i Judy (586 p.n.e.), zakończonego wygnaniem."
+    },
+    {
+      "id": 13,
+      "title": "1 Kroniki",
+      "description": "Teologiczny przegląd historii od Adama do Dawida, ze szczególnym uwzględnieniem genealogii, świątyni i kultu."
+    },
+    {
+      "id": 14,
+      "title": "2 Kroniki",
+      "description": "Opowiada historię Judy od Salomona aż do wygnania, skupiając się na wierności świątyni i reformach religijnych."
+    },
+    {
+      "id": 15,
+      "title": "Ezra",
+      "description": "Opisuje powrót z wygnania babilońskiego na mocy dekretu perskiego, odbudowę świątyni i przywrócenie kultu."
+    },
+    {
+      "id": 16,
+      "title": "Nehemiasz",
+      "description": "Opowiada o odbudowie murów Jerozolimy oraz reformach społecznych i duchowych mających na celu przywrócenie tożsamości narodowej."
+    },
+    {
+      "id": 17,
+      "title": "Estera",
+      "description": "Akcja rozgrywa się w Imperium Perskim i pokazuje, jak naród żydowski został ocalony przed zagładą dzięki interwencji Estery."
+    },
+    {
+      "id": 18,
+      "title": "Stanowisko",
+      "description": "Bada cierpienie sprawiedliwego człowieka, kwestionując związek pomiędzy bólem, sprawiedliwością i suwerennością Boga poprzez poetyckie dialogi."
+    },
+    {
+      "id": 19,
+      "title": "Psalmy",
+      "description": "Zbiór 150 psalmów obejmujących uwielbienie, lament, prośbę i dziękczynienie, odzwierciedlających duchowe życie Izraela."
+    },
+    {
+      "id": 20,
+      "title": "Przysłowia",
+      "description": "Praktyczna mądrość przypisywana w dużej mierze Salomonowi, ucząc, jak żyć z roztropnością, sprawiedliwością i bojaźnią Bożą."
+    },
+    {
+      "id": 21,
+      "title": "Księga Eklezjasty",
+      "description": "Egzystencjalna refleksja nad marnością życia bez Boga i poszukiwaniem prawdziwego celu."
+    },
+    {
+      "id": 22,
+      "title": "Pieśń Salomona",
+      "description": "Liryczny wiersz celebrujący ludzką miłość, pasję i intymność w ramach zaangażowania."
+    },
+    {
+      "id": 23,
+      "title": "Izajasz",
+      "description": "Proroctwa z okresu asyryjskiego łączące ostrzeżenia przed sądem z obietnicami odrodzenia i przyjścia Mesjasza."
+    },
+    {
+      "id": 24,
+      "title": "Jeremiasz",
+      "description": "Służba prorocza w ostatnich dniach Judy, zapowiadająca upadek Jerozolimy i wygnanie wraz z obietnicą nowego przymierza."
+    },
+    {
+      "id": 25,
+      "title": "Biadolenie",
+      "description": "Pięć wierszy opłakujących zniszczenie Jerozolimy po najeździe babilońskim."
+    },
+    {
+      "id": 26,
+      "title": "Ezechiel",
+      "description": "Proroctwa i symboliczne wizje dane na wygnaniu, dotyczące sądu, przywrócenia i przyszłej świątyni."
+    },
+    {
+      "id": 27,
+      "title": "Daniela",
+      "description": "Historie o wierności w Babilonie i apokaliptyczne wizje o imperiach i czasach ostatecznych."
+    },
+    {
+      "id": 28,
+      "title": "Ozeasz",
+      "description": "Posługuje się małżeństwem proroka jako symbolem niewierności Izraela i niezłomnej miłości Boga."
+    },
+    {
+      "id": 29,
+      "title": "Joel",
+      "description": "Opisuje plagę szarańczy jako obraz sądu i wzywa do pokuty."
+    },
+    {
+      "id": 30,
+      "title": "Amosa",
+      "description": "Prorok królestwa północnego, potępiający niesprawiedliwość społeczną i fałszywą religijność."
+    },
+    {
+      "id": 31,
+      "title": "Obadiasz",
+      "description": "Proroctwo przeciwko Edomowi z powodu jego przemocy i pychy."
+    },
+    {
+      "id": 32,
+      "title": "Jonasz",
+      "description": "Opowiada o misji proroka do Niniwy i o miłosierdziu Bożym wobec pogan."
+    },
+    {
+      "id": 33,
+      "title": "Micheasz",
+      "description": "Potępia korupcję społeczną i zapowiada przyszłą renowację i Mesjasza."
+    },
+    {
+      "id": 34,
+      "title": "Nie",
+      "description": "Ogłasza ostateczny upadek Niniwy jako akt Bożej sprawiedliwości."
+    },
+    {
+      "id": 35,
+      "title": "Habakuk",
+      "description": "Dialog z Bogiem na temat problemu zła, kończący się wnioskiem, że wiara jest odpowiedzią."
+    },
+    {
+      "id": 36,
+      "title": "Sofoniasz",
+      "description": "Ostrzega przed dniem Pańskim i daje nadzieję na odrodzenie."
+    },
+    {
+      "id": 37,
+      "title": "Aggeusz",
+      "description": "Nalega, aby lud odbudował świątynię po wygnaniu."
+    },
+    {
+      "id": 38,
+      "title": "Zachariasz",
+      "description": "Wizje symboliczne i obietnice mesjańskie w okresie powygnańczym."
+    },
+    {
+      "id": 39,
+      "title": "Malachiasz",
+      "description": "Ostatni prorok ST, potępiający duchowe zepsucie i ogłaszający przyjście posłańca-prekursora."
+    },
+    {
+      "id": 40,
+      "title": "Mateusz",
+      "description": "Ewangelia skierowana do Żydów, przedstawiająca Jezusa jako wypełnienie proroctw mesjańskich."
+    },
+    {
+      "id": 41,
+      "title": "Ocena",
+      "description": "Krótka ewangelia podkreślająca działania, cuda i autorytet Jezusa."
+    },
+    {
+      "id": 42,
+      "title": "Łukasz",
+      "description": "Uporządkowana relacja podkreślająca współczucie Jezusa i Jego powszechną misję."
+    },
+    {
+      "id": 43,
+      "title": "Jan",
+      "description": "Ewangelia teologiczna przedstawiająca Jezusa jako Słowo wcielone i źródło życia wiecznego."
+    },
+    {
+      "id": 44,
+      "title": "Dzieje",
+      "description": "Historia wczesnego Kościoła, działanie Ducha Świętego i rozprzestrzenianie się ewangelii z Jerozolimy do Rzymu."
+    },
+    {
+      "id": 45,
+      "title": "Rzymianie",
+      "description": "Traktat teologiczny o grzechu, łasce i usprawiedliwieniu przez wiarę."
+    },
+    {
+      "id": 46,
+      "title": "1 Koryntian",
+      "description": "Porusza podziały, kwestie moralne i problemy doktrynalne w kościele w Koryncie."
+    },
+    {
+      "id": 47,
+      "title": "2 Koryntian",
+      "description": "Obrona posługi apostolskiej i wezwanie do pojednania."
+    },
+    {
+      "id": 48,
+      "title": "Galatów",
+      "description": "Przedkłada wolność w Chrystusie nad legalizm."
+    },
+    {
+      "id": 49,
+      "title": "Efezjan",
+      "description": "Opisuje Kościół jako Ciało Chrystusa i jedność wierzących."
+    },
+    {
+      "id": 50,
+      "title": "Filipian",
+      "description": "List radości napisany w więzieniu, zachęcający do wytrwałości."
+    },
+    {
+      "id": 51,
+      "title": "Kolosan",
+      "description": "Wywyższa zwierzchnictwo Chrystusa nad wszystkim."
+    },
+    {
+      "id": 52,
+      "title": "1 Tesaloniczan",
+      "description": "Uczy o nadziei na powtórne przyjście Chrystusa."
+    },
+    {
+      "id": 53,
+      "title": "2 Tesaloniczan",
+      "description": "Wyjaśnia nieporozumienia dotyczące czasów ostatecznych."
+    },
+    {
+      "id": 54,
+      "title": "1 Tymoteusz",
+      "description": "Instrukcja organizacji kościoła."
+    },
+    {
+      "id": 55,
+      "title": "2 Tymoteusz",
+      "description": "Ostatnie przesłanie Pawła, wzywające do wierności."
+    },
+    {
+      "id": 56,
+      "title": "Tytus",
+      "description": "Rady dotyczące ustanowienia zdrowego przywództwa."
+    },
+    {
+      "id": 57,
+      "title": "Filemon",
+      "description": "List osobisty o przebaczeniu i pojednaniu."
+    },
+    {
+      "id": 58,
+      "title": "Hebrajczyków",
+      "description": "Przedstawia Chrystusa jako wypełnienie Starego Przymierza."
+    },
+    {
+      "id": 59,
+      "title": "Jamesa",
+      "description": "Nacisk na wiarę aktywną i praktyczną."
+    },
+    {
+      "id": 60,
+      "title": "1 Piotra",
+      "description": "Pocieszenie i napomnienie pośród cierpienia."
+    },
+    {
+      "id": 61,
+      "title": "2 Piotr",
+      "description": "Ostrzeżenie przed fałszywymi nauczycielami."
+    },
+    {
+      "id": 62,
+      "title": "1 Jan",
+      "description": "Miłość jako dowód prawdziwej wiary."
+    },
+    {
+      "id": 63,
+      "title": "2 Jan",
+      "description": "Wezwanie do pozostania w prawdzie."
+    },
+    {
+      "id": 64,
+      "title": "3 Jan",
+      "description": "Przykład gościnności i krytyka dumy."
+    },
+    {
+      "id": 65,
+      "title": "Juda",
+      "description": "Wezwanie do obrony wiary."
+    },
+    {
+      "id": 66,
+      "title": "Objawienia",
+      "description": "Objawienia ostatecznego konfliktu dobra ze złem, sądu Bożego i ostatecznego zwycięstwa Chrystusa z odnowionym stworzeniem."
+    }
+  ]
+}

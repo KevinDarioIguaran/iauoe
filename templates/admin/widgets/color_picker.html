@@ -1,0 +1,194 @@
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+    /* ── Modal transitions ─────────────────────────────────── */
+    .color-picker-modal {
+        transition: opacity 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+                    transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+        will-change: transform, opacity;
+        touch-action: none;
+        user-select: none;
+        -webkit-user-select: none;
+    }
+
+    /* ── Hue thumb ─────────────────────────────────────────── */
+    .hue-thumb {
+        transition: left 0.04s linear, box-shadow 0.2s ease;
+        will-change: left;
+        cursor: grab;
+    }
+    .hue-thumb:active,
+    .dragging .hue-thumb {
+        cursor: grabbing;
+        box-shadow: 0 0 0 4px rgba(255,255,255,0.5), 0 2px 8px rgba(0,0,0,0.35);
+        transform: translateX(-50%) scale(1.2);
+    }
+
+    /* ── SL thumb ──────────────────────────────────────────── */
+    .sl-thumb {
+        transition: left 0.04s linear, top 0.04s linear, box-shadow 0.2s ease;
+        will-change: left, top;
+        cursor: grab;
+    }
+    .sl-thumb:active,
+    .dragging .sl-thumb {
+        cursor: grabbing;
+        box-shadow: 0 0 0 4px rgba(255,255,255,0.5), 0 2px 8px rgba(0,0,0,0.35);
+        transform: translate(-50%, -50%) scale(1.25);
+    }
+
+    /* ── Color preview pulse on apply ──────────────────────── */
+    .color-preview {
+        transition: background-color 0.2s ease,
+                    transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1),
+                    box-shadow 0.2s ease;
+    }
+    .color-preview:hover {
+        box-shadow: 0 4px 16px rgba(0,0,0,0.18);
+    }
+    .color-preview:active {
+        transform: scale(0.95) !important;
+    }
+
+    /* ── Current color box ─────────────────────────────────── */
+    .current-color-box {
+        transition: background-color 0.1s ease;
+    }
+
+    /* ── Swatch hover ──────────────────────────────────────── */
+    .color-picker-modal button[onclick^="setColor"] {
+        transition: transform 0.15s cubic-bezier(0.34, 1.56, 0.64, 1),
+                    box-shadow 0.15s ease;
+    }
+    .color-picker-modal button[onclick^="setColor"]:hover {
+        transform: scale(1.22);
+        box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        z-index: 1;
+        position: relative;
+    }
+    .color-picker-modal button[onclick^="setColor"]:active {
+        transform: scale(1.05);
+    }
+
+    /* ── SL area ────────────────────────────────────────────── */
+    .sl-area {
+        transition: background-color 0.08s ease;
+        touch-action: none;
+    }
+
+    /* ── Hue slider ─────────────────────────────────────────── */
+    .hue-slider {
+        touch-action: none;
+    }
+
+    /* ── Apply / Cancel buttons ─────────────────────────────── */
+    .color-picker-modal .apply-btn {
+        transition: background-color 0.18s ease,
+                    transform 0.15s cubic-bezier(0.34, 1.56, 0.64, 1),
+                    box-shadow 0.18s ease;
+    }
+    .color-picker-modal .apply-btn:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 4px 12px rgba(180, 100, 0, 0.3);
+    }
+    .color-picker-modal .apply-btn:active {
+        transform: scale(0.96);
+    }
+
+    /* ── Manual input focus ─────────────────────────────────── */
+    .color-manual-input {
+        transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+</style>
+
+<div class="color-picker-wrapper inline-block" data-field-name="{{ name }}">
+    <input type="hidden" name="{{ name }}" value="{{ value }}" id="id_{{ name }}" class="color-hex-input">
+    
+    <div class="flex items-center gap-3">
+        <div class="color-preview w-12 h-12 rounded-lg border-2 border-stone-300 cursor-pointer bg-stone-200" 
+             onclick="toggleColorPicker('{{ name }}')">
+        </div>
+        <span class="color-hex-text font-mono uppercase text-stone-500 text-sm">{{ value }}</span>
+        <button type="button" onclick="toggleColorPicker('{{ name }}')" 
+                class="px-4 py-2 bg-stone-100 hover:bg-stone-200 text-stone-700 rounded-md text-sm font-medium transition-colors duration-200 border border-stone-300">
+            Elegir
+        </button>
+    </div>
+
+    <div id="color-picker-modal-{{ name }}" 
+         class="color-picker-modal hidden fixed z-[9999] p-4 bg-white rounded-xl shadow-2xl border border-stone-200 w-80"
+         style="top: 50%; left: 50%; transform: translate(-50%, -50%) scale(0.92); opacity: 0;">
+        
+        <!-- Hue slider -->
+        <div class="mb-4">
+            <div class="hue-slider w-full h-6 rounded-full cursor-pointer relative select-none" 
+                 style="background: linear-gradient(to right, #ff0000 0%, #ffff00 17%, #00ff00 33%, #00ffff 50%, #0000ff 67%, #ff00ff 83%, #ff0000 100%);"
+                 onmousedown="startHueDrag(event, '{{ name }}')"
+                 ontouchstart="startHueDrag(event, '{{ name }}')">
+                <div class="hue-thumb absolute w-5 h-5 bg-white rounded-full border-2 border-stone-400 shadow-md pointer-events-none"
+                     style="top: 50%; left: 0%; transform: translate(-50%, -50%);"></div>
+            </div>
+        </div>
+
+        <!-- Saturation / Lightness area -->
+        <div class="mb-4 relative">
+            <div class="sl-area w-full h-44 rounded-lg cursor-crosshair relative overflow-hidden select-none" 
+                 onmousedown="startSLDrag(event, '{{ name }}')"
+                 ontouchstart="startSLDrag(event, '{{ name }}')">
+                <div class="absolute inset-0" style="background: linear-gradient(to right, white, transparent);"></div>
+                <div class="absolute inset-0" style="background: linear-gradient(to top, black, transparent);"></div>
+                <div class="sl-thumb absolute w-5 h-5 bg-white rounded-full border-2 border-stone-300 pointer-events-none shadow-md"
+                     style="left: 100%; top: 0%; transform: translate(-50%, -50%);"></div>
+            </div>
+        </div>
+
+        <!-- Swatches -->
+        <div class="grid grid-cols-8 gap-1 mb-4">
+            <button type="button" onclick="setColor('{{ name }}', '#000000')" class="w-6 h-6 bg-black border border-stone-200 rounded cursor-pointer"></button>
+            <button type="button" onclick="setColor('{{ name }}', '#434343')" class="w-6 h-6 bg-stone-700 border border-stone-200 rounded cursor-pointer"></button>
+            <button type="button" onclick="setColor('{{ name }}', '#666666')" class="w-6 h-6 bg-stone-500 border border-stone-200 rounded cursor-pointer"></button>
+            <button type="button" onclick="setColor('{{ name }}', '#999999')" class="w-6 h-6 bg-stone-400 border border-stone-200 rounded cursor-pointer"></button>
+            <button type="button" onclick="setColor('{{ name }}', '#b7b7b7')" class="w-6 h-6 bg-stone-300 border border-stone-200 rounded cursor-pointer"></button>
+            <button type="button" onclick="setColor('{{ name }}', '#cccccc')" class="w-6 h-6 bg-stone-200 border border-stone-200 rounded cursor-pointer"></button>
+            <button type="button" onclick="setColor('{{ name }}', '#d9d9d9')" class="w-6 h-6 bg-stone-100 border border-stone-200 rounded cursor-pointer"></button>
+            <button type="button" onclick="setColor('{{ name }}', '#efefef')" class="w-6 h-6 bg-stone-50 border border-stone-200 rounded cursor-pointer"></button>
+            <button type="button" onclick="setColor('{{ name }}', '#980000')" class="w-6 h-6 bg-red-800 border border-stone-200 rounded cursor-pointer"></button>
+            <button type="button" onclick="setColor('{{ name }}', '#ff0000')" class="w-6 h-6 bg-red-500 border border-stone-200 rounded cursor-pointer"></button>
+            <button type="button" onclick="setColor('{{ name }}', '#ff9900')" class="w-6 h-6 bg-amber-500 border border-stone-200 rounded cursor-pointer"></button>
+            <button type="button" onclick="setColor('{{ name }}', '#ffff00')" class="w-6 h-6 bg-yellow-400 border border-stone-200 rounded cursor-pointer"></button>
+            <button type="button" onclick="setColor('{{ name }}', '#00ff00')" class="w-6 h-6 bg-green-400 border border-stone-200 rounded cursor-pointer"></button>
+            <button type="button" onclick="setColor('{{ name }}', '#00ffff')" class="w-6 h-6 bg-cyan-400 border border-stone-200 rounded cursor-pointer"></button>
+            <button type="button" onclick="setColor('{{ name }}', '#4a86e8')" class="w-6 h-6 bg-blue-400 border border-stone-200 rounded cursor-pointer"></button>
+            <button type="button" onclick="setColor('{{ name }}', '#0000ff')" class="w-6 h-6 bg-blue-600 border border-stone-200 rounded cursor-pointer"></button>
+            <button type="button" onclick="setColor('{{ name }}', '#9900ff')" class="w-6 h-6 bg-purple-600 border border-stone-200 rounded cursor-pointer"></button>
+            <button type="button" onclick="setColor('{{ name }}', '#ff00ff')" class="w-6 h-6 bg-fuchsia-500 border border-stone-200 rounded cursor-pointer"></button>
+            <button type="button" onclick="setColor('{{ name }}', '#8B4513')" class="w-6 h-6 bg-amber-900 border border-stone-200 rounded cursor-pointer"></button>
+            <button type="button" onclick="setColor('{{ name }}', '#A0522D')" class="w-6 h-6 bg-amber-800 border border-stone-200 rounded cursor-pointer"></button>
+            <button type="button" onclick="setColor('{{ name }}', '#CD853F')" class="w-6 h-6 bg-amber-600 border border-stone-200 rounded cursor-pointer"></button>
+            <button type="button" onclick="setColor('{{ name }}', '#D2691E')" class="w-6 h-6 bg-orange-700 border border-stone-200 rounded cursor-pointer"></button>
+            <button type="button" onclick="setColor('{{ name }}', '#F5F5DC')" class="w-6 h-6 bg-yellow-100 border border-stone-200 rounded cursor-pointer"></button>
+            <button type="button" onclick="setColor('{{ name }}', '#DEB887')" class="w-6 h-6 bg-amber-300 border border-stone-200 rounded cursor-pointer"></button>
+            <button type="button" onclick="setColor('{{ name }}', '#D2B48C')" class="w-6 h-6 bg-amber-400 border border-stone-200 rounded cursor-pointer"></button>
+        </div>
+
+        <!-- Manual hex input -->
+        <div class="flex items-center gap-2 mb-3">
+            <span class="text-stone-500 text-sm font-mono">#</span>
+            <input type="text" maxlength="6" 
+                   class="color-manual-input flex-1 px-3 py-2 border border-stone-300 rounded-md text-sm uppercase font-mono focus:outline-none focus:ring-2 focus:ring-amber-500" 
+                   onchange="manualColorChange('{{ name }}', this.value)">
+            <div class="current-color-box w-10 h-10 rounded-md border-2 border-stone-300 bg-stone-200"></div>
+        </div>
+
+        <!-- Actions -->
+        <div class="flex justify-end gap-2 pt-3 border-t border-stone-200">
+            <button type="button" onclick="closeColorPicker('{{ name }}')" 
+                    class="px-3 py-1.5 text-sm text-stone-600 hover:text-stone-800 hover:bg-stone-100 rounded-md transition-colors duration-150">
+                Cancelar
+            </button>
+            <button type="button" onclick="applyColor('{{ name }}')" 
+                    class="apply-btn px-3 py-1.5 text-sm bg-amber-600 hover:bg-amber-700 text-white rounded-md font-medium shadow-sm">
+                Aplicar
+            </button>
+        </div>
+    </div>
+</div>

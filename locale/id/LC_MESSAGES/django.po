@@ -1,0 +1,1269 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-05 09:40-0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: blog/models.py:59
+msgid "Borrador"
+msgstr "Draf"
+
+#: blog/models.py:60
+msgid "Publicado"
+msgstr "Diterbitkan"
+
+#: blog/models.py:65
+msgid "Titulo"
+msgstr "Kualifikasi"
+
+#: blog/models.py:66
+msgid "Ingrese el titulo del articulo"
+msgstr "Masukkan judul artikel"
+
+#: blog/models.py:71
+msgid "Slug"
+msgstr "Siput"
+
+#: blog/models.py:72
+msgid ""
+"Ingrese el slug del articulo (se generará automáticamente si se deja en "
+"blanco(si no sabe como generar el slug, deje este campo en blanco))"
+msgstr ""
+"Masukkan slug artikel (akan dihasilkan secara otomatis jika dibiarkan kosong"
+" (jika Anda tidak tahu cara membuat slug, biarkan kolom ini kosong))"
+
+#: blog/models.py:76
+msgid "Resumen"
+msgstr "Ringkasan"
+
+#: blog/models.py:77
+msgid "Ingrese el resumen del articulo"
+msgstr "Masukkan ringkasan artikel"
+
+#: blog/models.py:80
+msgid "Contenido"
+msgstr "Isi"
+
+#: blog/models.py:81
+msgid "Ingrese el contenido del articulo"
+msgstr "Masukkan isi artikel"
+
+#: blog/models.py:87
+msgid "Categoría"
+msgstr "Kategori"
+
+#: blog/models.py:88
+msgid "Seleccione la categoría del articulo"
+msgstr "Pilih kategori artikel"
+
+#: blog/models.py:93 templates/blog/article_list.html:73
+msgid "Etiquetas"
+msgstr "Tag"
+
+#: blog/models.py:94
+msgid "Seleccione las etiquetas del articulo"
+msgstr "Pilih tag artikel"
+
+#: blog/models.py:99
+msgid "Autor"
+msgstr "Pengarang"
+
+#: blog/models.py:100
+msgid "Seleccione el autor del articulo"
+msgstr "Pilih penulis artikel"
+
+#: blog/models.py:104
+msgid "Imagen destacada"
+msgstr "Gambar unggulan"
+
+#: blog/models.py:105
+msgid "Seleccione la imagen destacada del articulo"
+msgstr "Pilih gambar unggulan artikel"
+
+#: blog/models.py:109
+msgid "Imagen 2"
+msgstr "Gambar 2"
+
+#: blog/models.py:110
+msgid "Seleccione la imagen 2 del articulo"
+msgstr "Pilih gambar 2 artikel"
+
+#: blog/models.py:114
+msgid "Imagen 3"
+msgstr "Gambar 3"
+
+#: blog/models.py:115
+msgid "Seleccione la imagen 3 del articulo"
+msgstr "Pilih gambar 3 artikel"
+
+#: blog/models.py:119
+msgid "Archivo PDF"
+msgstr "berkas PDF"
+
+#: blog/models.py:120
+msgid "Seleccione el archivo PDF del articulo"
+msgstr "Pilih file PDF artikel"
+
+#: blog/models.py:126
+msgid "Estado"
+msgstr "Negara"
+
+#: blog/models.py:127
+msgid "Seleccione el estado del articulo(Borrador o Publicado)"
+msgstr "Pilih status artikel (Draf atau Diterbitkan)"
+
+#: blog/models.py:132
+msgid "Visualizaciones"
+msgstr "Tampilan"
+
+#: blog/models.py:133
+msgid "Número de veces que se ha visto el articulo"
+msgstr "Berapa kali artikel telah dilihat"
+
+#: blog/models.py:137 blog/models.py:203 dictionaries/models.py:60
+msgid "Creado el"
+msgstr "Dibuat pada"
+
+#: blog/models.py:138
+msgid "Fecha y hora de creación del articulo"
+msgstr "Tanggal dan waktu pembuatan artikel"
+
+#: blog/models.py:142 dictionaries/models.py:61
+msgid "Actualizado el"
+msgstr "Diperbarui pada"
+
+#: blog/models.py:143
+msgid "Fecha y hora de la última actualización del articulo"
+msgstr "Tanggal dan waktu pembaruan terakhir artikel"
+
+#: blog/models.py:148
+msgid "Publicado el"
+msgstr "Diterbitkan pada"
+
+#: blog/models.py:149
+msgid "Fecha y hora de publicación del articulo"
+msgstr "Tanggal dan waktu penerbitan artikel"
+
+#: blog/models.py:173
+msgid "Artículo"
+msgstr "Artikel"
+
+#: blog/models.py:174
+msgid "Seleccione el artículo al que pertenece el comentario"
+msgstr "Pilih artikel yang berisi komentar tersebut"
+
+#: blog/models.py:182 users/models.py:130
+msgid "Usuario"
+msgstr "Pengguna"
+
+#: blog/models.py:183
+msgid "Seleccione el usuario que realiza el comentario"
+msgstr "Pilih pengguna yang membuat komentar"
+
+#: blog/models.py:192
+msgid "Comentario padre"
+msgstr "komentar ayah"
+
+#: blog/models.py:193
+msgid ""
+"Seleccione el comentario al que responde (dejar en blanco si no es una "
+"respuesta)"
+msgstr "Pilih komentar yang akan dibalas (biarkan kosong jika bukan balasan)"
+
+#: blog/models.py:197
+msgid "Contenido del comentario"
+msgstr "Konten komentar"
+
+#: blog/models.py:198
+msgid "Ingrese el contenido del comentario"
+msgstr "Masukkan konten komentar"
+
+#: blog/models.py:204
+msgid "Fecha y hora de creación del comentario"
+msgstr "Tanggal dan waktu pembuatan komentar"
+
+#: blog/models.py:209
+msgid "Activo"
+msgstr "Aset"
+
+#: blog/models.py:210
+msgid "Indica si el comentario está activo"
+msgstr "Menunjukkan apakah komentar tersebut aktif"
+
+#: dictionaries/admin.py:34
+msgid "Información Básica"
+msgstr "Informasi Dasar"
+
+#: dictionaries/admin.py:37
+msgid "Fuente y Estado"
+msgstr "Sumber dan Negara"
+
+#: dictionaries/admin.py:40 dictionaries/models.py:18
+#: dictionaries/models.py:140 dictionaries/models.py:197
+#: dictionaries/models.py:256
+msgid "Metadatos"
+msgstr "Metadata"
+
+#: dictionaries/admin.py:56 dictionaries/admin.py:68
+#: dictionaries/models.py:139 dictionaries/models.py:189
+#: library/texts/models.py:192
+msgid "Texto"
+msgstr "Teks"
+
+#: dictionaries/models.py:9
+msgid "Raíz"
+msgstr "Akar"
+
+#: dictionaries/models.py:10
+msgid "Lingüística"
+msgstr "Ilmu bahasa"
+
+#: dictionaries/models.py:11
+msgid "Desconocida"
+msgstr "Tidak dikenal"
+
+#: dictionaries/models.py:15 library/texts/models.py:71
+#: library/texts/models.py:88 users/forms/register.py:10 utilities/models.py:7
+msgid "Nombre"
+msgstr "Nama"
+
+#: dictionaries/models.py:16
+msgid "Versión"
+msgstr "Versi"
+
+#: dictionaries/models.py:17
+msgid "Importado el"
+msgstr "Diimpor"
+
+#: dictionaries/models.py:21 dictionaries/models.py:54
+msgid "Versión de Fuente"
+msgstr "Versi Font"
+
+#: dictionaries/models.py:22
+msgid "Versiones de Fuente"
+msgstr "Versi Font"
+
+#: dictionaries/models.py:40
+msgid "Hebreo"
+msgstr "Ibrani"
+
+#: dictionaries/models.py:41 library/texts/models.py:17
+msgid "Griego"
+msgstr "Orang yunani"
+
+#: dictionaries/models.py:44
+msgid "Número Strong"
+msgstr "Nomor Kuat"
+
+#: dictionaries/models.py:45
+msgid "Número Strong (Entero)"
+msgstr "Bilangan Kuat (Bilangan Bulat)"
+
+#: dictionaries/models.py:46 library/texts/models.py:65
+#: library/texts/models.py:120 library/texts/models.py:158
+#: library/texts/models.py:191 templates/partials/_sidebar.html:88
+#: utilities/models.py:11
+msgid "Idioma"
+msgstr "Bahasa"
+
+#: dictionaries/models.py:47
+msgid "Lema"
+msgstr "Motto"
+
+#: dictionaries/models.py:48
+msgid "Transliteración"
+msgstr "Transliterasi"
+
+#: dictionaries/models.py:49
+msgid "Pronunciación"
+msgstr "Pengucapan"
+
+#: dictionaries/models.py:56
+msgid "Está Activo"
+msgstr "aktif"
+
+#: dictionaries/models.py:57
+msgid "Válido Desde"
+msgstr "Berlaku Mulai"
+
+#: dictionaries/models.py:58
+msgid "Válido Hasta"
+msgstr "Berlaku Sampai"
+
+#: dictionaries/models.py:59
+msgid "Datos Adicionales"
+msgstr "Data Tambahan"
+
+#: dictionaries/models.py:64
+msgid "Entrada Strong"
+msgstr "Entri yang Kuat"
+
+#: dictionaries/models.py:65
+msgid "Entradas Strong"
+msgstr "Tiket Kuat"
+
+#: dictionaries/models.py:111
+msgid "El número Strong debe contener al menos un dígito."
+msgstr "Angka Kuat harus berisi setidaknya satu digit."
+
+#: dictionaries/models.py:123
+msgid "Ya existe una entrada activa con este número Strong e idioma."
+msgstr "Sudah ada entri aktif dengan nomor dan bahasa Kuat ini."
+
+#: dictionaries/models.py:136 dictionaries/models.py:179
+msgid "Entrada"
+msgstr "Pintu masuk"
+
+#: dictionaries/models.py:138
+msgid "Fuente"
+msgstr "Air mancur"
+
+#: dictionaries/models.py:143
+msgid "Definición"
+msgstr "Definisi"
+
+#: dictionaries/models.py:144
+msgid "Definiciones"
+msgstr "Definisi"
+
+#: dictionaries/models.py:187
+msgid "Entrada Relacionada"
+msgstr "Entri Terkait"
+
+#: dictionaries/models.py:195
+msgid "Tipo"
+msgstr "Pria"
+
+#: dictionaries/models.py:200
+msgid "Derivación"
+msgstr "Penurunan"
+
+#: dictionaries/models.py:201
+msgid "Derivaciones"
+msgstr "Derivasi"
+
+#: dictionaries/models.py:228
+msgid "Una derivación debe tener un texto no vacío o una entrada relacionada."
+msgstr "Derivasi harus memiliki teks yang tidak kosong atau entri terkait."
+
+#: dictionaries/models.py:246
+msgid "Entrada Origen"
+msgstr "Entri Asal"
+
+#: dictionaries/models.py:252
+msgid "Entrada Destino"
+msgstr "Entri Tujuan"
+
+#: dictionaries/models.py:254
+msgid "Tipo de Relación"
+msgstr "Tipe Hubungan"
+
+#: dictionaries/models.py:255
+msgid "Es Simétrica"
+msgstr "Itu simetris"
+
+#: dictionaries/models.py:259
+msgid "Relación Léxica"
+msgstr "Hubungan Leksikal"
+
+#: dictionaries/models.py:260
+msgid "Relaciones Léxicas"
+msgstr "Hubungan Leksikal"
+
+#: dictionaries/models.py:281
+msgid "El tipo de relación no debe estar vacío ni contener solo espacios."
+msgstr "Tipe relasi tidak boleh kosong atau hanya berisi spasi."
+
+#: library/texts/models.py:10
+msgid "Hebreo bíblico"
+msgstr "Ibrani Alkitabiah"
+
+#: library/texts/models.py:11
+msgid "Forma original en hebreo antiguo"
+msgstr "Bentuk asli dalam bahasa Ibrani kuno"
+
+#: library/texts/models.py:18
+msgid "Forma en griego koiné o Septuaginta"
+msgstr "Bentuknya dalam bahasa Yunani Koine atau Septuaginta"
+
+#: library/texts/models.py:24
+msgid "Arameo"
+msgstr "bahasa Aram"
+
+#: library/texts/models.py:25
+msgid "Arameo bíblico (también llamado arameo imperial tardío)"
+msgstr "Bahasa Aram Alkitabiah (juga disebut Bahasa Aram Kekaisaran Akhir)"
+
+#: library/texts/models.py:31
+msgid "Fenicio"
+msgstr "Fenisia"
+
+#: library/texts/models.py:32
+msgid "Forma comparativa semítica reconstruida (si existe)"
+msgstr "Bentuk Komparatif Semit yang Direkonstruksi (jika masih ada)"
+
+#: library/texts/models.py:36 library/texts/models.py:89
+#: library/texts/models.py:122
+msgid "Descripción"
+msgstr "Keterangan"
+
+#: library/texts/models.py:37
+msgid ""
+"Describa quién fue este personaje en las Escrituras (no incluya el nombre)"
+msgstr "Jelaskan siapa tokoh ini dalam kitab suci (jangan sertakan nama)"
+
+#: library/texts/models.py:41
+msgid "Significado"
+msgstr "Arti"
+
+#: library/texts/models.py:42
+msgid "Significado del nombre en español (no incluya el nombre)"
+msgstr "Arti nama dalam bahasa spanyol (tidak mencantumkan nama)"
+
+#: library/texts/models.py:45 library/texts/models.py:58
+msgid "Personaje"
+msgstr "Karakter"
+
+#: library/texts/models.py:46
+msgid "Personajes"
+msgstr "Karakter"
+
+#: library/texts/models.py:59
+msgid "Personaje al que pertenece la traducción"
+msgstr "Karakter milik siapa terjemahan tersebut"
+
+#: library/texts/models.py:66
+msgid "Idioma de la traducción"
+msgstr "Bahasa terjemahan"
+
+#: library/texts/models.py:72
+msgid "Nombre del personaje en este idioma"
+msgstr "Nama karakter dalam bahasa ini"
+
+#: library/texts/models.py:76
+msgid "Traducción de personaje"
+msgstr "Terjemahan karakter"
+
+#: library/texts/models.py:77
+msgid "Traducciones de personajes"
+msgstr "Terjemahan karakter"
+
+#: library/texts/models.py:92 library/texts/models.py:103
+msgid "Catálogo"
+msgstr "Katalog"
+
+#: library/texts/models.py:93
+msgid "Catálogos"
+msgstr "Katalog"
+
+#: library/texts/models.py:101
+msgid "Título en Español"
+msgstr "Judul dalam bahasa Spanyol"
+
+#: library/texts/models.py:104
+msgid "Orden"
+msgstr "Memesan"
+
+#: library/texts/models.py:108 library/texts/models.py:118
+#: library/texts/models.py:140
+msgid "Libro"
+msgstr "Buku"
+
+#: library/texts/models.py:109
+msgid "Libros"
+msgstr "Buku"
+
+#: library/texts/models.py:121 library/texts/models.py:159
+msgid "Título"
+msgstr "Kualifikasi"
+
+#: library/texts/models.py:123 library/texts/models.py:145
+#: templates/library/book_detail.html:48
+msgid "Capítulos"
+msgstr "bab"
+
+#: library/texts/models.py:125
+msgid "Traducción del libro"
+msgstr "Terjemahan buku"
+
+#: library/texts/models.py:126
+msgid "Traducciones de los libros"
+msgstr "Terjemahan buku"
+
+#: library/texts/models.py:141
+msgid "Número"
+msgstr "Nomor"
+
+#: library/texts/models.py:144 library/texts/models.py:156
+#: library/texts/models.py:173 templates/library/chapter_detail.html:23
+#: templates/library/chapter_detail.html:62
+#: templates/library/chapter_detail.html:76 templates/library/search.html:90
+msgid "Capítulo"
+msgstr "Bab"
+
+#: library/texts/models.py:162
+msgid "Traducción del capítulo"
+msgstr "Terjemahan bab"
+
+#: library/texts/models.py:163
+msgid "Traducciones de los capítulos"
+msgstr "Terjemahan bab"
+
+#: library/texts/models.py:174
+msgid "Versículo"
+msgstr "Ayat"
+
+#: library/texts/models.py:177 library/texts/models.py:189
+msgid "Verso"
+msgstr "Ayat"
+
+#: library/texts/models.py:178
+msgid "Versos"
+msgstr "ayat"
+
+#: library/texts/models.py:195
+msgid "Traducción del verso"
+msgstr "terjemahan ayat"
+
+#: library/texts/models.py:196
+msgid "Traducciones de los versos"
+msgstr "Terjemahan dari ayat-ayat tersebut"
+
+#: templates/account/base_login.html:9
+msgid "Autenticación"
+msgstr "Otentikasi"
+
+#: templates/account/base_login.html:39
+msgid "Enviar"
+msgstr "Mengirim"
+
+#: templates/account/login.html:18 templates/account/register.html:37
+#: users/forms/login.py:6
+msgid "Correo Electrónico"
+msgstr "E-mail"
+
+#: templates/account/login.html:22 templates/account/register.html:41
+msgid "tu.correo@proveedor.com"
+msgstr "email Anda@provider.com"
+
+#: templates/account/login.html:29 templates/account/profile.html:85
+#: templates/account/register.html:49 users/forms/change_email.py:20
+#: users/forms/change_email.py:22 users/forms/delete_account.py:25
+#: users/forms/login.py:7 users/forms/register.py:12
+msgid "Contraseña"
+msgstr "Kata sandi"
+
+#: templates/account/login.html:41 users/forms/login.py:8
+msgid "Recuérdame"
+msgstr "ingat aku"
+
+#: templates/account/login.html:54
+msgid "Cancelar"
+msgstr "Membatalkan"
+
+#: templates/account/login.html:58
+msgid "Iniciar Sesión"
+msgstr "Login"
+
+#: templates/account/login.html:70
+msgid "¿Olvidaste tu contraseña?"
+msgstr "Lupa kata sandi Anda?"
+
+#: templates/account/login.html:74
+msgid "¿No tienes cuenta?"
+msgstr "Belum punya akun?"
+
+#: templates/account/login.html:77 templates/account/register.html:80
+msgid "Crear cuenta"
+msgstr "Buat akun"
+
+#: templates/account/profile.html:5
+msgid "Perfil de Usuario"
+msgstr "Profil Pengguna"
+
+#: templates/account/profile.html:24
+msgid "Tu perfil"
+msgstr "Profil Anda"
+
+#: templates/account/profile.html:25
+msgid "Privacidad"
+msgstr "Pribadi"
+
+#: templates/account/profile.html:34
+msgid " Cambiar foto de perfil"
+msgstr "Ganti foto profil"
+
+#: templates/account/profile.html:40
+msgid "Información de perfil"
+msgstr "Informasi profil"
+
+#: templates/account/profile.html:43
+msgid "Nombre de usuario"
+msgstr "Nama belakang"
+
+#: templates/account/profile.html:49
+msgid " Cambiar nombre de usuario"
+msgstr "Ubah nama pengguna"
+
+#: templates/account/profile.html:52 templates/account/profile.html:65
+#: templates/account/profile.html:79 templates/account/profile.html:92
+msgid "Editar"
+msgstr "Sunting"
+
+#: templates/account/profile.html:57 users/forms/change_bio.py:17
+#: users/models.py:119
+msgid "Biografía"
+msgstr "Biografi"
+
+#: templates/account/profile.html:62
+msgid " Cambiar biografía"
+msgstr "Ubah biografi"
+
+#: templates/account/profile.html:71 users/forms/register.py:9
+msgid "Correo electrónico"
+msgstr "E-mail"
+
+#: templates/account/profile.html:76
+msgid " Cambiar correo electrónico"
+msgstr "Ganti email"
+
+#: templates/account/profile.html:90
+msgid " Cambiar contraseña"
+msgstr "Ubah kata sandi"
+
+#: templates/account/profile.html:102
+msgid "Zona peligrosa"
+msgstr "Daerah berbahaya"
+
+#: templates/account/profile.html:107 templates/account/profile.html:112
+msgid "Cerrar sesión"
+msgstr "Keluar"
+
+#: templates/account/profile.html:118
+msgid "Desactivar cuenta"
+msgstr "Nonaktifkan akun"
+
+#: templates/account/profile.html:122
+msgid " Desactivar cuenta"
+msgstr "Nonaktifkan akun"
+
+#: templates/account/profile.html:124
+msgid "Desactivar"
+msgstr "Menonaktifkan"
+
+#: templates/account/profile.html:130
+msgid "Eliminar cuenta"
+msgstr "Hapus akun"
+
+#: templates/account/profile.html:134
+msgid " Eliminar cuenta"
+msgstr "Hapus akun"
+
+#: templates/account/profile.html:136
+msgid "Eliminar"
+msgstr "Menghapuskan"
+
+#: templates/account/register.html:4
+msgid "Registro de Cuenta"
+msgstr "Pendaftaran Akun"
+
+#: templates/account/register.html:14 users/forms/change_name.py:14
+#: users/forms/change_name.py:16 users/models.py:49
+msgid "Primer nombre"
+msgstr "Nama depan"
+
+#: templates/account/register.html:18
+msgid "Tu primer nombre"
+msgstr "nama depanmu"
+
+#: templates/account/register.html:25 users/forms/register.py:11
+msgid "Apellido"
+msgstr "Nama belakang"
+
+#: templates/account/register.html:29
+msgid "Tu apellido"
+msgstr "Nama belakangmu"
+
+#: templates/account/register.html:59 users/forms/register.py:13
+msgid "Confirmar contraseña"
+msgstr "Konfirmasi Kata Sandi"
+
+#: templates/account/register.html:88
+msgid "¿Ya tienes cuenta?"
+msgstr "Apakah Anda sudah memiliki akun?"
+
+#: templates/account/register.html:92
+msgid "Iniciar sesión"
+msgstr "Login"
+
+#: templates/base/base.html:27
+msgid "Toggle sidebar"
+msgstr "Alihkan bilah sisi"
+
+#: templates/blog/article_list.html:12
+msgid "Explorar Artículos"
+msgstr "Telusuri Artikel"
+
+#: templates/blog/article_list.html:16
+msgid "Inicio"
+msgstr "Awal"
+
+#: templates/blog/article_list.html:24
+#: templates/partials/library/_library_navbar.html:30
+msgid "Buscar"
+msgstr "Mencari"
+
+#: templates/blog/article_list.html:29
+msgid "Buscar artículos..."
+msgstr "Cari artikel..."
+
+#: templates/blog/article_list.html:46
+msgid "Categorías"
+msgstr "Kategori"
+
+#: templates/blog/article_list.html:52
+msgid "Todas"
+msgstr "Semua"
+
+#: templates/blog/article_list.html:65
+msgid "Sin categorías."
+msgstr "Tidak ada kategori."
+
+#: templates/blog/article_list.html:91
+msgid "Filtrando por:"
+msgstr "Memfilter menurut:"
+
+#: templates/blog/article_list.html:173
+#: templates/partials/blog/_article_cards.html:49
+#: templates/partials/blog/_hero_article.html:63
+msgid "Leer"
+msgstr "Membaca"
+
+#: templates/blog/article_list.html:181
+msgid "No se encontraron artículos."
+msgstr "Tidak ada item yang ditemukan."
+
+#: templates/count/index.html:13
+msgid "Conteo"
+msgstr "Menghitung"
+
+#: templates/count/index.html:20
+msgid "vs. Gregoriano"
+msgstr "vs. Gregorian"
+
+#: templates/count/index.html:25
+msgid "Descargar PDF"
+msgstr "Unduh PDF"
+
+#: templates/count/index.html:41
+msgid "No hay calendario disponible"
+msgstr "Tidak ada kalender yang tersedia"
+
+#: templates/count/index.html:44
+msgid "El calendario aún no ha sido generado para este año"
+msgstr "Kalender untuk tahun ini belum dibuat"
+
+#: templates/library/book_detail.html:4 templates/library/index.html:5
+#: templates/partials/_sidebar.html:25
+msgid "Biblioteca"
+msgstr "Perpustakaan"
+
+#: templates/library/book_detail.html:31
+msgid "cap."
+msgstr "bab."
+
+#: templates/library/chapter_detail.html:31
+msgid "versos"
+msgstr "ayat"
+
+#: templates/library/search.html:3
+msgid "Búsqueda - Biblioteca"
+msgstr "Pencarian - Perpustakaan"
+
+#: templates/library/search.html:18
+msgid "Resultados para"
+msgstr "Hasil untuk"
+
+#: templates/library/search.html:48
+msgid "Sin resultados"
+msgstr "Tidak ada hasil"
+
+#: templates/library/search.html:50
+msgid "No hay coincidencias para"
+msgstr "Tidak ada kecocokan untuk"
+
+#: templates/library/search.html:53
+msgid "Verifica la ortografía o prueba con otra referencia."
+msgstr "Periksa ejaan Anda atau coba referensi lain."
+
+#: templates/library/search.html:65
+msgid "Consejos de búsqueda"
+msgstr "Kiat Pencarian"
+
+#: templates/library/search.html:75
+msgid "Libro completo"
+msgstr "Buku lengkap"
+
+#: templates/library/search.html:77 templates/library/search.html:92
+#: templates/library/search.html:107
+msgid "Escribe"
+msgstr "Menulis"
+
+#: templates/library/search.html:105
+msgid "Versículo específico"
+msgstr "Ayat tertentu"
+
+#: templates/partials/_footer.html:7
+msgid "De libre uso"
+msgstr "Gratis untuk digunakan"
+
+#: templates/partials/_footer.html:11
+msgid "Códex"
+msgstr "Naskah kuno"
+
+#: templates/partials/_footer.html:12
+msgid "Targum"
+msgstr "Targum"
+
+#: templates/partials/_footer.html:13
+msgid "Biblia"
+msgstr "Alkitab"
+
+#: templates/partials/_footer.html:14
+msgid "Blog"
+msgstr "blog"
+
+#: templates/partials/_sidebar.html:34
+msgid "Diccionario"
+msgstr "Kamus"
+
+#: templates/partials/_sidebar.html:43
+msgid "Estudiar"
+msgstr "Belajar"
+
+#: templates/partials/_sidebar.html:52
+#: templates/partials/blog/_hero_article.html:7
+msgid "Blog & Noticias"
+msgstr "Blog & Berita"
+
+#: templates/partials/_sidebar.html:61
+msgid "Calendario"
+msgstr "Kalender"
+
+#: templates/partials/_sidebar.html:70
+msgid "Arqueología"
+msgstr "Arkeologi"
+
+#: templates/partials/_sidebar.html:79
+msgid "Mi cuenta"
+msgstr "akun saya"
+
+#: templates/partials/blog/_article_cards.html:57
+msgid "No hay artículos adicionales para mostrar."
+msgstr "Tidak ada item tambahan untuk ditampilkan."
+
+#: templates/partials/blog/_hero_article.html:11
+msgid "Ver todos"
+msgstr "Lihat semuanya"
+
+#: templates/partials/blog/_hero_article.html:73
+msgid "No hay artículos publicados"
+msgstr "Tidak ada artikel yang diterbitkan"
+
+#: templates/partials/blog/_hero_article.html:74
+msgid "Vuelve pronto para descubrir nuevos hallazgos."
+msgstr "Periksa kembali nanti untuk menemukan temuan baru."
+
+#: templates/partials/blog/_news_list.html:5
+msgid "Últimas Noticias"
+msgstr "Berita Terbaru"
+
+#: templates/partials/blog/_news_list.html:38
+msgid "No hay noticias recientes."
+msgstr "Tidak ada berita terbaru."
+
+#: templates/partials/library/_book_list.html:6
+msgid "Todos"
+msgstr "Semua"
+
+#: templates/partials/library/_library_navbar.html:12
+msgid "Libro, capítulo:verso (Ej: Génesis 1:1)"
+msgstr "Kitab, pasal:ayat (Contoh: Kejadian 1:1)"
+
+#: templates/partials/library/_library_navbar.html:19
+msgid "Todos los catálogos"
+msgstr "Semua katalog"
+
+#: templates/partials/library/_library_navbar.html:41
+msgid "Lista de Libros"
+msgstr "Daftar Buku"
+
+#: users/admin.py:10
+msgid "Aplicación"
+msgstr "Aplikasi"
+
+#: users/forms/Change_profile_photo_privacy.py:7
+msgid "Pública"
+msgstr "Publik"
+
+#: users/forms/Change_profile_photo_privacy.py:8
+msgid "Privada"
+msgstr "Pribadi"
+
+#: users/forms/Change_profile_photo_privacy.py:15
+msgid "Privacidad de la foto de perfil"
+msgstr "Privasi foto profil"
+
+#: users/forms/change_bio.py:15
+msgid "Escribe tu biografía aquí..."
+msgstr "Tulis biografi Anda di sini..."
+
+#: users/forms/change_bio.py:18
+msgid "La biografía debe tener al menos 5 caracteres."
+msgstr "Bio minimal harus 5 karakter."
+
+#: users/forms/change_email.py:13
+msgid "nuevo@email.com"
+msgstr "baru@email.com"
+
+#: users/forms/change_email.py:15
+msgid "Nuevo correo electrónico"
+msgstr "email baru"
+
+#: users/forms/change_email.py:24
+msgid "Debes confirmar tu contraseña para cambiar tu correo."
+msgstr "Anda harus mengkonfirmasi kata sandi Anda untuk mengubah email Anda."
+
+#: users/forms/change_email.py:36
+msgid "Este es tu correo actual. Usa uno diferente."
+msgstr "Ini adalah email Anda saat ini. Gunakan yang lain."
+
+#: users/forms/change_email.py:41 users/models.py:43
+msgid "Este correo electrónico ya está registrado."
+msgstr "Email ini sudah terdaftar."
+
+#: users/forms/change_email.py:50
+msgid "La contraseña es obligatoria."
+msgstr "Kata sandi diperlukan."
+
+#: users/forms/change_email.py:53
+msgid "La contraseña es incorrecta."
+msgstr "Kata sandinya salah."
+
+#: users/forms/change_name.py:18 users/models.py:52
+msgid "El primer nombre debe tener al menos 2 caracteres."
+msgstr "Nama depan minimal harus 2 karakter."
+
+#: users/forms/change_name.py:21
+msgid "El primer nombre solo debe contener letras, espacios y guiones."
+msgstr "Nama depan hanya boleh berisi huruf, spasi, dan tanda hubung."
+
+#: users/forms/change_name.py:30 users/forms/change_name.py:32
+#: users/models.py:59
+msgid "Primer apellido"
+msgstr "Nama keluarga pertama"
+
+#: users/forms/change_name.py:34
+msgid "El apellido debe tener al menos 2 caracteres."
+msgstr "Nama belakang minimal harus 2 karakter."
+
+#: users/forms/change_name.py:37
+msgid "El apellido solo debe contener letras, espacios y guiones."
+msgstr "Nama belakang hanya boleh berisi huruf, spasi, dan tanda hubung."
+
+#: users/forms/change_password.py:13 users/forms/change_password.py:15
+msgid "Contraseña actual"
+msgstr "Kata sandi saat ini"
+
+#: users/forms/change_password.py:21 users/forms/change_password.py:23
+msgid "Nueva contraseña"
+msgstr "Kata sandi baru"
+
+#: users/forms/change_password.py:25
+msgid "Mínimo 8 caracteres, debe incluir mayúscula, minúscula y número."
+msgstr ""
+"Minimal 8 karakter, harus menyertakan huruf besar, huruf kecil dan angka."
+
+#: users/forms/change_password.py:30
+msgid "Confirma tu nueva contraseña"
+msgstr "Konfirmasikan kata sandi baru Anda"
+
+#: users/forms/change_password.py:32
+msgid "Confirmar nueva contraseña"
+msgstr "Konfirmasikan kata sandi baru"
+
+#: users/forms/change_password.py:44
+msgid "La contraseña actual es incorrecta."
+msgstr "Kata sandi saat ini salah."
+
+#: users/forms/change_password.py:53
+msgid "La nueva contraseña es igual a la actual."
+msgstr "Kata sandi baru sama dengan kata sandi saat ini."
+
+#: users/forms/change_password.py:60
+msgid "La contraseña no cumple los requisitos de seguridad."
+msgstr "Kata sandi tidak memenuhi persyaratan keamanan."
+
+#: users/forms/change_password.py:70
+msgid "Debes confirmar la nueva contraseña."
+msgstr "Anda harus mengkonfirmasi kata sandi baru."
+
+#: users/forms/change_password.py:73
+msgid "Las contraseñas no coinciden."
+msgstr "Kata sandi tidak cocok."
+
+#: users/forms/change_profile_photo.py:15
+msgid "Foto de perfil"
+msgstr "foto profil"
+
+#: users/forms/deactivate_account.py:10
+msgid "Escribe DESACTIVAR para confirmar"
+msgstr "Ketik NONAKTIFKAN untuk mengonfirmasi"
+
+#: users/forms/deactivate_account.py:12 users/forms/delete_account.py:12
+msgid "Confirmación"
+msgstr "Konfirmasi"
+
+#: users/forms/deactivate_account.py:13
+msgid ""
+"Tu cuenta será desactivada pero podrás reactivarla después. Escribe "
+"\"DESACTIVAR\" para confirmar."
+msgstr ""
+"Akun Anda akan dinonaktifkan tetapi Anda dapat mengaktifkannya kembali "
+"nanti. Ketik \"NONAKTIFKAN\" untuk mengonfirmasi."
+
+#: users/forms/deactivate_account.py:16
+msgid "Debes escribir exactamente \"DESACTIVAR\" para confirmar."
+msgstr "Anda harus mengetikkan \"NONAKTIFKAN\" dengan tepat untuk mengonfirmasi."
+
+#: users/forms/delete_account.py:10
+msgid "Escribe ELIMINAR CUENTA para confirmar"
+msgstr "Ketik HAPUS AKUN untuk mengonfirmasi"
+
+#: users/forms/delete_account.py:13
+msgid "Esta acción es irreversible. Escribe \"ELIMINAR CUENTA\" para confirmar."
+msgstr ""
+"Tindakan ini tidak dapat diubah. Ketik \"HAPUS AKUN\" untuk mengonfirmasi."
+
+#: users/forms/delete_account.py:16
+msgid "Debes escribir exactamente \"ELIMINAR CUENTA\" para confirmar."
+msgstr "Anda harus mengetikkan \"HAPUS AKUN\" dengan tepat untuk mengonfirmasi."
+
+#: users/forms/delete_account.py:23
+msgid "Ingresa tu contraseña para confirmar"
+msgstr "Masukkan kata sandi Anda untuk mengonfirmasi"
+
+#: users/forms/delete_account.py:39
+msgid "Contraseña incorrecta."
+msgstr "Kata sandi salah."
+
+#: users/forms/login.py:27
+msgid "Credenciales inválidas"
+msgstr "Kredensial tidak valid"
+
+#: users/forms/register.py:18
+msgid "Este correo ya está registrado"
+msgstr "Email ini sudah terdaftar"
+
+#: users/forms/register.py:24
+msgid "El nombre debe tener al menos 2 caracteres"
+msgstr "Nama minimal harus 2 karakter"
+
+#: users/forms/register.py:30
+msgid "El apellido debe tener al menos 2 caracteres"
+msgstr "Nama belakang minimal harus 2 karakter"
+
+#: users/forms/register.py:38
+msgid "Las contraseñas no coinciden"
+msgstr "Kata sandi tidak cocok"
+
+#: users/models.py:15
+msgid "El usuario debe tener un correo electrónico."
+msgstr "Pengguna harus memiliki email."
+
+#: users/models.py:29
+msgid "El superusuario debe tener is_staff=True."
+msgstr "Pengguna super harus memiliki is_staff=True."
+
+#: users/models.py:31
+msgid "El superusuario debe tener is_superuser=True."
+msgstr "Pengguna super harus memiliki is_superuser=True."
+
+#: users/models.py:37
+msgid "ID"
+msgstr "PENGENAL"
+
+#: users/models.py:37
+msgid "ID del usuario"
+msgstr "ID Pengguna"
+
+#: users/models.py:50
+msgid "Primer nombre del usuario."
+msgstr "Nama depan pengguna."
+
+#: users/models.py:60
+msgid "Primer apellido del usuario."
+msgstr "Nama belakang depan pengguna."
+
+#: users/models.py:62
+msgid "El primer apellido debe tener al menos 2 caracteres."
+msgstr "Nama belakang pertama minimal harus 2 karakter."
+
+#: users/models.py:73
+msgid ""
+"El número de teléfono debe ser en el formato: '+999999999'. Hasta 15 dígitos"
+" permitidos."
+msgstr ""
+"Nomor telepon harus dalam format: '+999999999'. Maksimal 15 digit "
+"diperbolehkan."
+
+#: users/models.py:76
+msgid "Número de teléfono en formato internacional."
+msgstr "Nomor telepon dalam format internasional."
+
+#: users/models.py:83
+msgid "Imagen de perfil"
+msgstr "foto profil"
+
+#: users/models.py:84
+msgid "Imagen de perfil del usuario."
+msgstr "Gambar profil pengguna."
+
+#: users/models.py:89
+msgid "¿Imagen de perfil pública?"
+msgstr "Gambar profil publik?"
+
+#: users/models.py:90
+msgid "Determina si la imagen de perfil es visible para otros usuarios."
+msgstr "Menentukan apakah gambar profil dapat dilihat oleh pengguna lain."
+
+#: users/models.py:93
+msgid "¿Cuenta verificada?"
+msgstr "Akun terverifikasi?"
+
+#: users/models.py:95
+msgid "¿Activo?"
+msgstr "Aset?"
+
+#: users/models.py:96
+msgid "¿Es staff?"
+msgstr "Apakah itu staf?"
+
+#: users/models.py:100
+msgid "groups"
+msgstr "kelompok"
+
+#: users/models.py:102
+msgid "The groups this user belongs to."
+msgstr "Grup tempat pengguna ini berada."
+
+#: users/models.py:109
+msgid "user permissions"
+msgstr "izin pengguna"
+
+#: users/models.py:111
+msgid "Specific permissions for this user."
+msgstr "Izin khusus untuk pengguna ini."
+
+#: users/models.py:120
+msgid "Una breve descripción sobre el usuario."
+msgstr "Deskripsi singkat tentang pengguna."
+
+#: users/models.py:131
+msgid "Usuarios"
+msgstr "Pengguna"
+
+#: users/models.py:153
+msgid "Usuario pendiente"
+msgstr "Pengguna yang menunggu keputusan"
+
+#: users/models.py:154
+msgid "Usuarios pendientes"
+msgstr "Pengguna yang menunggu keputusan"
+
+#: users/models.py:202
+msgid "Código de cambio de correo electrónico"
+msgstr "Kode perubahan email"
+
+#: users/models.py:203
+msgid "Códigos de cambio de correo electrónico"
+msgstr "Kode Ganti Email"
+
+#: users/tasks.py:129
+msgid "Confirm your new email address"
+msgstr "Konfirmasikan alamat email baru Anda"
+
+#: users/views.py:112 users/views.py:118 users/views.py:126 users/views.py:133
+#: users/views.py:150
+msgid "The link is not valid or has already been used."
+msgstr "Tautan tidak valid atau sudah digunakan."
+
+#: utilities/models.py:6 utilities/models.py:9
+msgid "Código"
+msgstr "Kode"
+
+#: utilities/models.py:8
+msgid "RTL"
+msgstr "RTL"
+
+#: utilities/models.py:12
+msgid "Idiomas"
+msgstr "Bahasa"
+
+#: utilities/validators.py:40
+msgid "Archivo no válido."
+msgstr "Berkas tidak valid."
+
+#: utilities/validators.py:44
+#, python-format
+msgid "%(name)s: Tipo de archivo no permitido."
+msgstr "%(name)s: Jenis file tidak diperbolehkan."
+
+#: utilities/validators.py:49
+#, python-format
+msgid "%(name)s: El archivo no tiene extensión."
+msgstr "%(name)s: File tidak memiliki ekstensi."
+
+#: utilities/validators.py:56
+#, python-format
+msgid "%(name)s: Extensión no permitida (%(exts)s)."
+msgstr "%(name)s: Perpanjangan tidak diperbolehkan (%(exts)s)."
+
+#: utilities/validators.py:64
+#, python-format
+msgid "%(name)s: Excede el tamaño máximo permitido (%(max)s MB)."
+msgstr "%(name)s: Melebihi ukuran maksimum yang diperbolehkan (%(max)s MB)."
+
+#: utilities/validators.py:82
+#, python-format
+msgid "%(name)s: Formato no permitido (%(fmt)s)."
+msgstr "%(name)s: Format tidak diperbolehkan (%(fmt)s)."
+
+#: utilities/validators.py:91
+#, python-format
+msgid "%(name)s: La extensión no coincide con el formato real (%(fmt)s)."
+msgstr "%(name)s: Ekstensi tidak sesuai dengan format sebenarnya (%(fmt)s)."
+
+#: utilities/validators.py:99
+#, python-format
+msgid "%(name)s: Dimensiones demasiado grandes (%(w)sx%(h)s)."
+msgstr "%(name)s: Dimensi terlalu besar (%(w)sx%(h)s)."
+
+#: utilities/validators.py:111
+#, python-format
+msgid "%(name)s: Archivo inválido o corrupto."
+msgstr "%(name)s: File tidak valid atau rusak."

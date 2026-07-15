@@ -1,0 +1,174 @@
+{% extends "base/base.html" %}
+{% load static %}
+
+{% block content %}
+<div class="p-5">
+    <header class="mb-6">
+        <div class="flex items-center gap-3 py-4 text-sm text-[#8B7355] border-b border-[#E8E0D0] mb-8">
+            <a href="{% url 'blog:index' %}" class="hover:text-[#C65D3B] transition-colors">
+                <i class="fa-solid fa-house"></i>
+            </a>
+            <i class="fa-solid fa-chevron-right text-xs"></i>
+            <a href="{% url 'count:index' %}" class="hover:text-[#C65D3B] transition-colors">Conteo</a>
+            <i class="fa-solid fa-chevron-right text-xs"></i>
+            <span class="text-[#5A5048] truncate max-w-xs">Día {{ day.number }}</span>
+        </div>
+
+        <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-full bg-[#c65d47]/10 flex items-center justify-center">
+                <i class="fa-solid fa-scroll text-[#c65d47] text-xl"></i>
+            </div>
+            <div>
+                <h1 class="text-3xl md:text-4xl font-display text-[#2c241b] font-medium tracking-tight">
+                    Día {{ day.number }}
+                </h1>
+            </div>
+        </div>
+    </header>
+
+    <div class="flex flex-col sm:flex-row justify-between gap-5">
+        <div class="flex flex-col gap-5 max-w-[80%]">
+            {% for event in events %}
+
+            <article class="bg-white rounded-2xl p-6 shadow-sm border border-[#e8dcc8]/50 transition-all duration-300 w-full">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-10 h-10 rounded-full bg-[#d4af37]/10 flex items-center justify-center flex-shrink-0">
+                        <i class="fa-solid fa-align-left text-[#d4af37]"></i>
+                    </div>
+                    <h2 class="text-xl font-display text-[#2c241b] font-medium">{{ event.title }}</h2>
+                </div>
+
+                <div class="text-[#2c241b]/80 leading-relaxed font-display text-sm whitespace-pre-line">
+                    {{ event.description }}
+                </div>
+
+                <div class="mt-4 pt-4 border-t border-[#e8dcc8]/30 flex justify-end">
+                    <a href="{% url 'count:event_detail' pk=event.pk %}"
+                        class="inline-flex items-center gap-2 text-sm text-[#c65d47] hover:text-[#a84a37] transition-colors font-display group">
+                        <span>Ver detalle completo</span>
+                        <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+            </article>
+
+            {% if event.justification %}
+            <article class="bg-white rounded-2xl p-6 shadow-sm border border-[#e8dcc8]/50 transition-all duration-300">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-10 h-10 rounded-full bg-[#c65d47]/10 flex items-center justify-center flex-shrink-0">
+                        <i class="fa-solid fa-circle-info text-[#c65d47]"></i>
+                    </div>
+                    <h2 class="text-xl font-display text-[#2c241b] font-medium">Justificación y contexto</h2>
+                </div>
+
+                <div class="prose prose-stone max-w-none">
+                    <p class="text-[#2c241b]/80 leading-relaxed font-display text-sm">
+                        {{ event.justification|linebreaks }}
+                    </p>
+                </div>
+            </article>
+            {% endif %}
+
+            {% if event.image %}
+            <article class="bg-white rounded-2xl p-6 shadow-sm border border-[#e8dcc8]/50 transition-all duration-300">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-10 h-10 rounded-full bg-[#d4af37]/10 flex items-center justify-center flex-shrink-0">
+                        <i class="fa-solid fa-image text-[#d4af37]"></i>
+                    </div>
+                    <h2 class="text-xl font-display text-[#2c241b] font-medium">Imagen</h2>
+                </div>
+
+                <div class="rounded-xl overflow-hidden border border-[#e8dcc8]/30">
+                    <img src="{{ event.image.url }}" alt="{{ event.title }}"
+                        class="w-full h-64 object-cover hover:scale-105 transition-transform duration-500">
+                </div>
+            </article>
+            {% endif %}
+
+            {% if event.attachment %}
+            <article class="bg-white rounded-2xl p-6 shadow-sm border border-[#e8dcc8]/50 transition-all duration-300">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-10 h-10 rounded-full bg-[#c65d47]/10 flex items-center justify-center flex-shrink-0">
+                        <i class="fa-solid fa-paperclip text-[#c65d47]"></i>
+                    </div>
+                    <h2 class="text-xl font-display text-[#2c241b] font-medium">Documento adjunto</h2>
+                </div>
+
+                <a href="{{ event.attachment.url }}" target="_blank"
+                    class="inline-flex items-center gap-3 px-6 py-3 bg-[#c65d47]/10 text-[#c65d47] rounded-xl text-sm font-display hover:bg-[#c65d47]/20 transition-colors group">
+                    <i class="fa-solid fa-file-lines text-lg"></i>
+                    <span class="flex-1">Descargar archivo adjunto</span>
+                    <i class="fa-solid fa-external-link-alt text-xs group-hover:translate-x-1 transition-transform"></i>
+                </a>
+            </article>
+            {% endif %}
+
+            {% empty %}
+
+            <article class="bg-white rounded-2xl p-12 shadow-sm border border-[#e8dcc8]/50 text-center">
+                <div class="w-16 h-16 rounded-full bg-[#d4af37]/10 flex items-center justify-center mx-auto mb-4">
+                    <i class="fa-regular fa-calendar-xmark text-[#d4af37] text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-display text-[#2c241b] mb-2">Sin eventos registrados</h3>
+                <p class="text-sm text-[#c65d47]/70 font-display max-w-md mx-auto">
+                    Este día no tiene eventos asociados en el calendario.
+                </p>
+            </article>
+
+            {% endfor %}
+        </div>
+
+        <div class="flex flex-col gap-5">
+            <div class="bg-[#faf8f3] rounded-2xl p-6 border border-[#e8dcc8]/50">
+                <h3 class="text-lg font-display text-[#2c241b] font-medium mb-4 flex items-center gap-2">
+                    <i class="fa-solid fa-calendar-check text-[#d4af37]"></i>
+                    Información de este día
+                </h3>
+
+                <dl class="space-y-3 text-sm">
+                    <div class="flex justify-between border-b border-[#e8dcc8]/30 pb-2">
+                        <dt class="text-[#c65d47]/70 font-display">Año:</dt>
+                        <dd class="font-display text-[#2c241b]">{{ year.number }}</dd>
+                    </div>
+                    <div class="flex justify-between border-b border-[#e8dcc8]/30 pb-2">
+                        <dt class="text-[#c65d47]/70 font-display">Mes:</dt>
+                        <dd class="font-display text-[#2c241b]">{{ month.number }}</dd>
+                    </div>
+                    <div class="flex justify-between border-b border-[#e8dcc8]/30 pb-2">
+                        <dt class="text-[#c65d47]/70 font-display">Día:</dt>
+                        <dd class="font-display text-[#2c241b]">{{ day.number }}</dd>
+                    </div>
+                </dl>
+            </div>
+
+            <div class="bg-white rounded-2xl p-6 shadow-sm border border-[#e8dcc8]/50">
+                <h3 class="text-sm font-display text-[#2c241b] font-medium mb-4 uppercase tracking-wider">
+                    Navegación
+                </h3>
+                <nav class="flex justify-between items-center gap-2">
+                    {% if day.number > 1 %}
+                    <a href="{% url 'count:day_detail' year.number month.number day.number|add:'-1' %}"
+                        class="flex items-center gap-2 p-2 rounded-lg hover:bg-[#faf8f3] transition-colors group flex-1">
+                        <i
+                            class="fa-solid fa-chevron-left text-[#c65d47] transition-transform flex-shrink-0"></i>
+                        <div>
+                            <span class="text-sm text-[#2c241b] font-display">Día {{ day.number|add:"-1" }}</span>
+                        </div>
+                    </a>
+                    {% endif %}
+
+                    {% if day.number < 30 %} <a
+                        href="{% url 'count:day_detail' year.number month.number day.number|add:'1' %}"
+                        class="flex items-center gap-2 p-2 rounded-lg hover:bg-[#faf8f3] transition-colors group flex-1 justify-end">
+                        <div class="text-right">
+                            <span class="text-sm text-[#2c241b] font-display">Día {{ day.number|add:"1" }}</span>
+                        </div>
+                        <i
+                            class="fa-solid fa-chevron-right text-[#c65d47] transition-transform flex-shrink-0"></i>
+                        </a>
+                        {% endif %}
+                </nav>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

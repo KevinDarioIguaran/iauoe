@@ -1,0 +1,430 @@
+{% extends 'base/base.html' %}
+{% load i18n %}
+{% load static %}
+
+{% block title %}{% if codex %}{{ codex.title }}{% else %}Leningrad Codex{% endif %} - {% trans 'Códex' %}{% endblock %}
+
+{% block content %}
+<style>
+    #pages-wrapper {
+        transition: transform 0.3s ease;
+        transform-origin: center center;
+    }
+    #page-left, #page-right {
+        transition: transform 0.3s ease, opacity 0.3s ease;
+        transform-origin: center center;
+        perspective: 800px;
+    }
+    #page-left.flipping, #page-right.flipping {
+        transform: rotateY(-6deg);
+        opacity: 0.3;
+    }
+    #viewer-container {
+        overflow: hidden;
+    }
+    #viewer-container:fullscreen {
+        background: #1a1a1a;
+    }
+    #viewer-container:-webkit-full-screen {
+        background: #1a1a1a;
+    }
+</style>
+
+<div class="bg-[#1a1a1a] min-h-screen flex flex-col">
+
+    <header class="bg-[#2a2a2a] border-b border-[#444] px-4 py-2 flex items-center justify-between shrink-0">
+        <div class="flex items-center gap-3">
+            <a href="{% url 'library:index' %}" class="text-[#ccc] hover:text-white transition-colors">
+                <i class="fa-solid fa-arrow-left text-lg"></i>
+            </a>
+            <div class="h-5 w-px bg-[#555]"></div>
+            <h1 class="text-white font-bold text-sm">{% if codex %}{{ codex.title }}{% else %}Leningrad Codex <span class="text-[#999] font-normal">(Codex Leningradensis)</span>{% endif %}</h1>
+        </div>
+        <div class="flex items-center gap-2">
+            {% if codex and codex.pdf_file %}
+            <a href="{{ codex.pdf_file.url }}" download
+               class="px-3 py-1.5 rounded text-xs font-medium bg-[#C65D3B] text-white hover:bg-[#B54D2B] transition-colors">
+                <i class="fa-solid fa-download mr-1"></i>{% trans 'Descargar PDF' %}
+            </a>
+            {% endif %}
+        </div>
+    </header>
+
+    <div class="flex-1 flex items-center justify-center overflow-hidden relative" id="viewer-container">
+
+        <button onclick="prevPage()" class="absolute left-2 z-20 w-12 h-24 bg-black/60 hover:bg-[#C65D3B] rounded-lg flex items-center justify-center transition-colors group"
+            title="{% trans 'Anterior' %}">
+            <i class="fa-solid fa-chevron-left text-white text-xl group-hover:scale-110 transition-transform"></i>
+        </button>
+
+        <div class="flex items-center justify-center gap-1 h-full py-4 px-16" id="pages-wrapper">
+            <div id="page-left" class="relative bg-[#f5f0e6] shadow-2xl overflow-hidden cursor-grab active:cursor-grabbing"
+                 style="max-height: calc(100vh - 80px);">
+                <img id="img-left" src="" alt="" class="block max-h-[calc(100vh-80px)] w-auto object-contain select-none" draggable="false">
+                <div class="absolute bottom-2 left-1/2 -translate-x-1/2 bg-black/50 text-white text-[10px] px-2 py-0.5 rounded" id="page-num-left"></div>
+            </div>
+            <div id="page-right" class="relative bg-[#f5f0e6] shadow-2xl overflow-hidden cursor-grab active:cursor-grabbing"
+                 style="max-height: calc(100vh - 80px);">
+                <img id="img-right" src="" alt="" class="block max-h-[calc(100vh-80px)] w-auto object-contain select-none" draggable="false">
+                <div class="absolute bottom-2 left-1/2 -translate-x-1/2 bg-black/50 text-white text-[10px] px-2 py-0.5 rounded" id="page-num-right"></div>
+            </div>
+        </div>
+
+        <button onclick="nextPage()" class="absolute right-2 z-20 w-12 h-24 bg-black/60 hover:bg-[#C65D3B] rounded-lg flex items-center justify-center transition-colors group"
+            title="{% trans 'Siguiente' %}">
+            <i class="fa-solid fa-chevron-right text-white text-xl group-hover:scale-110 transition-transform"></i>
+        </button>
+
+        <div id="loading-overlay" class="absolute inset-0 bg-[#1a1a1a] flex items-center justify-center z-30">
+            <div class="text-center">
+                <i class="fa-solid fa-spinner fa-spin text-4xl text-[#C65D3B] mb-3"></i>
+                <p class="text-[#999] text-sm">{% trans 'Cargando página...' %}</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-[#2a2a2a] border-t border-[#444] px-4 py-2 flex items-center justify-center gap-4 shrink-0">
+        <button onclick="goToPage(0)" class="text-[#999] hover:text-white transition-colors" title="{% trans 'Primera página' %}">
+            <i class="fa-solid fa-angles-left"></i>
+        </button>
+        <button onclick="prevPage()" class="text-[#999] hover:text-white transition-colors" title="{% trans 'Anterior' %}">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <div class="flex items-center gap-2">
+            <input type="range" id="page-slider" min="0" max="0" value="0"
+                class="w-48 h-1.5 bg-[#555] rounded-full appearance-none cursor-pointer accent-[#C65D3B]"
+                oninput="onSliderChange(this.value)">
+            <span class="text-white text-xs font-mono min-w-[100px] text-center">
+                <span id="current-page-display">1</span> / <span id="total-pages">0</span>
+            </span>
+        </div>
+
+        <button onclick="nextPage()" class="text-[#999] hover:text-white transition-colors" title="{% trans 'Siguiente' %}">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+        <button onclick="goToPage(-1)" class="text-[#999] hover:text-white transition-colors" title="{% trans 'Última página' %}">
+            <i class="fa-solid fa-angles-right"></i>
+        </button>
+
+        <div class="h-5 w-px bg-[#555] mx-1"></div>
+
+        <button onclick="zoomIn()" class="text-[#999] hover:text-white transition-colors" title="{% trans 'Acercar' %}">
+            <i class="fa-solid fa-magnifying-glass-plus"></i>
+        </button>
+        <button onclick="zoomOut()" class="text-[#999] hover:text-white transition-colors" title="{% trans 'Alejar' %}">
+            <i class="fa-solid fa-magnifying-glass-minus"></i>
+        </button>
+        <button onclick="zoomReset()" class="text-[#999] hover:text-white transition-colors" title="{% trans 'Restablecer zoom' %}">
+            <i class="fa-solid fa-search"></i>
+        </button>
+
+        <div class="h-5 w-px bg-[#555] mx-1"></div>
+
+        <button onclick="toggleFullscreen()" class="text-[#999] hover:text-white transition-colors" title="{% trans 'Pantalla completa' %}">
+            <i class="fa-solid fa-expand" id="fullscreen-icon"></i>
+        </button>
+    </footer>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+(function() {
+    var localPages = {{ pages_json|safe }};
+    var useLocal = localPages.length > 0;
+
+    var TOTAL_PAGES = useLocal ? localPages.length : 988;
+    var currentPage = 0;
+    var zoomLevel = 1;
+
+    var IIIF_BASE = 'https://ia800204.us.archive.org/iiif/Leningrad%24';
+
+    function imageUrl(pageIndex) {
+        if (useLocal) {
+            if (pageIndex < 0 || pageIndex >= localPages.length) return '';
+            return localPages[pageIndex][1];
+        }
+        return IIIF_BASE + '/' + pageIndex + '/full/800,/0/default.jpg';
+    }
+
+    function preloadImage(url, callback) {
+        if (!url) { if (callback) callback(); return; }
+        var img = new Image();
+        img.onload = callback || null;
+        img.src = url;
+    }
+
+    function updateView() {
+        var imgLeft = document.getElementById('img-left');
+        var imgRight = document.getElementById('img-right');
+        var pageLeft = document.getElementById('page-left');
+        var pageRight = document.getElementById('page-right');
+        var numLeft = document.getElementById('page-num-left');
+        var numRight = document.getElementById('page-num-right');
+        var slider = document.getElementById('page-slider');
+        var display = document.getElementById('current-page-display');
+        var overlay = document.getElementById('loading-overlay');
+
+        slider.value = currentPage;
+        display.textContent = currentPage + 1;
+
+        pageLeft.classList.remove('hidden');
+        pageRight.classList.remove('hidden');
+
+        var leftPage = currentPage;
+        var rightPage = currentPage + 1;
+
+        imgLeft.src = imageUrl(leftPage);
+        numLeft.textContent = (leftPage + 1) + ' / ' + TOTAL_PAGES;
+
+        if (rightPage < TOTAL_PAGES) {
+            imgRight.src = imageUrl(rightPage);
+            numRight.textContent = (rightPage + 1) + ' / ' + TOTAL_PAGES;
+            pageRight.style.opacity = '1';
+        } else {
+            pageRight.style.opacity = '0';
+        }
+
+        preloadImage(imageUrl(currentPage + 2));
+        preloadImage(imageUrl(currentPage + 3));
+
+        overlay.classList.add('hidden');
+    }
+
+    function flipToNext() {
+        var pageLeft = document.getElementById('page-left');
+        var pageRight = document.getElementById('page-right');
+        var overlay = document.getElementById('loading-overlay');
+
+        var nextLeft = currentPage + 2;
+        var nextRight = currentPage + 3;
+        var urlLeft = imageUrl(nextLeft);
+        var urlRight = imageUrl(nextRight);
+
+        pageLeft.classList.add('flipping');
+        pageRight.classList.add('flipping');
+
+        var loaded = 0;
+        var total = urlLeft ? (urlRight ? 2 : 1) : 0;
+
+        if (total === 0) {
+            pageLeft.classList.remove('flipping');
+            pageRight.classList.remove('flipping');
+            updateView();
+            return;
+        }
+
+        function onReady() {
+            loaded++;
+            if (loaded >= total) {
+                requestAnimationFrame(function() {
+                    updateView();
+                    requestAnimationFrame(function() {
+                        pageLeft.classList.remove('flipping');
+                        pageRight.classList.remove('flipping');
+                    });
+                });
+            }
+        }
+
+        preloadImage(urlLeft, onReady);
+        preloadImage(urlRight, onReady);
+    }
+
+    function flipToPrev() {
+        var pageLeft = document.getElementById('page-left');
+        var pageRight = document.getElementById('page-right');
+
+        var prevLeft = currentPage - 2;
+        var prevRight = currentPage - 1;
+        var urlLeft = imageUrl(prevLeft);
+        var urlRight = imageUrl(prevRight);
+
+        pageLeft.classList.add('flipping');
+        pageRight.classList.add('flipping');
+
+        var loaded = 0;
+        var total = urlLeft ? (urlRight ? 2 : 1) : 0;
+
+        if (total === 0) {
+            pageLeft.classList.remove('flipping');
+            pageRight.classList.remove('flipping');
+            updateView();
+            return;
+        }
+
+        function onReady() {
+            loaded++;
+            if (loaded >= total) {
+                requestAnimationFrame(function() {
+                    updateView();
+                    requestAnimationFrame(function() {
+                        pageLeft.classList.remove('flipping');
+                        pageRight.classList.remove('flipping');
+                    });
+                });
+            }
+        }
+
+        preloadImage(urlLeft, onReady);
+        preloadImage(urlRight, onReady);
+    }
+
+    window.nextPage = function() {
+        if (currentPage + 2 < TOTAL_PAGES) {
+            flipToNext();
+        }
+    };
+
+    window.prevPage = function() {
+        if (currentPage - 2 >= 0) {
+            flipToPrev();
+        }
+    };
+
+    window.goToPage = function(page) {
+        if (page === -1) {
+            currentPage = TOTAL_PAGES - 1;
+        } else {
+            currentPage = Math.max(0, Math.min(page, TOTAL_PAGES - 1));
+        }
+        if (currentPage % 2 !== 0 && currentPage > 0) {
+            currentPage--;
+        }
+        document.getElementById('loading-overlay').classList.remove('hidden');
+        var pageLeft = document.getElementById('page-left');
+        var pageRight = document.getElementById('page-right');
+        preloadImage(imageUrl(currentPage), function() {
+            preloadImage(imageUrl(currentPage + 1), function() {
+                requestAnimationFrame(function() {
+                    updateView();
+                    requestAnimationFrame(function() {
+                        pageLeft.classList.remove('flipping');
+                        pageRight.classList.remove('flipping');
+                    });
+                });
+            });
+        });
+    };
+
+    window.onSliderChange = function(val) {
+        currentPage = parseInt(val);
+        if (currentPage % 2 !== 0 && currentPage > 0) {
+            currentPage--;
+        }
+        updateView();
+    };
+
+    window.zoomIn = function() {
+        zoomLevel = Math.min(zoomLevel + 0.25, 3);
+        applyZoom();
+    };
+
+    window.zoomOut = function() {
+        zoomLevel = Math.max(zoomLevel - 0.25, 0.5);
+        applyZoom();
+    };
+
+    window.zoomReset = function() {
+        zoomLevel = 1;
+        applyZoom();
+    };
+
+    function applyZoom() {
+        var wrapper = document.getElementById('pages-wrapper');
+        wrapper.style.transform = 'scale(' + zoomLevel + ')';
+        wrapper.style.transformOrigin = 'center center';
+    }
+
+    function requestFullscreen(el) {
+        if (el.requestFullscreen) {
+            el.requestFullscreen();
+        } else if (el.webkitRequestFullscreen) {
+            el.webkitRequestFullscreen();
+        } else if (el.msRequestFullscreen) {
+            el.msRequestFullscreen();
+        }
+    }
+
+    function exitFullscreen() {
+        if (document.exitFullscreen) {
+            document.exitFullscreen();
+        } else if (document.webkitExitFullscreen) {
+            document.webkitExitFullscreen();
+        }
+    }
+
+    window.toggleFullscreen = function() {
+        var el = document.getElementById('viewer-container');
+        var isFullscreen = document.fullscreenElement || document.webkitFullscreenElement;
+        if (!isFullscreen) {
+            requestFullscreen(el);
+        } else {
+            exitFullscreen();
+        }
+    };
+
+    function updateFullscreenIcon() {
+        var icon = document.getElementById('fullscreen-icon');
+        var isFullscreen = document.fullscreenElement || document.webkitFullscreenElement;
+        if (isFullscreen) {
+            icon.classList.remove('fa-expand');
+            icon.classList.add('fa-compress');
+        } else {
+            icon.classList.remove('fa-compress');
+            icon.classList.add('fa-expand');
+        }
+    }
+
+    document.addEventListener('fullscreenchange', updateFullscreenIcon);
+    document.addEventListener('webkitfullscreenchange', updateFullscreenIcon);
+
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+            e.preventDefault();
+            nextPage();
+        } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+            e.preventDefault();
+            prevPage();
+        } else if (e.key === 'Home') {
+            e.preventDefault();
+            goToPage(0);
+        } else if (e.key === 'End') {
+            e.preventDefault();
+            goToPage(-1);
+        } else if (e.key === '+' || e.key === '=') {
+            e.preventDefault();
+            zoomIn();
+        } else if (e.key === '-') {
+            e.preventDefault();
+            zoomOut();
+        } else if (e.key === '0') {
+            e.preventDefault();
+            zoomReset();
+        } else if (e.key === 'f' || e.key === 'F') {
+            e.preventDefault();
+            toggleFullscreen();
+        }
+    });
+
+    var touchStartX = 0;
+    document.addEventListener('touchstart', function(e) {
+        touchStartX = e.touches[0].clientX;
+    }, { passive: true });
+
+    document.addEventListener('touchend', function(e) {
+        var dx = e.changedTouches[0].clientX - touchStartX;
+        if (Math.abs(dx) > 50) {
+            if (dx < 0) nextPage();
+            else prevPage();
+        }
+    }, { passive: true });
+
+    document.getElementById('total-pages').textContent = TOTAL_PAGES;
+    var slider = document.getElementById('page-slider');
+    slider.max = TOTAL_PAGES - 1;
+    updateView();
+})();
+</script>
+{% endblock %}

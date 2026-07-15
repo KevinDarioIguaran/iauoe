@@ -1,0 +1,47 @@
+{% load static %}
+{% load i18n %}
+{% get_current_language as current_lang %}
+<!DOCTYPE html>
+<html lang="{{ current_lang }}">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        {% if user.is_authenticated %}
+            <meta name="user-authenticated" content="true">
+        {% endif %}
+        <link rel="icon" href="{% static 'assets/icons/favicon.png' %}" type="image/x-icon">
+        <title>𐤕𐤅𐤓𐤄 𐤉𐤄𐤅𐤄</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link rel="stylesheet" href="{% static 'css/base/base.css' %}">
+        <link rel="stylesheet" href="{% static 'css/base/variables.css' %}">
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Phoenician&display=swap" rel="stylesheet">
+        {% block extra_static %}{% endblock %}
+    </head>
+    <body class="bg-parchment font-sans text-gray-700 parchment-texture"
+        data-user-authenticated="{% if user.is_authenticated %}true{% else %}false{% endif %}">
+        <div id="app-container" class="flex min-h-screen">
+            {% include 'partials/_sidebar.html' %}
+            <main class="flex-1 flex flex-col relative">
+                <button id="sidebar-toggle"
+                    class="absolute top-4 left-4 z-50 bg-[#C65D3B] hover:bg-[#A84B2D] text-[#F5F1E8] p-2 rounded-lg transition-all duration-300 focus:outline-none"
+                    aria-label="{% trans 'Toggle sidebar' %}">
+                    <i class="fa-solid fa-bars text-sm"></i>
+                </button>
+                <div class="pt-20">
+                    {% block content %}
+                    {% endblock %}
+                </div>
+                {% include 'partials/_footer.html' %}
+            </main>
+        </div>
+        {% include 'partials/messages/javascript/_network_error.html' %}
+        {% include 'partials/messages/javascript/_error.html' %}
+        {% include 'partials/messages/javascript/_success.html' %}
+        {% include 'partials/messages/javascript/_warning.html' %}
+        {% include 'partials/messages/javascript/_info.html' %}
+        <script src="{% static 'js/base/utilities.js' %}"></script>
+        <script src="{% static 'js/base/api.js' %}"></script>
+        {% block extra_scripts %}{% endblock %}
+    </body>
+</html>

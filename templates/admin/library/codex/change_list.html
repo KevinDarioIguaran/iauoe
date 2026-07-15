@@ -1,0 +1,99 @@
+{% extends "admin/change_list.html" %}
+{% load i18n %}
+
+{% block extrahead %}
+{{ block.super }}
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const pollInterval = 4000; // Poll every 4 seconds
+    const activePolls = new Map();
+
+    function updateRow(row, data) {
+        // Update status badge
+        const statusTd = row.querySelector('.field-status_badge');
+        if (statusTd) {
+            let color = '#999';
+            let label = data.status;
+            if (data.status === 'pending') { color = '#999'; label = '{% trans "Pendiente" %}'; }
+            else if (data.status === 'processing') { color = '#C65D3B'; label = '{% trans "Procesando" %}'; }
+            else if (data.status === 'done') { color = '#2E7D32'; label = '{% trans "Completado" %}'; }
+            else if (data.status === 'error') { color = '#C62828'; label = '{% trans "Error" %}'; }
+
+            statusTd.innerHTML = `<span style="color:${color};font-weight:bold" data-codex-status="${data.status}">${label}</span>`;
+        }
+
+        // Update progress bar
+        const progressTd = row.querySelector('.field-progress_bar');
+        if (progressTd) {
+            if (data.total_pages === 0) {
+                progressTd.innerHTML = '<span style="color:#999">-</span>';
+            } else {
+                const pct = Math.floor((data.processed_pages / data.total_pages) * 100);
+                const color = data.status === 'processing' ? '#C65D3B' : '#2E7D32';
+                progressTd.innerHTML = `
+                    <div style="display:flex;align-items:center;gap:6px">
+                        <div style="width:100px;height:8px;background:#eee;border-radius:4px;overflow:hidden">
+                            <div style="width:${pct}%;height:100%;background:${color};border-radius:4px;transition:width 0.5s"></div>
+                        </div>
+                        <span style="font-size:11px;color:#555">${data.processed_pages}/${data.total_pages} - ${pct}%</span>
+                    </div>
+                `;
+            }
+        }
+
+        // Update total pages column if exists
+        const totalTd = row.querySelector('.field-total_pages');
+        if (totalTd) {
+            totalTd.textContent = data.total_pages;
+        }
+    }
+
+    function startPolling(codexId, row) {
+        if (activePolls.has(codexId)) return;
+
+        const intervalId = setInterval(async function() {
+            try {
+                const response = await fetch(`/library/admin/codex/${codexId}/status/`);
+                if (!response.ok) {
+                    if (response.status === 404) {
+                        clearInterval(intervalId);
+                        activePolls.delete(codexId);
+                    }
+                    return;
+                }
+                const data = await response.json();
+                updateRow(row, data);
+
+                if (data.status !== 'processing' && data.status !== 'pending') {
+                    clearInterval(intervalId);
+                    activePolls.delete(codexId);
+                }
+            } catch (err) {
+                console.error('Error polling codex status:', err);
+            }
+        }, pollInterval);
+
+        activePolls.set(codexId, intervalId);
+    }
+
+    function checkRows() {
+        const rows = document.querySelectorAll('#result_list tbody tr');
+        rows.forEach(row => {
+            const checkbox = row.querySelector('input[name="_selected_action"]');
+            if (!checkbox) return;
+            const codexId = checkbox.value;
+
+            const statusSpan = row.querySelector('.field-status_badge span');
+            if (statusSpan) {
+                const status = statusSpan.getAttribute('data-codex-status');
+                if (status === 'processing' || status === 'pending') {
+                    startPolling(codexId, row);
+                }
+            }
+        });
+    }
+
+    checkRows();
+});
+</script>
+{% endblock %}

@@ -1,0 +1,59 @@
+{% load i18n %}
+<div id="changeProfilePhotoTemplate" class="hidden"
+    data-profile-image-change-url="{% url 'users:change_profile_image' %}"
+    data-profile-image-delete-url="{% url 'users:delete_profile_image' %}">
+    <div>
+        <div class="flex justify-end">
+            <button type="button" onclick="openModal('{% trans "Privacidad de la foto de perfil" %}', 'privacyModalTemplate', 400)"
+                class="flex flex-row justify-center items-center px-3 py-2 border border-gray-300 text-gray-800 rounded-lg hover:bg-gray-100 transition-colors text-sm font-medium gap-2">
+                <i id="privacyIcon" class="fa-solid fa-earth-americas text-[#C65D3B]"></i>
+            </button>
+        </div>
+        <div class="flex justify-center mb-5">
+            <div class="w-32 h-32 rounded-full bg-gray-100 border-2 border-gray-400 flex items-center justify-center overflow-hidden">
+                <img id="previewImage" alt="preview" class="w-full h-full object-cover">
+                <i id="previewIcon" class="fa-solid fa-user text-gray-900 text-4xl hidden"></i>
+            </div>
+        </div>
+        <div class="flex flex-col gap-2 mb-5">
+            <button type="button"
+                onclick="openModal('{% trans "Usar cámara" %}', 'cameraSectionTemplate', 400); requestCameraPermission('cameraVideo', 'cameraError')"
+                class="w-full flex flex-row justify-center items-center px-5 py-2 border border-gray-300 text-gray-800 rounded-lg hover:bg-gray-100 transition-colors text-sm font-medium gap-2">
+                <i class="fa-solid fa-camera"></i>
+                <span>{% trans "Usar cámara" %}</span>
+            </button>
+            <button type="button" id="deleteBtn" onclick="deleteProfileImage()"
+                class="w-full flex flex-row justify-center items-center px-5 py-2 border border-gray-300 text-gray-800 rounded-lg hover:bg-gray-100 transition-colors text-sm font-medium gap-2">
+                <i class="fa-solid fa-trash-can"></i>
+                <span>{% trans "Borrar foto" %}</span>
+            </button>
+        </div>
+        <div id="uploadSection">
+            <label id="dropZone"
+                class="flex items-center justify-center p-2 border-2 border-dashed border-gray-300 rounded-xl cursor-pointer hover:border-[#C65D3B] hover:bg-orange-50 transition"
+                ondragover="event.preventDefault(); this.classList.add('border-[#C65D3B]', 'bg-orange-50')"
+                ondragleave="this.classList.remove('border-[#C65D3B]', 'bg-orange-50')"
+                ondrop="handleDrop(event)">
+                <input type="file" id="profile_image" class="hidden" accept="image/*" onchange="previewFile(this)">
+                <div class="text-center">
+                    <i class="fa-solid fa-cloud-arrow-up text-[#C65D3B] text-2xl"></i>
+                    <p class="text-sm font-medium text-gray-900">{% trans "Sube o arrastra una imagen" %}</p>
+                    <p class="text-xs text-gray-500">{% trans "JPG, JPEG, PNG de máx 5MB" %}</p>
+                </div>
+            </label>
+        </div>
+        <div id="profileImageMessageContainer" class="pt-5"></div>
+        <div class="flex gap-2 pt-5">
+            <button type="button" onclick="closeModal()"
+                class="flex-1 flex flex-row justify-center items-center px-5 py-2 border border-gray-300 text-gray-800 rounded-lg hover:bg-gray-100 transition-colors text-sm font-medium gap-2">
+                <i class="fa-solid fa-times"></i>
+                <span>{% trans "Cancelar" %}</span>
+            </button>
+            <button type="button" id="submitBtn" disabled onclick="submitProfileImage()"
+                class="flex-1 flex flex-row justify-center items-center px-5 py-2 bg-[#C65D3B] text-white rounded-lg hover:bg-[#B54D2B] transition-colors text-sm font-medium gap-2 disabled:opacity-50 disabled:cursor-not-allowed">
+                <i class="fa-solid fa-check"></i>
+                <span>{% trans "Guardar" %}</span>
+            </button>
+        </div>
+    </div>
+</div>

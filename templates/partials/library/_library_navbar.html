@@ -1,0 +1,95 @@
+{% load i18n %}
+<header class="bg-[#F5F1E8] shadow-parchment border-b-4 border-[#C65D3B]">
+    <div class="px-5 sm:px-8 py-4 sm:py-5">
+
+        <form method="get" action="{% url 'library:search' %}" id="search-form">
+            <div class="flex items-center gap-4">
+                <div class="flex-1 flex flex-col sm:flex-row gap-3">
+
+                    <div class="relative flex-1">
+                        <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-[#8B7355]"></i>
+                        <input type="text" name="q" value="{{ query|default:'' }}"
+                            placeholder="{% trans 'Libro, capítulo:verso (Ej: Génesis 1:1)' %}"
+                            class="w-full pl-12 pr-4 py-3 border-2 border-[#E8E0D0] focus:border-[#C65D3B] focus:outline-none rounded-lg text-sm text-[#2C3E50] placeholder-[#8B7355] transition-colors bg-white"
+                            autocomplete="off">
+                    </div>
+
+                    <select name="catalog"
+                        class="px-4 py-3 bg-white border-2 border-[#E8E0D0] focus:border-[#C65D3B] focus:outline-none rounded-lg text-sm text-[#2C3E50] cursor-pointer hover:border-[#C65D3B]/50 transition-colors">
+                        <option value="">{% trans 'Todos los catálogos' %}</option>
+                        {% for cat in catalogs %}
+                        <option value="{{ cat.id }}" {% if active_catalog_id == cat.id|stringformat:"s" %}selected{% endif %}>
+                            {{ cat.name }}
+                        </option>
+                        {% endfor %}
+                    </select>
+
+                    <button type="submit"
+                        class="flex flex-row justify-center items-center px-5 py-2 bg-[#C65D3B] text-white rounded-lg hover:bg-[#B54D2B] transition-colors text-sm font-medium gap-2">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <span>{% trans 'Buscar' %}</span>
+                    </button>
+
+                </div>
+            </div>
+
+            <div class="mt-3 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4 border-t border-[#E8E0D0] pt-3">
+                <button type="button" id="books-toggle"
+                    class="flex items-center gap-2 text-[#C65D3B] font-semibold hover:text-[#B54D2B] transition-colors group w-fit"
+                    onclick="toggleBooksList()">
+                    <i class="fa-solid fa-list-ul"></i>
+                    <span>{% trans 'Lista de Libros' %}</span>
+                    <i id="chevron-icon" class="fa-solid fa-chevron-down text-xs transition-transform duration-200"></i>
+                </button>
+                <div class="hidden sm:block h-4 w-px bg-[#D4C5B0]"></div>
+                <a href="{% url 'library:codex_viewer' %}"
+                    class="flex items-center gap-2 text-[#C65D3B] font-semibold hover:text-[#B54D2B] transition-colors group w-fit">
+                    <i class="fa-solid fa-scroll-torah"></i>
+                    <span>{% trans 'Códices' %}</span>
+                </a>
+            </div>
+        </form>
+
+        <div id="books-panel" class="hidden mt-3 pt-3 border-t border-[#E8E0D0]">
+            <div class="grid grid-cols-1 md:grid-cols-[3fr_1fr] gap-4">
+                <div>
+                    {% include "partials/library/_book_list.html" %}
+                </div>
+                <div>
+                    {% include "partials/library/_codex_list.html" %}
+                </div>
+            </div>
+        </div>
+
+    </div>
+</header>
+
+<script>
+    function toggleBooksList() {
+        const panel = document.getElementById('books-panel');
+        const chevron = document.getElementById('chevron-icon');
+        panel.classList.toggle('hidden');
+        chevron.classList.toggle('rotate-180');
+    }
+
+    function filterCatalog(catalogId) {
+        document.querySelectorAll('.catalog-tab').forEach(tab => {
+            tab.classList.remove('active-tab', 'bg-[#C65D3B]', 'text-white', 'border-[#C65D3B]');
+            tab.classList.add('border-[#E8E0D0]', 'text-[#8B7355]');
+        });
+
+        const activeTab = catalogId
+            ? document.querySelector(`.catalog-tab[data-catalog="${catalogId}"]`)
+            : document.querySelector(`.catalog-tab[data-catalog="all"]`);
+
+        if (activeTab) {
+            activeTab.classList.add('active-tab', 'bg-[#C65D3B]', 'text-white', 'border-[#C65D3B]');
+            activeTab.classList.remove('border-[#E8E0D0]', 'text-[#8B7355]');
+        }
+
+        document.querySelectorAll('.book-chip').forEach(chip => {
+            const show = !catalogId || chip.dataset.catalog === catalogId;
+            chip.classList.toggle('hidden', !show);
+        });
+    }
+</script>

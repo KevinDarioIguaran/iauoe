@@ -1,0 +1,338 @@
+{
+  "language": "Czech",
+  "code": "cs",
+  "rtl": false,
+  "country_code": "cz",
+  "book-details": [
+    {
+      "id": 1,
+      "title": "Genesis",
+      "description": "Vypráví o původu vesmíru a lidstva, včetně stvoření, pádu, potopy a rozptýlení národů. Pokračuje příběhem o patriarchách, Abrahamovi, Izákovi, Jákobovi a Josefovi, ukazuje počátek božské smlouvy a ustavení izraelského lidu v Egyptě."
+    },
+    {
+      "id": 2,
+      "title": "Exodus",
+      "description": "Vypráví o útisku Izraele v Egyptě, o Mojžíšově povolání, o ranách, o exodu a o přechodu Rudého moře. Popisuje smlouvu na Sinaji, dávání Zákona a stavbu svatostánku jako symbolu Boží přítomnosti mezi jeho lidem."
+    },
+    {
+      "id": 3,
+      "title": "Leviticus",
+      "description": "Rozvíjí izraelský náboženský systém: oběti, levitské kněžství, zákony čistoty a kodexy svatosti. Stanovuje, jak se lidé měli přibližovat k Bohu a žít odděleně pro něj."
+    },
+    {
+      "id": 4,
+      "title": "Čísla",
+      "description": "Zaznamenává sčítání lidu, kmenovou organizaci a čtyřicetiletou cestu divočinou. Vypráví o vzpouře, trestech a Boží věrnosti navzdory neposlušnosti."
+    },
+    {
+      "id": 5,
+      "title": "Deuteronomium",
+      "description": "Mojžíšovy závěrečné řeči před vstupem do Kanaánu. Rekapituluje Zákon, znovu potvrzuje smlouvu a vyzývá k poslušnosti, varuje před požehnáním a prokletími."
+    },
+    {
+      "id": 6,
+      "title": "Joshua",
+      "description": "Popisuje vojenské dobytí Kanaánu za Jozue, plnění slibů daných patriarchům a rozdělení území mezi kmeny."
+    },
+    {
+      "id": 7,
+      "title": "soudci",
+      "description": "Představuje období duchovní a politické anarchie, v níž Izrael opakovaně upadá do modlářství. Bůh pozvedá soudce jako vysvoboditele v opakujícím se cyklu hříchu, útlaku a obnovy."
+    },
+    {
+      "id": 8,
+      "title": "Ruth",
+      "description": "Odehrává se v době soudců a vypráví příběh moábské ženy, která se díky své věrnosti začlenila do Božího lidu a stala se praotkyní krále Davida."
+    },
+    {
+      "id": 9,
+      "title": "1 Samuel",
+      "description": "Označuje přechod Izraele k monarchii. Vypráví o Samuelově službě, Saulově vládě a vzestupu Davida jako ústřední postavy vybrané Bohem."
+    },
+    {
+      "id": 10,
+      "title": "2 Samuel",
+      "description": "Popisuje Davidovu vládu nad sjednoceným Izraelem, jeho dobytí, ustanovení Jeruzaléma jako hlavního města a jeho osobní selhání, která přinášejí rodinné a národní důsledky."
+    },
+    {
+      "id": 11,
+      "title": "1 králů",
+      "description": "Vypráví Šalomounovu vládu, stavbu chrámu a jeho moudrost. Po jeho smrti se království rozdělí na Izrael (sever) a Judu (jih)."
+    },
+    {
+      "id": 12,
+      "title": "2 králové",
+      "description": "Sleduje historii obou království a zdůrazňuje modloslužbu a duchovní úpadek, které vedly k pádu Izraele (722 př. n. l.) a Judy (586 př. n. l.), který vyvrcholil exilem."
+    },
+    {
+      "id": 13,
+      "title": "1 Kroniky",
+      "description": "Teologický přehled historie od Adama po Davida, s důrazem na genealogie, chrám a uctívání."
+    },
+    {
+      "id": 14,
+      "title": "2 kroniky",
+      "description": "Vypráví historii Judy od Šalamouna po vyhnanství se zaměřením na věrnost chrámu a náboženské reformy."
+    },
+    {
+      "id": 15,
+      "title": "Ezra",
+      "description": "Popisuje návrat z babylonského vyhnanství na základě perského výnosu, přestavbu chrámu a obnovení bohoslužeb."
+    },
+    {
+      "id": 16,
+      "title": "Nehemiáš",
+      "description": "Vypráví o přestavbě jeruzalémských zdí a sociálních a duchovních reformách s cílem obnovit národní identitu."
+    },
+    {
+      "id": 17,
+      "title": "Esther",
+      "description": "Odehrává se v Perské říši a ukazuje, jak jsou Židé chráněni před vyhlazením prostřednictvím Estherina zásahu."
+    },
+    {
+      "id": 18,
+      "title": "Práce",
+      "description": "Zkoumá utrpení spravedlivého muže, zpochybňuje vztah mezi bolestí, spravedlností a Boží suverenitou prostřednictvím poetických dialogů."
+    },
+    {
+      "id": 19,
+      "title": "žalmy",
+      "description": "Sbírka 150 žalmů zahrnujících chválu, nářek, prosbu a díkůvzdání, které odrážejí duchovní život Izraele."
+    },
+    {
+      "id": 20,
+      "title": "Přísloví",
+      "description": "Praktická moudrost připisovaná z velké části Šalomounovi, učící, jak žít s rozvahou, spravedlností a bázní Boží."
+    },
+    {
+      "id": 21,
+      "title": "Kazatel",
+      "description": "Existenciální úvaha o marnosti života bez Boha a hledání pravého cíle."
+    },
+    {
+      "id": 22,
+      "title": "Píseň Šalomounova",
+      "description": "Lyrická báseň oslavující lidskou lásku, vášeň a intimitu v rámci závazku."
+    },
+    {
+      "id": 23,
+      "title": "Izajáš",
+      "description": "Proroctví během asyrského období kombinující varování před soudem se sliby obnovy a příchodu Mesiáše."
+    },
+    {
+      "id": 24,
+      "title": "Jeremiáš",
+      "description": "Prorocká služba během posledních dnů Judy, ohlašující pád Jeruzaléma a vyhnanství spolu s příslibem nové smlouvy."
+    },
+    {
+      "id": 25,
+      "title": "Nářky",
+      "description": "Pět básní naříkajících nad zničením Jeruzaléma po babylonské invazi."
+    },
+    {
+      "id": 26,
+      "title": "Ezechiel",
+      "description": "Proroctví a symbolické vize dané v exilu, včetně soudu, obnovy a budoucího chrámu."
+    },
+    {
+      "id": 27,
+      "title": "Daniel",
+      "description": "Příběhy věrnosti v Babylonu a apokalyptické vize o říších a konci časů."
+    },
+    {
+      "id": 28,
+      "title": "Hosea",
+      "description": "Používá prorokův sňatek jako symbol nevěrnosti Izraele a neochvějné Boží lásky."
+    },
+    {
+      "id": 29,
+      "title": "Joel",
+      "description": "Popisuje mor kobylek jako obraz soudu a vyzývá k pokání."
+    },
+    {
+      "id": 30,
+      "title": "Amos",
+      "description": "Prorok severního království, který odsuzuje sociální nespravedlnost a falešnou religiozitu."
+    },
+    {
+      "id": 31,
+      "title": "Abdiáš",
+      "description": "Proroctví proti Edomu pro jeho násilí a pýchu."
+    },
+    {
+      "id": 32,
+      "title": "Jonáš",
+      "description": "Vypráví o prorokově poslání do Ninive a o Božím milosrdenství vůči pohanům."
+    },
+    {
+      "id": 33,
+      "title": "Micah",
+      "description": "Odsuzuje sociální korupci a oznamuje budoucí obnovu a Mesiáše."
+    },
+    {
+      "id": 34,
+      "title": "Nahum",
+      "description": "Oznamuje definitivní pád Ninive jako akt božské spravedlnosti."
+    },
+    {
+      "id": 35,
+      "title": "Habakukové",
+      "description": "Dialog s Bohem o problému zla se závěrem, že víra je odpovědí."
+    },
+    {
+      "id": 36,
+      "title": "Sofoniáš",
+      "description": "Varuje před dnem Páně a nabízí naději na obnovu."
+    },
+    {
+      "id": 37,
+      "title": "Haggai",
+      "description": "Vyzývá lidi, aby po vyhnanství znovu postavili chrám."
+    },
+    {
+      "id": 38,
+      "title": "Zachariáše",
+      "description": "Symbolické vize a mesiášské sliby v poexilovém období."
+    },
+    {
+      "id": 39,
+      "title": "Malachi",
+      "description": "Poslední SZ prorok, odsuzující duchovní korupci a oznamující příchod předchůdce."
+    },
+    {
+      "id": 40,
+      "title": "Matthew",
+      "description": "Evangelium zaměřené na Židy, které představuje Ježíše jako naplnění mesiášských proroctví."
+    },
+    {
+      "id": 41,
+      "title": "Označit",
+      "description": "Krátké evangelium zdůrazňující Ježíšovy činy, zázraky a autoritu."
+    },
+    {
+      "id": 42,
+      "title": "Luke",
+      "description": "Spořádaný popis vyzdvihující Ježíšův soucit a jeho univerzální poslání."
+    },
+    {
+      "id": 43,
+      "title": "Jan",
+      "description": "Teologické evangelium představující Ježíše jako vtělené Slovo a zdroj věčného života."
+    },
+    {
+      "id": 44,
+      "title": "Acts",
+      "description": "Historie rané církve, působení Ducha svatého a šíření evangelia z Jeruzaléma do Říma."
+    },
+    {
+      "id": 45,
+      "title": "Římanům",
+      "description": "Teologické pojednání o hříchu, milosti a ospravedlnění z víry."
+    },
+    {
+      "id": 46,
+      "title": "1 Korinťanům",
+      "description": "Řeší rozdělení, morální problémy a doktrinální problémy v církvi v Korintu."
+    },
+    {
+      "id": 47,
+      "title": "2 Korinťanům",
+      "description": "Obrana apoštolské služby a výzva ke smíření."
+    },
+    {
+      "id": 48,
+      "title": "Galatským",
+      "description": "Zdůrazňuje svobodu v Kristu před legalismem."
+    },
+    {
+      "id": 49,
+      "title": "Efezským",
+      "description": "Popisuje církev jako tělo Kristovo a jednotu věřících."
+    },
+    {
+      "id": 50,
+      "title": "Filipským",
+      "description": "Radostný dopis napsaný ve vězení, povzbuzující k vytrvalosti."
+    },
+    {
+      "id": 51,
+      "title": "Kolosané",
+      "description": "Vyvyšuje Kristovu nadřazenost nade vším."
+    },
+    {
+      "id": 52,
+      "title": "1 Soluňským",
+      "description": "Učí o naději na druhý příchod Krista."
+    },
+    {
+      "id": 53,
+      "title": "2 Thessalonians",
+      "description": "Objasňuje nedorozumění ohledně časů konce."
+    },
+    {
+      "id": 54,
+      "title": "1 Timothy",
+      "description": "Pokyny k organisaci sboru."
+    },
+    {
+      "id": 55,
+      "title": "2 Timothy",
+      "description": "Pavlovo poslední poselství, vyzývající k věrnosti."
+    },
+    {
+      "id": 56,
+      "title": "Titus",
+      "description": "Rady pro nastolení zdravého vedení."
+    },
+    {
+      "id": 57,
+      "title": "Filemon",
+      "description": "Osobní dopis o odpuštění a smíření."
+    },
+    {
+      "id": 58,
+      "title": "Hebrejci",
+      "description": "Představuje Krista jako naplnění Staré smlouvy."
+    },
+    {
+      "id": 59,
+      "title": "Jamesi",
+      "description": "Důraz na aktivní, praktickou víru."
+    },
+    {
+      "id": 60,
+      "title": "1 Petr",
+      "description": "Útěcha a nabádání uprostřed utrpení."
+    },
+    {
+      "id": 61,
+      "title": "2 Petr",
+      "description": "Varování před falešnými učiteli."
+    },
+    {
+      "id": 62,
+      "title": "1 John",
+      "description": "Láska jako důkaz pravé víry."
+    },
+    {
+      "id": 63,
+      "title": "2 John",
+      "description": "Výzva k setrvání v pravdě."
+    },
+    {
+      "id": 64,
+      "title": "3 John",
+      "description": "Příklad pohostinnosti a kritika hrdosti."
+    },
+    {
+      "id": 65,
+      "title": "Jude",
+      "description": "Výzva k obraně víry."
+    },
+    {
+      "id": 66,
+      "title": "Odhalení",
+      "description": "Odhalení konečného konfliktu mezi dobrem a zlem, Boží soud a definitivní vítězství Krista s obnoveným stvořením."
+    }
+  ]
+}

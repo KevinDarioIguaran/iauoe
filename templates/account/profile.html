@@ -1,0 +1,154 @@
+{% extends 'base/base.html' %}
+{% load static i18n %}
+
+
+{% block title %}{% trans "Perfil de Usuario" %}{% endblock %}
+
+{% block content %}
+
+<div class="mb-5">
+    {% include 'partials/_dynamic_modal.html' %}
+    {% include 'partials/account/_change_profile_photo_form.html' %}
+    {% include 'partials/account/_profile_photo_privacy_form.html' %}
+    {% include 'partials/account/_username_form.html' %}
+    {% include 'partials/account/_bio_form.html' %}
+    {% include 'partials/account/_change_form_email.html' %}
+    {% include 'partials/account/_password_form.html' %}
+    {% include 'partials/account/_deactivate_account_form.html' %}
+    {% include 'partials/account/_delete_account_form.html' %}
+    {% include 'partials/account/_change_email_verification_form.html' %}
+    {% include 'partials/account/_open_camara.html' %}
+    <div data-current-profile-image="{{ current_profile_image_url }}" id="currentProfileImageData" class="hidden"></div>
+    <div data-default-profile-photo="{{ default_profile_image_url }}" id="defaultProfileImageData" class="hidden"></div>
+    <header class="px-5 flex justify-between items-center">
+        <h1 class="text-3xl">{% trans "Tu perfil" %}</h1>
+        <a href="" class="text-base underline font-bold">{% trans "Privacidad" %}</a>
+    </header>
+    <div class="px-5">
+        <div class="flex flex-row justify-center items-center">
+            <div class="relative w-32 h-32 my-5">
+                <img id="profileImage"
+                    class="w-full h-full object-cover w-32 h-32 rounded-full bg-gray-100 border-2 border-gray-400 flex items-center justify-center overflow-hidden">
+                <button
+                    class="absolute bottom-0 right-0 bg-black text-white rounded-full cursor-pointer hover:bg-gray-800"
+                    onclick="openModal('{% trans " Cambiar foto de perfil" %}', 'changeProfilePhotoTemplate' , 400)">
+                    <i class="fa-solid fa-camera  p-2 "></i>
+                </button>
+            </div>
+        </div>
+        <div class="bg-white p-5 rounded-lg border border-gray-300 mb-5">
+            <h2 class="text-lg font-semibold pb-4">{% trans "Información de perfil" %}</h2>
+            <div class="space-y-4">
+                <div class="py-3 border-b border-gray-100">
+                    <p class="text-sm font-medium text-gray-600 mb-2">{% trans "Nombre de usuario" %}</p>
+                    <div class="flex flex-row justify-between items-center">
+                        <p class="text-base font-semibold text-gray-900" id="username-display">{{ user.get_full_name }}
+                        </p>
+                        <button
+                            class="flex flex-row justify-center items-center px-5 py-2 border border-gray-300 text-gray-800 rounded-lg hover:bg-gray-100 transition-colors text-sm font-medium flex items-center gap-2"
+                            onclick="openModal('{% trans " Cambiar nombre de usuario" %}', 'usernameFormTemplate' ,
+                            400); loadNameFormData();">
+                            <i class="fa-solid fa-pen"></i>
+                            {% trans "Editar" %}
+                        </button>
+                    </div>
+                </div>
+                <div class="py-3 border-b border-gray-100">
+                    <p class="text-sm font-medium text-gray-600 mb-2">{% trans "Biografía" %}</p>
+                    <div class="flex flex-row justify-between items-center">
+                        <p class="text-base font-semibold text-gray-900" id="bio-display">{{ user.bio }}</p>
+                        <button
+                            class="flex flex-row justify-center items-center px-5 py-2 border border-gray-300 text-gray-800 rounded-lg hover:bg-gray-100 transition-colors text-sm font-medium flex items-center gap-2"
+                            onclick="openModal('{% trans " Cambiar biografía" %}', 'bioFormTemplate' , 400);
+                            LoadBioFormData();">
+                            <i class="fa-solid fa-pen"></i>
+                            {% trans "Editar" %}
+                        </button>
+                    </div>
+                </div>
+
+                <div class="py-3 border-b border-gray-100">
+                    <p class="text-sm font-medium text-gray-600 mb-2">{% trans "Correo electrónico" %}</p>
+                    <div class="flex flex-row justify-between items-center">
+                        <p class="text-base font-semibold text-gray-900 email-display">{{ user.email }}</p>
+                        <button
+                            class="flex flex-row justify-center items-center px-5 py-2 border border-gray-300 text-gray-800 rounded-lg hover:bg-gray-100 transition-colors text-sm font-medium flex items-center gap-2"
+                            onclick="openModal('{% trans " Cambiar correo electrónico" %}', 'emailFormTemplate' , 400);
+                            checkPendingEmailChange();">
+                            <i class="fa-solid fa-pen"></i>
+                            {% trans "Editar" %}
+                        </button>
+                    </div>
+                </div>
+
+                <div class="py-3 border-b border-gray-100">
+                    <p class="text-sm font-medium text-gray-600 mb-2">{% trans "Contraseña" %}</p>
+                    <div class="flex flex-row justify-between items-center">
+                        <p class="text-base font-semibold text-gray-900">••••••••</p>
+                        <button
+                            class="flex flex-row justify-center items-center px-5 py-2 border border-gray-300 text-gray-800 rounded-lg hover:bg-gray-100 transition-colors text-sm font-medium flex items-center gap-2"
+                            onclick="openModal('{% trans " Cambiar contraseña" %}', 'passwordFormTemplate' , 400)">
+                            <i class="fa-solid fa-pen"></i>
+                            {% trans "Editar" %}
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white p-5 rounded-xl border-2 border-red-600">
+            <div class="flex items-center gap-2 pb-1">
+                <i class="fa-solid fa-triangle-exclamation text-red-600"></i>
+                <h2 class="text-lg font-semibold text-red-600">{% trans "Zona peligrosa" %}</h2>
+            </div>
+            <div class="space-y-3">
+                <div class="flex flex-row justify-between items-center py-3 border-b border-gray-100">
+                    <div>
+                        <p class="text-sm font-semibold text-gray-900">{% trans "Cerrar sesión" %}</p>
+                    </div>
+                    <a href="{% url 'users:logout' %}"
+                        class="flex flex-row justify-center items-center px-5 py-2 border border-amber-400 text-amber-700 rounded-lg hover:bg-amber-50 transition-colors text-sm font-medium gap-2">
+                        <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                        {% trans "Cerrar sesión" %}
+                    </a>
+                </div>
+
+                <div class="flex flex-row justify-between items-center py-3 border-b border-gray-100">
+                    <div>
+                        <p class="text-sm font-semibold text-gray-900">{% trans "Desactivar cuenta" %}</p>
+                    </div>
+                    <button
+                        class="flex flex-row justify-center items-center px-5 py-2 border border-amber-400 text-amber-700 rounded-lg hover:bg-amber-50 transition-colors text-sm font-medium gap-2"
+                        onclick="openModal('{% trans " Desactivar cuenta" %}', 'deactivateAccountFormTemplate' , 450)">
+                        <i class="fa-solid fa-circle-pause"></i>
+                        {% trans "Desactivar" %}
+                    </button>
+                </div>
+
+                <div class="flex flex-row justify-between items-center py-3">
+                    <div>
+                        <p class="text-sm font-semibold text-gray-900">{% trans "Eliminar cuenta" %}</p>
+                    </div>
+                    <button
+                        class="flex flex-row justify-center items-center px-5 py-2 border border-red-400 text-red-700 rounded-lg hover:bg-red-50 transition-colors text-sm font-medium gap-2"
+                        onclick="openModal('{% trans " Eliminar cuenta" %}', 'deleteAccountFormTemplate' , 450)">
+                        <i class="fa-solid fa-trash"></i>
+                        {% trans "Eliminar" %}
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
+
+{% block extra_scripts %}
+<script src="{% static 'js/account/change_bio.js' %}"></script>
+<script src="{% static 'js/account/change_name.js' %}"></script>
+<script src="{% static 'js/account/change_email.js' %}"></script>
+<script src="{% static 'js/account/change_password.js' %}"></script>
+<script src="{% static 'js/account/profile_photo.js' %}"></script>
+<script src="{% static 'js/account/deactivate_account.js' %}"></script>
+<script src="{% static 'js/account/delete_account.js' %}"></script>
+{% endblock %}

@@ -1,0 +1,43 @@
+{% load i18n %}
+<div class="bg-white rounded-lg shadow-parchment border border-[#E8E0D0] p-8 relative overflow-hidden">
+    <div class="absolute top-0 left-0 w-1 h-full bg-[#C65D3B]"></div>
+    <h2 class="text-2xl font-serif font-bold text-[#2C3E50] mb-6 flex items-center gap-3">
+        <i class="fa-solid fa-bullhorn text-[#C65D3B]"></i>
+        {% trans "Últimas Noticias" %}
+    </h2>
+    <div>
+        {% for news in news_list %}
+        <div class="flex gap-4 items-start group cursor-pointer py-5 {% if not forloop.last %}border-b border-[#F0EAE0]{% endif %} -mx-3 px-3 rounded"
+            onclick="openModal('{{ news.id }}')">
+            {% if news.featured_image %}
+            <img src="{{ news.featured_image.url }}" class="w-20 h-16 object-contain rounded-md flex-shrink-0" alt="">
+            {% else %}
+            <img src="https://images.unsplash.com/photo-1593958812614-2db6a598c71c?w=120&q=70 "
+                class="w-20 h-16 object-contain rounded-md flex-shrink-0" alt="">
+            {% endif %}
+            <div class="flex-1">
+                <div class="flex items-center gap-2 mb-1">
+                    {% if news.category %}
+                    <span class="bg-[#C65D3B]/10 text-[#C65D3B] text-xs">
+                        <i class="fa-solid fa-tag mr-1"></i> {{ news.category.name }}
+                    </span>
+                    {% endif %}
+                    <span class="text-[#8B7355] text-xs">
+                        <i class="fa-solid fa-clock mr-1"></i> {{ news.created_at|timesince }} ago
+                    </span>
+                </div>
+                <h4 class="font-serif font-bold text-base text-[#2C3E50] mb-1 line-clamp-2">
+                    {{ news.title }}
+                </h4>
+                <p class="text-[#5A5048] text-xs leading-relaxed line-clamp-2">
+                    {{ news.summary }}
+                </p>
+            </div>
+        </div>
+        {% empty %}
+        <div class="text-center py-8 text-[#8B7355]">
+            <p>{% trans "No hay noticias recientes." %}</p>
+        </div>
+        {% endfor %}
+    </div>
+</div>

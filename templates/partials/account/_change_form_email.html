@@ -1,0 +1,42 @@
+{% load i18n %}
+<div id="emailFormTemplate" class="hidden">
+    <div id="changeEmailUrl" data-change-email-url="{% url 'users:change_email' %}" class="hidden"></div>
+    <div id="checkEmailStatusUrl" data-url="{% url 'users:check_email_change_status' %}" class="hidden"></div>
+    <div id="cancelEmailChangeUrl" data-url="{% url 'users:cancel_email_change' %}" class="hidden"></div>
+    <form id="changeEmailForm" onsubmit="submitEmailForm(event)" class="flex flex-col gap-5">
+        {% csrf_token %}
+        {% trans 'Se te enviará un código de verificación a tu nuevo correo electrónico. Dura 5 minutos.' as info_content %}
+        {% include 'partials/messages/django/_info.html' with content=info_content %}
+        <div class="space-y-2">
+            <label for="email" class="block text-sm font-medium text-deep-blue font-sans">
+                <i class="fa-solid fa-envelope mr-2 text-terracotta"></i>
+                {% trans "Correo Electrónico" %}
+            </label>
+            <input type="email" name="email" id="email"
+                class="w-full px-4 py-3 border-2 border-[#E8E0D0] focus:border-[#C65D3B] focus:outline-none rounded-lg text-sm text-[#2C3E50] placeholder-[#8B7355] transition-colors"
+                placeholder="{% trans "tu.correo@proveedor.com" %}" required autocomplete="email"
+                value="{{ form.email.value|default_if_none:'' }}">
+        </div>
+        <div class="space-y-2">
+            <label for="password" class="block text-sm font-medium text-deep-blue font-sans">
+                <i class="fa-solid fa-lock mr-2 text-terracotta"></i>
+                {% trans "Contraseña" %}
+            </label>
+            <input type="password" name="password" id="password"
+                class="w-full px-4 py-3 border-2 border-[#E8E0D0] focus:border-[#C65D3B] focus:outline-none rounded-lg text-sm text-[#2C3E50] placeholder-[#8B7355] transition-colors"
+                placeholder="••••••••" required autocomplete="current-password">
+        </div>
+        <div id="emailMessage"></div>
+        <div class="flex gap-2 justify-end">
+            <button type="button" onclick="closeModal()"
+                class="flex flex-row justify-center items-center px-5 py-2 border border-gray-300 text-gray-800 rounded-lg hover:bg-gray-100 transition-colors text-sm font-medium gap-2">
+                {% trans "Cancelar" %}
+            </button>
+            <button type="submit"
+                class="flex flex-row justify-center items-center px-5 py-2 bg-[#C65D3B] text-white rounded-lg hover:bg-[#B54D2B] transition-colors text-sm font-medium gap-2">
+                <i class="fa-solid fa-save"></i>
+                {% trans "Guardar" %}
+            </button>
+        </div>
+    </form>
+</div>

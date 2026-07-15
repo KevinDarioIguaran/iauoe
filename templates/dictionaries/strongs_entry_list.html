@@ -1,0 +1,144 @@
+{% extends 'base/base.html' %}
+{% load i18n %}
+
+{% block title %}{% trans 'Diccionario Strong' %}{% endblock %}
+
+{% block content %}
+
+{% include 'partials/dictionaries/_search_navbar.html' %}
+
+<div class="container mx-auto px-4 py-8">
+    {% if entries %}
+    <div class="bg-white rounded-xl shadow-parchment border border-[#E8E0D0] overflow-hidden">
+        <div class="overflow-x-auto">
+            <table class="w-full">
+                <thead class="bg-[#F5F1E8] border-b border-[#E8E0D0]">
+                    <tr>
+                        <th class="px-6 py-4 text-left text-xs font-medium text-[#8B7355] uppercase tracking-wider">
+                            {% trans 'Número Strong' %}
+                        </th>
+                        <th class="px-6 py-4 text-left text-xs font-medium text-[#8B7355] uppercase tracking-wider">
+                            {% trans 'Idioma' %}
+                        </th>
+                        <th class="px-6 py-4 text-left text-xs font-medium text-[#8B7355] uppercase tracking-wider">
+                            {% trans 'Lema' %}
+                        </th>
+                        <th class="px-6 py-4 text-left text-xs font-medium text-[#8B7355] uppercase tracking-wider">
+                            {% trans 'Transliteración' %}
+                        </th>
+                        <th class="px-6 py-4 text-left text-xs font-medium text-[#8B7355] uppercase tracking-wider">
+                            {% trans 'Versión' %}
+                        </th>
+                        <th class="px-6 py-4 text-left text-xs font-medium text-[#8B7355] uppercase tracking-wider">
+                            {% trans 'Estado' %}
+                        </th>
+                        {% if user.is_authenticated %}
+                        <th class="px-6 py-4 text-left text-xs font-medium text-[#8B7355] uppercase tracking-wider">
+                            {% trans 'Acciones' %}
+                        </th>
+                        {% endif %}
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-[#E8E0D0]">
+                    {% for entry in entries %}
+                    <tr class="hover:bg-[#F5F1E8] transition-colors">
+                        <td class="px-6 py-4 whitespace-nowrap">
+                            <a href="{% url 'dictionaries:strongs_entry_detail' entry.pk %}" 
+                               class="font-semibold text-[#C65D3B] hover:text-[#B54D2B] transition-colors">
+                                {{ entry.strong_number }}
+                            </a>
+                        </td>
+                        <td class="px-6 py-4 whitespace-nowrap">
+                            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium 
+                                {% if entry.language == 'H' %}bg-blue-100 text-blue-800{% else %}bg-green-100 text-green-800{% endif %}">
+                                {{ entry.get_language_display }}
+                            </span>
+                        </td>
+                        <td class="px-6 py-4">
+                            <div class="text-sm text-[#2C3E50] font-medium">{{ entry.lemma }}</div>
+                        </td>
+                        <td class="px-6 py-4">
+                            <div class="text-sm text-[#8B7355] italic">{{ entry.transliteration|default:"-" }}</div>
+                        </td>
+                        <td class="px-6 py-4 whitespace-nowrap">
+                            <div class="text-sm text-[#5A5048]">{{ entry.source_version }}</div>
+                        </td>
+                        <td class="px-6 py-4 whitespace-nowrap">
+                            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium 
+                                {% if entry.is_active %}bg-green-100 text-green-800{% else %}bg-red-100 text-red-800{% endif %}">
+                                {% if entry.is_active %}{% trans 'Activa' %}{% else %}{% trans 'Inactiva' %}{% endif %}
+                            </span>
+                        </td>
+                        {% if user.is_authenticated %}
+                        <td class="px-6 py-4 whitespace-nowrap text-sm">
+                            <div class="flex items-center gap-2">
+                                <a href="{% url 'dictionaries:strongs_entry_detail' entry.pk %}" 
+                                   class="text-[#C65D3B] hover:text-[#B54D2B] transition-colors" title="{% trans 'Ver detalles' %}">
+                                    <i class="fa-solid fa-eye"></i>
+                                </a>
+                                <a href="{% url 'dictionaries:strongs_entry_update' entry.pk %}" 
+                                   class="text-[#2C3E50] hover:text-[#1A252F] transition-colors" title="{% trans 'Editar' %}">
+                                    <i class="fa-solid fa-edit"></i>
+                                </a>
+                                <a href="{% url 'dictionaries:strongs_entry_delete' entry.pk %}" 
+                                   class="text-red-600 hover:text-red-800 transition-colors" title="{% trans 'Eliminar' %}">
+                                    <i class="fa-solid fa-trash"></i>
+                                </a>
+                            </div>
+                        </td>
+                        {% endif %}
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    {% if page_obj.has_other_pages %}
+    <div class="mt-6 flex items-center justify-between">
+        <div class="text-sm text-[#8B7355]">
+            {% blocktrans with start=page_obj.start_index end=page_obj.end_index total=page_obj.paginator.count %}
+                Mostrando {{ start }}-{{ end }} de {{ total }} resultados
+            {% endblocktrans %}
+        </div>
+        
+        <div class="flex items-center gap-2">
+            {% if page_obj.has_previous %}
+                <a href="?page=1{% if request.GET.query %}&query={{ request.GET.query }}{% endif %}{% if request.GET.language %}&language={{ request.GET.language }}{% endif %}{% if request.GET.source_version %}&source_version={{ request.GET.source_version }}{% endif %}" 
+                   class="px-3 py-2 text-sm bg-white border border-[#E8E0D0] rounded-lg hover:bg-[#F5F1E8] transition-colors">
+                    <i class="fa-solid fa-angle-double-left"></i>
+                </a>
+                <a href="?page={{ page_obj.previous_page_number }}{% if request.GET.query %}&query={{ request.GET.query }}{% endif %}{% if request.GET.language %}&language={{ request.GET.language }}{% endif %}{% if request.GET.source_version %}&source_version={{ request.GET.source_version }}{% endif %}" 
+                   class="px-3 py-2 text-sm bg-white border border-[#E8E0D0] rounded-lg hover:bg-[#F5F1E8] transition-colors">
+                    <i class="fa-solid fa-angle-left"></i>
+                </a>
+            {% endif %}
+            
+            <span class="px-3 py-2 text-sm bg-[#C65D3B] text-white rounded-lg">
+                {{ page_obj.number }}
+            </span>
+            
+            {% if page_obj.has_next %}
+                <a href="?page={{ page_obj.next_page_number }}{% if request.GET.query %}&query={{ request.GET.query }}{% endif %}{% if request.GET.language %}&language={{ request.GET.language }}{% endif %}{% if request.GET.source_version %}&source_version={{ request.GET.source_version }}{% endif %}" 
+                   class="px-3 py-2 text-sm bg-white border border-[#E8E0D0] rounded-lg hover:bg-[#F5F1E8] transition-colors">
+                    <i class="fa-solid fa-angle-right"></i>
+                </a>
+                <a href="?page={{ page_obj.paginator.num_pages }}{% if request.GET.query %}&query={{ request.GET.query }}{% endif %}{% if request.GET.language %}&language={{ request.GET.language }}{% endif %}{% if request.GET.source_version %}&source_version={{ request.GET.source_version }}{% endif %}" 
+                   class="px-3 py-2 text-sm bg-white border border-[#E8E0D0] rounded-lg hover:bg-[#F5F1E8] transition-colors">
+                    <i class="fa-solid fa-angle-double-right"></i>
+                </a>
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+
+    {% else %}
+    <div class="text-center py-12">
+        <i class="fa-solid fa-search text-6xl text-[#8B7355] mb-4"></i>
+        <h3 class="text-xl font-bold text-[#2C3E50] mb-2">{% trans 'No se encontraron resultados' %}</h3>
+        <p class="text-[#8B7355]">{% trans 'Intenta ajustar tu búsqueda o crea una nueva entrada.' %}</p>
+    </div>
+    {% endif %}
+</div>
+
+{% endblock %}

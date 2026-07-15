@@ -1,0 +1,95 @@
+{% extends 'account/base_login.html' %}
+
+{% load static %}
+{% block auth_title %}{% trans "Registro de Cuenta" %}{% endblock %}
+
+{% block auth_form %}
+<form class="space-y-5" id="formRegister" method="POST" action="{% url 'users:register' %}">
+    {% csrf_token %}
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="space-y-2">
+            <label for="id_first_name" class="block text-sm font-medium text-deep-blue font-sans">
+                <i class="fa-solid fa-user mr-2 text-terracotta"></i>
+                {% trans "Primer nombre" %}
+            </label>
+            <input type="text" name="first_name" id="id_first_name"
+                class="w-full px-4 py-3 border border-2 border-[#E8E0D0] focus:border-[#C65D3B] focus:outline-none rounded-lg text-sm text-[#2C3E50] placeholder-[#8B7355] resize-none transition-colors"
+                placeholder="{% trans 'Tu primer nombre' %}" required
+                value="{{ form.first_name.value|default_if_none:'' }}">
+        </div>
+
+        <div class="space-y-2">
+            <label for="id_last_name" class="block text-sm font-medium text-deep-blue font-sans">
+                <i class="fa-solid fa-user mr-2 text-terracotta"></i>
+                {% trans "Apellido" %}
+            </label>
+            <input type="text" name="last_name" id="id_last_name"
+                class="w-full px-4 py-3 border border-2 border-[#E8E0D0] focus:border-[#C65D3B] focus:outline-none rounded-lg text-sm text-[#2C3E50] placeholder-[#8B7355] resize-none transition-colors"
+                placeholder="{% trans 'Tu apellido' %}" required value="{{ form.last_name.value|default_if_none:'' }}">
+
+        </div>
+    </div>
+
+    <div class="space-y-2">
+        <label for="id_email" class="block text-sm font-medium text-deep-blue font-sans">
+            <i class="fa-solid fa-envelope mr-2 text-terracotta"></i>
+            {% trans "Correo Electrónico" %}
+        </label>
+        <input type="email" name="email" id="id_email"
+            class="w-full px-4 py-3 border border-2 border-[#E8E0D0] focus:border-[#C65D3B] focus:outline-none rounded-lg text-sm text-[#2C3E50] placeholder-[#8B7355] resize-none transition-colors"
+            placeholder="{% trans 'tu.correo@proveedor.com' %}" required
+            value="{{ form.email.value|default_if_none:'' }}">
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="space-y-2">
+            <label for="id_password1" class="block text-sm font-medium text-deep-blue font-sans">
+                <i class="fa-solid fa-lock mr-2 text-terracotta"></i>
+                {% trans "Contraseña" %}
+            </label>
+            <input type="password" name="password1" id="id_password1"
+                class="w-full px-4 py-3 border border-2 border-[#E8E0D0] focus:border-[#C65D3B] focus:outline-none rounded-lg text-sm text-[#2C3E50] placeholder-[#8B7355] resize-none transition-colors"
+                placeholder="••••••••" required autocomplete="new-password">
+        </div>
+
+        <div class="space-y-2">
+            <label for="id_password2" class="block text-sm font-medium text-deep-blue font-sans">
+                <i class="fa-solid fa-lock mr-2 text-terracotta"></i>
+                {% trans "Confirmar contraseña" %}
+            </label>
+            <input type="password" name="password2" id="id_password2"
+                class="w-full px-4 py-3 border border-2 border-[#E8E0D0] focus:border-[#C65D3B] focus:outline-none rounded-lg text-sm text-[#2C3E50] placeholder-[#8B7355] resize-none transition-colors"
+                placeholder="••••••••" required autocomplete="new-password">
+        </div>
+    </div>
+
+
+    {% if form.errors %}
+    {% for field, errors in form.errors.items %}
+    {% for error in errors %}
+    {% include 'partials/messages/django/_error.html' with content=error %}
+    {% endfor %}
+    {% endfor %}
+    {% endif %}
+
+    <div class="pt-4">
+        <button type="submit"
+            class="w-full flex items-center justify-center px-4 py-3 border border-transparent text-sm font-medium rounded-lg text-parchment bg-terracotta hover:bg-terracotta-light focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-terracotta transition-all duration-200 font-sans font-semibold shadow-md hover:shadow-lg text-white ">
+            <i class="fa-solid fa-user-plus mr-2"></i>
+            {% trans "Crear cuenta" %}
+        </button>
+    </div>
+</form>
+{% endblock %}
+
+{% block auth_footer %}
+<div class="text-center text-sm font-sans text-stone">
+    {% trans "¿Ya tienes cuenta?" %}
+    <a href="{% url 'users:login' %}"
+        class="text-terracotta hover:text-terracotta-light font-semibold transition-colors duration-200">
+        <i class="fa-solid fa-right-to-bracket mr-1"></i>
+        {% trans "Iniciar sesión" %}
+    </a>
+</div>
+{% endblock %}

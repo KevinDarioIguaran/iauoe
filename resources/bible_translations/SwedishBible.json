@@ -1,0 +1,338 @@
+{
+  "language": "Swedish",
+  "code": "sv",
+  "rtl": false,
+  "country_code": "se",
+  "book-details": [
+    {
+      "id": 1,
+      "title": "Genesis",
+      "description": "Berättar universums och mänsklighetens ursprung, inklusive skapelsen, fallet, syndafloden och nationernas förskingring. Fortsätter med berättelsen om patriarkerna, Abraham, Isak, Jakob och Josef, som visar början av det gudomliga förbundet och etableringen av Israels folk i Egypten."
+    },
+    {
+      "id": 2,
+      "title": "Exodus",
+      "description": "Berättar om Israels förtryck i Egypten, Moses kallelse, plågorna, utvandringen och korsningen av Röda havet. Beskriver förbundet vid Sinai, givandet av lagen och byggandet av tabernaklet som en symbol för Guds närvaro bland sitt folk."
+    },
+    {
+      "id": 3,
+      "title": "Tredje Mosebok",
+      "description": "Utvecklar Israels religiösa system: offer, det levitiska prästadömet, renhetslagar och helighetskoder. Fastställer hur folket skulle närma sig Gud och leva avskilt för honom."
+    },
+    {
+      "id": 4,
+      "title": "Tal",
+      "description": "Registrerar folkräkningen, stamorganisationen och den fyrtioåriga resan genom vildmarken. Berättar om uppror, bestraffningar och Guds trofasthet trots olydnad."
+    },
+    {
+      "id": 5,
+      "title": "Femte Mosebok",
+      "description": "Moses sista tal före inresan i Kanaan. Sammanfattar lagen, bekräftar förbundet och uppmanar till lydnad, varning för välsignelser och förbannelser."
+    },
+    {
+      "id": 6,
+      "title": "Joshua",
+      "description": "Beskriver den militära erövringen av Kanaan under Josua, uppfyllandet av löften till patriarkerna och fördelningen av territoriet bland stammarna."
+    },
+    {
+      "id": 7,
+      "title": "Domare",
+      "description": "Presenterar en period av andlig och politisk anarki där Israel gång på gång faller i avgudadyrkan. Gud väcker upp domare som befriare i en återkommande cykel av synd, förtryck och upprättelse."
+    },
+    {
+      "id": 8,
+      "title": "Ruth",
+      "description": "Den utspelar sig under domarnas tid och berättar historien om en moabitisk kvinna som genom sin trofasthet integreras i Guds folk och blir en förfader till kung David."
+    },
+    {
+      "id": 9,
+      "title": "1 Samuel",
+      "description": "Markerar Israels övergång till monarki. Berättar Samuels tjänst, Sauls regeringstid och Davids uppkomst som den centrala gestalten utvald av Gud."
+    },
+    {
+      "id": 10,
+      "title": "2 Samuel",
+      "description": "Beskriver Davids regeringstid över ett enat Israel, hans erövringar, etableringen av Jerusalem som huvudstad och hans personliga misslyckanden som ger familje- och nationella konsekvenser."
+    },
+    {
+      "id": 11,
+      "title": "1 kungar",
+      "description": "Berättar Salomos regeringstid, bygget av templet och hans visdom. Efter hans död delas riket i Israel (norr) och Juda (söder)."
+    },
+    {
+      "id": 12,
+      "title": "2 kungar",
+      "description": "Följer båda kungarikenas historia och belyser avgudadyrkan och den andliga nedgången som ledde till Israels fall (722 f.Kr.) och Juda (586 f.Kr.), som kulminerade i exil."
+    },
+    {
+      "id": 13,
+      "title": "1 Krönika",
+      "description": "En teologisk genomgång av historien från Adam till David, med tonvikt på genealogi, templet och gudstjänst."
+    },
+    {
+      "id": 14,
+      "title": "2 Krönikor",
+      "description": "Berättar om Judas historia från Salomo till exilen, med fokus på trohet mot templet och religiösa reformer."
+    },
+    {
+      "id": 15,
+      "title": "Ezra",
+      "description": "Beskriver återkomsten från babylonisk exil under ett persiskt dekret, återuppbyggnaden av templet och återupprättandet av tillbedjan."
+    },
+    {
+      "id": 16,
+      "title": "Nehemja",
+      "description": "Berättar om återuppbyggnaden av Jerusalems murar och de sociala och andliga reformerna för att återställa den nationella identiteten."
+    },
+    {
+      "id": 17,
+      "title": "Esther",
+      "description": "Den utspelar sig i det persiska riket och visar hur det judiska folket bevaras från utrotning genom Esters ingripande."
+    },
+    {
+      "id": 18,
+      "title": "Jobb",
+      "description": "Utforskar en rättfärdig mans lidande och ifrågasätter förhållandet mellan smärta, rättvisa och Guds suveränitet genom poetiska dialoger."
+    },
+    {
+      "id": 19,
+      "title": "Psalmer",
+      "description": "En samling av 150 psalmer som täcker lovsång, klagan, bön och tacksägelse, som speglar Israels andliga liv."
+    },
+    {
+      "id": 20,
+      "title": "Ordspråk",
+      "description": "Praktisk visdom tillskrivs till stor del Salomo, som lärde ut hur man lever med klokhet, rättvisa och fruktan för Gud."
+    },
+    {
+      "id": 21,
+      "title": "Predikaren",
+      "description": "En existentiell reflektion över livets fåfänga utan Gud och sökandet efter ett verkligt syfte."
+    },
+    {
+      "id": 22,
+      "title": "Salomos sång",
+      "description": "En lyrisk dikt som hyllar mänsklig kärlek, passion och intimitet inom engagemang."
+    },
+    {
+      "id": 23,
+      "title": "Jesaja",
+      "description": "Profetior under den assyriska perioden som kombinerar varningar om dom med löften om återställelse och den kommande Messias."
+    },
+    {
+      "id": 24,
+      "title": "Jeremia",
+      "description": "Profetisk tjänst under Judas sista dagar, som tillkännager Jerusalems fall och landsflykten, tillsammans med löftet om ett nytt förbund."
+    },
+    {
+      "id": 25,
+      "title": "Klagosånger",
+      "description": "Fem dikter som beklagar Jerusalems förstörelse efter den babyloniska invasionen."
+    },
+    {
+      "id": 26,
+      "title": "Hesekiel",
+      "description": "Profetior och symboliska visioner som ges i exil, inklusive dom, återställande och ett framtida tempel."
+    },
+    {
+      "id": 27,
+      "title": "Daniel",
+      "description": "Berättelser om trofasthet i Babylon och apokalyptiska visioner om imperier och den sista tiden."
+    },
+    {
+      "id": 28,
+      "title": "Hosea",
+      "description": "Använder profetens äktenskap som en symbol för Israels otrohet och Guds ihärdiga kärlek."
+    },
+    {
+      "id": 29,
+      "title": "Joel",
+      "description": "Beskriver en plåga av gräshoppor som en bild av dom och uppmanar till omvändelse."
+    },
+    {
+      "id": 30,
+      "title": "Amos",
+      "description": "En profet i norra riket som fördömer social orättvisa och falsk religiositet."
+    },
+    {
+      "id": 31,
+      "title": "Obadja",
+      "description": "En profetia mot Edom för dess våld och stolthet."
+    },
+    {
+      "id": 32,
+      "title": "Jonas",
+      "description": "Berättar om profetens mission till Nineve och Guds barmhärtighet mot hedningarna."
+    },
+    {
+      "id": 33,
+      "title": "Micah",
+      "description": "Fördömer social korruption och tillkännager framtida återupprättelse och Messias."
+    },
+    {
+      "id": 34,
+      "title": "Nahum",
+      "description": "Tillkännager Nineves definitiva fall som en handling av gudomlig rättvisa."
+    },
+    {
+      "id": 35,
+      "title": "Habakuk",
+      "description": "En dialog med Gud om ondskans problem, som drar slutsatsen att tro är svaret."
+    },
+    {
+      "id": 36,
+      "title": "Sefanja",
+      "description": "Varnar för Herrens dag och ger hopp om återupprättelse."
+    },
+    {
+      "id": 37,
+      "title": "Haggai",
+      "description": "Uppmanar folket att återuppbygga templet efter exilen."
+    },
+    {
+      "id": 38,
+      "title": "Sakarja",
+      "description": "Symboliska visioner och messianska löften under tiden efter exilen."
+    },
+    {
+      "id": 39,
+      "title": "Malaki",
+      "description": "Den siste GT-profeten, som fördömer andlig korruption och tillkännager ankomsten av en föregångare budbärare."
+    },
+    {
+      "id": 40,
+      "title": "Matthew",
+      "description": "Ett evangelium riktat till judar som presenterar Jesus som uppfyllelsen av messianska profetior."
+    },
+    {
+      "id": 41,
+      "title": "Mark",
+      "description": "Ett kort evangelium som betonar Jesu handlingar, mirakel och auktoritet."
+    },
+    {
+      "id": 42,
+      "title": "Luke",
+      "description": "En ordnad redogörelse som lyfter fram Jesu medkänsla och hans universella uppdrag."
+    },
+    {
+      "id": 43,
+      "title": "John",
+      "description": "Ett teologiskt evangelium som presenterar Jesus som det inkarnerade Ordet och källan till evigt liv."
+    },
+    {
+      "id": 44,
+      "title": "Handlingar",
+      "description": "Historien om den tidiga kyrkan, den Helige Andes verk och spridningen av evangeliet från Jerusalem till Rom."
+    },
+    {
+      "id": 45,
+      "title": "romare",
+      "description": "En teologisk avhandling om synd, nåd och rättfärdiggörelse genom tro."
+    },
+    {
+      "id": 46,
+      "title": "1 Korintierbrevet",
+      "description": "Tar upp splittringar, moraliska frågor och doktrinära problem i församlingen i Korint."
+    },
+    {
+      "id": 47,
+      "title": "2 Korintierbrevet",
+      "description": "Försvar av apostolisk tjänst och en uppmaning till försoning."
+    },
+    {
+      "id": 48,
+      "title": "Galaterbrevet",
+      "description": "Framhåller frihet i Kristus framför legalism."
+    },
+    {
+      "id": 49,
+      "title": "Efesierbrevet",
+      "description": "Beskriver kyrkan som Kristi kropp och de troendes enhet."
+    },
+    {
+      "id": 50,
+      "title": "Filipperbrevet",
+      "description": "Ett glädjebrev skrivet i fängelset som uppmuntrar uthållighet."
+    },
+    {
+      "id": 51,
+      "title": "Kolosserna",
+      "description": "Upphöjer Kristi överhöghet över allt."
+    },
+    {
+      "id": 52,
+      "title": "1 Tessalonikerbrevet",
+      "description": "Undervisar om hopp om Kristi andra ankomst."
+    },
+    {
+      "id": 53,
+      "title": "2 Tessalonikerbrevet",
+      "description": "Klargör missförstånd om yttertiden."
+    },
+    {
+      "id": 54,
+      "title": "1 Timoteus",
+      "description": "Anvisningar för kyrkans organisation."
+    },
+    {
+      "id": 55,
+      "title": "2 Timothy",
+      "description": "Paulus sista budskap, som uppmanar till trofasthet."
+    },
+    {
+      "id": 56,
+      "title": "Titus",
+      "description": "Råd för att etablera ett sunt ledarskap."
+    },
+    {
+      "id": 57,
+      "title": "Filemon",
+      "description": "Ett personligt brev om förlåtelse och försoning."
+    },
+    {
+      "id": 58,
+      "title": "hebréer",
+      "description": "Presenterar Kristus som uppfyllelsen av det gamla förbundet."
+    },
+    {
+      "id": 59,
+      "title": "James",
+      "description": "Betoning på aktiv, praktisk tro."
+    },
+    {
+      "id": 60,
+      "title": "1 Peter",
+      "description": "Tröst och förmaning mitt i lidandet."
+    },
+    {
+      "id": 61,
+      "title": "2 Peter",
+      "description": "Varning för falska lärare."
+    },
+    {
+      "id": 62,
+      "title": "1 John",
+      "description": "Kärlek som bevis på sann tro."
+    },
+    {
+      "id": 63,
+      "title": "2 John",
+      "description": "Uppmaning att förbli i sanningen."
+    },
+    {
+      "id": 64,
+      "title": "3 John",
+      "description": "Ett exempel på gästfrihet och en kritik av stolthet."
+    },
+    {
+      "id": 65,
+      "title": "Jude",
+      "description": "En uppmaning att försvara tron."
+    },
+    {
+      "id": 66,
+      "title": "Uppenbarelser",
+      "description": "Uppenbarelser om den slutliga konflikten mellan gott och ont, Guds dom och Kristi definitiva seger med en förnyad skapelse."
+    }
+  ]
+}

@@ -1,0 +1,1274 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-05 09:40-0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: blog/models.py:59
+msgid "Borrador"
+msgstr "Voorlopige versie"
+
+#: blog/models.py:60
+msgid "Publicado"
+msgstr "Gepubliceerd"
+
+#: blog/models.py:65
+msgid "Titulo"
+msgstr "Kwalificatie"
+
+#: blog/models.py:66
+msgid "Ingrese el titulo del articulo"
+msgstr "Voer de titel van het artikel in"
+
+#: blog/models.py:71
+msgid "Slug"
+msgstr "Naaktslak"
+
+#: blog/models.py:72
+msgid ""
+"Ingrese el slug del articulo (se generará automáticamente si se deja en "
+"blanco(si no sabe como generar el slug, deje este campo en blanco))"
+msgstr ""
+"Voer de artikelslug in (deze wordt automatisch gegenereerd als u deze leeg "
+"laat (als u niet weet hoe u de slug moet genereren, laat dit veld dan leeg))"
+
+#: blog/models.py:76
+msgid "Resumen"
+msgstr "Samenvatting"
+
+#: blog/models.py:77
+msgid "Ingrese el resumen del articulo"
+msgstr "Voer de artikelsamenvatting in"
+
+#: blog/models.py:80
+msgid "Contenido"
+msgstr "Inhoud"
+
+#: blog/models.py:81
+msgid "Ingrese el contenido del articulo"
+msgstr "Vul de inhoud van het artikel in"
+
+#: blog/models.py:87
+msgid "Categoría"
+msgstr "Categorie"
+
+#: blog/models.py:88
+msgid "Seleccione la categoría del articulo"
+msgstr "Selecteer de categorie van het artikel"
+
+#: blog/models.py:93 templates/blog/article_list.html:73
+msgid "Etiquetas"
+msgstr "Labels"
+
+#: blog/models.py:94
+msgid "Seleccione las etiquetas del articulo"
+msgstr "Selecteer artikeltags"
+
+#: blog/models.py:99
+msgid "Autor"
+msgstr "Auteur"
+
+#: blog/models.py:100
+msgid "Seleccione el autor del articulo"
+msgstr "Selecteer de auteur van het artikel"
+
+#: blog/models.py:104
+msgid "Imagen destacada"
+msgstr "Uitgelichte afbeelding"
+
+#: blog/models.py:105
+msgid "Seleccione la imagen destacada del articulo"
+msgstr "Selecteer de uitgelichte afbeelding van het artikel"
+
+#: blog/models.py:109
+msgid "Imagen 2"
+msgstr "Afbeelding 2"
+
+#: blog/models.py:110
+msgid "Seleccione la imagen 2 del articulo"
+msgstr "Selecteer afbeelding 2 van het artikel"
+
+#: blog/models.py:114
+msgid "Imagen 3"
+msgstr "Afbeelding 3"
+
+#: blog/models.py:115
+msgid "Seleccione la imagen 3 del articulo"
+msgstr "Selecteer afbeelding 3 van het artikel"
+
+#: blog/models.py:119
+msgid "Archivo PDF"
+msgstr "PDF-bestand"
+
+#: blog/models.py:120
+msgid "Seleccione el archivo PDF del articulo"
+msgstr "Selecteer het PDF-bestand van het artikel"
+
+#: blog/models.py:126
+msgid "Estado"
+msgstr "Staat"
+
+#: blog/models.py:127
+msgid "Seleccione el estado del articulo(Borrador o Publicado)"
+msgstr "Selecteer de status van het artikel (concept of gepubliceerd)"
+
+#: blog/models.py:132
+msgid "Visualizaciones"
+msgstr "Bekeken"
+
+#: blog/models.py:133
+msgid "Número de veces que se ha visto el articulo"
+msgstr "Aantal keren dat het artikel is bekeken"
+
+#: blog/models.py:137 blog/models.py:203 dictionaries/models.py:60
+msgid "Creado el"
+msgstr "Gemaakt op"
+
+#: blog/models.py:138
+msgid "Fecha y hora de creación del articulo"
+msgstr "Datum en tijd waarop het artikel is gemaakt"
+
+#: blog/models.py:142 dictionaries/models.py:61
+msgid "Actualizado el"
+msgstr "Bijgewerkt op"
+
+#: blog/models.py:143
+msgid "Fecha y hora de la última actualización del articulo"
+msgstr "Datum en tijd van de laatste update van het artikel"
+
+#: blog/models.py:148
+msgid "Publicado el"
+msgstr "Gepubliceerd op"
+
+#: blog/models.py:149
+msgid "Fecha y hora de publicación del articulo"
+msgstr "Datum en tijdstip van publicatie van het artikel"
+
+#: blog/models.py:173
+msgid "Artículo"
+msgstr "Artikel"
+
+#: blog/models.py:174
+msgid "Seleccione el artículo al que pertenece el comentario"
+msgstr "Selecteer het artikel waar de opmerking bij hoort"
+
+#: blog/models.py:182 users/models.py:130
+msgid "Usuario"
+msgstr "Gebruiker"
+
+#: blog/models.py:183
+msgid "Seleccione el usuario que realiza el comentario"
+msgstr "Selecteer de gebruiker die de opmerking heeft gemaakt"
+
+#: blog/models.py:192
+msgid "Comentario padre"
+msgstr "Opmerking van vader"
+
+#: blog/models.py:193
+msgid ""
+"Seleccione el comentario al que responde (dejar en blanco si no es una "
+"respuesta)"
+msgstr ""
+"Selecteer de opmerking waarop u antwoordt (laat leeg als dit geen antwoord "
+"is)"
+
+#: blog/models.py:197
+msgid "Contenido del comentario"
+msgstr "Commentaar inhoud"
+
+#: blog/models.py:198
+msgid "Ingrese el contenido del comentario"
+msgstr "Voer commentaarinhoud in"
+
+#: blog/models.py:204
+msgid "Fecha y hora de creación del comentario"
+msgstr "Aanmaakdatum en -tijd van commentaar"
+
+#: blog/models.py:209
+msgid "Activo"
+msgstr "Bezit"
+
+#: blog/models.py:210
+msgid "Indica si el comentario está activo"
+msgstr "Geeft aan of de opmerking actief is"
+
+#: dictionaries/admin.py:34
+msgid "Información Básica"
+msgstr "Basisinformatie"
+
+#: dictionaries/admin.py:37
+msgid "Fuente y Estado"
+msgstr "Bron en staat"
+
+#: dictionaries/admin.py:40 dictionaries/models.py:18
+#: dictionaries/models.py:140 dictionaries/models.py:197
+#: dictionaries/models.py:256
+msgid "Metadatos"
+msgstr "Metagegevens"
+
+#: dictionaries/admin.py:56 dictionaries/admin.py:68
+#: dictionaries/models.py:139 dictionaries/models.py:189
+#: library/texts/models.py:192
+msgid "Texto"
+msgstr "Tekst"
+
+#: dictionaries/models.py:9
+msgid "Raíz"
+msgstr "Wortel"
+
+#: dictionaries/models.py:10
+msgid "Lingüística"
+msgstr "Taalkunde"
+
+#: dictionaries/models.py:11
+msgid "Desconocida"
+msgstr "Onbekend"
+
+#: dictionaries/models.py:15 library/texts/models.py:71
+#: library/texts/models.py:88 users/forms/register.py:10 utilities/models.py:7
+msgid "Nombre"
+msgstr "Naam"
+
+#: dictionaries/models.py:16
+msgid "Versión"
+msgstr "Versie"
+
+#: dictionaries/models.py:17
+msgid "Importado el"
+msgstr "Geïmporteerd op"
+
+#: dictionaries/models.py:21 dictionaries/models.py:54
+msgid "Versión de Fuente"
+msgstr "Lettertypeversie"
+
+#: dictionaries/models.py:22
+msgid "Versiones de Fuente"
+msgstr "Lettertypeversies"
+
+#: dictionaries/models.py:40
+msgid "Hebreo"
+msgstr "Hebreeuws"
+
+#: dictionaries/models.py:41 library/texts/models.py:17
+msgid "Griego"
+msgstr "Grieks"
+
+#: dictionaries/models.py:44
+msgid "Número Strong"
+msgstr "Sterk nummer"
+
+#: dictionaries/models.py:45
+msgid "Número Strong (Entero)"
+msgstr "Strong-nummer (geheel getal)"
+
+#: dictionaries/models.py:46 library/texts/models.py:65
+#: library/texts/models.py:120 library/texts/models.py:158
+#: library/texts/models.py:191 templates/partials/_sidebar.html:88
+#: utilities/models.py:11
+msgid "Idioma"
+msgstr "Taal"
+
+#: dictionaries/models.py:47
+msgid "Lema"
+msgstr "Motto"
+
+#: dictionaries/models.py:48
+msgid "Transliteración"
+msgstr "Transliteratie"
+
+#: dictionaries/models.py:49
+msgid "Pronunciación"
+msgstr "Uitspraak"
+
+#: dictionaries/models.py:56
+msgid "Está Activo"
+msgstr "is actief"
+
+#: dictionaries/models.py:57
+msgid "Válido Desde"
+msgstr "Geldig vanaf"
+
+#: dictionaries/models.py:58
+msgid "Válido Hasta"
+msgstr "Geldig tot"
+
+#: dictionaries/models.py:59
+msgid "Datos Adicionales"
+msgstr "Aanvullende gegevens"
+
+#: dictionaries/models.py:64
+msgid "Entrada Strong"
+msgstr "Sterke intrede"
+
+#: dictionaries/models.py:65
+msgid "Entradas Strong"
+msgstr "Sterke kaartjes"
+
+#: dictionaries/models.py:111
+msgid "El número Strong debe contener al menos un dígito."
+msgstr "Het Strong-nummer moet minimaal één cijfer bevatten."
+
+#: dictionaries/models.py:123
+msgid "Ya existe una entrada activa con este número Strong e idioma."
+msgstr "Er is al een actieve inschrijving met dit Strong-nummer en deze taal."
+
+#: dictionaries/models.py:136 dictionaries/models.py:179
+msgid "Entrada"
+msgstr "Ingang"
+
+#: dictionaries/models.py:138
+msgid "Fuente"
+msgstr "Fontein"
+
+#: dictionaries/models.py:143
+msgid "Definición"
+msgstr "Definitie"
+
+#: dictionaries/models.py:144
+msgid "Definiciones"
+msgstr "Definities"
+
+#: dictionaries/models.py:187
+msgid "Entrada Relacionada"
+msgstr "Gerelateerde vermelding"
+
+#: dictionaries/models.py:195
+msgid "Tipo"
+msgstr "Jongen"
+
+#: dictionaries/models.py:200
+msgid "Derivación"
+msgstr "Afleiding"
+
+#: dictionaries/models.py:201
+msgid "Derivaciones"
+msgstr "Afleidingen"
+
+#: dictionaries/models.py:228
+msgid "Una derivación debe tener un texto no vacío o una entrada relacionada."
+msgstr ""
+"Een afleiding moet niet-lege tekst of een gerelateerde vermelding bevatten."
+
+#: dictionaries/models.py:246
+msgid "Entrada Origen"
+msgstr "Oorsprongsinvoer"
+
+#: dictionaries/models.py:252
+msgid "Entrada Destino"
+msgstr "Bestemming invoeren"
+
+#: dictionaries/models.py:254
+msgid "Tipo de Relación"
+msgstr "Relatietype"
+
+#: dictionaries/models.py:255
+msgid "Es Simétrica"
+msgstr "Het is symmetrisch"
+
+#: dictionaries/models.py:259
+msgid "Relación Léxica"
+msgstr "Lexicale relatie"
+
+#: dictionaries/models.py:260
+msgid "Relaciones Léxicas"
+msgstr "Lexicale relaties"
+
+#: dictionaries/models.py:281
+msgid "El tipo de relación no debe estar vacío ni contener solo espacios."
+msgstr "Het relatietype mag niet leeg zijn of alleen spaties bevatten."
+
+#: library/texts/models.py:10
+msgid "Hebreo bíblico"
+msgstr "Bijbels Hebreeuws"
+
+#: library/texts/models.py:11
+msgid "Forma original en hebreo antiguo"
+msgstr "Oorspronkelijke vorm in het oud-Hebreeuws"
+
+#: library/texts/models.py:18
+msgid "Forma en griego koiné o Septuaginta"
+msgstr "Vorm in Koine-Grieks of Septuaginta"
+
+#: library/texts/models.py:24
+msgid "Arameo"
+msgstr "Aramees"
+
+#: library/texts/models.py:25
+msgid "Arameo bíblico (también llamado arameo imperial tardío)"
+msgstr "Bijbels Aramees (ook wel Late Imperial Aramees genoemd)"
+
+#: library/texts/models.py:31
+msgid "Fenicio"
+msgstr "Fenicisch"
+
+#: library/texts/models.py:32
+msgid "Forma comparativa semítica reconstruida (si existe)"
+msgstr "Gereconstrueerd Semitisch vergelijkend formulier (indien aanwezig)"
+
+#: library/texts/models.py:36 library/texts/models.py:89
+#: library/texts/models.py:122
+msgid "Descripción"
+msgstr "Beschrijving"
+
+#: library/texts/models.py:37
+msgid ""
+"Describa quién fue este personaje en las Escrituras (no incluya el nombre)"
+msgstr ""
+"Beschrijf wie dit personage in de Schriften was (vermeld de naam niet)"
+
+#: library/texts/models.py:41
+msgid "Significado"
+msgstr "Betekenis"
+
+#: library/texts/models.py:42
+msgid "Significado del nombre en español (no incluya el nombre)"
+msgstr "Betekenis van de naam in het Spaans (neem de naam niet op)"
+
+#: library/texts/models.py:45 library/texts/models.py:58
+msgid "Personaje"
+msgstr "Karakter"
+
+#: library/texts/models.py:46
+msgid "Personajes"
+msgstr "Karakters"
+
+#: library/texts/models.py:59
+msgid "Personaje al que pertenece la traducción"
+msgstr "Karakter aan wie de vertaling toebehoort"
+
+#: library/texts/models.py:66
+msgid "Idioma de la traducción"
+msgstr "Vertaaltaal"
+
+#: library/texts/models.py:72
+msgid "Nombre del personaje en este idioma"
+msgstr "Karakternaam in deze taal"
+
+#: library/texts/models.py:76
+msgid "Traducción de personaje"
+msgstr "Karaktervertaling"
+
+#: library/texts/models.py:77
+msgid "Traducciones de personajes"
+msgstr "Karaktervertalingen"
+
+#: library/texts/models.py:92 library/texts/models.py:103
+msgid "Catálogo"
+msgstr "Catalogus"
+
+#: library/texts/models.py:93
+msgid "Catálogos"
+msgstr "Catalogi"
+
+#: library/texts/models.py:101
+msgid "Título en Español"
+msgstr "Titel in het Spaans"
+
+#: library/texts/models.py:104
+msgid "Orden"
+msgstr "Volgorde"
+
+#: library/texts/models.py:108 library/texts/models.py:118
+#: library/texts/models.py:140
+msgid "Libro"
+msgstr "Boek"
+
+#: library/texts/models.py:109
+msgid "Libros"
+msgstr "Boeken"
+
+#: library/texts/models.py:121 library/texts/models.py:159
+msgid "Título"
+msgstr "Kwalificatie"
+
+#: library/texts/models.py:123 library/texts/models.py:145
+#: templates/library/book_detail.html:48
+msgid "Capítulos"
+msgstr "Hoofdstukken"
+
+#: library/texts/models.py:125
+msgid "Traducción del libro"
+msgstr "Boek vertaling"
+
+#: library/texts/models.py:126
+msgid "Traducciones de los libros"
+msgstr "Boekvertalingen"
+
+#: library/texts/models.py:141
+msgid "Número"
+msgstr "Nummer"
+
+#: library/texts/models.py:144 library/texts/models.py:156
+#: library/texts/models.py:173 templates/library/chapter_detail.html:23
+#: templates/library/chapter_detail.html:62
+#: templates/library/chapter_detail.html:76 templates/library/search.html:90
+msgid "Capítulo"
+msgstr "Hoofdstuk"
+
+#: library/texts/models.py:162
+msgid "Traducción del capítulo"
+msgstr "Hoofdstuk vertaling"
+
+#: library/texts/models.py:163
+msgid "Traducciones de los capítulos"
+msgstr "Hoofdstukvertalingen"
+
+#: library/texts/models.py:174
+msgid "Versículo"
+msgstr "Vers"
+
+#: library/texts/models.py:177 library/texts/models.py:189
+msgid "Verso"
+msgstr "Vers"
+
+#: library/texts/models.py:178
+msgid "Versos"
+msgstr "Verzen"
+
+#: library/texts/models.py:195
+msgid "Traducción del verso"
+msgstr "vertaling van vers"
+
+#: library/texts/models.py:196
+msgid "Traducciones de los versos"
+msgstr "Vertalingen van de verzen"
+
+#: templates/account/base_login.html:9
+msgid "Autenticación"
+msgstr "Authenticatie"
+
+#: templates/account/base_login.html:39
+msgid "Enviar"
+msgstr "Versturen"
+
+#: templates/account/login.html:18 templates/account/register.html:37
+#: users/forms/login.py:6
+msgid "Correo Electrónico"
+msgstr "E-mail"
+
+#: templates/account/login.html:22 templates/account/register.html:41
+msgid "tu.correo@proveedor.com"
+msgstr "uw.mail@provider.com"
+
+#: templates/account/login.html:29 templates/account/profile.html:85
+#: templates/account/register.html:49 users/forms/change_email.py:20
+#: users/forms/change_email.py:22 users/forms/delete_account.py:25
+#: users/forms/login.py:7 users/forms/register.py:12
+msgid "Contraseña"
+msgstr "Wachtwoord"
+
+#: templates/account/login.html:41 users/forms/login.py:8
+msgid "Recuérdame"
+msgstr "onthoud mij"
+
+#: templates/account/login.html:54
+msgid "Cancelar"
+msgstr "Annuleren"
+
+#: templates/account/login.html:58
+msgid "Iniciar Sesión"
+msgstr "Login"
+
+#: templates/account/login.html:70
+msgid "¿Olvidaste tu contraseña?"
+msgstr "Wachtwoord vergeten?"
+
+#: templates/account/login.html:74
+msgid "¿No tienes cuenta?"
+msgstr "Heeft u geen account?"
+
+#: templates/account/login.html:77 templates/account/register.html:80
+msgid "Crear cuenta"
+msgstr "Account aanmaken"
+
+#: templates/account/profile.html:5
+msgid "Perfil de Usuario"
+msgstr "Gebruikersprofiel"
+
+#: templates/account/profile.html:24
+msgid "Tu perfil"
+msgstr "Jouw profiel"
+
+#: templates/account/profile.html:25
+msgid "Privacidad"
+msgstr "Privacy"
+
+#: templates/account/profile.html:34
+msgid " Cambiar foto de perfil"
+msgstr "Profielfoto wijzigen"
+
+#: templates/account/profile.html:40
+msgid "Información de perfil"
+msgstr "Profielinformatie"
+
+#: templates/account/profile.html:43
+msgid "Nombre de usuario"
+msgstr "Gebruikersnaam"
+
+#: templates/account/profile.html:49
+msgid " Cambiar nombre de usuario"
+msgstr "Gebruikersnaam wijzigen"
+
+#: templates/account/profile.html:52 templates/account/profile.html:65
+#: templates/account/profile.html:79 templates/account/profile.html:92
+msgid "Editar"
+msgstr "Bewerking"
+
+#: templates/account/profile.html:57 users/forms/change_bio.py:17
+#: users/models.py:119
+msgid "Biografía"
+msgstr "Biografie"
+
+#: templates/account/profile.html:62
+msgid " Cambiar biografía"
+msgstr "Biografie wijzigen"
+
+#: templates/account/profile.html:71 users/forms/register.py:9
+msgid "Correo electrónico"
+msgstr "E-mail"
+
+#: templates/account/profile.html:76
+msgid " Cambiar correo electrónico"
+msgstr "Wijzig e-mailadres"
+
+#: templates/account/profile.html:90
+msgid " Cambiar contraseña"
+msgstr "Wachtwoord wijzigen"
+
+#: templates/account/profile.html:102
+msgid "Zona peligrosa"
+msgstr "Gevaarlijk gebied"
+
+#: templates/account/profile.html:107 templates/account/profile.html:112
+msgid "Cerrar sesión"
+msgstr "Meld u af"
+
+#: templates/account/profile.html:118
+msgid "Desactivar cuenta"
+msgstr "Account deactiveren"
+
+#: templates/account/profile.html:122
+msgid " Desactivar cuenta"
+msgstr "Account deactiveren"
+
+#: templates/account/profile.html:124
+msgid "Desactivar"
+msgstr "Deactiveren"
+
+#: templates/account/profile.html:130
+msgid "Eliminar cuenta"
+msgstr "Account verwijderen"
+
+#: templates/account/profile.html:134
+msgid " Eliminar cuenta"
+msgstr "Account verwijderen"
+
+#: templates/account/profile.html:136
+msgid "Eliminar"
+msgstr "Elimineren"
+
+#: templates/account/register.html:4
+msgid "Registro de Cuenta"
+msgstr "Accountregistratie"
+
+#: templates/account/register.html:14 users/forms/change_name.py:14
+#: users/forms/change_name.py:16 users/models.py:49
+msgid "Primer nombre"
+msgstr "Voornaam"
+
+#: templates/account/register.html:18
+msgid "Tu primer nombre"
+msgstr "je voornaam"
+
+#: templates/account/register.html:25 users/forms/register.py:11
+msgid "Apellido"
+msgstr "Achternaam"
+
+#: templates/account/register.html:29
+msgid "Tu apellido"
+msgstr "Je achternaam"
+
+#: templates/account/register.html:59 users/forms/register.py:13
+msgid "Confirmar contraseña"
+msgstr "Bevestig wachtwoord"
+
+#: templates/account/register.html:88
+msgid "¿Ya tienes cuenta?"
+msgstr "Heeft u al een account?"
+
+#: templates/account/register.html:92
+msgid "Iniciar sesión"
+msgstr "Login"
+
+#: templates/base/base.html:27
+msgid "Toggle sidebar"
+msgstr "Zijbalk schakelen"
+
+#: templates/blog/article_list.html:12
+msgid "Explorar Artículos"
+msgstr "Blader door artikelen"
+
+#: templates/blog/article_list.html:16
+msgid "Inicio"
+msgstr "Begin"
+
+#: templates/blog/article_list.html:24
+#: templates/partials/library/_library_navbar.html:30
+msgid "Buscar"
+msgstr "Zoek naar"
+
+#: templates/blog/article_list.html:29
+msgid "Buscar artículos..."
+msgstr "Artikelen zoeken..."
+
+#: templates/blog/article_list.html:46
+msgid "Categorías"
+msgstr "Categorieën"
+
+#: templates/blog/article_list.html:52
+msgid "Todas"
+msgstr "Alle"
+
+#: templates/blog/article_list.html:65
+msgid "Sin categorías."
+msgstr "Geen categorieën."
+
+#: templates/blog/article_list.html:91
+msgid "Filtrando por:"
+msgstr "Filteren op:"
+
+#: templates/blog/article_list.html:173
+#: templates/partials/blog/_article_cards.html:49
+#: templates/partials/blog/_hero_article.html:63
+msgid "Leer"
+msgstr "Lezen"
+
+#: templates/blog/article_list.html:181
+msgid "No se encontraron artículos."
+msgstr "Geen artikelen gevonden."
+
+#: templates/count/index.html:13
+msgid "Conteo"
+msgstr "Graaf"
+
+#: templates/count/index.html:20
+msgid "vs. Gregoriano"
+msgstr "versus Gregoriaans"
+
+#: templates/count/index.html:25
+msgid "Descargar PDF"
+msgstr "PDF downloaden"
+
+#: templates/count/index.html:41
+msgid "No hay calendario disponible"
+msgstr "Geen kalender beschikbaar"
+
+#: templates/count/index.html:44
+msgid "El calendario aún no ha sido generado para este año"
+msgstr "De kalender voor dit jaar is nog niet gegenereerd"
+
+#: templates/library/book_detail.html:4 templates/library/index.html:5
+#: templates/partials/_sidebar.html:25
+msgid "Biblioteca"
+msgstr "Bibliotheek"
+
+#: templates/library/book_detail.html:31
+msgid "cap."
+msgstr "kerel."
+
+#: templates/library/chapter_detail.html:31
+msgid "versos"
+msgstr "verzen"
+
+#: templates/library/search.html:3
+msgid "Búsqueda - Biblioteca"
+msgstr "Zoeken - Bibliotheek"
+
+#: templates/library/search.html:18
+msgid "Resultados para"
+msgstr "Resultaten voor"
+
+#: templates/library/search.html:48
+msgid "Sin resultados"
+msgstr "Geen resultaten"
+
+#: templates/library/search.html:50
+msgid "No hay coincidencias para"
+msgstr "Er zijn geen overeenkomsten voor"
+
+#: templates/library/search.html:53
+msgid "Verifica la ortografía o prueba con otra referencia."
+msgstr "Controleer uw spelling of probeer een andere verwijzing."
+
+#: templates/library/search.html:65
+msgid "Consejos de búsqueda"
+msgstr "Zoektips"
+
+#: templates/library/search.html:75
+msgid "Libro completo"
+msgstr "Compleet boek"
+
+#: templates/library/search.html:77 templates/library/search.html:92
+#: templates/library/search.html:107
+msgid "Escribe"
+msgstr "Schrijft"
+
+#: templates/library/search.html:105
+msgid "Versículo específico"
+msgstr "Specifiek vers"
+
+#: templates/partials/_footer.html:7
+msgid "De libre uso"
+msgstr "Gratis te gebruiken"
+
+#: templates/partials/_footer.html:11
+msgid "Códex"
+msgstr "Codex"
+
+#: templates/partials/_footer.html:12
+msgid "Targum"
+msgstr "Targum"
+
+#: templates/partials/_footer.html:13
+msgid "Biblia"
+msgstr "Bijbel"
+
+#: templates/partials/_footer.html:14
+msgid "Blog"
+msgstr "bloggen"
+
+#: templates/partials/_sidebar.html:34
+msgid "Diccionario"
+msgstr "Woordenboek"
+
+#: templates/partials/_sidebar.html:43
+msgid "Estudiar"
+msgstr "Studie"
+
+#: templates/partials/_sidebar.html:52
+#: templates/partials/blog/_hero_article.html:7
+msgid "Blog & Noticias"
+msgstr "Blog & Nieuws"
+
+#: templates/partials/_sidebar.html:61
+msgid "Calendario"
+msgstr "Kalender"
+
+#: templates/partials/_sidebar.html:70
+msgid "Arqueología"
+msgstr "Archeologie"
+
+#: templates/partials/_sidebar.html:79
+msgid "Mi cuenta"
+msgstr "mijn rekening"
+
+#: templates/partials/blog/_article_cards.html:57
+msgid "No hay artículos adicionales para mostrar."
+msgstr "Er zijn geen extra items om weer te geven."
+
+#: templates/partials/blog/_hero_article.html:11
+msgid "Ver todos"
+msgstr "Bekijk alles"
+
+#: templates/partials/blog/_hero_article.html:73
+msgid "No hay artículos publicados"
+msgstr "Er zijn geen artikelen gepubliceerd"
+
+#: templates/partials/blog/_hero_article.html:74
+msgid "Vuelve pronto para descubrir nuevos hallazgos."
+msgstr "Kom snel terug voor nieuwe vondsten."
+
+#: templates/partials/blog/_news_list.html:5
+msgid "Últimas Noticias"
+msgstr "Laatste nieuws"
+
+#: templates/partials/blog/_news_list.html:38
+msgid "No hay noticias recientes."
+msgstr "Er is geen recent nieuws."
+
+#: templates/partials/library/_book_list.html:6
+msgid "Todos"
+msgstr "Alle"
+
+#: templates/partials/library/_library_navbar.html:12
+msgid "Libro, capítulo:verso (Ej: Génesis 1:1)"
+msgstr "Boek, hoofdstuk: vers (Ex: Genesis 1:1)"
+
+#: templates/partials/library/_library_navbar.html:19
+msgid "Todos los catálogos"
+msgstr "Alle catalogi"
+
+#: templates/partials/library/_library_navbar.html:41
+msgid "Lista de Libros"
+msgstr "Boekenlijst"
+
+#: users/admin.py:10
+msgid "Aplicación"
+msgstr "Sollicitatie"
+
+#: users/forms/Change_profile_photo_privacy.py:7
+msgid "Pública"
+msgstr "Openbaar"
+
+#: users/forms/Change_profile_photo_privacy.py:8
+msgid "Privada"
+msgstr "Privé"
+
+#: users/forms/Change_profile_photo_privacy.py:15
+msgid "Privacidad de la foto de perfil"
+msgstr "Privacy van profielfoto"
+
+#: users/forms/change_bio.py:15
+msgid "Escribe tu biografía aquí..."
+msgstr "Schrijf hier uw biografie..."
+
+#: users/forms/change_bio.py:18
+msgid "La biografía debe tener al menos 5 caracteres."
+msgstr "De biografie moet minimaal 5 tekens lang zijn."
+
+#: users/forms/change_email.py:13
+msgid "nuevo@email.com"
+msgstr "nieuw@email.com"
+
+#: users/forms/change_email.py:15
+msgid "Nuevo correo electrónico"
+msgstr "Nieuwe e-mail"
+
+#: users/forms/change_email.py:24
+msgid "Debes confirmar tu contraseña para cambiar tu correo."
+msgstr "U moet uw wachtwoord bevestigen om uw e-mailadres te wijzigen."
+
+#: users/forms/change_email.py:36
+msgid "Este es tu correo actual. Usa uno diferente."
+msgstr "Dit is uw huidige e-mailadres. Gebruik een andere."
+
+#: users/forms/change_email.py:41 users/models.py:43
+msgid "Este correo electrónico ya está registrado."
+msgstr "Deze e-mail is al geregistreerd."
+
+#: users/forms/change_email.py:50
+msgid "La contraseña es obligatoria."
+msgstr "Het wachtwoord is vereist."
+
+#: users/forms/change_email.py:53
+msgid "La contraseña es incorrecta."
+msgstr "Het wachtwoord is onjuist."
+
+#: users/forms/change_name.py:18 users/models.py:52
+msgid "El primer nombre debe tener al menos 2 caracteres."
+msgstr "De voornaam moet minimaal 2 tekens lang zijn."
+
+#: users/forms/change_name.py:21
+msgid "El primer nombre solo debe contener letras, espacios y guiones."
+msgstr "De voornaam mag alleen letters, spaties en koppeltekens bevatten."
+
+#: users/forms/change_name.py:30 users/forms/change_name.py:32
+#: users/models.py:59
+msgid "Primer apellido"
+msgstr "Eerste achternaam"
+
+#: users/forms/change_name.py:34
+msgid "El apellido debe tener al menos 2 caracteres."
+msgstr "De achternaam moet minimaal 2 tekens lang zijn."
+
+#: users/forms/change_name.py:37
+msgid "El apellido solo debe contener letras, espacios y guiones."
+msgstr "De achternaam mag alleen letters, spaties en koppeltekens bevatten."
+
+#: users/forms/change_password.py:13 users/forms/change_password.py:15
+msgid "Contraseña actual"
+msgstr "Huidig ​​wachtwoord"
+
+#: users/forms/change_password.py:21 users/forms/change_password.py:23
+msgid "Nueva contraseña"
+msgstr "Nieuw wachtwoord"
+
+#: users/forms/change_password.py:25
+msgid "Mínimo 8 caracteres, debe incluir mayúscula, minúscula y número."
+msgstr "Minimaal 8 tekens, inclusief hoofdletters, kleine letters en cijfers."
+
+#: users/forms/change_password.py:30
+msgid "Confirma tu nueva contraseña"
+msgstr "Bevestig uw nieuwe wachtwoord"
+
+#: users/forms/change_password.py:32
+msgid "Confirmar nueva contraseña"
+msgstr "Bevestig nieuw wachtwoord"
+
+#: users/forms/change_password.py:44
+msgid "La contraseña actual es incorrecta."
+msgstr "Het huidige wachtwoord is onjuist."
+
+#: users/forms/change_password.py:53
+msgid "La nueva contraseña es igual a la actual."
+msgstr "Het nieuwe wachtwoord is hetzelfde als het huidige."
+
+#: users/forms/change_password.py:60
+msgid "La contraseña no cumple los requisitos de seguridad."
+msgstr "Het wachtwoord voldoet niet aan de beveiligingseisen."
+
+#: users/forms/change_password.py:70
+msgid "Debes confirmar la nueva contraseña."
+msgstr "U moet het nieuwe wachtwoord bevestigen."
+
+#: users/forms/change_password.py:73
+msgid "Las contraseñas no coinciden."
+msgstr "Wachtwoorden komen niet overeen."
+
+#: users/forms/change_profile_photo.py:15
+msgid "Foto de perfil"
+msgstr "profiel foto"
+
+#: users/forms/deactivate_account.py:10
+msgid "Escribe DESACTIVAR para confirmar"
+msgstr "Typ DEACTIVEREN om te bevestigen"
+
+#: users/forms/deactivate_account.py:12 users/forms/delete_account.py:12
+msgid "Confirmación"
+msgstr "Bevestiging"
+
+#: users/forms/deactivate_account.py:13
+msgid ""
+"Tu cuenta será desactivada pero podrás reactivarla después. Escribe "
+"\"DESACTIVAR\" para confirmar."
+msgstr ""
+"Uw account wordt gedeactiveerd, maar u kunt het later opnieuw activeren. Typ"
+" \"DEACTIVEREN\" om te bevestigen."
+
+#: users/forms/deactivate_account.py:16
+msgid "Debes escribir exactamente \"DESACTIVAR\" para confirmar."
+msgstr "U moet precies \"DEACTIVEREN\" typen om te bevestigen."
+
+#: users/forms/delete_account.py:10
+msgid "Escribe ELIMINAR CUENTA para confirmar"
+msgstr "Typ ACCOUNT VERWIJDEREN om te bevestigen"
+
+#: users/forms/delete_account.py:13
+msgid "Esta acción es irreversible. Escribe \"ELIMINAR CUENTA\" para confirmar."
+msgstr ""
+"Deze actie is onomkeerbaar. Typ 'ACCOUNT VERWIJDEREN' om te bevestigen."
+
+#: users/forms/delete_account.py:16
+msgid "Debes escribir exactamente \"ELIMINAR CUENTA\" para confirmar."
+msgstr "Ter bevestiging moet u precies 'ACCOUNT VERWIJDEREN' typen."
+
+#: users/forms/delete_account.py:23
+msgid "Ingresa tu contraseña para confirmar"
+msgstr "Voer uw wachtwoord in om te bevestigen"
+
+#: users/forms/delete_account.py:39
+msgid "Contraseña incorrecta."
+msgstr "Onjuist wachtwoord."
+
+#: users/forms/login.py:27
+msgid "Credenciales inválidas"
+msgstr "Ongeldige inloggegevens"
+
+#: users/forms/register.py:18
+msgid "Este correo ya está registrado"
+msgstr "Deze e-mail is al geregistreerd"
+
+#: users/forms/register.py:24
+msgid "El nombre debe tener al menos 2 caracteres"
+msgstr "De naam moet minimaal 2 tekens lang zijn"
+
+#: users/forms/register.py:30
+msgid "El apellido debe tener al menos 2 caracteres"
+msgstr "Achternaam moet minimaal 2 tekens bevatten"
+
+#: users/forms/register.py:38
+msgid "Las contraseñas no coinciden"
+msgstr "Wachtwoorden komen niet overeen"
+
+#: users/models.py:15
+msgid "El usuario debe tener un correo electrónico."
+msgstr "De gebruiker moet een e-mailadres hebben."
+
+#: users/models.py:29
+msgid "El superusuario debe tener is_staff=True."
+msgstr "De superuser moet is_staff=True hebben."
+
+#: users/models.py:31
+msgid "El superusuario debe tener is_superuser=True."
+msgstr "De superuser moet is_superuser=True hebben."
+
+#: users/models.py:37
+msgid "ID"
+msgstr "Identiteitskaart"
+
+#: users/models.py:37
+msgid "ID del usuario"
+msgstr "Gebruikers-ID"
+
+#: users/models.py:50
+msgid "Primer nombre del usuario."
+msgstr "Voornaam van de gebruiker."
+
+#: users/models.py:60
+msgid "Primer apellido del usuario."
+msgstr "Voornaam van de gebruiker."
+
+#: users/models.py:62
+msgid "El primer apellido debe tener al menos 2 caracteres."
+msgstr "De eerste achternaam moet minimaal 2 tekens lang zijn."
+
+#: users/models.py:73
+msgid ""
+"El número de teléfono debe ser en el formato: '+999999999'. Hasta 15 dígitos"
+" permitidos."
+msgstr ""
+"Het telefoonnummer moet het formaat hebben: '+999999999'. Maximaal 15 "
+"cijfers toegestaan."
+
+#: users/models.py:76
+msgid "Número de teléfono en formato internacional."
+msgstr "Telefoonnummer in internationaal formaat."
+
+#: users/models.py:83
+msgid "Imagen de perfil"
+msgstr "profiel foto"
+
+#: users/models.py:84
+msgid "Imagen de perfil del usuario."
+msgstr "Gebruikersprofielafbeelding."
+
+#: users/models.py:89
+msgid "¿Imagen de perfil pública?"
+msgstr "Openbare profielfoto?"
+
+#: users/models.py:90
+msgid "Determina si la imagen de perfil es visible para otros usuarios."
+msgstr "Bepaalt of de profielafbeelding zichtbaar is voor andere gebruikers."
+
+#: users/models.py:93
+msgid "¿Cuenta verificada?"
+msgstr "Geverifieerd account?"
+
+#: users/models.py:95
+msgid "¿Activo?"
+msgstr "Bezit?"
+
+#: users/models.py:96
+msgid "¿Es staff?"
+msgstr "Is het personeel?"
+
+#: users/models.py:100
+msgid "groups"
+msgstr "groepen"
+
+#: users/models.py:102
+msgid "The groups this user belongs to."
+msgstr "De groepen waartoe deze gebruiker behoort."
+
+#: users/models.py:109
+msgid "user permissions"
+msgstr "gebruikersrechten"
+
+#: users/models.py:111
+msgid "Specific permissions for this user."
+msgstr "Specifieke machtigingen voor deze gebruiker."
+
+#: users/models.py:120
+msgid "Una breve descripción sobre el usuario."
+msgstr "Een korte beschrijving over de gebruiker."
+
+#: users/models.py:131
+msgid "Usuarios"
+msgstr "Gebruikers"
+
+#: users/models.py:153
+msgid "Usuario pendiente"
+msgstr "Gebruiker in behandeling"
+
+#: users/models.py:154
+msgid "Usuarios pendientes"
+msgstr "Gebruikers in behandeling"
+
+#: users/models.py:202
+msgid "Código de cambio de correo electrónico"
+msgstr "Wijzigingscode per e-mail"
+
+#: users/models.py:203
+msgid "Códigos de cambio de correo electrónico"
+msgstr "E-mailwijzigingscodes"
+
+#: users/tasks.py:129
+msgid "Confirm your new email address"
+msgstr "Bevestig uw nieuwe e-mailadres"
+
+#: users/views.py:112 users/views.py:118 users/views.py:126 users/views.py:133
+#: users/views.py:150
+msgid "The link is not valid or has already been used."
+msgstr "De link is niet geldig of is al gebruikt."
+
+#: utilities/models.py:6 utilities/models.py:9
+msgid "Código"
+msgstr "Code"
+
+#: utilities/models.py:8
+msgid "RTL"
+msgstr "RTL"
+
+#: utilities/models.py:12
+msgid "Idiomas"
+msgstr "Talen"
+
+#: utilities/validators.py:40
+msgid "Archivo no válido."
+msgstr "Ongeldig bestand."
+
+#: utilities/validators.py:44
+#, python-format
+msgid "%(name)s: Tipo de archivo no permitido."
+msgstr "%(name)s: Bestandstype niet toegestaan."
+
+#: utilities/validators.py:49
+#, python-format
+msgid "%(name)s: El archivo no tiene extensión."
+msgstr "%(name)s: Het bestand heeft geen extensie."
+
+#: utilities/validators.py:56
+#, python-format
+msgid "%(name)s: Extensión no permitida (%(exts)s)."
+msgstr "%(name)s: Verlenging niet toegestaan ​​(%(exts)s)."
+
+#: utilities/validators.py:64
+#, python-format
+msgid "%(name)s: Excede el tamaño máximo permitido (%(max)s MB)."
+msgstr "%(name)s: Overschrijdt de maximaal toegestane grootte (%(max)s MB)."
+
+#: utilities/validators.py:82
+#, python-format
+msgid "%(name)s: Formato no permitido (%(fmt)s)."
+msgstr "%(name)s: Formaat niet toegestaan ​​(%(fmt)s)."
+
+#: utilities/validators.py:91
+#, python-format
+msgid "%(name)s: La extensión no coincide con el formato real (%(fmt)s)."
+msgstr ""
+"%(name)s: De extensie komt niet overeen met het daadwerkelijke formaat "
+"(%(fmt)s)."
+
+#: utilities/validators.py:99
+#, python-format
+msgid "%(name)s: Dimensiones demasiado grandes (%(w)sx%(h)s)."
+msgstr "%(name)s: afmetingen te groot (%(w)sx%(h)s)."
+
+#: utilities/validators.py:111
+#, python-format
+msgid "%(name)s: Archivo inválido o corrupto."
+msgstr "%(name)s: ongeldig of beschadigd bestand."

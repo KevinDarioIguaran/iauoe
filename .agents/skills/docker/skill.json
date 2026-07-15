@@ -1,0 +1,4 @@
+{
+  "name": "Docker Expert",
+  "description": "Builds lightweight, reproducible, and production-ready containers with optimized images, secure configurations, efficient multi-stage builds, and predictable deployments. Creates maintainable containerized environments that simplify development and operations."
+}

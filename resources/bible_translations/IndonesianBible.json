@@ -1,0 +1,338 @@
+{
+  "language": "Indonesian",
+  "code": "id",
+  "rtl": false,
+  "country_code": "id",
+  "book-details": [
+    {
+      "id": 1,
+      "title": "Asal",
+      "description": "Menceritakan asal usul alam semesta dan umat manusia, termasuk penciptaan, kejatuhan, air bah, dan tercerai-berainya bangsa-bangsa. Berlanjut dengan kisah para leluhur, Abraham, Ishak, Yakub, dan Yusuf, menunjukkan awal mula perjanjian ilahi dan berdirinya bangsa Israel di Mesir."
+    },
+    {
+      "id": 2,
+      "title": "Keluaran",
+      "description": "Menceritakan penindasan Israel di Mesir, pemanggilan Musa, wabah penyakit, eksodus, dan penyeberangan Laut Merah. Menjelaskan perjanjian di Sinai, pemberian Hukum, dan pembangunan tabernakel sebagai simbol kehadiran Tuhan di tengah umat-Nya."
+    },
+    {
+      "id": 3,
+      "title": "Imamat",
+      "description": "Mengembangkan sistem keagamaan Israel: pengorbanan, imamat Lewi, hukum kemurnian, dan kode kekudusan. Menetapkan bagaimana umat harus mendekati Tuhan dan hidup dikhususkan untuk Dia."
+    },
+    {
+      "id": 4,
+      "title": "Angka",
+      "description": "Mencatat sensus penduduk, organisasi suku, dan perjalanan empat puluh tahun melintasi hutan belantara. Menceritakan pemberontakan, hukuman, dan kesetiaan Tuhan meski membangkang."
+    },
+    {
+      "id": 5,
+      "title": "Ulangan",
+      "description": "Pidato terakhir Musa sebelum masuk ke Kanaan. Meringkas Hukum, menegaskan kembali perjanjian, dan menyerukan ketaatan, peringatan akan berkat dan kutukan."
+    },
+    {
+      "id": 6,
+      "title": "Yosua",
+      "description": "Menggambarkan penaklukan militer Kanaan di bawah pemerintahan Yosua, pemenuhan janji yang dibuat kepada para leluhur, dan pembagian wilayah di antara suku-suku."
+    },
+    {
+      "id": 7,
+      "title": "Hakim",
+      "description": "Menyajikan periode anarki spiritual dan politik di mana Israel berulang kali jatuh ke dalam penyembahan berhala. Tuhan membangkitkan hakim-hakim sebagai penyelamat dalam siklus dosa, penindasan, dan pemulihan yang berulang."
+    },
+    {
+      "id": 8,
+      "title": "Rut",
+      "description": "Berlatar masa Hakim-Hakim, film ini menceritakan kisah seorang wanita Moab yang, melalui kesetiaannya, diintegrasikan ke dalam umat Tuhan dan menjadi nenek moyang Raja Daud."
+    },
+    {
+      "id": 9,
+      "title": "1 Samuel",
+      "description": "Menandai transisi Israel ke monarki. Mengisahkan pelayanan Samuel, pemerintahan Saul, dan kebangkitan Daud sebagai tokoh sentral pilihan Tuhan."
+    },
+    {
+      "id": 10,
+      "title": "2 Samuel",
+      "description": "Menggambarkan pemerintahan Daud atas Israel yang bersatu, penaklukannya, penetapan Yerusalem sebagai ibu kota, dan kegagalan pribadinya yang membawa konsekuensi bagi keluarga dan nasional."
+    },
+    {
+      "id": 11,
+      "title": "1 Raja",
+      "description": "Menceritakan masa pemerintahan Salomo, pembangunan Bait Suci, dan kebijaksanaannya. Setelah kematiannya, kerajaan itu terpecah menjadi Israel (utara) dan Yehuda (selatan)."
+    },
+    {
+      "id": 12,
+      "title": "2 Raja",
+      "description": "Mengikuti sejarah kedua kerajaan, menyoroti penyembahan berhala dan kemerosotan spiritual yang menyebabkan jatuhnya Israel (722 SM) dan Yehuda (586 SM), yang berpuncak pada pengasingan."
+    },
+    {
+      "id": 13,
+      "title": "1 Tawarikh",
+      "description": "Tinjauan teologis tentang sejarah dari Adam hingga Daud, dengan penekanan pada silsilah, bait suci, dan ibadah."
+    },
+    {
+      "id": 14,
+      "title": "2 Tawarikh",
+      "description": "Menceritakan sejarah Yehuda dari Salomo hingga pengasingan, dengan fokus pada kesetiaan pada bait suci dan reformasi agama."
+    },
+    {
+      "id": 15,
+      "title": "Ezra",
+      "description": "Menjelaskan kembalinya dari pengasingan di Babilonia berdasarkan keputusan Persia, pembangunan kembali kuil, dan pemulihan ibadah."
+    },
+    {
+      "id": 16,
+      "title": "Nehemia",
+      "description": "Menceritakan pembangunan kembali tembok Yerusalem dan reformasi sosial dan spiritual untuk memulihkan identitas nasional."
+    },
+    {
+      "id": 17,
+      "title": "Ester",
+      "description": "Bertempat di Kekaisaran Persia, ini menunjukkan bagaimana orang-orang Yahudi dilestarikan dari pemusnahan melalui intervensi Ester."
+    },
+    {
+      "id": 18,
+      "title": "Pekerjaan",
+      "description": "Mengeksplorasi penderitaan orang benar, mempertanyakan hubungan antara rasa sakit, keadilan, dan kedaulatan Tuhan melalui dialog puitis."
+    },
+    {
+      "id": 19,
+      "title": "Mazmur",
+      "description": "Kumpulan 150 mazmur yang meliputi pujian, ratapan, permohonan, dan ucapan syukur, yang mencerminkan kehidupan spiritual Israel."
+    },
+    {
+      "id": 20,
+      "title": "Amsal",
+      "description": "Hikmat praktis sebagian besar berasal dari Salomo, yang mengajarkan bagaimana hidup dengan bijaksana, adil, dan takut akan Tuhan."
+    },
+    {
+      "id": 21,
+      "title": "Pengkhotbah",
+      "description": "Sebuah refleksi eksistensial atas kesia-siaan hidup tanpa Tuhan dan pencarian tujuan sejati."
+    },
+    {
+      "id": 22,
+      "title": "Nyanyian Sulaiman",
+      "description": "Puisi liris merayakan cinta, gairah, dan keintiman manusia dalam komitmen."
+    },
+    {
+      "id": 23,
+      "title": "Yesaya",
+      "description": "Nubuatan pada periode Asiria menggabungkan peringatan akan penghakiman dengan janji pemulihan dan kedatangan Mesias."
+    },
+    {
+      "id": 24,
+      "title": "Yeremia",
+      "description": "Pelayanan kenabian pada hari-hari terakhir Yehuda, mengumumkan jatuhnya Yerusalem dan pembuangannya, serta janji perjanjian baru."
+    },
+    {
+      "id": 25,
+      "title": "Ratapan",
+      "description": "Lima puisi meratapi kehancuran Yerusalem setelah invasi Babilonia."
+    },
+    {
+      "id": 26,
+      "title": "Yehezkiel",
+      "description": "Nubuat dan penglihatan simbolis yang diberikan di pengasingan, termasuk penghakiman, pemulihan, dan bait suci di masa depan."
+    },
+    {
+      "id": 27,
+      "title": "Daniel",
+      "description": "Kisah kesetiaan di Babel dan visi apokaliptik tentang kerajaan dan akhir zaman."
+    },
+    {
+      "id": 28,
+      "title": "Hosea",
+      "description": "Menggunakan pernikahan nabi sebagai simbol ketidaksetiaan Israel dan keteguhan kasih Tuhan."
+    },
+    {
+      "id": 29,
+      "title": "Joel",
+      "description": "Menggambarkan wabah belalang sebagai gambaran penghakiman dan seruan untuk bertobat."
+    },
+    {
+      "id": 30,
+      "title": "Amos",
+      "description": "Seorang nabi dari kerajaan utara yang mengecam ketidakadilan sosial dan religiusitas palsu."
+    },
+    {
+      "id": 31,
+      "title": "Obaja",
+      "description": "Sebuah nubuatan melawan Edom karena kekerasan dan kesombongannya."
+    },
+    {
+      "id": 32,
+      "title": "Yunus",
+      "description": "Menceritakan misi nabi ke Niniwe dan belas kasihan Tuhan terhadap bangsa bukan Yahudi."
+    },
+    {
+      "id": 33,
+      "title": "Mikha",
+      "description": "Mencela korupsi sosial dan mengumumkan restorasi di masa depan dan Mesias."
+    },
+    {
+      "id": 34,
+      "title": "Nahum",
+      "description": "Mengumumkan kejatuhan Niniwe yang pasti sebagai tindakan keadilan ilahi."
+    },
+    {
+      "id": 35,
+      "title": "Habakuk",
+      "description": "Dialog dengan Tuhan tentang masalah kejahatan, menyimpulkan bahwa iman adalah jawabannya."
+    },
+    {
+      "id": 36,
+      "title": "Zefanya",
+      "description": "Memperingatkan tentang hari Tuhan dan menawarkan harapan untuk pemulihan."
+    },
+    {
+      "id": 37,
+      "title": "Hagai",
+      "description": "Mendesak orang-orang untuk membangun kembali kuil setelah pengasingan."
+    },
+    {
+      "id": 38,
+      "title": "Zakharia",
+      "description": "Visi simbolis dan janji-janji mesianis pada periode pasca-pembuangan."
+    },
+    {
+      "id": 39,
+      "title": "Maleakhi",
+      "description": "Nabi PL yang terakhir, mengecam kerusakan rohani dan mengumumkan kedatangan utusan pendahulu."
+    },
+    {
+      "id": 40,
+      "title": "Matius",
+      "description": "Sebuah Injil yang ditujukan kepada orang-orang Yahudi yang menampilkan Yesus sebagai penggenapan nubuatan mesianis."
+    },
+    {
+      "id": 41,
+      "title": "Tanda",
+      "description": "Injil singkat yang menekankan tindakan, mukjizat, dan otoritas Yesus."
+    },
+    {
+      "id": 42,
+      "title": "Lukas",
+      "description": "Sebuah kisah teratur yang menyoroti belas kasih Yesus dan misi universal-Nya."
+    },
+    {
+      "id": 43,
+      "title": "Yohanes",
+      "description": "Injil teologis yang menghadirkan Yesus sebagai Sabda yang berinkarnasi dan sumber kehidupan kekal."
+    },
+    {
+      "id": 44,
+      "title": "Kisah Para Rasul",
+      "description": "Sejarah gereja mula-mula, pekerjaan Roh Kudus, dan penyebaran Injil dari Yerusalem ke Roma."
+    },
+    {
+      "id": 45,
+      "title": "Roma",
+      "description": "Sebuah risalah teologis tentang dosa, kasih karunia, dan pembenaran oleh iman."
+    },
+    {
+      "id": 46,
+      "title": "1 Korintus",
+      "description": "Mengatasi perpecahan, masalah moral, dan masalah doktrinal dalam gereja di Korintus."
+    },
+    {
+      "id": 47,
+      "title": "2 Korintus",
+      "description": "Pembelaan terhadap pelayanan kerasulan dan seruan rekonsiliasi."
+    },
+    {
+      "id": 48,
+      "title": "Galatia",
+      "description": "Menekankan kebebasan dalam Kristus dibandingkan legalisme."
+    },
+    {
+      "id": 49,
+      "title": "Efesus",
+      "description": "Menggambarkan gereja sebagai tubuh Kristus dan kesatuan umat beriman."
+    },
+    {
+      "id": 50,
+      "title": "Filipi",
+      "description": "Surat kegembiraan yang ditulis di penjara, mendorong ketekunan."
+    },
+    {
+      "id": 51,
+      "title": "Kolose",
+      "description": "Meninggikan supremasi Kristus atas segala sesuatu."
+    },
+    {
+      "id": 52,
+      "title": "1 Tesalonika",
+      "description": "Mengajarkan tentang pengharapan akan kedatangan Kristus yang kedua kali."
+    },
+    {
+      "id": 53,
+      "title": "2 Tesalonika",
+      "description": "Mengklarifikasi kesalahpahaman tentang akhir zaman."
+    },
+    {
+      "id": 54,
+      "title": "1 Timotius",
+      "description": "Petunjuk untuk organisasi gereja."
+    },
+    {
+      "id": 55,
+      "title": "2 Timotius",
+      "description": "Pesan terakhir Paulus, menyerukan kesetiaan."
+    },
+    {
+      "id": 56,
+      "title": "Titus",
+      "description": "Nasihat untuk membangun kepemimpinan yang sehat."
+    },
+    {
+      "id": 57,
+      "title": "Filemon",
+      "description": "Surat pribadi tentang pengampunan dan rekonsiliasi."
+    },
+    {
+      "id": 58,
+      "title": "Ibrani",
+      "description": "Menghadirkan Kristus sebagai penggenapan Perjanjian Lama."
+    },
+    {
+      "id": 59,
+      "title": "Yakobus",
+      "description": "Penekanan pada iman yang aktif dan praktis."
+    },
+    {
+      "id": 60,
+      "title": "1 Petrus",
+      "description": "Penghiburan dan nasehat di tengah penderitaan."
+    },
+    {
+      "id": 61,
+      "title": "2 Petrus",
+      "description": "Peringatan terhadap guru-guru palsu."
+    },
+    {
+      "id": 62,
+      "title": "1 Yohanes",
+      "description": "Cinta sebagai bukti iman yang sejati."
+    },
+    {
+      "id": 63,
+      "title": "2 Yohanes",
+      "description": "Nasehat untuk tetap berada dalam kebenaran."
+    },
+    {
+      "id": 64,
+      "title": "3 Yohanes",
+      "description": "Contoh keramahtamahan dan kritik terhadap kebanggaan."
+    },
+    {
+      "id": 65,
+      "title": "Yudas",
+      "description": "Panggilan untuk membela iman."
+    },
+    {
+      "id": 66,
+      "title": "Wahyu",
+      "description": "Pengungkapan konflik terakhir antara yang baik dan yang jahat, penghakiman Allah, dan kemenangan definitif Kristus dengan ciptaan yang diperbarui."
+    }
+  ]
+}

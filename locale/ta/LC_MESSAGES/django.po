@@ -1,0 +1,1283 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-05 09:41-0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: blog/models.py:59
+msgid "Borrador"
+msgstr "வரைவு"
+
+#: blog/models.py:60
+msgid "Publicado"
+msgstr "வெளியிடப்பட்டது"
+
+#: blog/models.py:65
+msgid "Titulo"
+msgstr "தகுதி"
+
+#: blog/models.py:66
+msgid "Ingrese el titulo del articulo"
+msgstr "கட்டுரையின் தலைப்பை உள்ளிடவும்"
+
+#: blog/models.py:71
+msgid "Slug"
+msgstr "ஸ்லக்"
+
+#: blog/models.py:72
+msgid ""
+"Ingrese el slug del articulo (se generará automáticamente si se deja en "
+"blanco(si no sabe como generar el slug, deje este campo en blanco))"
+msgstr ""
+"கட்டுரை ஸ்லக்கை உள்ளிடவும் (வெறுமையாக விடப்பட்டால் அது தானாகவே "
+"உருவாக்கப்படும் (ஸ்லக்கை எவ்வாறு உருவாக்குவது என்று உங்களுக்குத் "
+"தெரியாவிட்டால், இந்த புலத்தை காலியாக விடவும்))"
+
+#: blog/models.py:76
+msgid "Resumen"
+msgstr "சுருக்கம்"
+
+#: blog/models.py:77
+msgid "Ingrese el resumen del articulo"
+msgstr "கட்டுரையின் சுருக்கத்தை உள்ளிடவும்"
+
+#: blog/models.py:80
+msgid "Contenido"
+msgstr "உள்ளடக்கம்"
+
+#: blog/models.py:81
+msgid "Ingrese el contenido del articulo"
+msgstr "கட்டுரையின் உள்ளடக்கத்தை உள்ளிடவும்"
+
+#: blog/models.py:87
+msgid "Categoría"
+msgstr "வகை"
+
+#: blog/models.py:88
+msgid "Seleccione la categoría del articulo"
+msgstr "கட்டுரையின் வகையைத் தேர்ந்தெடுக்கவும்"
+
+#: blog/models.py:93 templates/blog/article_list.html:73
+msgid "Etiquetas"
+msgstr "குறிச்சொற்கள்"
+
+#: blog/models.py:94
+msgid "Seleccione las etiquetas del articulo"
+msgstr "கட்டுரை குறிச்சொற்களைத் தேர்ந்தெடுக்கவும்"
+
+#: blog/models.py:99
+msgid "Autor"
+msgstr "ஆசிரியர்"
+
+#: blog/models.py:100
+msgid "Seleccione el autor del articulo"
+msgstr "கட்டுரையின் ஆசிரியரைத் தேர்ந்தெடுக்கவும்"
+
+#: blog/models.py:104
+msgid "Imagen destacada"
+msgstr "சிறப்புப் படம்"
+
+#: blog/models.py:105
+msgid "Seleccione la imagen destacada del articulo"
+msgstr "கட்டுரையின் சிறப்புப் படத்தைத் தேர்ந்தெடுக்கவும்"
+
+#: blog/models.py:109
+msgid "Imagen 2"
+msgstr "படம் 2"
+
+#: blog/models.py:110
+msgid "Seleccione la imagen 2 del articulo"
+msgstr "கட்டுரையின் படம் 2 ஐத் தேர்ந்தெடுக்கவும்"
+
+#: blog/models.py:114
+msgid "Imagen 3"
+msgstr "படம் 3"
+
+#: blog/models.py:115
+msgid "Seleccione la imagen 3 del articulo"
+msgstr "கட்டுரையின் படம் 3 ஐத் தேர்ந்தெடுக்கவும்"
+
+#: blog/models.py:119
+msgid "Archivo PDF"
+msgstr "PDF கோப்பு"
+
+#: blog/models.py:120
+msgid "Seleccione el archivo PDF del articulo"
+msgstr "கட்டுரையின் PDF கோப்பைத் தேர்ந்தெடுக்கவும்"
+
+#: blog/models.py:126
+msgid "Estado"
+msgstr "மாநிலம்"
+
+#: blog/models.py:127
+msgid "Seleccione el estado del articulo(Borrador o Publicado)"
+msgstr "கட்டுரையின் நிலையைத் தேர்ந்தெடுக்கவும் (வரைவு அல்லது வெளியிடப்பட்டது)"
+
+#: blog/models.py:132
+msgid "Visualizaciones"
+msgstr "காட்சிகள்"
+
+#: blog/models.py:133
+msgid "Número de veces que se ha visto el articulo"
+msgstr "கட்டுரை பார்க்கப்பட்ட முறைகளின் எண்ணிக்கை"
+
+#: blog/models.py:137 blog/models.py:203 dictionaries/models.py:60
+msgid "Creado el"
+msgstr "அன்று உருவாக்கப்பட்டது"
+
+#: blog/models.py:138
+msgid "Fecha y hora de creación del articulo"
+msgstr "கட்டுரை உருவாக்கப்பட்ட தேதி மற்றும் நேரம்"
+
+#: blog/models.py:142 dictionaries/models.py:61
+msgid "Actualizado el"
+msgstr "அன்று புதுப்பிக்கப்பட்டது"
+
+#: blog/models.py:143
+msgid "Fecha y hora de la última actualización del articulo"
+msgstr "கட்டுரையின் கடைசி புதுப்பித்தலின் தேதி மற்றும் நேரம்"
+
+#: blog/models.py:148
+msgid "Publicado el"
+msgstr "அன்று வெளியிடப்பட்டது"
+
+#: blog/models.py:149
+msgid "Fecha y hora de publicación del articulo"
+msgstr "கட்டுரை வெளியான தேதி மற்றும் நேரம்"
+
+#: blog/models.py:173
+msgid "Artículo"
+msgstr "கட்டுரை"
+
+#: blog/models.py:174
+msgid "Seleccione el artículo al que pertenece el comentario"
+msgstr "கருத்துக்கு உரிய கட்டுரையைத் தேர்ந்தெடுக்கவும்"
+
+#: blog/models.py:182 users/models.py:130
+msgid "Usuario"
+msgstr "பயனர்"
+
+#: blog/models.py:183
+msgid "Seleccione el usuario que realiza el comentario"
+msgstr "கருத்து தெரிவித்த பயனரைத் தேர்ந்தெடுக்கவும்"
+
+#: blog/models.py:192
+msgid "Comentario padre"
+msgstr "தந்தையின் கருத்து"
+
+#: blog/models.py:193
+msgid ""
+"Seleccione el comentario al que responde (dejar en blanco si no es una "
+"respuesta)"
+msgstr ""
+"நீங்கள் பதிலளிக்கும் கருத்தைத் தேர்ந்தெடுக்கவும் (பதில் இல்லை என்றால் "
+"காலியாக விடவும்)"
+
+#: blog/models.py:197
+msgid "Contenido del comentario"
+msgstr "கருத்து உள்ளடக்கம்"
+
+#: blog/models.py:198
+msgid "Ingrese el contenido del comentario"
+msgstr "கருத்து உள்ளடக்கத்தை உள்ளிடவும்"
+
+#: blog/models.py:204
+msgid "Fecha y hora de creación del comentario"
+msgstr "கருத்து உருவாக்கும் தேதி மற்றும் நேரம்"
+
+#: blog/models.py:209
+msgid "Activo"
+msgstr "சொத்து"
+
+#: blog/models.py:210
+msgid "Indica si el comentario está activo"
+msgstr "கருத்து செயலில் உள்ளதா என்பதைக் குறிக்கிறது"
+
+#: dictionaries/admin.py:34
+msgid "Información Básica"
+msgstr "அடிப்படை தகவல்"
+
+#: dictionaries/admin.py:37
+msgid "Fuente y Estado"
+msgstr "மூலமும் மாநிலமும்"
+
+#: dictionaries/admin.py:40 dictionaries/models.py:18
+#: dictionaries/models.py:140 dictionaries/models.py:197
+#: dictionaries/models.py:256
+msgid "Metadatos"
+msgstr "மெட்டாடேட்டா"
+
+#: dictionaries/admin.py:56 dictionaries/admin.py:68
+#: dictionaries/models.py:139 dictionaries/models.py:189
+#: library/texts/models.py:192
+msgid "Texto"
+msgstr "உரை"
+
+#: dictionaries/models.py:9
+msgid "Raíz"
+msgstr "வேர்"
+
+#: dictionaries/models.py:10
+msgid "Lingüística"
+msgstr "மொழியியல்"
+
+#: dictionaries/models.py:11
+msgid "Desconocida"
+msgstr "தெரியவில்லை"
+
+#: dictionaries/models.py:15 library/texts/models.py:71
+#: library/texts/models.py:88 users/forms/register.py:10 utilities/models.py:7
+msgid "Nombre"
+msgstr "பெயர்"
+
+#: dictionaries/models.py:16
+msgid "Versión"
+msgstr "பதிப்பு"
+
+#: dictionaries/models.py:17
+msgid "Importado el"
+msgstr "இறக்குமதி செய்யப்பட்டது"
+
+#: dictionaries/models.py:21 dictionaries/models.py:54
+msgid "Versión de Fuente"
+msgstr "எழுத்துரு பதிப்பு"
+
+#: dictionaries/models.py:22
+msgid "Versiones de Fuente"
+msgstr "எழுத்துரு பதிப்புகள்"
+
+#: dictionaries/models.py:40
+msgid "Hebreo"
+msgstr "ஹீப்ரு"
+
+#: dictionaries/models.py:41 library/texts/models.py:17
+msgid "Griego"
+msgstr "கிரேக்கம்"
+
+#: dictionaries/models.py:44
+msgid "Número Strong"
+msgstr "வலுவான எண்"
+
+#: dictionaries/models.py:45
+msgid "Número Strong (Entero)"
+msgstr "வலுவான எண் (முழு எண்)"
+
+#: dictionaries/models.py:46 library/texts/models.py:65
+#: library/texts/models.py:120 library/texts/models.py:158
+#: library/texts/models.py:191 templates/partials/_sidebar.html:88
+#: utilities/models.py:11
+msgid "Idioma"
+msgstr "மொழி"
+
+#: dictionaries/models.py:47
+msgid "Lema"
+msgstr "பொன்மொழி"
+
+#: dictionaries/models.py:48
+msgid "Transliteración"
+msgstr "ஒலிபெயர்ப்பு"
+
+#: dictionaries/models.py:49
+msgid "Pronunciación"
+msgstr "உச்சரிப்பு"
+
+#: dictionaries/models.py:56
+msgid "Está Activo"
+msgstr "செயலில் உள்ளது"
+
+#: dictionaries/models.py:57
+msgid "Válido Desde"
+msgstr "செல்லுபடியாகும்"
+
+#: dictionaries/models.py:58
+msgid "Válido Hasta"
+msgstr "வரை செல்லுபடியாகும்"
+
+#: dictionaries/models.py:59
+msgid "Datos Adicionales"
+msgstr "கூடுதல் தரவு"
+
+#: dictionaries/models.py:64
+msgid "Entrada Strong"
+msgstr "வலுவான நுழைவு"
+
+#: dictionaries/models.py:65
+msgid "Entradas Strong"
+msgstr "வலுவான டிக்கெட்டுகள்"
+
+#: dictionaries/models.py:111
+msgid "El número Strong debe contener al menos un dígito."
+msgstr "வலுவான எண்ணில் குறைந்தது ஒரு இலக்கம் இருக்க வேண்டும்."
+
+#: dictionaries/models.py:123
+msgid "Ya existe una entrada activa con este número Strong e idioma."
+msgstr "இந்த வலுவான எண் மற்றும் மொழியுடன் ஏற்கனவே செயலில் உள்ளீடு உள்ளது."
+
+#: dictionaries/models.py:136 dictionaries/models.py:179
+msgid "Entrada"
+msgstr "நுழைவாயில்"
+
+#: dictionaries/models.py:138
+msgid "Fuente"
+msgstr "நீரூற்று"
+
+#: dictionaries/models.py:143
+msgid "Definición"
+msgstr "வரையறை"
+
+#: dictionaries/models.py:144
+msgid "Definiciones"
+msgstr "வரையறைகள்"
+
+#: dictionaries/models.py:187
+msgid "Entrada Relacionada"
+msgstr "தொடர்புடைய நுழைவு"
+
+#: dictionaries/models.py:195
+msgid "Tipo"
+msgstr "பையன்"
+
+#: dictionaries/models.py:200
+msgid "Derivación"
+msgstr "வழித்தோன்றல்"
+
+#: dictionaries/models.py:201
+msgid "Derivaciones"
+msgstr "வழித்தோன்றல்கள்"
+
+#: dictionaries/models.py:228
+msgid "Una derivación debe tener un texto no vacío o una entrada relacionada."
+msgstr ""
+"ஒரு வழித்தோன்றலில் காலியாக இல்லாத உரை அல்லது தொடர்புடைய உள்ளீடு இருக்க "
+"வேண்டும்."
+
+#: dictionaries/models.py:246
+msgid "Entrada Origen"
+msgstr "மூல நுழைவு"
+
+#: dictionaries/models.py:252
+msgid "Entrada Destino"
+msgstr "இலக்கு நுழைவு"
+
+#: dictionaries/models.py:254
+msgid "Tipo de Relación"
+msgstr "உறவு வகை"
+
+#: dictionaries/models.py:255
+msgid "Es Simétrica"
+msgstr "இது சமச்சீரானது"
+
+#: dictionaries/models.py:259
+msgid "Relación Léxica"
+msgstr "லெக்சிகல் உறவு"
+
+#: dictionaries/models.py:260
+msgid "Relaciones Léxicas"
+msgstr "லெக்சிக்கல் உறவுகள்"
+
+#: dictionaries/models.py:281
+msgid "El tipo de relación no debe estar vacío ni contener solo espacios."
+msgstr ""
+"உறவு வகை காலியாக இருக்கக்கூடாது அல்லது இடைவெளிகளை மட்டுமே கொண்டிருக்க "
+"வேண்டும்."
+
+#: library/texts/models.py:10
+msgid "Hebreo bíblico"
+msgstr "பைபிள் ஹீப்ரு"
+
+#: library/texts/models.py:11
+msgid "Forma original en hebreo antiguo"
+msgstr "பண்டைய ஹீப்ருவில் அசல் வடிவம்"
+
+#: library/texts/models.py:18
+msgid "Forma en griego koiné o Septuaginta"
+msgstr "கொயின் கிரேக்கம் அல்லது செப்டுவஜின்ட்டில் படிவம்"
+
+#: library/texts/models.py:24
+msgid "Arameo"
+msgstr "அராமிக்"
+
+#: library/texts/models.py:25
+msgid "Arameo bíblico (también llamado arameo imperial tardío)"
+msgstr "விவிலிய அராமைக் (லேட் இம்பீரியல் அராமைக் என்றும் அழைக்கப்படுகிறது)"
+
+#: library/texts/models.py:31
+msgid "Fenicio"
+msgstr "ஃபீனீசியன்"
+
+#: library/texts/models.py:32
+msgid "Forma comparativa semítica reconstruida (si existe)"
+msgstr "மறுகட்டமைக்கப்பட்ட செமிடிக் ஒப்பீட்டு வடிவம் (இருந்தால்)"
+
+#: library/texts/models.py:36 library/texts/models.py:89
+#: library/texts/models.py:122
+msgid "Descripción"
+msgstr "விளக்கம்"
+
+#: library/texts/models.py:37
+msgid ""
+"Describa quién fue este personaje en las Escrituras (no incluya el nombre)"
+msgstr ""
+"வேதத்தில் இந்த பாத்திரம் யார் என்பதை விவரிக்கவும் (பெயரைச் சேர்க்க வேண்டாம்)"
+
+#: library/texts/models.py:41
+msgid "Significado"
+msgstr "பொருள்"
+
+#: library/texts/models.py:42
+msgid "Significado del nombre en español (no incluya el nombre)"
+msgstr "ஸ்பானிஷ் மொழியில் பெயரின் அர்த்தம் (பெயரைச் சேர்க்க வேண்டாம்)"
+
+#: library/texts/models.py:45 library/texts/models.py:58
+msgid "Personaje"
+msgstr "பாத்திரம்"
+
+#: library/texts/models.py:46
+msgid "Personajes"
+msgstr "பாத்திரங்கள்"
+
+#: library/texts/models.py:59
+msgid "Personaje al que pertenece la traducción"
+msgstr "மொழிபெயர்ப்பு யாருடையது"
+
+#: library/texts/models.py:66
+msgid "Idioma de la traducción"
+msgstr "மொழிபெயர்ப்பு மொழி"
+
+#: library/texts/models.py:72
+msgid "Nombre del personaje en este idioma"
+msgstr "இந்த மொழியில் எழுத்துப் பெயர்"
+
+#: library/texts/models.py:76
+msgid "Traducción de personaje"
+msgstr "எழுத்து மொழிபெயர்ப்பு"
+
+#: library/texts/models.py:77
+msgid "Traducciones de personajes"
+msgstr "எழுத்து மொழிபெயர்ப்பு"
+
+#: library/texts/models.py:92 library/texts/models.py:103
+msgid "Catálogo"
+msgstr "பட்டியல்"
+
+#: library/texts/models.py:93
+msgid "Catálogos"
+msgstr "பட்டியல்கள்"
+
+#: library/texts/models.py:101
+msgid "Título en Español"
+msgstr "ஸ்பானிஷ் மொழியில் தலைப்பு"
+
+#: library/texts/models.py:104
+msgid "Orden"
+msgstr "ஆர்டர்"
+
+#: library/texts/models.py:108 library/texts/models.py:118
+#: library/texts/models.py:140
+msgid "Libro"
+msgstr "புத்தகம்"
+
+#: library/texts/models.py:109
+msgid "Libros"
+msgstr "புத்தகங்கள்"
+
+#: library/texts/models.py:121 library/texts/models.py:159
+msgid "Título"
+msgstr "தகுதி"
+
+#: library/texts/models.py:123 library/texts/models.py:145
+#: templates/library/book_detail.html:48
+msgid "Capítulos"
+msgstr "அத்தியாயங்கள்"
+
+#: library/texts/models.py:125
+msgid "Traducción del libro"
+msgstr "புத்தக மொழிபெயர்ப்பு"
+
+#: library/texts/models.py:126
+msgid "Traducciones de los libros"
+msgstr "புத்தக மொழிபெயர்ப்புகள்"
+
+#: library/texts/models.py:141
+msgid "Número"
+msgstr "எண்"
+
+#: library/texts/models.py:144 library/texts/models.py:156
+#: library/texts/models.py:173 templates/library/chapter_detail.html:23
+#: templates/library/chapter_detail.html:62
+#: templates/library/chapter_detail.html:76 templates/library/search.html:90
+msgid "Capítulo"
+msgstr "அத்தியாயம்"
+
+#: library/texts/models.py:162
+msgid "Traducción del capítulo"
+msgstr "அத்தியாயத்தின் மொழிபெயர்ப்பு"
+
+#: library/texts/models.py:163
+msgid "Traducciones de los capítulos"
+msgstr "அத்தியாய மொழிபெயர்ப்பு"
+
+#: library/texts/models.py:174
+msgid "Versículo"
+msgstr "வசனம்"
+
+#: library/texts/models.py:177 library/texts/models.py:189
+msgid "Verso"
+msgstr "வசனம்"
+
+#: library/texts/models.py:178
+msgid "Versos"
+msgstr "வசனங்கள்"
+
+#: library/texts/models.py:195
+msgid "Traducción del verso"
+msgstr "வசன மொழிபெயர்ப்பு"
+
+#: library/texts/models.py:196
+msgid "Traducciones de los versos"
+msgstr "வசனங்களின் மொழிபெயர்ப்புகள்"
+
+#: templates/account/base_login.html:9
+msgid "Autenticación"
+msgstr "அங்கீகாரம்"
+
+#: templates/account/base_login.html:39
+msgid "Enviar"
+msgstr "அனுப்பு"
+
+#: templates/account/login.html:18 templates/account/register.html:37
+#: users/forms/login.py:6
+msgid "Correo Electrónico"
+msgstr "மின்னஞ்சல்"
+
+#: templates/account/login.html:22 templates/account/register.html:41
+msgid "tu.correo@proveedor.com"
+msgstr "your.mail@provider.com"
+
+#: templates/account/login.html:29 templates/account/profile.html:85
+#: templates/account/register.html:49 users/forms/change_email.py:20
+#: users/forms/change_email.py:22 users/forms/delete_account.py:25
+#: users/forms/login.py:7 users/forms/register.py:12
+msgid "Contraseña"
+msgstr "கடவுச்சொல்"
+
+#: templates/account/login.html:41 users/forms/login.py:8
+msgid "Recuérdame"
+msgstr "என்னை நினைவில் கொள்க"
+
+#: templates/account/login.html:54
+msgid "Cancelar"
+msgstr "ரத்து செய்"
+
+#: templates/account/login.html:58
+msgid "Iniciar Sesión"
+msgstr "உள்நுழைக"
+
+#: templates/account/login.html:70
+msgid "¿Olvidaste tu contraseña?"
+msgstr "உங்கள் கடவுச்சொல்லை மறந்துவிட்டீர்களா?"
+
+#: templates/account/login.html:74
+msgid "¿No tienes cuenta?"
+msgstr "கணக்கு இல்லையா?"
+
+#: templates/account/login.html:77 templates/account/register.html:80
+msgid "Crear cuenta"
+msgstr "கணக்கை உருவாக்கவும்"
+
+#: templates/account/profile.html:5
+msgid "Perfil de Usuario"
+msgstr "பயனர் சுயவிவரம்"
+
+#: templates/account/profile.html:24
+msgid "Tu perfil"
+msgstr "உங்கள் சுயவிவரம்"
+
+#: templates/account/profile.html:25
+msgid "Privacidad"
+msgstr "தனியுரிமை"
+
+#: templates/account/profile.html:34
+msgid " Cambiar foto de perfil"
+msgstr "சுயவிவரப் புகைப்படத்தை மாற்றவும்"
+
+#: templates/account/profile.html:40
+msgid "Información de perfil"
+msgstr "சுயவிவரத் தகவல்"
+
+#: templates/account/profile.html:43
+msgid "Nombre de usuario"
+msgstr "பயனர் பெயர்"
+
+#: templates/account/profile.html:49
+msgid " Cambiar nombre de usuario"
+msgstr "பயனர்பெயரை மாற்றவும்"
+
+#: templates/account/profile.html:52 templates/account/profile.html:65
+#: templates/account/profile.html:79 templates/account/profile.html:92
+msgid "Editar"
+msgstr "திருத்தவும்"
+
+#: templates/account/profile.html:57 users/forms/change_bio.py:17
+#: users/models.py:119
+msgid "Biografía"
+msgstr "சுயசரிதை"
+
+#: templates/account/profile.html:62
+msgid " Cambiar biografía"
+msgstr "சுயசரிதையை மாற்றவும்"
+
+#: templates/account/profile.html:71 users/forms/register.py:9
+msgid "Correo electrónico"
+msgstr "மின்னஞ்சல்"
+
+#: templates/account/profile.html:76
+msgid " Cambiar correo electrónico"
+msgstr "மின்னஞ்சலை மாற்றவும்"
+
+#: templates/account/profile.html:90
+msgid " Cambiar contraseña"
+msgstr "கடவுச்சொல்லை மாற்றவும்"
+
+#: templates/account/profile.html:102
+msgid "Zona peligrosa"
+msgstr "ஆபத்தான பகுதி"
+
+#: templates/account/profile.html:107 templates/account/profile.html:112
+msgid "Cerrar sesión"
+msgstr "வெளியேறு"
+
+#: templates/account/profile.html:118
+msgid "Desactivar cuenta"
+msgstr "கணக்கை செயலிழக்கச் செய்யவும்"
+
+#: templates/account/profile.html:122
+msgid " Desactivar cuenta"
+msgstr "கணக்கை செயலிழக்கச் செய்யவும்"
+
+#: templates/account/profile.html:124
+msgid "Desactivar"
+msgstr "செயலிழக்கச் செய்"
+
+#: templates/account/profile.html:130
+msgid "Eliminar cuenta"
+msgstr "கணக்கை நீக்கு"
+
+#: templates/account/profile.html:134
+msgid " Eliminar cuenta"
+msgstr "கணக்கை நீக்கு"
+
+#: templates/account/profile.html:136
+msgid "Eliminar"
+msgstr "ஒழிக்கவும்"
+
+#: templates/account/register.html:4
+msgid "Registro de Cuenta"
+msgstr "கணக்கு பதிவு"
+
+#: templates/account/register.html:14 users/forms/change_name.py:14
+#: users/forms/change_name.py:16 users/models.py:49
+msgid "Primer nombre"
+msgstr "முதல் பெயர்"
+
+#: templates/account/register.html:18
+msgid "Tu primer nombre"
+msgstr "உங்கள் முதல் பெயர்"
+
+#: templates/account/register.html:25 users/forms/register.py:11
+msgid "Apellido"
+msgstr "கடைசி பெயர்"
+
+#: templates/account/register.html:29
+msgid "Tu apellido"
+msgstr "உங்கள் கடைசி பெயர்"
+
+#: templates/account/register.html:59 users/forms/register.py:13
+msgid "Confirmar contraseña"
+msgstr "கடவுச்சொல்லை உறுதிப்படுத்தவும்"
+
+#: templates/account/register.html:88
+msgid "¿Ya tienes cuenta?"
+msgstr "உங்களிடம் ஏற்கனவே கணக்கு உள்ளதா?"
+
+#: templates/account/register.html:92
+msgid "Iniciar sesión"
+msgstr "உள்நுழைக"
+
+#: templates/base/base.html:27
+msgid "Toggle sidebar"
+msgstr "பக்கப்பட்டியை நிலைமாற்று"
+
+#: templates/blog/article_list.html:12
+msgid "Explorar Artículos"
+msgstr "கட்டுரைகளை உலாவவும்"
+
+#: templates/blog/article_list.html:16
+msgid "Inicio"
+msgstr "தொடங்கு"
+
+#: templates/blog/article_list.html:24
+#: templates/partials/library/_library_navbar.html:30
+msgid "Buscar"
+msgstr "தேடுங்கள்"
+
+#: templates/blog/article_list.html:29
+msgid "Buscar artículos..."
+msgstr "கட்டுரைகளைத் தேடு..."
+
+#: templates/blog/article_list.html:46
+msgid "Categorías"
+msgstr "வகைகள்"
+
+#: templates/blog/article_list.html:52
+msgid "Todas"
+msgstr "அனைத்து"
+
+#: templates/blog/article_list.html:65
+msgid "Sin categorías."
+msgstr "பிரிவுகள் இல்லை."
+
+#: templates/blog/article_list.html:91
+msgid "Filtrando por:"
+msgstr "வடிகட்டுதல்:"
+
+#: templates/blog/article_list.html:173
+#: templates/partials/blog/_article_cards.html:49
+#: templates/partials/blog/_hero_article.html:63
+msgid "Leer"
+msgstr "படிக்கவும்"
+
+#: templates/blog/article_list.html:181
+msgid "No se encontraron artículos."
+msgstr "பொருட்கள் எதுவும் கிடைக்கவில்லை."
+
+#: templates/count/index.html:13
+msgid "Conteo"
+msgstr "எண்ணு"
+
+#: templates/count/index.html:20
+msgid "vs. Gregoriano"
+msgstr "எதிராக கிரிகோரியன்"
+
+#: templates/count/index.html:25
+msgid "Descargar PDF"
+msgstr "PDF ஐப் பதிவிறக்கவும்"
+
+#: templates/count/index.html:41
+msgid "No hay calendario disponible"
+msgstr "காலண்டர் இல்லை"
+
+#: templates/count/index.html:44
+msgid "El calendario aún no ha sido generado para este año"
+msgstr "இந்த ஆண்டுக்கான காலண்டர் இன்னும் உருவாக்கப்படவில்லை"
+
+#: templates/library/book_detail.html:4 templates/library/index.html:5
+#: templates/partials/_sidebar.html:25
+msgid "Biblioteca"
+msgstr "நூலகம்"
+
+#: templates/library/book_detail.html:31
+msgid "cap."
+msgstr "அத்தியாயம்"
+
+#: templates/library/chapter_detail.html:31
+msgid "versos"
+msgstr "வசனங்கள்"
+
+#: templates/library/search.html:3
+msgid "Búsqueda - Biblioteca"
+msgstr "தேடல் - நூலகம்"
+
+#: templates/library/search.html:18
+msgid "Resultados para"
+msgstr "க்கான முடிவுகள்"
+
+#: templates/library/search.html:48
+msgid "Sin resultados"
+msgstr "முடிவுகள் இல்லை"
+
+#: templates/library/search.html:50
+msgid "No hay coincidencias para"
+msgstr "என்பதற்கான போட்டிகள் எதுவும் இல்லை"
+
+#: templates/library/search.html:53
+msgid "Verifica la ortografía o prueba con otra referencia."
+msgstr ""
+"உங்கள் எழுத்துப்பிழையைச் சரிபார்க்கவும் அல்லது வேறு குறிப்பை முயற்சிக்கவும்."
+
+#: templates/library/search.html:65
+msgid "Consejos de búsqueda"
+msgstr "தேடல் குறிப்புகள்"
+
+#: templates/library/search.html:75
+msgid "Libro completo"
+msgstr "முழுமையான புத்தகம்"
+
+#: templates/library/search.html:77 templates/library/search.html:92
+#: templates/library/search.html:107
+msgid "Escribe"
+msgstr "எழுதுகிறார்"
+
+#: templates/library/search.html:105
+msgid "Versículo específico"
+msgstr "குறிப்பிட்ட வசனம்"
+
+#: templates/partials/_footer.html:7
+msgid "De libre uso"
+msgstr "பயன்படுத்த இலவசம்"
+
+#: templates/partials/_footer.html:11
+msgid "Códex"
+msgstr "கோடெக்ஸ்"
+
+#: templates/partials/_footer.html:12
+msgid "Targum"
+msgstr "தர்கம்"
+
+#: templates/partials/_footer.html:13
+msgid "Biblia"
+msgstr "பைபிள்"
+
+#: templates/partials/_footer.html:14
+msgid "Blog"
+msgstr "வலைப்பதிவு"
+
+#: templates/partials/_sidebar.html:34
+msgid "Diccionario"
+msgstr "அகராதி"
+
+#: templates/partials/_sidebar.html:43
+msgid "Estudiar"
+msgstr "படிப்பு"
+
+#: templates/partials/_sidebar.html:52
+#: templates/partials/blog/_hero_article.html:7
+msgid "Blog & Noticias"
+msgstr "வலைப்பதிவு & செய்திகள்"
+
+#: templates/partials/_sidebar.html:61
+msgid "Calendario"
+msgstr "நாட்காட்டி"
+
+#: templates/partials/_sidebar.html:70
+msgid "Arqueología"
+msgstr "தொல்லியல்"
+
+#: templates/partials/_sidebar.html:79
+msgid "Mi cuenta"
+msgstr "என் கணக்கு"
+
+#: templates/partials/blog/_article_cards.html:57
+msgid "No hay artículos adicionales para mostrar."
+msgstr "காண்பிக்க கூடுதல் உருப்படிகள் எதுவும் இல்லை."
+
+#: templates/partials/blog/_hero_article.html:11
+msgid "Ver todos"
+msgstr "அனைத்தையும் பார்க்கவும்"
+
+#: templates/partials/blog/_hero_article.html:73
+msgid "No hay artículos publicados"
+msgstr "கட்டுரைகள் எதுவும் வெளியிடப்படவில்லை"
+
+#: templates/partials/blog/_hero_article.html:74
+msgid "Vuelve pronto para descubrir nuevos hallazgos."
+msgstr "புதிய கண்டுபிடிப்புகளுக்கு விரைவில் மீண்டும் பார்க்கவும்."
+
+#: templates/partials/blog/_news_list.html:5
+msgid "Últimas Noticias"
+msgstr "சமீபத்திய செய்திகள்"
+
+#: templates/partials/blog/_news_list.html:38
+msgid "No hay noticias recientes."
+msgstr "சமீபத்திய செய்திகள் எதுவும் இல்லை."
+
+#: templates/partials/library/_book_list.html:6
+msgid "Todos"
+msgstr "அனைத்து"
+
+#: templates/partials/library/_library_navbar.html:12
+msgid "Libro, capítulo:verso (Ej: Génesis 1:1)"
+msgstr "புத்தகம், அத்தியாயம்: வசனம் (எ.கா: ஆதியாகமம் 1:1)"
+
+#: templates/partials/library/_library_navbar.html:19
+msgid "Todos los catálogos"
+msgstr "அனைத்து பட்டியல்கள்"
+
+#: templates/partials/library/_library_navbar.html:41
+msgid "Lista de Libros"
+msgstr "புத்தக பட்டியல்"
+
+#: users/admin.py:10
+msgid "Aplicación"
+msgstr "விண்ணப்பம்"
+
+#: users/forms/Change_profile_photo_privacy.py:7
+msgid "Pública"
+msgstr "பொது"
+
+#: users/forms/Change_profile_photo_privacy.py:8
+msgid "Privada"
+msgstr "தனியார்"
+
+#: users/forms/Change_profile_photo_privacy.py:15
+msgid "Privacidad de la foto de perfil"
+msgstr "சுயவிவர புகைப்பட தனியுரிமை"
+
+#: users/forms/change_bio.py:15
+msgid "Escribe tu biografía aquí..."
+msgstr "உங்கள் வாழ்க்கை வரலாற்றை இங்கே எழுதுங்கள்..."
+
+#: users/forms/change_bio.py:18
+msgid "La biografía debe tener al menos 5 caracteres."
+msgstr "பயோவில் குறைந்தது 5 எழுத்துகள் இருக்க வேண்டும்."
+
+#: users/forms/change_email.py:13
+msgid "nuevo@email.com"
+msgstr "new@email.com"
+
+#: users/forms/change_email.py:15
+msgid "Nuevo correo electrónico"
+msgstr "புதிய மின்னஞ்சல்"
+
+#: users/forms/change_email.py:24
+msgid "Debes confirmar tu contraseña para cambiar tu correo."
+msgstr "உங்கள் மின்னஞ்சலை மாற்ற உங்கள் கடவுச்சொல்லை உறுதிப்படுத்த வேண்டும்."
+
+#: users/forms/change_email.py:36
+msgid "Este es tu correo actual. Usa uno diferente."
+msgstr "இது உங்களின் தற்போதைய மின்னஞ்சல். வேறு ஒன்றைப் பயன்படுத்தவும்."
+
+#: users/forms/change_email.py:41 users/models.py:43
+msgid "Este correo electrónico ya está registrado."
+msgstr "இந்த மின்னஞ்சல் ஏற்கனவே பதிவு செய்யப்பட்டுள்ளது."
+
+#: users/forms/change_email.py:50
+msgid "La contraseña es obligatoria."
+msgstr "கடவுச்சொல் தேவை."
+
+#: users/forms/change_email.py:53
+msgid "La contraseña es incorrecta."
+msgstr "கடவுச்சொல் தவறானது."
+
+#: users/forms/change_name.py:18 users/models.py:52
+msgid "El primer nombre debe tener al menos 2 caracteres."
+msgstr "முதல் பெயரில் குறைந்தது 2 எழுத்துகள் இருக்க வேண்டும்."
+
+#: users/forms/change_name.py:21
+msgid "El primer nombre solo debe contener letras, espacios y guiones."
+msgstr ""
+"முதல் பெயரில் எழுத்துக்கள், இடைவெளிகள் மற்றும் ஹைபன்கள் மட்டுமே இருக்க "
+"வேண்டும்."
+
+#: users/forms/change_name.py:30 users/forms/change_name.py:32
+#: users/models.py:59
+msgid "Primer apellido"
+msgstr "முதல் குடும்பப்பெயர்"
+
+#: users/forms/change_name.py:34
+msgid "El apellido debe tener al menos 2 caracteres."
+msgstr "கடைசிப் பெயரில் குறைந்தது 2 எழுத்துகள் இருக்க வேண்டும்."
+
+#: users/forms/change_name.py:37
+msgid "El apellido solo debe contener letras, espacios y guiones."
+msgstr ""
+"கடைசி பெயரில் எழுத்துக்கள், இடைவெளிகள் மற்றும் ஹைபன்கள் மட்டுமே இருக்க "
+"வேண்டும்."
+
+#: users/forms/change_password.py:13 users/forms/change_password.py:15
+msgid "Contraseña actual"
+msgstr "தற்போதைய கடவுச்சொல்"
+
+#: users/forms/change_password.py:21 users/forms/change_password.py:23
+msgid "Nueva contraseña"
+msgstr "புதிய கடவுச்சொல்"
+
+#: users/forms/change_password.py:25
+msgid "Mínimo 8 caracteres, debe incluir mayúscula, minúscula y número."
+msgstr ""
+"குறைந்தபட்சம் 8 எழுத்துகள், பெரிய எழுத்து, சிறிய எழுத்து மற்றும் எண் "
+"ஆகியவற்றைக் கொண்டிருக்க வேண்டும்."
+
+#: users/forms/change_password.py:30
+msgid "Confirma tu nueva contraseña"
+msgstr "உங்கள் புதிய கடவுச்சொல்லை உறுதிப்படுத்தவும்"
+
+#: users/forms/change_password.py:32
+msgid "Confirmar nueva contraseña"
+msgstr "புதிய கடவுச்சொல்லை உறுதிப்படுத்தவும்"
+
+#: users/forms/change_password.py:44
+msgid "La contraseña actual es incorrecta."
+msgstr "தற்போதைய கடவுச்சொல் தவறானது."
+
+#: users/forms/change_password.py:53
+msgid "La nueva contraseña es igual a la actual."
+msgstr "புதிய கடவுச்சொல் தற்போதைய கடவுச்சொல்லைப் போலவே உள்ளது."
+
+#: users/forms/change_password.py:60
+msgid "La contraseña no cumple los requisitos de seguridad."
+msgstr "கடவுச்சொல் பாதுகாப்பு தேவைகளை பூர்த்தி செய்யவில்லை."
+
+#: users/forms/change_password.py:70
+msgid "Debes confirmar la nueva contraseña."
+msgstr "புதிய கடவுச்சொல்லை உறுதிப்படுத்த வேண்டும்."
+
+#: users/forms/change_password.py:73
+msgid "Las contraseñas no coinciden."
+msgstr "கடவுச்சொற்கள் பொருந்தவில்லை."
+
+#: users/forms/change_profile_photo.py:15
+msgid "Foto de perfil"
+msgstr "சுயவிவர புகைப்படம்"
+
+#: users/forms/deactivate_account.py:10
+msgid "Escribe DESACTIVAR para confirmar"
+msgstr "உறுதிப்படுத்த DEACTIVATE என தட்டச்சு செய்யவும்"
+
+#: users/forms/deactivate_account.py:12 users/forms/delete_account.py:12
+msgid "Confirmación"
+msgstr "உறுதிப்படுத்தல்"
+
+#: users/forms/deactivate_account.py:13
+msgid ""
+"Tu cuenta será desactivada pero podrás reactivarla después. Escribe "
+"\"DESACTIVAR\" para confirmar."
+msgstr ""
+"உங்கள் கணக்கு செயலிழக்கப்படும், ஆனால் நீங்கள் அதை பின்னர் மீண்டும் "
+"இயக்கலாம். உறுதிப்படுத்த \"DEACTIVATE\" என தட்டச்சு செய்யவும்."
+
+#: users/forms/deactivate_account.py:16
+msgid "Debes escribir exactamente \"DESACTIVAR\" para confirmar."
+msgstr "உறுதிப்படுத்த, \"DEACTIVATE\" என்பதைத் தட்டச்சு செய்ய வேண்டும்."
+
+#: users/forms/delete_account.py:10
+msgid "Escribe ELIMINAR CUENTA para confirmar"
+msgstr "உறுதிப்படுத்த, DELETE ACCOUNT என தட்டச்சு செய்யவும்"
+
+#: users/forms/delete_account.py:13
+msgid "Esta acción es irreversible. Escribe \"ELIMINAR CUENTA\" para confirmar."
+msgstr ""
+"இந்த நடவடிக்கை மீள முடியாதது. உறுதிப்படுத்த \"கணக்கை நீக்கு\" என உள்ளிடவும்."
+
+#: users/forms/delete_account.py:16
+msgid "Debes escribir exactamente \"ELIMINAR CUENTA\" para confirmar."
+msgstr "உறுதிப்படுத்த, \"கணக்கை நீக்கு\" என்பதைத் தட்டச்சு செய்ய வேண்டும்."
+
+#: users/forms/delete_account.py:23
+msgid "Ingresa tu contraseña para confirmar"
+msgstr "உறுதிப்படுத்த உங்கள் கடவுச்சொல்லை உள்ளிடவும்"
+
+#: users/forms/delete_account.py:39
+msgid "Contraseña incorrecta."
+msgstr "தவறான கடவுச்சொல்."
+
+#: users/forms/login.py:27
+msgid "Credenciales inválidas"
+msgstr "தவறான சான்றுகள்"
+
+#: users/forms/register.py:18
+msgid "Este correo ya está registrado"
+msgstr "இந்த மின்னஞ்சல் ஏற்கனவே பதிவு செய்யப்பட்டுள்ளது"
+
+#: users/forms/register.py:24
+msgid "El nombre debe tener al menos 2 caracteres"
+msgstr "பெயரில் குறைந்தது 2 எழுத்துகள் இருக்க வேண்டும்"
+
+#: users/forms/register.py:30
+msgid "El apellido debe tener al menos 2 caracteres"
+msgstr "கடைசிப் பெயரில் குறைந்தது 2 எழுத்துகள் இருக்க வேண்டும்"
+
+#: users/forms/register.py:38
+msgid "Las contraseñas no coinciden"
+msgstr "கடவுச்சொற்கள் பொருந்தவில்லை"
+
+#: users/models.py:15
+msgid "El usuario debe tener un correo electrónico."
+msgstr "பயனருக்கு மின்னஞ்சல் இருக்க வேண்டும்."
+
+#: users/models.py:29
+msgid "El superusuario debe tener is_staff=True."
+msgstr "சூப்பர் யூசரிடம் is_staff=True இருக்க வேண்டும்."
+
+#: users/models.py:31
+msgid "El superusuario debe tener is_superuser=True."
+msgstr "சூப்பர் யூசரிடம் is_superuser=True இருக்க வேண்டும்."
+
+#: users/models.py:37
+msgid "ID"
+msgstr "ஐடி"
+
+#: users/models.py:37
+msgid "ID del usuario"
+msgstr "பயனர் ஐடி"
+
+#: users/models.py:50
+msgid "Primer nombre del usuario."
+msgstr "பயனரின் முதல் பெயர்."
+
+#: users/models.py:60
+msgid "Primer apellido del usuario."
+msgstr "பயனரின் முதல் பெயர்."
+
+#: users/models.py:62
+msgid "El primer apellido debe tener al menos 2 caracteres."
+msgstr "முதல் கடைசிப் பெயரில் குறைந்தது 2 எழுத்துகள் இருக்க வேண்டும்."
+
+#: users/models.py:73
+msgid ""
+"El número de teléfono debe ser en el formato: '+999999999'. Hasta 15 dígitos"
+" permitidos."
+msgstr ""
+"தொலைபேசி எண் கண்டிப்பாக '+999999999' வடிவத்தில் இருக்க வேண்டும். 15 "
+"இலக்கங்கள் வரை அனுமதிக்கப்படும்."
+
+#: users/models.py:76
+msgid "Número de teléfono en formato internacional."
+msgstr "சர்வதேச வடிவத்தில் தொலைபேசி எண்."
+
+#: users/models.py:83
+msgid "Imagen de perfil"
+msgstr "சுயவிவரப் படம்"
+
+#: users/models.py:84
+msgid "Imagen de perfil del usuario."
+msgstr "பயனர் சுயவிவரப் படம்."
+
+#: users/models.py:89
+msgid "¿Imagen de perfil pública?"
+msgstr "பொது சுயவிவரப் படமா?"
+
+#: users/models.py:90
+msgid "Determina si la imagen de perfil es visible para otros usuarios."
+msgstr "சுயவிவரப் படம் மற்ற பயனர்களுக்குத் தெரிவதா என்பதைத் தீர்மானிக்கிறது."
+
+#: users/models.py:93
+msgid "¿Cuenta verificada?"
+msgstr "சரிபார்க்கப்பட்ட கணக்கு?"
+
+#: users/models.py:95
+msgid "¿Activo?"
+msgstr "சொத்து?"
+
+#: users/models.py:96
+msgid "¿Es staff?"
+msgstr "ஊழியர்களா?"
+
+#: users/models.py:100
+msgid "groups"
+msgstr "குழுக்கள்"
+
+#: users/models.py:102
+msgid "The groups this user belongs to."
+msgstr "இந்தப் பயனர் சேர்ந்த குழுக்கள்."
+
+#: users/models.py:109
+msgid "user permissions"
+msgstr "பயனர் அனுமதிகள்"
+
+#: users/models.py:111
+msgid "Specific permissions for this user."
+msgstr "இந்தப் பயனருக்கான குறிப்பிட்ட அனுமதிகள்."
+
+#: users/models.py:120
+msgid "Una breve descripción sobre el usuario."
+msgstr "பயனரைப் பற்றிய சுருக்கமான விளக்கம்."
+
+#: users/models.py:131
+msgid "Usuarios"
+msgstr "பயனர்கள்"
+
+#: users/models.py:153
+msgid "Usuario pendiente"
+msgstr "நிலுவையில் உள்ள பயனர்"
+
+#: users/models.py:154
+msgid "Usuarios pendientes"
+msgstr "நிலுவையில் உள்ள பயனர்கள்"
+
+#: users/models.py:202
+msgid "Código de cambio de correo electrónico"
+msgstr "மின்னஞ்சல் குறியீடு மாற்றம்"
+
+#: users/models.py:203
+msgid "Códigos de cambio de correo electrónico"
+msgstr "மின்னஞ்சல் குறியீடுகளை மாற்றவும்"
+
+#: users/tasks.py:129
+msgid "Confirm your new email address"
+msgstr "உங்கள் புதிய மின்னஞ்சல் முகவரியை உறுதிப்படுத்தவும்"
+
+#: users/views.py:112 users/views.py:118 users/views.py:126 users/views.py:133
+#: users/views.py:150
+msgid "The link is not valid or has already been used."
+msgstr "இணைப்பு தவறானது அல்லது ஏற்கனவே பயன்படுத்தப்பட்டது."
+
+#: utilities/models.py:6 utilities/models.py:9
+msgid "Código"
+msgstr "குறியீடு"
+
+#: utilities/models.py:8
+msgid "RTL"
+msgstr "RTL"
+
+#: utilities/models.py:12
+msgid "Idiomas"
+msgstr "மொழிகள்"
+
+#: utilities/validators.py:40
+msgid "Archivo no válido."
+msgstr "தவறான கோப்பு."
+
+#: utilities/validators.py:44
+#, python-format
+msgid "%(name)s: Tipo de archivo no permitido."
+msgstr "%(name)s: கோப்பு வகை அனுமதிக்கப்படவில்லை."
+
+#: utilities/validators.py:49
+#, python-format
+msgid "%(name)s: El archivo no tiene extensión."
+msgstr "%(name)s: கோப்பில் நீட்டிப்பு இல்லை."
+
+#: utilities/validators.py:56
+#, python-format
+msgid "%(name)s: Extensión no permitida (%(exts)s)."
+msgstr "%(name)s: நீட்டிப்பு அனுமதிக்கப்படவில்லை (%(exts)s)."
+
+#: utilities/validators.py:64
+#, python-format
+msgid "%(name)s: Excede el tamaño máximo permitido (%(max)s MB)."
+msgstr "%(name)s: அனுமதிக்கப்பட்ட அதிகபட்ச அளவை மீறுகிறது (%(max)s MB)."
+
+#: utilities/validators.py:82
+#, python-format
+msgid "%(name)s: Formato no permitido (%(fmt)s)."
+msgstr "%(name)s: வடிவம் அனுமதிக்கப்படவில்லை (%(fmt)s)."
+
+#: utilities/validators.py:91
+#, python-format
+msgid "%(name)s: La extensión no coincide con el formato real (%(fmt)s)."
+msgstr "%(name)s: நீட்டிப்பு உண்மையான வடிவத்துடன் பொருந்தவில்லை (%(fmt)s)."
+
+#: utilities/validators.py:99
+#, python-format
+msgid "%(name)s: Dimensiones demasiado grandes (%(w)sx%(h)s)."
+msgstr "%(name)s: பரிமாணங்கள் மிகவும் பெரியவை (%(w)sx%(h)s)."
+
+#: utilities/validators.py:111
+#, python-format
+msgid "%(name)s: Archivo inválido o corrupto."
+msgstr "%(name)s: தவறான அல்லது சிதைந்த கோப்பு."

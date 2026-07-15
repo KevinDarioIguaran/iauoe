@@ -1,0 +1,42 @@
+{% extends 'base/base.html' %}
+{% load static i18n %}
+{% block content %}
+
+<div class="p-3 sm:p-5">
+    <header class="mb-5 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+            <div
+                class="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-[#c65d47]/10 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-calendar-days text-[#c65d47] text-lg sm:text-xl"></i>
+            </div>
+            <h1 class="text-2xl sm:text-3xl md:text-4xl font-display text-[#2c241b] font-medium tracking-tight">
+                {% trans "Conteo" %}
+            </h1>
+        </div>
+        <a href="{% url 'count:vs_gregorian' year.number %}"
+            class="inline-flex items-center gap-2 px-4 py-2 bg-[#f49608] text-white rounded-xl text-sm font-display hover:bg-[#e38f09] transition-colors shadow-md whitespace-nowrap">
+            <i class="fa-solid fa-calendar-plus"></i>
+            <span>{% trans "vs. Gregoriano" %}</span>
+        </a>
+
+    </header>
+
+    {% if calendar_html %}
+    <div class="calendar-container">
+        {{ calendar_html|safe }}
+    </div>
+    {% else %}
+    <div class="flex flex-col items-center justify-center py-16 text-center">
+        <div class="w-16 h-16 rounded-full bg-[#d4af37]/10 flex items-center justify-center mb-4">
+            <i class="fa-solid fa-box-open text-[#d4af37] text-2xl"></i>
+        </div>
+        <h3 class="text-xl font-display text-[#2c241b] mb-2">
+            {% trans "No hay calendario disponible" %}
+        </h3>
+        <p class="text-sm text-[#c65d47]/70 font-display">
+            {% trans "El calendario aún no ha sido generado para este año" %}
+        </p>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}

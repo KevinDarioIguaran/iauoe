@@ -1,0 +1,338 @@
+{
+  "language": "Hungarian",
+  "code": "hu",
+  "rtl": false,
+  "country_code": "hu",
+  "book-details": [
+    {
+      "id": 1,
+      "title": "Genesis",
+      "description": "Elmeséli az univerzum és az emberiség eredetét, beleértve a teremtést, a bukást, az özönvizet és a nemzetek szétszóródását. A pátriárkák, Ábrahám, Izsák, Jákob és József történetével folytatódik, bemutatva az isteni szövetség kezdetét és Izrael népének Egyiptomban való megtelepedését."
+    },
+    {
+      "id": 2,
+      "title": "Kivonulás",
+      "description": "Beszámol Izrael elnyomásáról Egyiptomban, Mózes elhívásáról, a csapásokról, a kivonulásról és a Vörös-tengeren való átkelésről. Leírja a Sínai-félszigeten kötött szövetséget, a Törvényadást és a sátor építését, mint Isten jelenlétének jelképét népe körében."
+    },
+    {
+      "id": 3,
+      "title": "Leviticus",
+      "description": "Fejleszti Izrael vallási rendszerét: áldozatokat, lévita papságot, tisztasági törvényeket és szentségi kódexeket. Meghatározza, hogy az emberek hogyan közeledjenek Istenhez, és hogyan éljenek számára elkülönítve."
+    },
+    {
+      "id": 4,
+      "title": "Számok",
+      "description": "Rögzíti a népszámlálást, a törzsi szervezetet és a negyvenéves utat a vadonban. Lázadásokról, büntetésekről és Isten hűségéről mesél az engedetlenség ellenére."
+    },
+    {
+      "id": 5,
+      "title": "Deuteronomium",
+      "description": "Mózes utolsó beszédei a Kánaánba való belépés előtt. Összefoglalja a Törvényt, megerősíti a szövetséget, és engedelmességre szólít fel, figyelmeztetve az áldásokra és átkokra."
+    },
+    {
+      "id": 6,
+      "title": "Joshua",
+      "description": "Leírja Kánaán katonai meghódítását Józsué alatt, a pátriárkáknak tett ígéretek beteljesedését és a terület elosztását a törzsek között."
+    },
+    {
+      "id": 7,
+      "title": "bírák",
+      "description": "A szellemi és politikai anarchia időszakát mutatja be, amelyben Izrael ismételten bálványimádásba esik. Isten bírákat emel fel szabadítóként a bűn, az elnyomás és a helyreállítás visszatérő körforgásában."
+    },
+    {
+      "id": 8,
+      "title": "Ruth",
+      "description": "A bírák idejében játszódik, és egy moábita nő történetét meséli el, aki hűsége révén beépült Isten népébe, és Dávid király őse lesz."
+    },
+    {
+      "id": 9,
+      "title": "1 Sámuel",
+      "description": "Jelzi Izrael átmenetét a monarchiába. Elmeséli Sámuel szolgálatát, Saul uralkodását és Dávid, mint Isten által kiválasztott központi alak felemelkedését."
+    },
+    {
+      "id": 10,
+      "title": "2 Sámuel",
+      "description": "Leírja Dávid uralmát az egységes Izrael felett, hódításait, Jeruzsálem fővárossá tételét, valamint személyes kudarcait, amelyek családi és nemzeti következményekkel járnak."
+    },
+    {
+      "id": 11,
+      "title": "1 Királyok",
+      "description": "Elmeséli Salamon uralkodását, a templom építését és bölcsességét. Halála után a királyság kettéválik Izraelre (észak) és Júdára (dél)."
+    },
+    {
+      "id": 12,
+      "title": "2 király",
+      "description": "Mindkét királyság történetét követi, kiemelve a bálványimádást és a szellemi hanyatlást, amelyek Izrael (i. e. 722) és Júda (i. e. 586) bukásához vezettek, és száműzetésbe torkolltak."
+    },
+    {
+      "id": 13,
+      "title": "1 Krónikák",
+      "description": "A történelem teológiai áttekintése Ádámtól Dávidig, hangsúlyt fektetve a genealógiára, a templomra és az istentiszteletre."
+    },
+    {
+      "id": 14,
+      "title": "2 Krónika",
+      "description": "Beszámol Júda történetéről Salamontól a száműzetésig, a templom iránti hűségre és a vallási reformokra összpontosítva."
+    },
+    {
+      "id": 15,
+      "title": "Ezra",
+      "description": "Leírja a babiloni száműzetésből való visszatérést egy perzsa rendelet alapján, a templom újjáépítését és az istentisztelet helyreállítását."
+    },
+    {
+      "id": 16,
+      "title": "Nehémiás",
+      "description": "Elmeséli Jeruzsálem falainak újjáépítését, valamint a nemzeti identitás helyreállítását célzó társadalmi és szellemi reformokat."
+    },
+    {
+      "id": 17,
+      "title": "Eszter",
+      "description": "A Perzsa Birodalomban játszódik, és bemutatja, hogyan óvják meg a zsidó népet a kiirtástól Eszter közbenjárásával."
+    },
+    {
+      "id": 18,
+      "title": "Munka",
+      "description": "Egy igaz ember szenvedését kutatja, költői párbeszédeken keresztül megkérdőjelezi a fájdalom, az igazságosság és Isten szuverenitásának kapcsolatát."
+    },
+    {
+      "id": 19,
+      "title": "Zsoltárok",
+      "description": "Egy 150 zsoltárból álló gyűjtemény, amely magában foglalja a dicséretet, a siralmat, a könyörgést és a hálaadást, tükrözve Izrael lelki életét."
+    },
+    {
+      "id": 20,
+      "title": "Példabeszédek",
+      "description": "A gyakorlati bölcsesség nagyrészt Salamonnak tulajdonítható, és megtanította, hogyan éljünk körültekintően, igazságosan és istenfélelemben."
+    },
+    {
+      "id": 21,
+      "title": "Prédikátor",
+      "description": "Egzisztenciális elmélkedés az Isten nélküli élet hiúságáról és az igazi cél kereséséről."
+    },
+    {
+      "id": 22,
+      "title": "Salamon éneke",
+      "description": "Lírai költemény, amely az emberi szeretetet, szenvedélyt és az elkötelezettségen belüli intimitást ünnepli."
+    },
+    {
+      "id": 23,
+      "title": "Isaiah",
+      "description": "Az asszír időszak próféciái, amelyek az ítéletre vonatkozó figyelmeztetéseket a helyreállítás és a Messiás eljövetelének ígéreteivel kombinálják."
+    },
+    {
+      "id": 24,
+      "title": "Jeremiás",
+      "description": "Prófétai szolgálat Júda utolsó napjaiban, Jeruzsálem bukásának és száműzetésének bejelentése, valamint egy új szövetség ígérete."
+    },
+    {
+      "id": 25,
+      "title": "Siralmak",
+      "description": "Öt költemény, amely a babiloni inváziót követő Jeruzsálem pusztulását siratja."
+    },
+    {
+      "id": 26,
+      "title": "Ezékiel",
+      "description": "Száműzetésben adott próféciák és szimbolikus látomások, beleértve az ítéletet, a helyreállítást és a jövőbeni templomot."
+    },
+    {
+      "id": 27,
+      "title": "Daniel",
+      "description": "Történetek a babiloni hűségről és apokaliptikus látomások a birodalmakról és az utolsó időkről."
+    },
+    {
+      "id": 28,
+      "title": "Hosea",
+      "description": "A próféta házasságát Izrael hűtlenségének és Isten állhatatos szeretetének jelképeként használja."
+    },
+    {
+      "id": 29,
+      "title": "Joel",
+      "description": "A sáskák csapását az ítélet képeként írja le, és megtérésre szólít fel."
+    },
+    {
+      "id": 30,
+      "title": "Amos",
+      "description": "Az északi királyság prófétája, aki elítéli a társadalmi igazságtalanságot és a hamis vallásosságot."
+    },
+    {
+      "id": 31,
+      "title": "Abdiah",
+      "description": "Egy prófécia Edom ellen az erőszakosság és a büszkeség miatt."
+    },
+    {
+      "id": 32,
+      "title": "Jónás",
+      "description": "Beszámol a próféta ninivei küldetéséről és Isten irgalmáról a pogányok iránt."
+    },
+    {
+      "id": 33,
+      "title": "Micah",
+      "description": "Elítéli a társadalmi korrupciót, és bejelenti a jövőbeni helyreállítást és a Messiást."
+    },
+    {
+      "id": 34,
+      "title": "Nahum",
+      "description": "Bejelenti Ninive végleges bukását, mint az isteni igazságosság cselekedetét."
+    },
+    {
+      "id": 35,
+      "title": "Habakuk",
+      "description": "Párbeszéd Istennel a gonoszság problémájáról, arra a következtetésre jutva, hogy a hit a válasz."
+    },
+    {
+      "id": 36,
+      "title": "Zephaniah",
+      "description": "Figyelmeztet az Úr napjára, és reményt ad a helyreállításhoz."
+    },
+    {
+      "id": 37,
+      "title": "Haggai",
+      "description": "sürgeti az embereket, hogy a száműzetés után építsék újjá a templomot."
+    },
+    {
+      "id": 38,
+      "title": "Zakariás",
+      "description": "Szimbolikus látomások és messiási ígéretek a száműzetés utáni időszakban."
+    },
+    {
+      "id": 39,
+      "title": "Malachi",
+      "description": "Az utolsó ÓSZ-i próféta, aki elítéli a lelki korrupciót és bejelenti az előfutár eljövetelét."
+    },
+    {
+      "id": 40,
+      "title": "Matthew",
+      "description": "A zsidóknak szóló evangélium, amely Jézust a messiási próféciák beteljesedéseként mutatja be."
+    },
+    {
+      "id": 41,
+      "title": "Mark",
+      "description": "Egy rövid evangélium, amely Jézus tetteit, csodáit és tekintélyét hangsúlyozza."
+    },
+    {
+      "id": 42,
+      "title": "Luke",
+      "description": "Rendezett beszámoló, amely kiemeli Jézus együttérzését és egyetemes küldetését."
+    },
+    {
+      "id": 43,
+      "title": "János",
+      "description": "Teológiai evangélium, amely Jézust mint a megtestesült Igét és az örök élet forrását mutatja be."
+    },
+    {
+      "id": 44,
+      "title": "csel",
+      "description": "A korai egyház története, a Szentlélek munkája és az evangélium terjedése Jeruzsálemtől Rómáig."
+    },
+    {
+      "id": 45,
+      "title": "rómaiak",
+      "description": "Teológiai értekezés a bűnről, a kegyelemről és a hit általi megigazulásról."
+    },
+    {
+      "id": 46,
+      "title": "1 Korinthusi levél",
+      "description": "Foglalkozik a megosztottságokkal, az erkölcsi problémákkal és a tanbeli problémákkal a korinthoszi gyülekezetben."
+    },
+    {
+      "id": 47,
+      "title": "2 Korinthusi levél",
+      "description": "Az apostoli szolgálat védelme és felhívás a kiengesztelődésre."
+    },
+    {
+      "id": 48,
+      "title": "Galata levél",
+      "description": "A Krisztusban való szabadságot hangsúlyozza a legalizmussal szemben."
+    },
+    {
+      "id": 49,
+      "title": "Efézusi levél",
+      "description": "Az egyházat Krisztus testeként és a hívők egységeként írja le."
+    },
+    {
+      "id": 50,
+      "title": "Filippiek",
+      "description": "A börtönben írt, kitartásra buzdító örömlevél."
+    },
+    {
+      "id": 51,
+      "title": "kolossziaiak",
+      "description": "Felmagasztalja Krisztus mindenek feletti hatalmát."
+    },
+    {
+      "id": 52,
+      "title": "1 Thessalonika",
+      "description": "A Krisztus második eljövetelének reményéről tanít."
+    },
+    {
+      "id": 53,
+      "title": "2 Thesszalonikai levél",
+      "description": "Tisztázza a végidõkkel kapcsolatos félreértéseket."
+    },
+    {
+      "id": 54,
+      "title": "1 Timóteus",
+      "description": "Útmutató a gyülekezet szervezéséhez."
+    },
+    {
+      "id": 55,
+      "title": "2 Timóteus",
+      "description": "Pál utolsó üzenete, hűségre szólít fel."
+    },
+    {
+      "id": 56,
+      "title": "Titusz",
+      "description": "Tanácsok az egészséges vezetés kialakításához."
+    },
+    {
+      "id": 57,
+      "title": "Philemon",
+      "description": "Személyes levél a megbocsátásról és a megbékélésről."
+    },
+    {
+      "id": 58,
+      "title": "héberek",
+      "description": "Krisztust az Ószövetség beteljesedéseként mutatja be."
+    },
+    {
+      "id": 59,
+      "title": "James",
+      "description": "Hangsúly az aktív, gyakorlatias hitre."
+    },
+    {
+      "id": 60,
+      "title": "1 Péter",
+      "description": "Vigasztalás és buzdítás a szenvedés közepette."
+    },
+    {
+      "id": 61,
+      "title": "2 Péter",
+      "description": "Figyelmeztetés a hamis tanítóktól."
+    },
+    {
+      "id": 62,
+      "title": "1 János",
+      "description": "A szeretet az igaz hit bizonyítéka."
+    },
+    {
+      "id": 63,
+      "title": "2 János",
+      "description": "Buzdítás, hogy maradjunk az igazságban."
+    },
+    {
+      "id": 64,
+      "title": "3 János",
+      "description": "Példa a vendégszeretetre és a büszkeség kritikájára."
+    },
+    {
+      "id": 65,
+      "title": "Jude",
+      "description": "Felhívás a hit védelmére."
+    },
+    {
+      "id": 66,
+      "title": "Kinyilatkoztatások",
+      "description": "Kinyilatkoztatások a jó és a rossz közötti végső konfliktusról, Isten ítéletéről és Krisztus végleges győzelméről a megújult teremtéssel."
+    }
+  ]
+}

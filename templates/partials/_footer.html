@@ -1,0 +1,29 @@
+{% load i18n %}
+<footer class="bg-[#2C3E50] text-[#F5F1E8] py-10 px-8 mt-auto border-t-4 border-[#C65D3B]">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+        <div class="flex items-center gap-4">
+            <span class="paleo-text text-3xl text-white">𐤕𐤅𐤓𐤄</span>
+            <div class="h-8 w-px bg-[#4A5568]"></div>
+            <div>
+                <div class="font-serif font-bold text-lg text-[#F5F1E8]">{% trans "De libre uso" %}</div>
+            </div>
+        </div>
+        <div class="flex justify-center gap-8 text-sm font-medium">
+            <a href="{% url 'dictionaries:codex' %}" class="hover:text-[#C65D3B] transition-colors">{% trans "Códex" %}</a>
+            <a href="#" class="hover:text-[#C65D3B] transition-colors">{% trans "Targum" %}</a>
+            <a href="#" class="hover:text-[#C65D3B] transition-colors">{% trans "Biblia" %}</a>
+            <a href="#" class="hover:text-[#C65D3B] transition-colors">{% trans "Blog" %}</a>
+        </div>
+        <div class="flex justify-end gap-4">
+            <a href="#"
+                class="w-10 h-10 rounded-full bg-[#3D3530] flex items-center justify-center hover:bg-[#C65D3B] transition-colors"><i
+                    class="fa-brands fa-twitter"></i></a>
+            <a href="#"
+                class="w-10 h-10 rounded-full bg-[#3D3530] flex items-center justify-center hover:bg-[#C65D3B] transition-colors"><i
+                    class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"
+                class="w-10 h-10 rounded-full bg-[#3D3530] flex items-center justify-center hover:bg-[#C65D3B] transition-colors"><i
+                    class="fa-brands fa-youtube"></i></a>
+        </div>
+    </div>
+</footer>

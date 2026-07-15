@@ -1,0 +1,171 @@
+{% extends "base/base.html" %}
+{% load static %}
+
+{% block content %}
+<div class="p-4 md:p-5 lg:p-6">
+    <header class="mb-4 md:mb-6">
+        <!-- Breadcrumb -->
+        <div class="flex items-center gap-2 md:gap-3 py-3 md:py-4 text-xs md:text-sm text-[#8B7355] border-b border-[#E8E0D0] mb-4 md:mb-8 overflow-x-auto">
+            <a href="{% url 'blog:index' %}" class="hover:text-[#C65D3B] transition-colors flex-shrink-0">
+                <i class="fa-solid fa-house"></i>
+            </a>
+            <i class="fa-solid fa-chevron-right text-xs flex-shrink-0"></i>
+            <a href="{% url 'count:index' %}" class="hover:text-[#C65D3B] transition-colors flex-shrink-0">Conteo</a>
+            <i class="fa-solid fa-chevron-right text-xs flex-shrink-0"></i>
+            <span class="text-[#5A5048] truncate">Mes {{ month.number }}</span>
+        </div>
+
+        <!-- Header Title -->
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div class="flex items-center gap-3 md:gap-4">
+                <div class="w-10 h-10 md:w-12 md:h-12 rounded-full bg-[#c65d47]/10 flex items-center justify-center flex-shrink-0">
+                    <i class="fa-regular fa-calendar text-[#c65d47] text-lg md:text-xl"></i>
+                </div>
+                <div>
+                    <h1 class="text-2xl sm:text-3xl md:text-4xl font-display text-[#2c241b] font-medium tracking-tight">
+                        Mes {{ month.number }}
+                    </h1>
+                </div>
+            </div>
+
+            {% if month.change_season %}
+            <span class="px-3 py-2 md:px-4 md:py-2 bg-[#d4af37]/10 text-[#d4af37] text-xs md:text-sm rounded-full font-display flex items-center gap-2 w-fit">
+                <i class="fa-solid fa-leaf"></i>
+                <span class="hidden sm:inline">Cambio de estación</span>
+                <span class="sm:hidden">Cambio</span>
+            </span>
+            {% endif %}
+        </div>
+    </header>
+
+    <div class="grid grid-cols-1 xl:grid-cols-3 gap-4 md:gap-6 lg:gap-8">
+        
+        <div class="xl:col-span-2 space-y-4 md:space-y-6">
+            
+            <article class="bg-white rounded-xl md:rounded-2xl p-4 md:p-6 shadow-sm border border-[#e8dcc8]/50 transition-all duration-300">
+                <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-4 md:mb-6">
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-calendar-days text-[#d4af37] text-base md:text-lg"></i>
+                        <h2 class="text-lg md:text-xl font-display text-[#2c241b] font-medium">Días del mes</h2>
+                    </div>
+                    
+
+                    <div class="flex items-center gap-2">
+                        {% if month.number > 1 %}
+                        <a href="{% url 'count:month_detail' year.number month.number|add:'-1' %}"
+                            class="w-8 h-8 md:w-10 md:h-10 rounded-full bg-[#faf8f3] text-[#c65d47] hover:bg-[#c65d47] hover:text-white flex items-center justify-center transition-all duration-200 border border-[#e8dcc8]/50 hover:border-[#c65d47]">
+                            <i class="fa-solid fa-chevron-left text-xs md:text-sm"></i>
+                        </a>
+                        {% endif %}
+                        {% if month.number < 12 %}
+                        <a href="{% url 'count:month_detail' year.number month.number|add:'1' %}"
+                            class="w-8 h-8 md:w-10 md:h-10 rounded-full bg-[#faf8f3] text-[#c65d47] hover:bg-[#c65d47] hover:text-white flex items-center justify-center transition-all duration-200 border border-[#e8dcc8]/50 hover:border-[#c65d47]">
+                            <i class="fa-solid fa-chevron-right text-xs md:text-sm"></i>
+                        </a>
+                        {% endif %}
+                    </div>
+                </div>
+
+
+                <div class="grid grid-cols-4 sm:grid-cols-5 md:grid-cols-6 lg:grid-cols-7 xl:grid-cols-6 gap-2 md:gap-3">
+                    {% for day_data in days_with_events %}
+                    <a href="{% url 'count:day_detail' year.number month.number day_data.day.number %}"
+                        class="aspect-square flex flex-col items-center justify-center rounded-lg md:rounded-xl text-xs md:text-sm font-display transition-all duration-200 border border-[#e8dcc8]/30 relative group p-1 md:p-2 {% if day_data.has_events %}bg-[#c65d47] text-white shadow-md hover:bg-[#a84a37]{% else %}bg-[#faf8f3] text-[#2c241b] hover:bg-[#e8dcc8]/30{% endif %}">
+                        
+                        <span class="text-base md:text-lg font-medium">{{ day_data.day.number }}</span>
+                        {% if day_data.has_events %}
+                        <div class="flex flex-wrap justify-center gap-0.5 mt-1">
+                            {% for title in day_data.event_titles %}
+                            <span class="paleo-hebrew text-[10px] md:text-xs text-white truncate max-w-full">{{ title }}</span>
+                            {% endfor %}
+                        </div>
+                        {% endif %}
+                    </a>
+                    {% empty %}
+                    <div class="col-span-full py-8 md:py-12 text-center text-[#c65d47]/50">
+                        <i class="fa-regular fa-calendar-xmark text-2xl md:text-3xl mb-3"></i>
+                        <p class="text-xs md:text-sm font-display italic">Sin días registrados en este mes</p>
+                    </div>
+                    {% endfor %}
+                </div>
+            </article>
+
+            <article class="bg-white rounded-xl md:rounded-2xl p-4 md:p-6 shadow-sm border border-[#e8dcc8]/50 transition-all duration-300">
+                <div class="flex items-center gap-3 mb-4 md:mb-6">
+                    <div class="w-8 h-8 md:w-10 md:h-10 rounded-full bg-[#d4af37]/10 flex items-center justify-center flex-shrink-0">
+                        <i class="fa-solid fa-scroll text-[#d4af37] text-sm md:text-lg"></i>
+                    </div>
+                    <h2 class="text-lg md:text-xl font-display text-[#2c241b] font-medium">Eventos de este mes</h2>
+                </div>
+
+                {% if events %}
+                <div class="space-y-2 md:space-y-3">
+                    {% for event in events %}
+                    <a href="{% url 'count:event_detail' pk=event.pk %}"
+                        class="flex items-start gap-2 md:gap-3 p-3 md:p-4 rounded-lg md:rounded-xl bg-[#faf8f3] hover:bg-[#c65d47]/5 border border-[#e8dcc8]/30 transition-all group">
+                        <div class="w-8 h-8 md:w-10 md:h-10 rounded-full bg-[#c65d47]/10 flex items-center justify-center flex-shrink-0">
+                            <i class="fa-solid fa-star text-[#c65d47] text-xs md:text-sm"></i>
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <h3 class="font-display text-[#2c241b] font-medium truncate text-sm md:text-base">
+                                {{ event.title }}
+                            </h3>
+                            <p class="text-xs md:text-sm text-[#c65d47]/60 font-display line-clamp-2 mt-1">
+                                {{ event.description|truncatewords:15 }}
+                            </p>
+                        </div>
+                        <i class="fa-solid fa-arrow-right text-[#c65d47]/40 group-hover:text-[#c65d47] transition-all self-center text-xs md:text-sm flex-shrink-0"></i>
+                    </a>
+                    {% endfor %}
+                </div>
+                {% else %}
+                <div class="text-center py-6 md:py-8 text-[#c65d47]/50">
+                    <i class="fa-solid fa-box-open text-2xl md:text-3xl mb-3"></i>
+                    <p class="text-xs md:text-sm font-display">No hay eventos en este mes</p>
+                </div>
+                {% endif %}
+            </article>
+        </div>
+
+
+        <div class="flex flex-col gap-5">
+            <div class="bg-[#faf8f3] rounded-xl md:rounded-2xl p-4 md:p-6 border border-[#e8dcc8]/50">
+                <h3 class="text-base md:text-lg font-display text-[#2c241b] font-medium mb-3 md:mb-4 flex items-center gap-2">
+                    <i class="fa-solid fa-circle-info text-[#d4af37] text-sm md:text-base"></i>
+                    Información del mes
+                </h3>
+
+                <dl class="space-y-2 md:space-y-3 text-xs md:text-sm">
+                    <div class="flex justify-between border-b border-[#e8dcc8]/30 pb-2">
+                        <dt class="text-[#c65d47]/70 font-display">Año:</dt>
+                        <dd class="font-display text-[#2c241b]">{{ year.number }}</dd>
+                    </div>
+                    <div class="flex justify-between border-b border-[#e8dcc8]/30 pb-2">
+                        <dt class="text-[#c65d47]/70 font-display">Mes:</dt>
+                        <dd class="font-display text-[#2c241b]">{{ month.number }}</dd>
+                    </div>
+                    <div class="flex justify-between pt-1">
+                        <dt class="text-[#c65d47]/70 font-display">Eventos:</dt>
+                        <dd class="font-display text-[#2c241b]">{{ events|length }}</dd>
+                    </div>
+                </dl>
+            </div>
+
+            <!-- Notes Section -->
+            {% if notes %}
+            <div class="bg-white rounded-xl md:rounded-2xl p-4 md:p-6 shadow-sm border border-[#e8dcc8]/50">
+                <h3 class="text-xs md:text-sm font-display text-[#2c241b] font-medium mb-3 md:mb-4 uppercase tracking-wider flex items-center gap-2">
+                    <i class="fa-solid fa-note-sticky text-[#d4af37]"></i>
+                    Notas del mes
+                </h3>
+                {% for note in notes %}
+                <div class="text-xs md:text-sm text-[#2c241b]/70 font-display bg-[#faf8f3] p-3 md:p-4 rounded-lg md:rounded-xl border border-[#e8dcc8]/30">
+                    {{ note.notes|linebreaks }}
+                </div>
+                {% endfor %}
+            </div>
+            {% endif %}
+        </div>
+    </div>
+</div>
+{% endblock %}

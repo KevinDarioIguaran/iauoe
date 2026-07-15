@@ -1,0 +1,338 @@
+{
+  "language": "Turkish",
+  "code": "tr",
+  "rtl": false,
+  "country_code": "tr",
+  "book-details": [
+    {
+      "id": 1,
+      "title": "Yaratılış",
+      "description": "Yaratılış, düşüş, tufan ve ulusların dağılması da dahil olmak üzere evrenin ve insanlığın kökenlerini anlatıyor. Atalar İbrahim, İshak, Yakup ve Yusuf'un hikayesiyle devam eder ve ilahi antlaşmanın başlangıcını ve İsrail halkının Mısır'daki kuruluşunu gösterir."
+    },
+    {
+      "id": 2,
+      "title": "Çıkış",
+      "description": "İsrail'in Mısır'daki zulmünü, Musa'nın çağrılmasını, salgın hastalıkları, göçü ve Kızıldeniz'i geçişini anlatıyor. Tanrı'nın halkı arasındaki varlığının bir simgesi olarak Sina'daki antlaşmayı, Yasanın verilişini ve çadırın inşasını anlatır."
+    },
+    {
+      "id": 3,
+      "title": "Levililer",
+      "description": "İsrail'in dini sistemini geliştirir: kurbanlar, Levili rahiplik, saflık yasaları ve kutsallık kuralları. İnsanların Tanrı'ya nasıl yaklaşacaklarını ve O'na nasıl ayrı yaşayacaklarını belirler."
+    },
+    {
+      "id": 4,
+      "title": "Sayılar",
+      "description": "Halk sayımını, kabile organizasyonunu ve vahşi doğada kırk yıllık yolculuğu kaydeder. İsyanları, cezaları ve itaatsizliğe rağmen Allah'ın sadakatini anlatır."
+    },
+    {
+      "id": 5,
+      "title": "Tesniye",
+      "description": "Musa'nın Kenan'a girmeden önceki son konuşmaları. Yasayı özetliyor, antlaşmayı yeniden onaylıyor ve itaat çağrısında bulunarak kutsama ve lanetlere karşı uyarıda bulunuyor."
+    },
+    {
+      "id": 6,
+      "title": "Joshua",
+      "description": "Yeşu yönetimindeki Kenan'ın askeri fethini, patriklere verilen sözlerin yerine getirilmesini ve toprakların kabileler arasında dağıtılmasını anlatır."
+    },
+    {
+      "id": 7,
+      "title": "Hakimler",
+      "description": "İsrail'in defalarca putperestliğe düştüğü bir manevi ve siyasi anarşi dönemini sunuyor. Tanrı, tekrarlanan bir günah, baskı ve yenilenme döngüsünde hakimleri kurtarıcılar olarak yükseltir."
+    },
+    {
+      "id": 8,
+      "title": "Ruth",
+      "description": "Hakimler döneminde geçen film, sadakati sayesinde Tanrı'nın halkıyla bütünleşen ve Kral Davut'un atası olan Moabili bir kadının hikayesini anlatıyor."
+    },
+    {
+      "id": 9,
+      "title": "1 Samuel",
+      "description": "İsrail'in monarşiye geçişini işaret ediyor. Samuel'in hizmetini, Saul'un hükümdarlığını ve Davut'un Tanrı tarafından seçilen merkezi figür olarak yükselişini anlatıyor."
+    },
+    {
+      "id": 10,
+      "title": "2 Samuel",
+      "description": "Davud'un birleşik bir İsrail üzerindeki saltanatını, fetihlerini, Kudüs'ün başkent olarak kurulmasını ve ailevi ve ulusal sonuçlara yol açan kişisel başarısızlıklarını anlatıyor."
+    },
+    {
+      "id": 11,
+      "title": "1 Kral",
+      "description": "Süleyman'ın saltanatını, tapınağın inşasını ve bilgeliğini anlatıyor. Ölümünden sonra krallık İsrail (kuzey) ve Yahuda (güney) olarak ikiye bölünür."
+    },
+    {
+      "id": 12,
+      "title": "2 Kral",
+      "description": "Her iki krallığın tarihini takip ederek, İsrail'in (M.Ö. 722) ve Yahuda'nın (M.Ö. 586) çöküşüne yol açan ve sürgünle sonuçlanan putperestlik ve manevi gerilemeyi vurguluyor."
+    },
+    {
+      "id": 13,
+      "title": "1 Günlük",
+      "description": "Adem'den Davut'a kadar olan tarihin soyağacı, tapınak ve ibadete vurgu yapan teolojik bir incelemesi."
+    },
+    {
+      "id": 14,
+      "title": "2 Günlük",
+      "description": "Tapınağa sadakat ve dini reformlara odaklanarak Yahuda'nın Süleyman'dan sürgüne kadar olan tarihini anlatıyor."
+    },
+    {
+      "id": 15,
+      "title": "Ezra",
+      "description": "Bir Pers fermanı uyarınca Babil sürgününden dönüşü, tapınağın yeniden inşasını ve ibadetin yeniden başlatılmasını anlatır."
+    },
+    {
+      "id": 16,
+      "title": "Nehemya",
+      "description": "Kudüs surlarının yeniden inşasını ve ulusal kimliği yeniden tesis etmek için yapılan sosyal ve manevi reformları anlatıyor."
+    },
+    {
+      "id": 17,
+      "title": "Ester",
+      "description": "Pers İmparatorluğu'nda geçen film, Ester'in müdahalesiyle Yahudi halkının yok olmaktan nasıl korunduğunu gösteriyor."
+    },
+    {
+      "id": 18,
+      "title": "İş",
+      "description": "Dürüst bir adamın acısını araştırıyor; acı, adalet ve Tanrı'nın egemenliği arasındaki ilişkiyi şiirsel diyaloglar aracılığıyla sorguluyor."
+    },
+    {
+      "id": 19,
+      "title": "Mezmurlar",
+      "description": "İsrail'in ruhani yaşamını yansıtan, övgü, ağıt, rica ve şükran konularını kapsayan 150 mezmurdan oluşan bir koleksiyon."
+    },
+    {
+      "id": 20,
+      "title": "Atasözleri",
+      "description": "Büyük ölçüde Süleyman'a atfedilen pratik bilgelik, sağduyu, adalet ve Tanrı korkusuyla nasıl yaşanacağını öğretiyordu."
+    },
+    {
+      "id": 21,
+      "title": "Vaizler",
+      "description": "Tanrısız yaşamın anlamsızlığı ve gerçek amaç arayışı üzerine varoluşsal bir yansıma."
+    },
+    {
+      "id": 22,
+      "title": "Süleyman'ın Şarkısı",
+      "description": "Bağlılık içinde insan sevgisini, tutkusunu ve yakınlığını kutlayan lirik bir şiir."
+    },
+    {
+      "id": 23,
+      "title": "İşaya",
+      "description": "Asur dönemindeki kehanetler, hüküm uyarılarını, restorasyon ve gelecek Mesih vaatleriyle birleştiriyor."
+    },
+    {
+      "id": 24,
+      "title": "Yeremya",
+      "description": "Yahuda'nın son günlerinde, yeni bir antlaşma vaadiyle birlikte Yeruşalim'in düşüşünü ve sürgünü duyuran peygamberlik hizmeti."
+    },
+    {
+      "id": 25,
+      "title": "Ağıtlar",
+      "description": "Babil istilasının ardından Kudüs'ün yıkılmasına ağıt yakan beş şiir."
+    },
+    {
+      "id": 26,
+      "title": "Ezekiel",
+      "description": "Yargılama, restorasyon ve gelecekteki bir tapınak da dahil olmak üzere sürgünde verilen kehanetler ve sembolik görümler."
+    },
+    {
+      "id": 27,
+      "title": "Daniel",
+      "description": "Babil'deki sadakat hikayeleri ve imparatorluklar ve son zamanlarla ilgili kıyamet vizyonları."
+    },
+    {
+      "id": 28,
+      "title": "Hoşea",
+      "description": "Peygamberin evliliğini İsrail'in sadakatsizliğinin ve Tanrı'nın sarsılmaz sevgisinin sembolü olarak kullanır."
+    },
+    {
+      "id": 29,
+      "title": "Joel",
+      "description": "Çekirge belasını kıyametin bir simgesi olarak tasvir eder ve tövbeye çağırır."
+    },
+    {
+      "id": 30,
+      "title": "Amos",
+      "description": "Sosyal adaletsizliği ve sahte dindarlığı kınayan kuzey krallığının bir peygamberi."
+    },
+    {
+      "id": 31,
+      "title": "Obadiah",
+      "description": "Şiddeti ve gururu nedeniyle Edom'a karşı bir kehanet."
+    },
+    {
+      "id": 32,
+      "title": "Yunus",
+      "description": "Peygamberin Ninova'daki misyonunu ve Tanrı'nın Yahudi olmayanlara olan merhametini anlatır."
+    },
+    {
+      "id": 33,
+      "title": "Mika",
+      "description": "Toplumsal yozlaşmayı kınar ve gelecekteki restorasyonu ve Mesih'i duyurur."
+    },
+    {
+      "id": 34,
+      "title": "Nahum",
+      "description": "İlahi adaletin bir eylemi olarak Ninova'nın kesin düşüşünü ilan eder."
+    },
+    {
+      "id": 35,
+      "title": "Habakkuk",
+      "description": "Tanrı ile kötülük sorunu hakkında, cevabın inanç olduğu sonucuna varılan bir diyalog."
+    },
+    {
+      "id": 36,
+      "title": "Zefanya",
+      "description": "Rab'bin günü hakkında uyarır ve iyileşme için umut sunar."
+    },
+    {
+      "id": 37,
+      "title": "Haggai",
+      "description": "Sürgünden sonra halkı tapınağı yeniden inşa etmeye çağırır."
+    },
+    {
+      "id": 38,
+      "title": "Zekeriya",
+      "description": "Sürgün sonrası dönemde sembolik vizyonlar ve mesih vaatleri."
+    },
+    {
+      "id": 39,
+      "title": "Malaki",
+      "description": "Ruhsal yozlaşmayı kınayan ve öncü bir habercinin gelişini duyuran son Eski Antlaşma peygamberi."
+    },
+    {
+      "id": 40,
+      "title": "Matta",
+      "description": "Yahudilere yönelik, İsa'yı mesih kehanetlerinin gerçekleşmesi olarak sunan bir müjde."
+    },
+    {
+      "id": 41,
+      "title": "İşaret",
+      "description": "İsa'nın eylemlerini, mucizelerini ve otoritesini vurgulayan kısa bir müjde."
+    },
+    {
+      "id": 42,
+      "title": "Luka",
+      "description": "İsa'nın şefkatini ve evrensel misyonunu vurgulayan düzenli bir anlatım."
+    },
+    {
+      "id": 43,
+      "title": "John",
+      "description": "İsa'yı vücut bulmuş Söz ve sonsuz yaşamın kaynağı olarak sunan teolojik bir müjde."
+    },
+    {
+      "id": 44,
+      "title": "Elçilerin İşleri",
+      "description": "İlk kilisenin tarihi, Kutsal Ruh'un işi ve müjdenin Kudüs'ten Roma'ya yayılması."
+    },
+    {
+      "id": 45,
+      "title": "Romalılar",
+      "description": "Günah, lütuf ve imanla aklanma üzerine teolojik bir inceleme."
+    },
+    {
+      "id": 46,
+      "title": "1 Korintliler",
+      "description": "Korint'teki kilisedeki bölünmeleri, ahlaki sorunları ve doktrinsel sorunları ele alıyor."
+    },
+    {
+      "id": 47,
+      "title": "2 Korintliler",
+      "description": "Apostolik bakanlığın savunulması ve uzlaşma çağrısı."
+    },
+    {
+      "id": 48,
+      "title": "Galatyalılar",
+      "description": "Yasacılık yerine Mesih'teki özgürlüğü vurgular."
+    },
+    {
+      "id": 49,
+      "title": "Efesliler",
+      "description": "Kiliseyi Mesih'in bedeni ve inanlıların birliği olarak tanımlar."
+    },
+    {
+      "id": 50,
+      "title": "Filipililer",
+      "description": "Cezaevinde yazılmış, azmi teşvik eden bir sevinç mektubu."
+    },
+    {
+      "id": 51,
+      "title": "Koloseliler",
+      "description": "Mesih'in üstünlüğünü her şey üzerinde yüceltir."
+    },
+    {
+      "id": 52,
+      "title": "1 Selanikliler",
+      "description": "Mesih'in ikinci gelişindeki umudu öğretir."
+    },
+    {
+      "id": 53,
+      "title": "2 Selanikli",
+      "description": "Ahir zamanlarla ilgili yanlış anlamaları açıklığa kavuşturur."
+    },
+    {
+      "id": 54,
+      "title": "1 Timoteos",
+      "description": "Kilisenin organizasyonu için talimatlar."
+    },
+    {
+      "id": 55,
+      "title": "2 Timoteos",
+      "description": "Pavlus'un son mesajı sadakat çağrısıdır."
+    },
+    {
+      "id": 56,
+      "title": "Titus",
+      "description": "Sağlıklı liderlik oluşturmak için tavsiyeler."
+    },
+    {
+      "id": 57,
+      "title": "Filomon",
+      "description": "Bağışlama ve uzlaşma hakkında kişisel bir mektup."
+    },
+    {
+      "id": 58,
+      "title": "İbraniler",
+      "description": "Mesih'i Eski Antlaşma'nın gerçekleşmesi olarak sunar."
+    },
+    {
+      "id": 59,
+      "title": "James",
+      "description": "Aktif, pratik inanca vurgu."
+    },
+    {
+      "id": 60,
+      "title": "1 Peter",
+      "description": "Acının ortasında rahatlık ve öğüt."
+    },
+    {
+      "id": 61,
+      "title": "2 Peter",
+      "description": "Sahte öğretmenlere karşı uyarı."
+    },
+    {
+      "id": 62,
+      "title": "1 John",
+      "description": "Gerçek inancın kanıtı olarak sevgi."
+    },
+    {
+      "id": 63,
+      "title": "2 John",
+      "description": "Gerçekte kalmanın öğütlenmesi."
+    },
+    {
+      "id": 64,
+      "title": "3 John",
+      "description": "Bir misafirperverlik örneği ve bir gurur eleştirisi."
+    },
+    {
+      "id": 65,
+      "title": "Jude",
+      "description": "Dini savunma çağrısı."
+    },
+    {
+      "id": 66,
+      "title": "Vahiyler",
+      "description": "İyiyle kötü arasındaki nihai çatışmanın, Tanrı'nın yargısının ve Mesih'in yenilenmiş yaratılışıyla kesin zaferinin vahiyleri."
+    }
+  ]
+}

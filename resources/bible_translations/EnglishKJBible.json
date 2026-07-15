@@ -1,0 +1,338 @@
+{
+  "language": "English",
+  "code": "en",
+  "rtl": false,
+  "country_code": "gb",
+  "book-details": [
+    {
+      "id": 1,
+      "title": "Genesis",
+      "description": "Narrates the origins of the universe and humanity, including creation, the fall, the flood, and the scattering of nations. Continues with the story of the patriarchs, Abraham, Isaac, Jacob, and Joseph, showing the beginning of the divine covenant and the establishment of Israel's people in Egypt."
+    },
+    {
+      "id": 2,
+      "title": "Exodus",
+      "description": "Recounts Israel's oppression in Egypt, the calling of Moses, the plagues, the exodus, and the crossing of the Red Sea. Describes the covenant at Sinai, the giving of the Law, and the construction of the tabernacle as a symbol of God's presence among his people."
+    },
+    {
+      "id": 3,
+      "title": "Leviticus",
+      "description": "Develops Israel's religious system: sacrifices, the Levitical priesthood, purity laws, and holiness codes. Establishes how the people were to approach God and live set apart for him."
+    },
+    {
+      "id": 4,
+      "title": "Numbers",
+      "description": "Records the census of the people, tribal organization, and the forty-year journey through the wilderness. Narrates rebellions, punishments, and God's faithfulness despite disobedience."
+    },
+    {
+      "id": 5,
+      "title": "Deuteronomy",
+      "description": "Moses's final speeches before the entry into Canaan. Recaps the Law, reaffirms the covenant, and calls for obedience, warning of blessings and curses."
+    },
+    {
+      "id": 6,
+      "title": "Joshua",
+      "description": "Describes the military conquest of Canaan under Joshua, the fulfillment of promises made to the patriarchs, and the distribution of the territory among the tribes."
+    },
+    {
+      "id": 7,
+      "title": "Judges",
+      "description": "Presents a period of spiritual and political anarchy in which Israel repeatedly falls into idolatry. God raises up judges as deliverers in a recurring cycle of sin, oppression, and restoration."
+    },
+    {
+      "id": 8,
+      "title": "Ruth",
+      "description": "Set during the time of the judges, it tells the story of a Moabite woman who, through her faithfulness, is integrated into God's people and becomes an ancestor of King David."
+    },
+    {
+      "id": 9,
+      "title": "1 Samuel",
+      "description": "Marks Israel's transition to monarchy. Narrates Samuel's ministry, Saul's reign, and the rise of David as the central figure chosen by God."
+    },
+    {
+      "id": 10,
+      "title": "2 Samuel",
+      "description": "Describes David's reign over a unified Israel, his conquests, the establishment of Jerusalem as capital, and his personal failures that bring family and national consequences."
+    },
+    {
+      "id": 11,
+      "title": "1 Kings",
+      "description": "Recounts Solomon's reign, the construction of the temple, and his wisdom. After his death, the kingdom splits into Israel (north) and Judah (south)."
+    },
+    {
+      "id": 12,
+      "title": "2 Kings",
+      "description": "Follows the history of both kingdoms, highlighting the idolatry and spiritual decline that lead to the fall of Israel (722 BC) and Judah (586 BC), culminating in exile."
+    },
+    {
+      "id": 13,
+      "title": "1 Chronicles",
+      "description": "A theological review of history from Adam to David, with emphasis on genealogies, the temple, and worship."
+    },
+    {
+      "id": 14,
+      "title": "2 Chronicles",
+      "description": "Recounts the history of Judah from Solomon to the exile, focusing on faithfulness to the temple and religious reforms."
+    },
+    {
+      "id": 15,
+      "title": "Ezra",
+      "description": "Describes the return from Babylonian exile under a Persian decree, the rebuilding of the temple, and the restoration of worship."
+    },
+    {
+      "id": 16,
+      "title": "Nehemiah",
+      "description": "Narrates the rebuilding of Jerusalem's walls and the social and spiritual reforms to restore national identity."
+    },
+    {
+      "id": 17,
+      "title": "Esther",
+      "description": "Set in the Persian Empire, it shows how the Jewish people are preserved from extermination through Esther's intervention."
+    },
+    {
+      "id": 18,
+      "title": "Job",
+      "description": "Explores the suffering of a righteous man, questioning the relationship between pain, justice, and God's sovereignty through poetic dialogues."
+    },
+    {
+      "id": 19,
+      "title": "Psalms",
+      "description": "A collection of 150 psalms covering praise, lament, petition, and thanksgiving, reflecting Israel's spiritual life."
+    },
+    {
+      "id": 20,
+      "title": "Proverbs",
+      "description": "Practical wisdom attributed largely to Solomon, teaching how to live with prudence, justice, and the fear of God."
+    },
+    {
+      "id": 21,
+      "title": "Ecclesiastes",
+      "description": "An existential reflection on the vanity of life without God and the search for true purpose."
+    },
+    {
+      "id": 22,
+      "title": "Song of Solomon",
+      "description": "A lyrical poem celebrating human love, passion, and intimacy within commitment."
+    },
+    {
+      "id": 23,
+      "title": "Isaiah",
+      "description": "Prophecies during the Assyrian period combining warnings of judgment with promises of restoration and the coming Messiah."
+    },
+    {
+      "id": 24,
+      "title": "Jeremiah",
+      "description": "Prophetic ministry during Judah's final days, announcing the fall of Jerusalem and the exile, along with the promise of a new covenant."
+    },
+    {
+      "id": 25,
+      "title": "Lamentations",
+      "description": "Five poems lamenting the destruction of Jerusalem following the Babylonian invasion."
+    },
+    {
+      "id": 26,
+      "title": "Ezekiel",
+      "description": "Prophecies and symbolic visions given in exile, including judgment, restoration, and a future temple."
+    },
+    {
+      "id": 27,
+      "title": "Daniel",
+      "description": "Stories of faithfulness in Babylon and apocalyptic visions about empires and the end times."
+    },
+    {
+      "id": 28,
+      "title": "Hosea",
+      "description": "Uses the prophet's marriage as a symbol of Israel's unfaithfulness and God's steadfast love."
+    },
+    {
+      "id": 29,
+      "title": "Joel",
+      "description": "Describes a plague of locusts as an image of judgment and calls for repentance."
+    },
+    {
+      "id": 30,
+      "title": "Amos",
+      "description": "A prophet of the northern kingdom who denounces social injustice and false religiosity."
+    },
+    {
+      "id": 31,
+      "title": "Obadiah",
+      "description": "A prophecy against Edom for its violence and pride."
+    },
+    {
+      "id": 32,
+      "title": "Jonah",
+      "description": "Recounts the prophet's mission to Nineveh and God's mercy toward the Gentiles."
+    },
+    {
+      "id": 33,
+      "title": "Micah",
+      "description": "Denounces social corruption and announces future restoration and the Messiah."
+    },
+    {
+      "id": 34,
+      "title": "Nahum",
+      "description": "Announces the definitive fall of Nineveh as an act of divine justice."
+    },
+    {
+      "id": 35,
+      "title": "Habakkuk",
+      "description": "A dialogue with God about the problem of evil, concluding that faith is the answer."
+    },
+    {
+      "id": 36,
+      "title": "Zephaniah",
+      "description": "Warns about the day of the Lord and offers hope for restoration."
+    },
+    {
+      "id": 37,
+      "title": "Haggai",
+      "description": "Urges the people to rebuild the temple after the exile."
+    },
+    {
+      "id": 38,
+      "title": "Zechariah",
+      "description": "Symbolic visions and messianic promises in the post-exilic period."
+    },
+    {
+      "id": 39,
+      "title": "Malachi",
+      "description": "The last OT prophet, denouncing spiritual corruption and announcing the coming of a forerunner messenger."
+    },
+    {
+      "id": 40,
+      "title": "Matthew",
+      "description": "A gospel directed at Jews presenting Jesus as the fulfillment of messianic prophecies."
+    },
+    {
+      "id": 41,
+      "title": "Mark",
+      "description": "A brief gospel emphasizing the actions, miracles, and authority of Jesus."
+    },
+    {
+      "id": 42,
+      "title": "Luke",
+      "description": "An orderly account highlighting Jesus's compassion and his universal mission."
+    },
+    {
+      "id": 43,
+      "title": "John",
+      "description": "A theological gospel presenting Jesus as the incarnate Word and source of eternal life."
+    },
+    {
+      "id": 44,
+      "title": "Acts",
+      "description": "History of the early church, the work of the Holy Spirit, and the spread of the gospel from Jerusalem to Rome."
+    },
+    {
+      "id": 45,
+      "title": "Romans",
+      "description": "A theological treatise on sin, grace, and justification by faith."
+    },
+    {
+      "id": 46,
+      "title": "1 Corinthians",
+      "description": "Addresses divisions, moral issues, and doctrinal problems in the church at Corinth."
+    },
+    {
+      "id": 47,
+      "title": "2 Corinthians",
+      "description": "Defense of apostolic ministry and a call to reconciliation."
+    },
+    {
+      "id": 48,
+      "title": "Galatians",
+      "description": "Emphasizes freedom in Christ over legalism."
+    },
+    {
+      "id": 49,
+      "title": "Ephesians",
+      "description": "Describes the church as the body of Christ and the unity of believers."
+    },
+    {
+      "id": 50,
+      "title": "Philippians",
+      "description": "A letter of joy written in prison, encouraging perseverance."
+    },
+    {
+      "id": 51,
+      "title": "Colossians",
+      "description": "Exalts the supremacy of Christ over all things."
+    },
+    {
+      "id": 52,
+      "title": "1 Thessalonians",
+      "description": "Teaches about hope in the second coming of Christ."
+    },
+    {
+      "id": 53,
+      "title": "2 Thessalonians",
+      "description": "Clarifies misunderstandings about the end times."
+    },
+    {
+      "id": 54,
+      "title": "1 Timothy",
+      "description": "Instructions for the organization of the church."
+    },
+    {
+      "id": 55,
+      "title": "2 Timothy",
+      "description": "Paul's final message, calling for faithfulness."
+    },
+    {
+      "id": 56,
+      "title": "Titus",
+      "description": "Advice for establishing healthy leadership."
+    },
+    {
+      "id": 57,
+      "title": "Philemon",
+      "description": "A personal letter about forgiveness and reconciliation."
+    },
+    {
+      "id": 58,
+      "title": "Hebrews",
+      "description": "Presents Christ as the fulfillment of the Old Covenant."
+    },
+    {
+      "id": 59,
+      "title": "James",
+      "description": "Emphasis on active, practical faith."
+    },
+    {
+      "id": 60,
+      "title": "1 Peter",
+      "description": "Comfort and exhortation in the midst of suffering."
+    },
+    {
+      "id": 61,
+      "title": "2 Peter",
+      "description": "Warning against false teachers."
+    },
+    {
+      "id": 62,
+      "title": "1 John",
+      "description": "Love as evidence of true faith."
+    },
+    {
+      "id": 63,
+      "title": "2 John",
+      "description": "Exhortation to remain in the truth."
+    },
+    {
+      "id": 64,
+      "title": "3 John",
+      "description": "An example of hospitality and a critique of pride."
+    },
+    {
+      "id": 65,
+      "title": "Jude",
+      "description": "A call to defend the faith."
+    },
+    {
+      "id": 66,
+      "title": "Revelations",
+      "description": "Revelations of the final conflict between good and evil, God's judgment, and the definitive victory of Christ with a renewed creation."
+    }
+  ]
+}

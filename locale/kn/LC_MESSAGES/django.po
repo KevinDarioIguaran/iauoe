@@ -1,0 +1,1273 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-05 09:41-0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: blog/models.py:59
+msgid "Borrador"
+msgstr "ಕರಡು"
+
+#: blog/models.py:60
+msgid "Publicado"
+msgstr "ಪ್ರಕಟಿಸಲಾಗಿದೆ"
+
+#: blog/models.py:65
+msgid "Titulo"
+msgstr "ಅರ್ಹತೆ"
+
+#: blog/models.py:66
+msgid "Ingrese el titulo del articulo"
+msgstr "ಲೇಖನದ ಶೀರ್ಷಿಕೆಯನ್ನು ನಮೂದಿಸಿ"
+
+#: blog/models.py:71
+msgid "Slug"
+msgstr "ಸ್ಲಗ್"
+
+#: blog/models.py:72
+msgid ""
+"Ingrese el slug del articulo (se generará automáticamente si se deja en "
+"blanco(si no sabe como generar el slug, deje este campo en blanco))"
+msgstr ""
+"ಲೇಖನ ಸ್ಲಗ್ ಅನ್ನು ನಮೂದಿಸಿ (ಖಾಲಿ ಬಿಟ್ಟರೆ ಅದು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಉತ್ಪತ್ತಿಯಾಗುತ್ತದೆ "
+"(ಸ್ಲಗ್ ಅನ್ನು ಹೇಗೆ ರಚಿಸುವುದು ಎಂದು ನಿಮಗೆ ತಿಳಿದಿಲ್ಲದಿದ್ದರೆ, ಈ ಕ್ಷೇತ್ರವನ್ನು ಖಾಲಿ"
+" ಬಿಡಿ))"
+
+#: blog/models.py:76
+msgid "Resumen"
+msgstr "ಸಾರಾಂಶ"
+
+#: blog/models.py:77
+msgid "Ingrese el resumen del articulo"
+msgstr "ಲೇಖನದ ಸಾರಾಂಶವನ್ನು ನಮೂದಿಸಿ"
+
+#: blog/models.py:80
+msgid "Contenido"
+msgstr "ವಿಷಯ"
+
+#: blog/models.py:81
+msgid "Ingrese el contenido del articulo"
+msgstr "ಲೇಖನದ ವಿಷಯವನ್ನು ನಮೂದಿಸಿ"
+
+#: blog/models.py:87
+msgid "Categoría"
+msgstr "ವರ್ಗ"
+
+#: blog/models.py:88
+msgid "Seleccione la categoría del articulo"
+msgstr "ಲೇಖನದ ವರ್ಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ"
+
+#: blog/models.py:93 templates/blog/article_list.html:73
+msgid "Etiquetas"
+msgstr "ಟ್ಯಾಗ್‌ಗಳು"
+
+#: blog/models.py:94
+msgid "Seleccione las etiquetas del articulo"
+msgstr "ಲೇಖನದ ಟ್ಯಾಗ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ"
+
+#: blog/models.py:99
+msgid "Autor"
+msgstr "ಲೇಖಕ"
+
+#: blog/models.py:100
+msgid "Seleccione el autor del articulo"
+msgstr "ಲೇಖನದ ಲೇಖಕರನ್ನು ಆಯ್ಕೆ ಮಾಡಿ"
+
+#: blog/models.py:104
+msgid "Imagen destacada"
+msgstr "ವೈಶಿಷ್ಟ್ಯಗೊಳಿಸಿದ ಚಿತ್ರ"
+
+#: blog/models.py:105
+msgid "Seleccione la imagen destacada del articulo"
+msgstr "ಲೇಖನದ ವೈಶಿಷ್ಟ್ಯಗೊಳಿಸಿದ ಚಿತ್ರವನ್ನು ಆಯ್ಕೆಮಾಡಿ"
+
+#: blog/models.py:109
+msgid "Imagen 2"
+msgstr "ಚಿತ್ರ 2"
+
+#: blog/models.py:110
+msgid "Seleccione la imagen 2 del articulo"
+msgstr "ಲೇಖನದ ಚಿತ್ರ 2 ಆಯ್ಕೆಮಾಡಿ"
+
+#: blog/models.py:114
+msgid "Imagen 3"
+msgstr "ಚಿತ್ರ 3"
+
+#: blog/models.py:115
+msgid "Seleccione la imagen 3 del articulo"
+msgstr "ಲೇಖನದ ಚಿತ್ರ 3 ಆಯ್ಕೆಮಾಡಿ"
+
+#: blog/models.py:119
+msgid "Archivo PDF"
+msgstr "PDF ಫೈಲ್"
+
+#: blog/models.py:120
+msgid "Seleccione el archivo PDF del articulo"
+msgstr "ಲೇಖನದ PDF ಫೈಲ್ ಅನ್ನು ಆಯ್ಕೆಮಾಡಿ"
+
+#: blog/models.py:126
+msgid "Estado"
+msgstr "ರಾಜ್ಯ"
+
+#: blog/models.py:127
+msgid "Seleccione el estado del articulo(Borrador o Publicado)"
+msgstr "ಲೇಖನದ ಸ್ಥಿತಿಯನ್ನು ಆಯ್ಕೆಮಾಡಿ (ಡ್ರಾಫ್ಟ್ ಅಥವಾ ಪ್ರಕಟಿತ)"
+
+#: blog/models.py:132
+msgid "Visualizaciones"
+msgstr "ವೀಕ್ಷಣೆಗಳು"
+
+#: blog/models.py:133
+msgid "Número de veces que se ha visto el articulo"
+msgstr "ಲೇಖನವನ್ನು ಎಷ್ಟು ಬಾರಿ ವೀಕ್ಷಿಸಲಾಗಿದೆ"
+
+#: blog/models.py:137 blog/models.py:203 dictionaries/models.py:60
+msgid "Creado el"
+msgstr "ರಂದು ರಚಿಸಲಾಗಿದೆ"
+
+#: blog/models.py:138
+msgid "Fecha y hora de creación del articulo"
+msgstr "ಲೇಖನ ರಚನೆಯ ದಿನಾಂಕ ಮತ್ತು ಸಮಯ"
+
+#: blog/models.py:142 dictionaries/models.py:61
+msgid "Actualizado el"
+msgstr "ರಂದು ನವೀಕರಿಸಲಾಗಿದೆ"
+
+#: blog/models.py:143
+msgid "Fecha y hora de la última actualización del articulo"
+msgstr "ಲೇಖನದ ಕೊನೆಯ ನವೀಕರಣದ ದಿನಾಂಕ ಮತ್ತು ಸಮಯ"
+
+#: blog/models.py:148
+msgid "Publicado el"
+msgstr "ರಂದು ಪ್ರಕಟಿಸಲಾಗಿದೆ"
+
+#: blog/models.py:149
+msgid "Fecha y hora de publicación del articulo"
+msgstr "ಲೇಖನದ ಪ್ರಕಟಣೆಯ ದಿನಾಂಕ ಮತ್ತು ಸಮಯ"
+
+#: blog/models.py:173
+msgid "Artículo"
+msgstr "ಲೇಖನ"
+
+#: blog/models.py:174
+msgid "Seleccione el artículo al que pertenece el comentario"
+msgstr "ಕಾಮೆಂಟ್ ಸೇರಿರುವ ಲೇಖನವನ್ನು ಆಯ್ಕೆಮಾಡಿ"
+
+#: blog/models.py:182 users/models.py:130
+msgid "Usuario"
+msgstr "ಬಳಕೆದಾರ"
+
+#: blog/models.py:183
+msgid "Seleccione el usuario que realiza el comentario"
+msgstr "ಕಾಮೆಂಟ್ ಮಾಡಿದ ಬಳಕೆದಾರರನ್ನು ಆಯ್ಕೆಮಾಡಿ"
+
+#: blog/models.py:192
+msgid "Comentario padre"
+msgstr "ತಂದೆಯ ಕಾಮೆಂಟ್"
+
+#: blog/models.py:193
+msgid ""
+"Seleccione el comentario al que responde (dejar en blanco si no es una "
+"respuesta)"
+msgstr ""
+"ನೀವು ಪ್ರತ್ಯುತ್ತರಿಸುತ್ತಿರುವ ಕಾಮೆಂಟ್ ಅನ್ನು ಆಯ್ಕೆಮಾಡಿ (ಪ್ರತ್ಯುತ್ತರವಿಲ್ಲದಿದ್ದರೆ "
+"ಖಾಲಿ ಬಿಡಿ)"
+
+#: blog/models.py:197
+msgid "Contenido del comentario"
+msgstr "ವಿಷಯವನ್ನು ಕಾಮೆಂಟ್ ಮಾಡಿ"
+
+#: blog/models.py:198
+msgid "Ingrese el contenido del comentario"
+msgstr "ಕಾಮೆಂಟ್ ವಿಷಯವನ್ನು ನಮೂದಿಸಿ"
+
+#: blog/models.py:204
+msgid "Fecha y hora de creación del comentario"
+msgstr "ಕಾಮೆಂಟ್ ರಚನೆ ದಿನಾಂಕ ಮತ್ತು ಸಮಯ"
+
+#: blog/models.py:209
+msgid "Activo"
+msgstr "ಆಸ್ತಿ"
+
+#: blog/models.py:210
+msgid "Indica si el comentario está activo"
+msgstr "ಕಾಮೆಂಟ್ ಸಕ್ರಿಯವಾಗಿದೆಯೇ ಎಂದು ಸೂಚಿಸುತ್ತದೆ"
+
+#: dictionaries/admin.py:34
+msgid "Información Básica"
+msgstr "ಮೂಲ ಮಾಹಿತಿ"
+
+#: dictionaries/admin.py:37
+msgid "Fuente y Estado"
+msgstr "ಮೂಲ ಮತ್ತು ರಾಜ್ಯ"
+
+#: dictionaries/admin.py:40 dictionaries/models.py:18
+#: dictionaries/models.py:140 dictionaries/models.py:197
+#: dictionaries/models.py:256
+msgid "Metadatos"
+msgstr "ಮೆಟಾಡೇಟಾ"
+
+#: dictionaries/admin.py:56 dictionaries/admin.py:68
+#: dictionaries/models.py:139 dictionaries/models.py:189
+#: library/texts/models.py:192
+msgid "Texto"
+msgstr "ಪಠ್ಯ"
+
+#: dictionaries/models.py:9
+msgid "Raíz"
+msgstr "ರೂಟ್"
+
+#: dictionaries/models.py:10
+msgid "Lingüística"
+msgstr "ಭಾಷಾಶಾಸ್ತ್ರ"
+
+#: dictionaries/models.py:11
+msgid "Desconocida"
+msgstr "ಅಜ್ಞಾತ"
+
+#: dictionaries/models.py:15 library/texts/models.py:71
+#: library/texts/models.py:88 users/forms/register.py:10 utilities/models.py:7
+msgid "Nombre"
+msgstr "ಹೆಸರು"
+
+#: dictionaries/models.py:16
+msgid "Versión"
+msgstr "ಆವೃತ್ತಿ"
+
+#: dictionaries/models.py:17
+msgid "Importado el"
+msgstr "ಮೇಲೆ ಆಮದು ಮಾಡಿಕೊಳ್ಳಲಾಗಿದೆ"
+
+#: dictionaries/models.py:21 dictionaries/models.py:54
+msgid "Versión de Fuente"
+msgstr "ಫಾಂಟ್ ಆವೃತ್ತಿ"
+
+#: dictionaries/models.py:22
+msgid "Versiones de Fuente"
+msgstr "ಫಾಂಟ್ ಆವೃತ್ತಿಗಳು"
+
+#: dictionaries/models.py:40
+msgid "Hebreo"
+msgstr "ಹೀಬ್ರೂ"
+
+#: dictionaries/models.py:41 library/texts/models.py:17
+msgid "Griego"
+msgstr "ಗ್ರೀಕ್"
+
+#: dictionaries/models.py:44
+msgid "Número Strong"
+msgstr "ಸ್ಟ್ರಾಂಗ್ ಸಂಖ್ಯೆ"
+
+#: dictionaries/models.py:45
+msgid "Número Strong (Entero)"
+msgstr "ಸ್ಟ್ರಾಂಗ್ ಸಂಖ್ಯೆ (ಪೂರ್ಣಾಂಕ)"
+
+#: dictionaries/models.py:46 library/texts/models.py:65
+#: library/texts/models.py:120 library/texts/models.py:158
+#: library/texts/models.py:191 templates/partials/_sidebar.html:88
+#: utilities/models.py:11
+msgid "Idioma"
+msgstr "ಭಾಷೆ"
+
+#: dictionaries/models.py:47
+msgid "Lema"
+msgstr "ಧ್ಯೇಯವಾಕ್ಯ"
+
+#: dictionaries/models.py:48
+msgid "Transliteración"
+msgstr "ಲಿಪ್ಯಂತರಣ"
+
+#: dictionaries/models.py:49
+msgid "Pronunciación"
+msgstr "ಉಚ್ಚಾರಣೆ"
+
+#: dictionaries/models.py:56
+msgid "Está Activo"
+msgstr "ಕ್ರಿಯಾಶೀಲವಾಗಿದೆ"
+
+#: dictionaries/models.py:57
+msgid "Válido Desde"
+msgstr "ನಿಂದ ಮಾನ್ಯವಾಗಿದೆ"
+
+#: dictionaries/models.py:58
+msgid "Válido Hasta"
+msgstr "ವರೆಗೆ ಮಾನ್ಯವಾಗಿರುತ್ತದೆ"
+
+#: dictionaries/models.py:59
+msgid "Datos Adicionales"
+msgstr "ಹೆಚ್ಚುವರಿ ಡೇಟಾ"
+
+#: dictionaries/models.py:64
+msgid "Entrada Strong"
+msgstr "ಬಲವಾದ ಪ್ರವೇಶ"
+
+#: dictionaries/models.py:65
+msgid "Entradas Strong"
+msgstr "ಬಲವಾದ ಟಿಕೆಟ್‌ಗಳು"
+
+#: dictionaries/models.py:111
+msgid "El número Strong debe contener al menos un dígito."
+msgstr "ಪ್ರಬಲವಾದ ಸಂಖ್ಯೆಯು ಕನಿಷ್ಠ ಒಂದು ಅಂಕಿಯನ್ನು ಹೊಂದಿರಬೇಕು."
+
+#: dictionaries/models.py:123
+msgid "Ya existe una entrada activa con este número Strong e idioma."
+msgstr "ಈ ಪ್ರಬಲ ಸಂಖ್ಯೆ ಮತ್ತು ಭಾಷೆಯೊಂದಿಗೆ ಈಗಾಗಲೇ ಸಕ್ರಿಯ ನಮೂದು ಇದೆ."
+
+#: dictionaries/models.py:136 dictionaries/models.py:179
+msgid "Entrada"
+msgstr "ಪ್ರವೇಶ"
+
+#: dictionaries/models.py:138
+msgid "Fuente"
+msgstr "ಕಾರಂಜಿ"
+
+#: dictionaries/models.py:143
+msgid "Definición"
+msgstr "ವ್ಯಾಖ್ಯಾನ"
+
+#: dictionaries/models.py:144
+msgid "Definiciones"
+msgstr "ವ್ಯಾಖ್ಯಾನಗಳು"
+
+#: dictionaries/models.py:187
+msgid "Entrada Relacionada"
+msgstr "ಸಂಬಂಧಿತ ನಮೂದು"
+
+#: dictionaries/models.py:195
+msgid "Tipo"
+msgstr "ಗೈ"
+
+#: dictionaries/models.py:200
+msgid "Derivación"
+msgstr "ವ್ಯುತ್ಪತ್ತಿ"
+
+#: dictionaries/models.py:201
+msgid "Derivaciones"
+msgstr "ವ್ಯುತ್ಪತ್ತಿಗಳು"
+
+#: dictionaries/models.py:228
+msgid "Una derivación debe tener un texto no vacío o una entrada relacionada."
+msgstr "ಒಂದು ವ್ಯುತ್ಪತ್ತಿಯು ಖಾಲಿ ಅಲ್ಲದ ಪಠ್ಯ ಅಥವಾ ಸಂಬಂಧಿತ ನಮೂದನ್ನು ಹೊಂದಿರಬೇಕು."
+
+#: dictionaries/models.py:246
+msgid "Entrada Origen"
+msgstr "ಮೂಲ ಪ್ರವೇಶ"
+
+#: dictionaries/models.py:252
+msgid "Entrada Destino"
+msgstr "ಗಮ್ಯಸ್ಥಾನ ಪ್ರವೇಶ"
+
+#: dictionaries/models.py:254
+msgid "Tipo de Relación"
+msgstr "ಸಂಬಂಧದ ಪ್ರಕಾರ"
+
+#: dictionaries/models.py:255
+msgid "Es Simétrica"
+msgstr "ಇದು ಸಮ್ಮಿತೀಯವಾಗಿದೆ"
+
+#: dictionaries/models.py:259
+msgid "Relación Léxica"
+msgstr "ಲೆಕ್ಸಿಕಲ್ ಸಂಬಂಧ"
+
+#: dictionaries/models.py:260
+msgid "Relaciones Léxicas"
+msgstr "ಲೆಕ್ಸಿಕಲ್ ಸಂಬಂಧಗಳು"
+
+#: dictionaries/models.py:281
+msgid "El tipo de relación no debe estar vacío ni contener solo espacios."
+msgstr "ಸಂಬಂಧದ ಪ್ರಕಾರವು ಖಾಲಿಯಾಗಿರಬಾರದು ಅಥವಾ ಖಾಲಿ ಜಾಗಗಳನ್ನು ಮಾತ್ರ ಹೊಂದಿರಬಾರದು."
+
+#: library/texts/models.py:10
+msgid "Hebreo bíblico"
+msgstr "ಬೈಬಲ್ನ ಹೀಬ್ರೂ"
+
+#: library/texts/models.py:11
+msgid "Forma original en hebreo antiguo"
+msgstr "ಪ್ರಾಚೀನ ಹೀಬ್ರೂ ಭಾಷೆಯಲ್ಲಿ ಮೂಲ ರೂಪ"
+
+#: library/texts/models.py:18
+msgid "Forma en griego koiné o Septuaginta"
+msgstr "ಕೊಯಿನೆ ಗ್ರೀಕ್ ಅಥವಾ ಸೆಪ್ಟುಅಜಿಂಟ್‌ನಲ್ಲಿ ರೂಪ"
+
+#: library/texts/models.py:24
+msgid "Arameo"
+msgstr "ಅರಾಮಿಕ್"
+
+#: library/texts/models.py:25
+msgid "Arameo bíblico (también llamado arameo imperial tardío)"
+msgstr "ಬೈಬಲ್ನ ಅರಾಮಿಕ್ (ಲೇಟ್ ಇಂಪೀರಿಯಲ್ ಅರಾಮಿಕ್ ಎಂದೂ ಕರೆಯುತ್ತಾರೆ)"
+
+#: library/texts/models.py:31
+msgid "Fenicio"
+msgstr "ಫೀನಿಷಿಯನ್"
+
+#: library/texts/models.py:32
+msgid "Forma comparativa semítica reconstruida (si existe)"
+msgstr "ಪುನರ್ನಿರ್ಮಿಸಲಾದ ಸೆಮಿಟಿಕ್ ತುಲನಾತ್ಮಕ ರೂಪ (ಇದ್ದರೆ)"
+
+#: library/texts/models.py:36 library/texts/models.py:89
+#: library/texts/models.py:122
+msgid "Descripción"
+msgstr "ವಿವರಣೆ"
+
+#: library/texts/models.py:37
+msgid ""
+"Describa quién fue este personaje en las Escrituras (no incluya el nombre)"
+msgstr "ಧರ್ಮಗ್ರಂಥಗಳಲ್ಲಿ ಈ ಪಾತ್ರ ಯಾರೆಂದು ವಿವರಿಸಿ (ಹೆಸರನ್ನು ಸೇರಿಸಬೇಡಿ)"
+
+#: library/texts/models.py:41
+msgid "Significado"
+msgstr "ಅರ್ಥ"
+
+#: library/texts/models.py:42
+msgid "Significado del nombre en español (no incluya el nombre)"
+msgstr "ಸ್ಪ್ಯಾನಿಷ್‌ನಲ್ಲಿ ಹೆಸರಿನ ಅರ್ಥ (ಹೆಸರನ್ನು ಸೇರಿಸಬೇಡಿ)"
+
+#: library/texts/models.py:45 library/texts/models.py:58
+msgid "Personaje"
+msgstr "ಪಾತ್ರ"
+
+#: library/texts/models.py:46
+msgid "Personajes"
+msgstr "ಪಾತ್ರಗಳು"
+
+#: library/texts/models.py:59
+msgid "Personaje al que pertenece la traducción"
+msgstr "ಅನುವಾದ ಯಾರಿಗೆ ಸೇರಿದ್ದು"
+
+#: library/texts/models.py:66
+msgid "Idioma de la traducción"
+msgstr "ಅನುವಾದ ಭಾಷೆ"
+
+#: library/texts/models.py:72
+msgid "Nombre del personaje en este idioma"
+msgstr "ಈ ಭಾಷೆಯಲ್ಲಿ ಅಕ್ಷರದ ಹೆಸರು"
+
+#: library/texts/models.py:76
+msgid "Traducción de personaje"
+msgstr "ಅಕ್ಷರ ಅನುವಾದ"
+
+#: library/texts/models.py:77
+msgid "Traducciones de personajes"
+msgstr "ಅಕ್ಷರ ಅನುವಾದ"
+
+#: library/texts/models.py:92 library/texts/models.py:103
+msgid "Catálogo"
+msgstr "ಕ್ಯಾಟಲಾಗ್"
+
+#: library/texts/models.py:93
+msgid "Catálogos"
+msgstr "ಕ್ಯಾಟಲಾಗ್‌ಗಳು"
+
+#: library/texts/models.py:101
+msgid "Título en Español"
+msgstr "ಸ್ಪ್ಯಾನಿಷ್ ಭಾಷೆಯಲ್ಲಿ ಶೀರ್ಷಿಕೆ"
+
+#: library/texts/models.py:104
+msgid "Orden"
+msgstr "ಆದೇಶ"
+
+#: library/texts/models.py:108 library/texts/models.py:118
+#: library/texts/models.py:140
+msgid "Libro"
+msgstr "ಪುಸ್ತಕ"
+
+#: library/texts/models.py:109
+msgid "Libros"
+msgstr "ಪುಸ್ತಕಗಳು"
+
+#: library/texts/models.py:121 library/texts/models.py:159
+msgid "Título"
+msgstr "ಅರ್ಹತೆ"
+
+#: library/texts/models.py:123 library/texts/models.py:145
+#: templates/library/book_detail.html:48
+msgid "Capítulos"
+msgstr "ಅಧ್ಯಾಯಗಳು"
+
+#: library/texts/models.py:125
+msgid "Traducción del libro"
+msgstr "ಪುಸ್ತಕ ಅನುವಾದ"
+
+#: library/texts/models.py:126
+msgid "Traducciones de los libros"
+msgstr "ಪುಸ್ತಕ ಅನುವಾದ"
+
+#: library/texts/models.py:141
+msgid "Número"
+msgstr "ಸಂಖ್ಯೆ"
+
+#: library/texts/models.py:144 library/texts/models.py:156
+#: library/texts/models.py:173 templates/library/chapter_detail.html:23
+#: templates/library/chapter_detail.html:62
+#: templates/library/chapter_detail.html:76 templates/library/search.html:90
+msgid "Capítulo"
+msgstr "ಅಧ್ಯಾಯ"
+
+#: library/texts/models.py:162
+msgid "Traducción del capítulo"
+msgstr "ಅಧ್ಯಾಯ ಅನುವಾದ"
+
+#: library/texts/models.py:163
+msgid "Traducciones de los capítulos"
+msgstr "ಅಧ್ಯಾಯ ಅನುವಾದಗಳು"
+
+#: library/texts/models.py:174
+msgid "Versículo"
+msgstr "ಪದ್ಯ"
+
+#: library/texts/models.py:177 library/texts/models.py:189
+msgid "Verso"
+msgstr "ಪದ್ಯ"
+
+#: library/texts/models.py:178
+msgid "Versos"
+msgstr "ಪದ್ಯಗಳು"
+
+#: library/texts/models.py:195
+msgid "Traducción del verso"
+msgstr "ಪದ್ಯ ಅನುವಾದ"
+
+#: library/texts/models.py:196
+msgid "Traducciones de los versos"
+msgstr "ಪದ್ಯಗಳ ಅನುವಾದಗಳು"
+
+#: templates/account/base_login.html:9
+msgid "Autenticación"
+msgstr "ದೃಢೀಕರಣ"
+
+#: templates/account/base_login.html:39
+msgid "Enviar"
+msgstr "ಕಳುಹಿಸು"
+
+#: templates/account/login.html:18 templates/account/register.html:37
+#: users/forms/login.py:6
+msgid "Correo Electrónico"
+msgstr "ಇಮೇಲ್"
+
+#: templates/account/login.html:22 templates/account/register.html:41
+msgid "tu.correo@proveedor.com"
+msgstr "your.mail@provider.com"
+
+#: templates/account/login.html:29 templates/account/profile.html:85
+#: templates/account/register.html:49 users/forms/change_email.py:20
+#: users/forms/change_email.py:22 users/forms/delete_account.py:25
+#: users/forms/login.py:7 users/forms/register.py:12
+msgid "Contraseña"
+msgstr "ಪಾಸ್ವರ್ಡ್"
+
+#: templates/account/login.html:41 users/forms/login.py:8
+msgid "Recuérdame"
+msgstr "ನನ್ನನ್ನು ನೆನಪಿಡಿ"
+
+#: templates/account/login.html:54
+msgid "Cancelar"
+msgstr "ರದ್ದುಮಾಡು"
+
+#: templates/account/login.html:58
+msgid "Iniciar Sesión"
+msgstr "ಲಾಗಿನ್ ಮಾಡಿ"
+
+#: templates/account/login.html:70
+msgid "¿Olvidaste tu contraseña?"
+msgstr "ನಿಮ್ಮ ಗುಪ್ತಪದವನ್ನು ಮರೆತಿರುವಿರಾ?"
+
+#: templates/account/login.html:74
+msgid "¿No tienes cuenta?"
+msgstr "ಖಾತೆ ಇಲ್ಲವೇ?"
+
+#: templates/account/login.html:77 templates/account/register.html:80
+msgid "Crear cuenta"
+msgstr "ಖಾತೆಯನ್ನು ರಚಿಸಿ"
+
+#: templates/account/profile.html:5
+msgid "Perfil de Usuario"
+msgstr "ಬಳಕೆದಾರರ ಪ್ರೊಫೈಲ್"
+
+#: templates/account/profile.html:24
+msgid "Tu perfil"
+msgstr "ನಿಮ್ಮ ಪ್ರೊಫೈಲ್"
+
+#: templates/account/profile.html:25
+msgid "Privacidad"
+msgstr "ಗೌಪ್ಯತೆ"
+
+#: templates/account/profile.html:34
+msgid " Cambiar foto de perfil"
+msgstr "ಪ್ರೊಫೈಲ್ ಫೋಟೋ ಬದಲಾಯಿಸಿ"
+
+#: templates/account/profile.html:40
+msgid "Información de perfil"
+msgstr "ಪ್ರೊಫೈಲ್ ಮಾಹಿತಿ"
+
+#: templates/account/profile.html:43
+msgid "Nombre de usuario"
+msgstr "ಬಳಕೆದಾರ ಹೆಸರು"
+
+#: templates/account/profile.html:49
+msgid " Cambiar nombre de usuario"
+msgstr "ಬಳಕೆದಾರ ಹೆಸರನ್ನು ಬದಲಾಯಿಸಿ"
+
+#: templates/account/profile.html:52 templates/account/profile.html:65
+#: templates/account/profile.html:79 templates/account/profile.html:92
+msgid "Editar"
+msgstr "ಸಂಪಾದಿಸು"
+
+#: templates/account/profile.html:57 users/forms/change_bio.py:17
+#: users/models.py:119
+msgid "Biografía"
+msgstr "ಜೀವನಚರಿತ್ರೆ"
+
+#: templates/account/profile.html:62
+msgid " Cambiar biografía"
+msgstr "ಜೀವನ ಚರಿತ್ರೆಯನ್ನು ಬದಲಾಯಿಸಿ"
+
+#: templates/account/profile.html:71 users/forms/register.py:9
+msgid "Correo electrónico"
+msgstr "ಇಮೇಲ್"
+
+#: templates/account/profile.html:76
+msgid " Cambiar correo electrónico"
+msgstr "ಇಮೇಲ್ ಬದಲಾಯಿಸಿ"
+
+#: templates/account/profile.html:90
+msgid " Cambiar contraseña"
+msgstr "ಪಾಸ್ವರ್ಡ್ ಬದಲಾಯಿಸಿ"
+
+#: templates/account/profile.html:102
+msgid "Zona peligrosa"
+msgstr "ಅಪಾಯಕಾರಿ ಪ್ರದೇಶ"
+
+#: templates/account/profile.html:107 templates/account/profile.html:112
+msgid "Cerrar sesión"
+msgstr "ಸೈನ್ ಔಟ್ ಮಾಡಿ"
+
+#: templates/account/profile.html:118
+msgid "Desactivar cuenta"
+msgstr "ಖಾತೆಯನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ"
+
+#: templates/account/profile.html:122
+msgid " Desactivar cuenta"
+msgstr "ಖಾತೆಯನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ"
+
+#: templates/account/profile.html:124
+msgid "Desactivar"
+msgstr "ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ"
+
+#: templates/account/profile.html:130
+msgid "Eliminar cuenta"
+msgstr "ಖಾತೆಯನ್ನು ಅಳಿಸಿ"
+
+#: templates/account/profile.html:134
+msgid " Eliminar cuenta"
+msgstr "ಖಾತೆಯನ್ನು ಅಳಿಸಿ"
+
+#: templates/account/profile.html:136
+msgid "Eliminar"
+msgstr "ನಿವಾರಿಸು"
+
+#: templates/account/register.html:4
+msgid "Registro de Cuenta"
+msgstr "ಖಾತೆ ನೋಂದಣಿ"
+
+#: templates/account/register.html:14 users/forms/change_name.py:14
+#: users/forms/change_name.py:16 users/models.py:49
+msgid "Primer nombre"
+msgstr "ಮೊದಲ ಹೆಸರು"
+
+#: templates/account/register.html:18
+msgid "Tu primer nombre"
+msgstr "ನಿಮ್ಮ ಮೊದಲ ಹೆಸರು"
+
+#: templates/account/register.html:25 users/forms/register.py:11
+msgid "Apellido"
+msgstr "ಕೊನೆಯ ಹೆಸರು"
+
+#: templates/account/register.html:29
+msgid "Tu apellido"
+msgstr "ನಿಮ್ಮ ಕೊನೆಯ ಹೆಸರು"
+
+#: templates/account/register.html:59 users/forms/register.py:13
+msgid "Confirmar contraseña"
+msgstr "ಪಾಸ್ವರ್ಡ್ ಅನ್ನು ದೃಢೀಕರಿಸಿ"
+
+#: templates/account/register.html:88
+msgid "¿Ya tienes cuenta?"
+msgstr "ನೀವು ಈಗಾಗಲೇ ಖಾತೆಯನ್ನು ಹೊಂದಿದ್ದೀರಾ?"
+
+#: templates/account/register.html:92
+msgid "Iniciar sesión"
+msgstr "ಲಾಗಿನ್ ಮಾಡಿ"
+
+#: templates/base/base.html:27
+msgid "Toggle sidebar"
+msgstr "ಸೈಡ್‌ಬಾರ್ ಅನ್ನು ಟಾಗಲ್ ಮಾಡಿ"
+
+#: templates/blog/article_list.html:12
+msgid "Explorar Artículos"
+msgstr "ಲೇಖನಗಳನ್ನು ಬ್ರೌಸ್ ಮಾಡಿ"
+
+#: templates/blog/article_list.html:16
+msgid "Inicio"
+msgstr "ಪ್ರಾರಂಭಿಸಿ"
+
+#: templates/blog/article_list.html:24
+#: templates/partials/library/_library_navbar.html:30
+msgid "Buscar"
+msgstr "ಹುಡುಕು"
+
+#: templates/blog/article_list.html:29
+msgid "Buscar artículos..."
+msgstr "ಲೇಖನಗಳನ್ನು ಹುಡುಕಿ..."
+
+#: templates/blog/article_list.html:46
+msgid "Categorías"
+msgstr "ವರ್ಗಗಳು"
+
+#: templates/blog/article_list.html:52
+msgid "Todas"
+msgstr "ಎಲ್ಲಾ"
+
+#: templates/blog/article_list.html:65
+msgid "Sin categorías."
+msgstr "ಯಾವುದೇ ವರ್ಗಗಳಿಲ್ಲ."
+
+#: templates/blog/article_list.html:91
+msgid "Filtrando por:"
+msgstr "ಇವರಿಂದ ಫಿಲ್ಟರಿಂಗ್:"
+
+#: templates/blog/article_list.html:173
+#: templates/partials/blog/_article_cards.html:49
+#: templates/partials/blog/_hero_article.html:63
+msgid "Leer"
+msgstr "ಓದು"
+
+#: templates/blog/article_list.html:181
+msgid "No se encontraron artículos."
+msgstr "ಯಾವುದೇ ಐಟಂಗಳು ಕಂಡುಬಂದಿಲ್ಲ."
+
+#: templates/count/index.html:13
+msgid "Conteo"
+msgstr "ಎಣಿಸಿ"
+
+#: templates/count/index.html:20
+msgid "vs. Gregoriano"
+msgstr "ಗ್ರೆಗೋರಿಯನ್ ವಿರುದ್ಧ"
+
+#: templates/count/index.html:25
+msgid "Descargar PDF"
+msgstr "PDF ಅನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
+
+#: templates/count/index.html:41
+msgid "No hay calendario disponible"
+msgstr "ಯಾವುದೇ ಕ್ಯಾಲೆಂಡರ್ ಲಭ್ಯವಿಲ್ಲ"
+
+#: templates/count/index.html:44
+msgid "El calendario aún no ha sido generado para este año"
+msgstr "ಈ ವರ್ಷದ ಕ್ಯಾಲೆಂಡರ್ ಅನ್ನು ಇನ್ನೂ ರಚಿಸಲಾಗಿಲ್ಲ"
+
+#: templates/library/book_detail.html:4 templates/library/index.html:5
+#: templates/partials/_sidebar.html:25
+msgid "Biblioteca"
+msgstr "ಗ್ರಂಥಾಲಯ"
+
+#: templates/library/book_detail.html:31
+msgid "cap."
+msgstr "ಅಧ್ಯಾಯ"
+
+#: templates/library/chapter_detail.html:31
+msgid "versos"
+msgstr "ಪದ್ಯಗಳು"
+
+#: templates/library/search.html:3
+msgid "Búsqueda - Biblioteca"
+msgstr "ಹುಡುಕಾಟ - ಲೈಬ್ರರಿ"
+
+#: templates/library/search.html:18
+msgid "Resultados para"
+msgstr "ಗೆ ಫಲಿತಾಂಶಗಳು"
+
+#: templates/library/search.html:48
+msgid "Sin resultados"
+msgstr "ಯಾವುದೇ ಫಲಿತಾಂಶಗಳಿಲ್ಲ"
+
+#: templates/library/search.html:50
+msgid "No hay coincidencias para"
+msgstr "ಇದಕ್ಕೆ ಯಾವುದೇ ಹೊಂದಾಣಿಕೆಗಳಿಲ್ಲ"
+
+#: templates/library/search.html:53
+msgid "Verifica la ortografía o prueba con otra referencia."
+msgstr "ನಿಮ್ಮ ಕಾಗುಣಿತವನ್ನು ಪರಿಶೀಲಿಸಿ ಅಥವಾ ಇನ್ನೊಂದು ಉಲ್ಲೇಖವನ್ನು ಪ್ರಯತ್ನಿಸಿ."
+
+#: templates/library/search.html:65
+msgid "Consejos de búsqueda"
+msgstr "ಹುಡುಕಾಟ ಸಲಹೆಗಳು"
+
+#: templates/library/search.html:75
+msgid "Libro completo"
+msgstr "ಸಂಪೂರ್ಣ ಪುಸ್ತಕ"
+
+#: templates/library/search.html:77 templates/library/search.html:92
+#: templates/library/search.html:107
+msgid "Escribe"
+msgstr "ಬರೆಯುತ್ತಾರೆ"
+
+#: templates/library/search.html:105
+msgid "Versículo específico"
+msgstr "ನಿರ್ದಿಷ್ಟ ಪದ್ಯ"
+
+#: templates/partials/_footer.html:7
+msgid "De libre uso"
+msgstr "ಬಳಸಲು ಉಚಿತ"
+
+#: templates/partials/_footer.html:11
+msgid "Códex"
+msgstr "ಕೋಡೆಕ್ಸ್"
+
+#: templates/partials/_footer.html:12
+msgid "Targum"
+msgstr "ತಾರ್ಗಮ್"
+
+#: templates/partials/_footer.html:13
+msgid "Biblia"
+msgstr "ಬೈಬಲ್"
+
+#: templates/partials/_footer.html:14
+msgid "Blog"
+msgstr "ಬ್ಲಾಗ್"
+
+#: templates/partials/_sidebar.html:34
+msgid "Diccionario"
+msgstr "ನಿಘಂಟು"
+
+#: templates/partials/_sidebar.html:43
+msgid "Estudiar"
+msgstr "ಅಧ್ಯಯನ"
+
+#: templates/partials/_sidebar.html:52
+#: templates/partials/blog/_hero_article.html:7
+msgid "Blog & Noticias"
+msgstr "ಬ್ಲಾಗ್ ಮತ್ತು ಸುದ್ದಿ"
+
+#: templates/partials/_sidebar.html:61
+msgid "Calendario"
+msgstr "ಕ್ಯಾಲೆಂಡರ್"
+
+#: templates/partials/_sidebar.html:70
+msgid "Arqueología"
+msgstr "ಪುರಾತತ್ತ್ವ ಶಾಸ್ತ್ರ"
+
+#: templates/partials/_sidebar.html:79
+msgid "Mi cuenta"
+msgstr "ನನ್ನ ಖಾತೆ"
+
+#: templates/partials/blog/_article_cards.html:57
+msgid "No hay artículos adicionales para mostrar."
+msgstr "ಪ್ರದರ್ಶಿಸಲು ಯಾವುದೇ ಹೆಚ್ಚುವರಿ ಐಟಂಗಳಿಲ್ಲ."
+
+#: templates/partials/blog/_hero_article.html:11
+msgid "Ver todos"
+msgstr "ಎಲ್ಲಾ ನೋಡಿ"
+
+#: templates/partials/blog/_hero_article.html:73
+msgid "No hay artículos publicados"
+msgstr "ಯಾವುದೇ ಲೇಖನಗಳನ್ನು ಪ್ರಕಟಿಸಲಾಗಿಲ್ಲ"
+
+#: templates/partials/blog/_hero_article.html:74
+msgid "Vuelve pronto para descubrir nuevos hallazgos."
+msgstr "ಹೊಸ ಆವಿಷ್ಕಾರಗಳಿಗಾಗಿ ಶೀಘ್ರದಲ್ಲೇ ಮತ್ತೆ ಪರಿಶೀಲಿಸಿ."
+
+#: templates/partials/blog/_news_list.html:5
+msgid "Últimas Noticias"
+msgstr "ಇತ್ತೀಚಿನ ಸುದ್ದಿ"
+
+#: templates/partials/blog/_news_list.html:38
+msgid "No hay noticias recientes."
+msgstr "ಇತ್ತೀಚಿನ ಸುದ್ದಿ ಇಲ್ಲ."
+
+#: templates/partials/library/_book_list.html:6
+msgid "Todos"
+msgstr "ಎಲ್ಲಾ"
+
+#: templates/partials/library/_library_navbar.html:12
+msgid "Libro, capítulo:verso (Ej: Génesis 1:1)"
+msgstr "ಪುಸ್ತಕ, ಅಧ್ಯಾಯ:ಪದ್ಯ (ಉದಾ: ಆದಿಕಾಂಡ 1:1)"
+
+#: templates/partials/library/_library_navbar.html:19
+msgid "Todos los catálogos"
+msgstr "ಎಲ್ಲಾ ಕ್ಯಾಟಲಾಗ್‌ಗಳು"
+
+#: templates/partials/library/_library_navbar.html:41
+msgid "Lista de Libros"
+msgstr "ಪುಸ್ತಕ ಪಟ್ಟಿ"
+
+#: users/admin.py:10
+msgid "Aplicación"
+msgstr "ಅಪ್ಲಿಕೇಶನ್"
+
+#: users/forms/Change_profile_photo_privacy.py:7
+msgid "Pública"
+msgstr "ಸಾರ್ವಜನಿಕ"
+
+#: users/forms/Change_profile_photo_privacy.py:8
+msgid "Privada"
+msgstr "ಖಾಸಗಿ"
+
+#: users/forms/Change_profile_photo_privacy.py:15
+msgid "Privacidad de la foto de perfil"
+msgstr "ಪ್ರೊಫೈಲ್ ಫೋಟೋ ಗೌಪ್ಯತೆ"
+
+#: users/forms/change_bio.py:15
+msgid "Escribe tu biografía aquí..."
+msgstr "ನಿಮ್ಮ ಜೀವನ ಚರಿತ್ರೆಯನ್ನು ಇಲ್ಲಿ ಬರೆಯಿರಿ..."
+
+#: users/forms/change_bio.py:18
+msgid "La biografía debe tener al menos 5 caracteres."
+msgstr "ಬಯೋ ಕನಿಷ್ಠ 5 ಅಕ್ಷರಗಳಾಗಿರಬೇಕು."
+
+#: users/forms/change_email.py:13
+msgid "nuevo@email.com"
+msgstr "new@email.com"
+
+#: users/forms/change_email.py:15
+msgid "Nuevo correo electrónico"
+msgstr "ಹೊಸ ಇಮೇಲ್"
+
+#: users/forms/change_email.py:24
+msgid "Debes confirmar tu contraseña para cambiar tu correo."
+msgstr "ನಿಮ್ಮ ಇಮೇಲ್ ಅನ್ನು ಬದಲಾಯಿಸಲು ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ನೀವು ದೃಢೀಕರಿಸಬೇಕು."
+
+#: users/forms/change_email.py:36
+msgid "Este es tu correo actual. Usa uno diferente."
+msgstr "ಇದು ನಿಮ್ಮ ಪ್ರಸ್ತುತ ಇಮೇಲ್ ಆಗಿದೆ. ಬೇರೆಯದನ್ನು ಬಳಸಿ."
+
+#: users/forms/change_email.py:41 users/models.py:43
+msgid "Este correo electrónico ya está registrado."
+msgstr "ಈ ಇಮೇಲ್ ಈಗಾಗಲೇ ನೋಂದಾಯಿಸಲಾಗಿದೆ."
+
+#: users/forms/change_email.py:50
+msgid "La contraseña es obligatoria."
+msgstr "ಪಾಸ್ವರ್ಡ್ ಅಗತ್ಯವಿದೆ."
+
+#: users/forms/change_email.py:53
+msgid "La contraseña es incorrecta."
+msgstr "ಗುಪ್ತಪದವು ತಪ್ಪಾಗಿದೆ."
+
+#: users/forms/change_name.py:18 users/models.py:52
+msgid "El primer nombre debe tener al menos 2 caracteres."
+msgstr "ಮೊದಲ ಹೆಸರು ಕನಿಷ್ಠ 2 ಅಕ್ಷರಗಳಾಗಿರಬೇಕು."
+
+#: users/forms/change_name.py:21
+msgid "El primer nombre solo debe contener letras, espacios y guiones."
+msgstr ""
+"ಮೊದಲ ಹೆಸರು ಅಕ್ಷರಗಳು, ಸ್ಪೇಸ್‌ಗಳು ಮತ್ತು ಹೈಫನ್‌ಗಳನ್ನು ಮಾತ್ರ ಒಳಗೊಂಡಿರಬೇಕು."
+
+#: users/forms/change_name.py:30 users/forms/change_name.py:32
+#: users/models.py:59
+msgid "Primer apellido"
+msgstr "ಮೊದಲ ಉಪನಾಮ"
+
+#: users/forms/change_name.py:34
+msgid "El apellido debe tener al menos 2 caracteres."
+msgstr "ಕೊನೆಯ ಹೆಸರು ಕನಿಷ್ಠ 2 ಅಕ್ಷರಗಳಾಗಿರಬೇಕು."
+
+#: users/forms/change_name.py:37
+msgid "El apellido solo debe contener letras, espacios y guiones."
+msgstr "ಕೊನೆಯ ಹೆಸರು ಅಕ್ಷರಗಳು, ಸ್ಥಳಗಳು ಮತ್ತು ಹೈಫನ್‌ಗಳನ್ನು ಮಾತ್ರ ಒಳಗೊಂಡಿರಬೇಕು."
+
+#: users/forms/change_password.py:13 users/forms/change_password.py:15
+msgid "Contraseña actual"
+msgstr "ಪ್ರಸ್ತುತ ಪಾಸ್ವರ್ಡ್"
+
+#: users/forms/change_password.py:21 users/forms/change_password.py:23
+msgid "Nueva contraseña"
+msgstr "ಹೊಸ ಪಾಸ್ವರ್ಡ್"
+
+#: users/forms/change_password.py:25
+msgid "Mínimo 8 caracteres, debe incluir mayúscula, minúscula y número."
+msgstr ""
+"ಕನಿಷ್ಠ 8 ಅಕ್ಷರಗಳು, ದೊಡ್ಡಕ್ಷರ, ಸಣ್ಣಕ್ಷರ ಮತ್ತು ಸಂಖ್ಯೆಯನ್ನು ಒಳಗೊಂಡಿರಬೇಕು."
+
+#: users/forms/change_password.py:30
+msgid "Confirma tu nueva contraseña"
+msgstr "ನಿಮ್ಮ ಹೊಸ ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ದೃಢೀಕರಿಸಿ"
+
+#: users/forms/change_password.py:32
+msgid "Confirmar nueva contraseña"
+msgstr "ಹೊಸ ಪಾಸ್ವರ್ಡ್ ಅನ್ನು ದೃಢೀಕರಿಸಿ"
+
+#: users/forms/change_password.py:44
+msgid "La contraseña actual es incorrecta."
+msgstr "ಪ್ರಸ್ತುತ ಪಾಸ್‌ವರ್ಡ್ ತಪ್ಪಾಗಿದೆ."
+
+#: users/forms/change_password.py:53
+msgid "La nueva contraseña es igual a la actual."
+msgstr "ಹೊಸ ಪಾಸ್‌ವರ್ಡ್ ಪ್ರಸ್ತುತದಂತೆಯೇ ಇದೆ."
+
+#: users/forms/change_password.py:60
+msgid "La contraseña no cumple los requisitos de seguridad."
+msgstr "ಪಾಸ್ವರ್ಡ್ ಭದ್ರತಾ ಅವಶ್ಯಕತೆಗಳನ್ನು ಪೂರೈಸುವುದಿಲ್ಲ."
+
+#: users/forms/change_password.py:70
+msgid "Debes confirmar la nueva contraseña."
+msgstr "ನೀವು ಹೊಸ ಪಾಸ್ವರ್ಡ್ ಅನ್ನು ದೃಢೀಕರಿಸಬೇಕು."
+
+#: users/forms/change_password.py:73
+msgid "Las contraseñas no coinciden."
+msgstr "ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ."
+
+#: users/forms/change_profile_photo.py:15
+msgid "Foto de perfil"
+msgstr "ಪ್ರೊಫೈಲ್ ಫೋಟೋ"
+
+#: users/forms/deactivate_account.py:10
+msgid "Escribe DESACTIVAR para confirmar"
+msgstr "ಖಚಿತಪಡಿಸಲು DEACTIVATE ಎಂದು ಟೈಪ್ ಮಾಡಿ"
+
+#: users/forms/deactivate_account.py:12 users/forms/delete_account.py:12
+msgid "Confirmación"
+msgstr "ದೃಢೀಕರಣ"
+
+#: users/forms/deactivate_account.py:13
+msgid ""
+"Tu cuenta será desactivada pero podrás reactivarla después. Escribe "
+"\"DESACTIVAR\" para confirmar."
+msgstr ""
+"ನಿಮ್ಮ ಖಾತೆಯನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗುತ್ತದೆ ಆದರೆ ನೀವು ಅದನ್ನು ನಂತರ ಪುನಃ "
+"ಸಕ್ರಿಯಗೊಳಿಸಬಹುದು. ಖಚಿತಪಡಿಸಲು \"DEACTIVATE\" ಎಂದು ಟೈಪ್ ಮಾಡಿ."
+
+#: users/forms/deactivate_account.py:16
+msgid "Debes escribir exactamente \"DESACTIVAR\" para confirmar."
+msgstr "ಖಚಿತಪಡಿಸಲು ನೀವು ನಿಖರವಾಗಿ \"ನಿಷ್ಕ್ರಿಯಗೊಳಿಸು\" ಎಂದು ಟೈಪ್ ಮಾಡಬೇಕು."
+
+#: users/forms/delete_account.py:10
+msgid "Escribe ELIMINAR CUENTA para confirmar"
+msgstr "ಖಚಿತಪಡಿಸಲು ಖಾತೆ ಅಳಿಸು ಎಂದು ಟೈಪ್ ಮಾಡಿ"
+
+#: users/forms/delete_account.py:13
+msgid "Esta acción es irreversible. Escribe \"ELIMINAR CUENTA\" para confirmar."
+msgstr "ಈ ಕ್ರಿಯೆಯು ಬದಲಾಯಿಸಲಾಗದು. ಖಚಿತಪಡಿಸಲು \"ಖಾತೆ ಅಳಿಸು\" ಎಂದು ಟೈಪ್ ಮಾಡಿ."
+
+#: users/forms/delete_account.py:16
+msgid "Debes escribir exactamente \"ELIMINAR CUENTA\" para confirmar."
+msgstr "ದೃಢೀಕರಿಸಲು ನೀವು ನಿಖರವಾಗಿ \"ಖಾತೆ ಅಳಿಸು\" ಎಂದು ಟೈಪ್ ಮಾಡಬೇಕು."
+
+#: users/forms/delete_account.py:23
+msgid "Ingresa tu contraseña para confirmar"
+msgstr "ಖಚಿತಪಡಿಸಲು ನಿಮ್ಮ ಗುಪ್ತಪದವನ್ನು ನಮೂದಿಸಿ"
+
+#: users/forms/delete_account.py:39
+msgid "Contraseña incorrecta."
+msgstr "ತಪ್ಪಾದ ಪಾಸ್ವರ್ಡ್."
+
+#: users/forms/login.py:27
+msgid "Credenciales inválidas"
+msgstr "ಅಮಾನ್ಯ ರುಜುವಾತುಗಳು"
+
+#: users/forms/register.py:18
+msgid "Este correo ya está registrado"
+msgstr "ಈ ಇಮೇಲ್ ಈಗಾಗಲೇ ನೋಂದಾಯಿಸಲಾಗಿದೆ"
+
+#: users/forms/register.py:24
+msgid "El nombre debe tener al menos 2 caracteres"
+msgstr "ಹೆಸರು ಕನಿಷ್ಠ 2 ಅಕ್ಷರಗಳನ್ನು ಹೊಂದಿರಬೇಕು"
+
+#: users/forms/register.py:30
+msgid "El apellido debe tener al menos 2 caracteres"
+msgstr "ಕೊನೆಯ ಹೆಸರು ಕನಿಷ್ಠ 2 ಅಕ್ಷರಗಳಾಗಿರಬೇಕು"
+
+#: users/forms/register.py:38
+msgid "Las contraseñas no coinciden"
+msgstr "ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ"
+
+#: users/models.py:15
+msgid "El usuario debe tener un correo electrónico."
+msgstr "ಬಳಕೆದಾರರು ಇಮೇಲ್ ಹೊಂದಿರಬೇಕು."
+
+#: users/models.py:29
+msgid "El superusuario debe tener is_staff=True."
+msgstr "ಸೂಪರ್ಯೂಸರ್ ಹೊಂದಿರಬೇಕು is_staff=True."
+
+#: users/models.py:31
+msgid "El superusuario debe tener is_superuser=True."
+msgstr "ಸೂಪರ್ಯೂಸರ್ ಹೊಂದಿರಬೇಕು is_superuser=True."
+
+#: users/models.py:37
+msgid "ID"
+msgstr "ID"
+
+#: users/models.py:37
+msgid "ID del usuario"
+msgstr "ಬಳಕೆದಾರ ID"
+
+#: users/models.py:50
+msgid "Primer nombre del usuario."
+msgstr "ಬಳಕೆದಾರರ ಮೊದಲ ಹೆಸರು."
+
+#: users/models.py:60
+msgid "Primer apellido del usuario."
+msgstr "ಬಳಕೆದಾರರ ಮೊದಲ ಕೊನೆಯ ಹೆಸರು."
+
+#: users/models.py:62
+msgid "El primer apellido debe tener al menos 2 caracteres."
+msgstr "ಮೊದಲ ಕೊನೆಯ ಹೆಸರು ಕನಿಷ್ಠ 2 ಅಕ್ಷರಗಳಾಗಿರಬೇಕು."
+
+#: users/models.py:73
+msgid ""
+"El número de teléfono debe ser en el formato: '+999999999'. Hasta 15 dígitos"
+" permitidos."
+msgstr ""
+"ಫೋನ್ ಸಂಖ್ಯೆಯು ಫಾರ್ಮ್ಯಾಟ್‌ನಲ್ಲಿರಬೇಕು: '+999999999'. 15 ಅಂಕಿಗಳವರೆಗೆ "
+"ಅನುಮತಿಸಲಾಗಿದೆ."
+
+#: users/models.py:76
+msgid "Número de teléfono en formato internacional."
+msgstr "ಅಂತರರಾಷ್ಟ್ರೀಯ ಸ್ವರೂಪದಲ್ಲಿ ದೂರವಾಣಿ ಸಂಖ್ಯೆ."
+
+#: users/models.py:83
+msgid "Imagen de perfil"
+msgstr "ಪ್ರೊಫೈಲ್ ಚಿತ್ರ"
+
+#: users/models.py:84
+msgid "Imagen de perfil del usuario."
+msgstr "ಬಳಕೆದಾರರ ಪ್ರೊಫೈಲ್ ಚಿತ್ರ."
+
+#: users/models.py:89
+msgid "¿Imagen de perfil pública?"
+msgstr "ಸಾರ್ವಜನಿಕ ಪ್ರೊಫೈಲ್ ಚಿತ್ರವೇ?"
+
+#: users/models.py:90
+msgid "Determina si la imagen de perfil es visible para otros usuarios."
+msgstr ""
+"ಪ್ರೊಫೈಲ್ ಚಿತ್ರವು ಇತರ ಬಳಕೆದಾರರಿಗೆ ಗೋಚರಿಸುತ್ತದೆಯೇ ಎಂಬುದನ್ನು ನಿರ್ಧರಿಸುತ್ತದೆ."
+
+#: users/models.py:93
+msgid "¿Cuenta verificada?"
+msgstr "ಖಾತೆಯನ್ನು ಪರಿಶೀಲಿಸಲಾಗಿದೆಯೇ?"
+
+#: users/models.py:95
+msgid "¿Activo?"
+msgstr "ಸ್ವತ್ತು?"
+
+#: users/models.py:96
+msgid "¿Es staff?"
+msgstr "ಇದು ಸಿಬ್ಬಂದಿಯೇ?"
+
+#: users/models.py:100
+msgid "groups"
+msgstr "ಗುಂಪುಗಳು"
+
+#: users/models.py:102
+msgid "The groups this user belongs to."
+msgstr "ಈ ಬಳಕೆದಾರರು ಸೇರಿರುವ ಗುಂಪುಗಳು."
+
+#: users/models.py:109
+msgid "user permissions"
+msgstr "ಬಳಕೆದಾರ ಅನುಮತಿಗಳು"
+
+#: users/models.py:111
+msgid "Specific permissions for this user."
+msgstr "ಈ ಬಳಕೆದಾರರಿಗೆ ನಿರ್ದಿಷ್ಟ ಅನುಮತಿಗಳು."
+
+#: users/models.py:120
+msgid "Una breve descripción sobre el usuario."
+msgstr "ಬಳಕೆದಾರರ ಬಗ್ಗೆ ಸಂಕ್ಷಿಪ್ತ ವಿವರಣೆ."
+
+#: users/models.py:131
+msgid "Usuarios"
+msgstr "ಬಳಕೆದಾರರು"
+
+#: users/models.py:153
+msgid "Usuario pendiente"
+msgstr "ಬಾಕಿ ಇರುವ ಬಳಕೆದಾರ"
+
+#: users/models.py:154
+msgid "Usuarios pendientes"
+msgstr "ಬಾಕಿ ಉಳಿದಿರುವ ಬಳಕೆದಾರರು"
+
+#: users/models.py:202
+msgid "Código de cambio de correo electrónico"
+msgstr "ಇಮೇಲ್ ಕೋಡ್ ಬದಲಾವಣೆ"
+
+#: users/models.py:203
+msgid "Códigos de cambio de correo electrónico"
+msgstr "ಇಮೇಲ್ ಬದಲಾವಣೆ ಕೋಡ್‌ಗಳು"
+
+#: users/tasks.py:129
+msgid "Confirm your new email address"
+msgstr "ನಿಮ್ಮ ಹೊಸ ಇಮೇಲ್ ವಿಳಾಸವನ್ನು ದೃಢೀಕರಿಸಿ"
+
+#: users/views.py:112 users/views.py:118 users/views.py:126 users/views.py:133
+#: users/views.py:150
+msgid "The link is not valid or has already been used."
+msgstr "ಲಿಂಕ್ ಮಾನ್ಯವಾಗಿಲ್ಲ ಅಥವಾ ಈಗಾಗಲೇ ಬಳಸಲಾಗಿದೆ."
+
+#: utilities/models.py:6 utilities/models.py:9
+msgid "Código"
+msgstr "ಕೋಡ್"
+
+#: utilities/models.py:8
+msgid "RTL"
+msgstr "RTL"
+
+#: utilities/models.py:12
+msgid "Idiomas"
+msgstr "ಭಾಷೆಗಳು"
+
+#: utilities/validators.py:40
+msgid "Archivo no válido."
+msgstr "ಅಮಾನ್ಯ ಫೈಲ್."
+
+#: utilities/validators.py:44
+#, python-format
+msgid "%(name)s: Tipo de archivo no permitido."
+msgstr "%(name)s: ಫೈಲ್ ಪ್ರಕಾರವನ್ನು ಅನುಮತಿಸಲಾಗುವುದಿಲ್ಲ."
+
+#: utilities/validators.py:49
+#, python-format
+msgid "%(name)s: El archivo no tiene extensión."
+msgstr "%(name)s: ಫೈಲ್ ಯಾವುದೇ ವಿಸ್ತರಣೆಯನ್ನು ಹೊಂದಿಲ್ಲ."
+
+#: utilities/validators.py:56
+#, python-format
+msgid "%(name)s: Extensión no permitida (%(exts)s)."
+msgstr "%(name)s: ವಿಸ್ತರಣೆಯನ್ನು ಅನುಮತಿಸಲಾಗುವುದಿಲ್ಲ (%(exts)s)."
+
+#: utilities/validators.py:64
+#, python-format
+msgid "%(name)s: Excede el tamaño máximo permitido (%(max)s MB)."
+msgstr "%(name)s: ಅನುಮತಿಸಲಾದ ಗರಿಷ್ಠ ಗಾತ್ರವನ್ನು ಮೀರಿದೆ (%(max)s MB)."
+
+#: utilities/validators.py:82
+#, python-format
+msgid "%(name)s: Formato no permitido (%(fmt)s)."
+msgstr "%(name)s: ಫಾರ್ಮ್ಯಾಟ್ ಅನ್ನು ಅನುಮತಿಸಲಾಗುವುದಿಲ್ಲ (%(fmt)s)."
+
+#: utilities/validators.py:91
+#, python-format
+msgid "%(name)s: La extensión no coincide con el formato real (%(fmt)s)."
+msgstr "%(name)s: ವಿಸ್ತರಣೆಯು ನಿಜವಾದ ಸ್ವರೂಪಕ್ಕೆ ಹೊಂದಿಕೆಯಾಗುವುದಿಲ್ಲ (%(fmt)s)."
+
+#: utilities/validators.py:99
+#, python-format
+msgid "%(name)s: Dimensiones demasiado grandes (%(w)sx%(h)s)."
+msgstr "%(name)s: ಆಯಾಮಗಳು ತುಂಬಾ ದೊಡ್ಡದಾಗಿದೆ (%(w)sx%(h)s)."
+
+#: utilities/validators.py:111
+#, python-format
+msgid "%(name)s: Archivo inválido o corrupto."
+msgstr "%(name)s: ಅಮಾನ್ಯ ಅಥವಾ ಭ್ರಷ್ಟ ಫೈಲ್."

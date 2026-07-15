@@ -1,0 +1,1268 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-05 09:40-0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: blog/models.py:59
+msgid "Borrador"
+msgstr "Bản nháp"
+
+#: blog/models.py:60
+msgid "Publicado"
+msgstr "Đã xuất bản"
+
+#: blog/models.py:65
+msgid "Titulo"
+msgstr "Trình độ chuyên môn"
+
+#: blog/models.py:66
+msgid "Ingrese el titulo del articulo"
+msgstr "Nhập tiêu đề bài viết"
+
+#: blog/models.py:71
+msgid "Slug"
+msgstr "sên"
+
+#: blog/models.py:72
+msgid ""
+"Ingrese el slug del articulo (se generará automáticamente si se deja en "
+"blanco(si no sabe como generar el slug, deje este campo en blanco))"
+msgstr ""
+"Nhập slug bài viết (nó sẽ được tạo tự động nếu để trống (nếu bạn không biết "
+"cách tạo slug thì để trống trường này))"
+
+#: blog/models.py:76
+msgid "Resumen"
+msgstr "Bản tóm tắt"
+
+#: blog/models.py:77
+msgid "Ingrese el resumen del articulo"
+msgstr "Nhập tóm tắt bài viết"
+
+#: blog/models.py:80
+msgid "Contenido"
+msgstr "Nội dung"
+
+#: blog/models.py:81
+msgid "Ingrese el contenido del articulo"
+msgstr "Nhập nội dung bài viết"
+
+#: blog/models.py:87
+msgid "Categoría"
+msgstr "Loại"
+
+#: blog/models.py:88
+msgid "Seleccione la categoría del articulo"
+msgstr "Chọn chuyên mục của bài viết"
+
+#: blog/models.py:93 templates/blog/article_list.html:73
+msgid "Etiquetas"
+msgstr "Thẻ"
+
+#: blog/models.py:94
+msgid "Seleccione las etiquetas del articulo"
+msgstr "Chọn thẻ bài viết"
+
+#: blog/models.py:99
+msgid "Autor"
+msgstr "Tác giả"
+
+#: blog/models.py:100
+msgid "Seleccione el autor del articulo"
+msgstr "Chọn tác giả bài viết"
+
+#: blog/models.py:104
+msgid "Imagen destacada"
+msgstr "Hình ảnh nổi bật"
+
+#: blog/models.py:105
+msgid "Seleccione la imagen destacada del articulo"
+msgstr "Chọn hình ảnh đặc trưng của bài viết"
+
+#: blog/models.py:109
+msgid "Imagen 2"
+msgstr "Hình 2"
+
+#: blog/models.py:110
+msgid "Seleccione la imagen 2 del articulo"
+msgstr "Chọn hình ảnh 2 của bài viết"
+
+#: blog/models.py:114
+msgid "Imagen 3"
+msgstr "Hình 3"
+
+#: blog/models.py:115
+msgid "Seleccione la imagen 3 del articulo"
+msgstr "Chọn hình ảnh 3 của bài viết"
+
+#: blog/models.py:119
+msgid "Archivo PDF"
+msgstr "tập tin PDF"
+
+#: blog/models.py:120
+msgid "Seleccione el archivo PDF del articulo"
+msgstr "Chọn file PDF của bài viết"
+
+#: blog/models.py:126
+msgid "Estado"
+msgstr "Tình trạng"
+
+#: blog/models.py:127
+msgid "Seleccione el estado del articulo(Borrador o Publicado)"
+msgstr "Chọn trạng thái bài viết (Dự thảo hoặc Đã xuất bản)"
+
+#: blog/models.py:132
+msgid "Visualizaciones"
+msgstr "Lượt xem"
+
+#: blog/models.py:133
+msgid "Número de veces que se ha visto el articulo"
+msgstr "Số lần bài viết được xem"
+
+#: blog/models.py:137 blog/models.py:203 dictionaries/models.py:60
+msgid "Creado el"
+msgstr "Được tạo vào"
+
+#: blog/models.py:138
+msgid "Fecha y hora de creación del articulo"
+msgstr "Ngày và giờ tạo bài viết"
+
+#: blog/models.py:142 dictionaries/models.py:61
+msgid "Actualizado el"
+msgstr "Đã cập nhật vào"
+
+#: blog/models.py:143
+msgid "Fecha y hora de la última actualización del articulo"
+msgstr "Ngày và giờ cập nhật cuối cùng của bài viết"
+
+#: blog/models.py:148
+msgid "Publicado el"
+msgstr "Xuất bản vào"
+
+#: blog/models.py:149
+msgid "Fecha y hora de publicación del articulo"
+msgstr "Ngày và giờ xuất bản của bài viết"
+
+#: blog/models.py:173
+msgid "Artículo"
+msgstr "Bài báo"
+
+#: blog/models.py:174
+msgid "Seleccione el artículo al que pertenece el comentario"
+msgstr "Chọn bài viết chứa bình luận"
+
+#: blog/models.py:182 users/models.py:130
+msgid "Usuario"
+msgstr "người dùng"
+
+#: blog/models.py:183
+msgid "Seleccione el usuario que realiza el comentario"
+msgstr "Chọn người dùng đã bình luận"
+
+#: blog/models.py:192
+msgid "Comentario padre"
+msgstr "Lời bình của bố"
+
+#: blog/models.py:193
+msgid ""
+"Seleccione el comentario al que responde (dejar en blanco si no es una "
+"respuesta)"
+msgstr "Chọn bình luận bạn đang trả lời (để trống nếu không trả lời)"
+
+#: blog/models.py:197
+msgid "Contenido del comentario"
+msgstr "Nội dung bình luận"
+
+#: blog/models.py:198
+msgid "Ingrese el contenido del comentario"
+msgstr "Nhập nội dung bình luận"
+
+#: blog/models.py:204
+msgid "Fecha y hora de creación del comentario"
+msgstr "Ngày và giờ tạo bình luận"
+
+#: blog/models.py:209
+msgid "Activo"
+msgstr "Tài sản"
+
+#: blog/models.py:210
+msgid "Indica si el comentario está activo"
+msgstr "Cho biết bình luận có đang hoạt động hay không"
+
+#: dictionaries/admin.py:34
+msgid "Información Básica"
+msgstr "Thông tin cơ bản"
+
+#: dictionaries/admin.py:37
+msgid "Fuente y Estado"
+msgstr "Nguồn và trạng thái"
+
+#: dictionaries/admin.py:40 dictionaries/models.py:18
+#: dictionaries/models.py:140 dictionaries/models.py:197
+#: dictionaries/models.py:256
+msgid "Metadatos"
+msgstr "Siêu dữ liệu"
+
+#: dictionaries/admin.py:56 dictionaries/admin.py:68
+#: dictionaries/models.py:139 dictionaries/models.py:189
+#: library/texts/models.py:192
+msgid "Texto"
+msgstr "Chữ"
+
+#: dictionaries/models.py:9
+msgid "Raíz"
+msgstr "Gốc"
+
+#: dictionaries/models.py:10
+msgid "Lingüística"
+msgstr "Ngôn ngữ học"
+
+#: dictionaries/models.py:11
+msgid "Desconocida"
+msgstr "Không xác định"
+
+#: dictionaries/models.py:15 library/texts/models.py:71
+#: library/texts/models.py:88 users/forms/register.py:10 utilities/models.py:7
+msgid "Nombre"
+msgstr "Tên"
+
+#: dictionaries/models.py:16
+msgid "Versión"
+msgstr "Phiên bản"
+
+#: dictionaries/models.py:17
+msgid "Importado el"
+msgstr "Đã nhập vào"
+
+#: dictionaries/models.py:21 dictionaries/models.py:54
+msgid "Versión de Fuente"
+msgstr "Phiên bản phông chữ"
+
+#: dictionaries/models.py:22
+msgid "Versiones de Fuente"
+msgstr "Phiên bản phông chữ"
+
+#: dictionaries/models.py:40
+msgid "Hebreo"
+msgstr "tiếng Do Thái"
+
+#: dictionaries/models.py:41 library/texts/models.py:17
+msgid "Griego"
+msgstr "tiếng Hy Lạp"
+
+#: dictionaries/models.py:44
+msgid "Número Strong"
+msgstr "Số mạnh"
+
+#: dictionaries/models.py:45
+msgid "Número Strong (Entero)"
+msgstr "Số mạnh (Số nguyên)"
+
+#: dictionaries/models.py:46 library/texts/models.py:65
+#: library/texts/models.py:120 library/texts/models.py:158
+#: library/texts/models.py:191 templates/partials/_sidebar.html:88
+#: utilities/models.py:11
+msgid "Idioma"
+msgstr "Ngôn ngữ"
+
+#: dictionaries/models.py:47
+msgid "Lema"
+msgstr "Phương châm"
+
+#: dictionaries/models.py:48
+msgid "Transliteración"
+msgstr "phiên âm"
+
+#: dictionaries/models.py:49
+msgid "Pronunciación"
+msgstr "Cách phát âm"
+
+#: dictionaries/models.py:56
+msgid "Está Activo"
+msgstr "đang hoạt động"
+
+#: dictionaries/models.py:57
+msgid "Válido Desde"
+msgstr "Hợp lệ từ"
+
+#: dictionaries/models.py:58
+msgid "Válido Hasta"
+msgstr "Có hiệu lực cho đến khi"
+
+#: dictionaries/models.py:59
+msgid "Datos Adicionales"
+msgstr "Dữ liệu bổ sung"
+
+#: dictionaries/models.py:64
+msgid "Entrada Strong"
+msgstr "Sự gia nhập mạnh mẽ"
+
+#: dictionaries/models.py:65
+msgid "Entradas Strong"
+msgstr "Vé mạnh"
+
+#: dictionaries/models.py:111
+msgid "El número Strong debe contener al menos un dígito."
+msgstr "Số mạnh phải chứa ít nhất một chữ số."
+
+#: dictionaries/models.py:123
+msgid "Ya existe una entrada activa con este número Strong e idioma."
+msgstr "Đã có một mục đang hoạt động với số và ngôn ngữ mạnh này."
+
+#: dictionaries/models.py:136 dictionaries/models.py:179
+msgid "Entrada"
+msgstr "Cổng vào"
+
+#: dictionaries/models.py:138
+msgid "Fuente"
+msgstr "Đài phun nước"
+
+#: dictionaries/models.py:143
+msgid "Definición"
+msgstr "Sự định nghĩa"
+
+#: dictionaries/models.py:144
+msgid "Definiciones"
+msgstr "định nghĩa"
+
+#: dictionaries/models.py:187
+msgid "Entrada Relacionada"
+msgstr "Mục liên quan"
+
+#: dictionaries/models.py:195
+msgid "Tipo"
+msgstr "Chàng trai"
+
+#: dictionaries/models.py:200
+msgid "Derivación"
+msgstr "Nguồn gốc"
+
+#: dictionaries/models.py:201
+msgid "Derivaciones"
+msgstr "Công cụ phái sinh"
+
+#: dictionaries/models.py:228
+msgid "Una derivación debe tener un texto no vacío o una entrada relacionada."
+msgstr "Một dẫn xuất phải có văn bản không trống hoặc mục nhập liên quan."
+
+#: dictionaries/models.py:246
+msgid "Entrada Origen"
+msgstr "Điểm xuất xứ"
+
+#: dictionaries/models.py:252
+msgid "Entrada Destino"
+msgstr "Điểm đến"
+
+#: dictionaries/models.py:254
+msgid "Tipo de Relación"
+msgstr "Loại mối quan hệ"
+
+#: dictionaries/models.py:255
+msgid "Es Simétrica"
+msgstr "Nó đối xứng"
+
+#: dictionaries/models.py:259
+msgid "Relación Léxica"
+msgstr "Mối quan hệ từ vựng"
+
+#: dictionaries/models.py:260
+msgid "Relaciones Léxicas"
+msgstr "Quan hệ từ vựng"
+
+#: dictionaries/models.py:281
+msgid "El tipo de relación no debe estar vacío ni contener solo espacios."
+msgstr "Loại mối quan hệ không được để trống hoặc chỉ chứa khoảng trắng."
+
+#: library/texts/models.py:10
+msgid "Hebreo bíblico"
+msgstr "Kinh thánh tiếng Do Thái"
+
+#: library/texts/models.py:11
+msgid "Forma original en hebreo antiguo"
+msgstr "Dạng nguyên gốc trong tiếng Do Thái cổ"
+
+#: library/texts/models.py:18
+msgid "Forma en griego koiné o Septuaginta"
+msgstr "Mẫu bằng tiếng Hy Lạp Koine hoặc bản Septuagint"
+
+#: library/texts/models.py:24
+msgid "Arameo"
+msgstr "tiếng Aramaic"
+
+#: library/texts/models.py:25
+msgid "Arameo bíblico (también llamado arameo imperial tardío)"
+msgstr ""
+"Tiếng Aramaic trong Kinh thánh (còn gọi là tiếng Aramaic của Hoàng gia muộn)"
+
+#: library/texts/models.py:31
+msgid "Fenicio"
+msgstr "người Phoenician"
+
+#: library/texts/models.py:32
+msgid "Forma comparativa semítica reconstruida (si existe)"
+msgstr "Dạng so sánh Semitic được xây dựng lại (nếu còn tồn tại)"
+
+#: library/texts/models.py:36 library/texts/models.py:89
+#: library/texts/models.py:122
+msgid "Descripción"
+msgstr "Sự miêu tả"
+
+#: library/texts/models.py:37
+msgid ""
+"Describa quién fue este personaje en las Escrituras (no incluya el nombre)"
+msgstr "Mô tả nhân vật này là ai trong thánh thư (không bao gồm tên)"
+
+#: library/texts/models.py:41
+msgid "Significado"
+msgstr "Nghĩa"
+
+#: library/texts/models.py:42
+msgid "Significado del nombre en español (no incluya el nombre)"
+msgstr "Ý nghĩa của tên trong tiếng Tây Ban Nha (không bao gồm tên)"
+
+#: library/texts/models.py:45 library/texts/models.py:58
+msgid "Personaje"
+msgstr "Tính cách"
+
+#: library/texts/models.py:46
+msgid "Personajes"
+msgstr "nhân vật"
+
+#: library/texts/models.py:59
+msgid "Personaje al que pertenece la traducción"
+msgstr "Nhân vật mà bản dịch thuộc về"
+
+#: library/texts/models.py:66
+msgid "Idioma de la traducción"
+msgstr "Ngôn ngữ dịch"
+
+#: library/texts/models.py:72
+msgid "Nombre del personaje en este idioma"
+msgstr "Tên nhân vật trong ngôn ngữ này"
+
+#: library/texts/models.py:76
+msgid "Traducción de personaje"
+msgstr "Dịch ký tự"
+
+#: library/texts/models.py:77
+msgid "Traducciones de personajes"
+msgstr "Bản dịch ký tự"
+
+#: library/texts/models.py:92 library/texts/models.py:103
+msgid "Catálogo"
+msgstr "Danh mục"
+
+#: library/texts/models.py:93
+msgid "Catálogos"
+msgstr "Danh mục"
+
+#: library/texts/models.py:101
+msgid "Título en Español"
+msgstr "Tiêu đề bằng tiếng Tây Ban Nha"
+
+#: library/texts/models.py:104
+msgid "Orden"
+msgstr "Đặt hàng"
+
+#: library/texts/models.py:108 library/texts/models.py:118
+#: library/texts/models.py:140
+msgid "Libro"
+msgstr "Sách"
+
+#: library/texts/models.py:109
+msgid "Libros"
+msgstr "Sách"
+
+#: library/texts/models.py:121 library/texts/models.py:159
+msgid "Título"
+msgstr "Trình độ chuyên môn"
+
+#: library/texts/models.py:123 library/texts/models.py:145
+#: templates/library/book_detail.html:48
+msgid "Capítulos"
+msgstr "chương"
+
+#: library/texts/models.py:125
+msgid "Traducción del libro"
+msgstr "Dịch sách"
+
+#: library/texts/models.py:126
+msgid "Traducciones de los libros"
+msgstr "Dịch sách"
+
+#: library/texts/models.py:141
+msgid "Número"
+msgstr "Con số"
+
+#: library/texts/models.py:144 library/texts/models.py:156
+#: library/texts/models.py:173 templates/library/chapter_detail.html:23
+#: templates/library/chapter_detail.html:62
+#: templates/library/chapter_detail.html:76 templates/library/search.html:90
+msgid "Capítulo"
+msgstr "chương"
+
+#: library/texts/models.py:162
+msgid "Traducción del capítulo"
+msgstr "Dịch chương"
+
+#: library/texts/models.py:163
+msgid "Traducciones de los capítulos"
+msgstr "Dịch chương"
+
+#: library/texts/models.py:174
+msgid "Versículo"
+msgstr "Thơ"
+
+#: library/texts/models.py:177 library/texts/models.py:189
+msgid "Verso"
+msgstr "Thơ"
+
+#: library/texts/models.py:178
+msgid "Versos"
+msgstr "Câu thơ"
+
+#: library/texts/models.py:195
+msgid "Traducción del verso"
+msgstr "dịch thơ"
+
+#: library/texts/models.py:196
+msgid "Traducciones de los versos"
+msgstr "Bản dịch của những câu thơ"
+
+#: templates/account/base_login.html:9
+msgid "Autenticación"
+msgstr "Xác thực"
+
+#: templates/account/base_login.html:39
+msgid "Enviar"
+msgstr "Gửi"
+
+#: templates/account/login.html:18 templates/account/register.html:37
+#: users/forms/login.py:6
+msgid "Correo Electrónico"
+msgstr "E-mail"
+
+#: templates/account/login.html:22 templates/account/register.html:41
+msgid "tu.correo@proveedor.com"
+msgstr "your.mail@provider.com"
+
+#: templates/account/login.html:29 templates/account/profile.html:85
+#: templates/account/register.html:49 users/forms/change_email.py:20
+#: users/forms/change_email.py:22 users/forms/delete_account.py:25
+#: users/forms/login.py:7 users/forms/register.py:12
+msgid "Contraseña"
+msgstr "Mật khẩu"
+
+#: templates/account/login.html:41 users/forms/login.py:8
+msgid "Recuérdame"
+msgstr "nhớ tôi"
+
+#: templates/account/login.html:54
+msgid "Cancelar"
+msgstr "Hủy bỏ"
+
+#: templates/account/login.html:58
+msgid "Iniciar Sesión"
+msgstr "Đăng nhập"
+
+#: templates/account/login.html:70
+msgid "¿Olvidaste tu contraseña?"
+msgstr "Bạn quên mật khẩu?"
+
+#: templates/account/login.html:74
+msgid "¿No tienes cuenta?"
+msgstr "Bạn chưa có tài khoản?"
+
+#: templates/account/login.html:77 templates/account/register.html:80
+msgid "Crear cuenta"
+msgstr "Tạo tài khoản"
+
+#: templates/account/profile.html:5
+msgid "Perfil de Usuario"
+msgstr "Hồ sơ người dùng"
+
+#: templates/account/profile.html:24
+msgid "Tu perfil"
+msgstr "Hồ sơ của bạn"
+
+#: templates/account/profile.html:25
+msgid "Privacidad"
+msgstr "Sự riêng tư"
+
+#: templates/account/profile.html:34
+msgid " Cambiar foto de perfil"
+msgstr "Thay đổi ảnh hồ sơ"
+
+#: templates/account/profile.html:40
+msgid "Información de perfil"
+msgstr "Thông tin hồ sơ"
+
+#: templates/account/profile.html:43
+msgid "Nombre de usuario"
+msgstr "Tên người dùng"
+
+#: templates/account/profile.html:49
+msgid " Cambiar nombre de usuario"
+msgstr "Thay đổi tên người dùng"
+
+#: templates/account/profile.html:52 templates/account/profile.html:65
+#: templates/account/profile.html:79 templates/account/profile.html:92
+msgid "Editar"
+msgstr "Biên tập"
+
+#: templates/account/profile.html:57 users/forms/change_bio.py:17
+#: users/models.py:119
+msgid "Biografía"
+msgstr "Tiểu sử"
+
+#: templates/account/profile.html:62
+msgid " Cambiar biografía"
+msgstr "Thay đổi tiểu sử"
+
+#: templates/account/profile.html:71 users/forms/register.py:9
+msgid "Correo electrónico"
+msgstr "E-mail"
+
+#: templates/account/profile.html:76
+msgid " Cambiar correo electrónico"
+msgstr "Thay đổi email"
+
+#: templates/account/profile.html:90
+msgid " Cambiar contraseña"
+msgstr "Thay đổi mật khẩu"
+
+#: templates/account/profile.html:102
+msgid "Zona peligrosa"
+msgstr "Khu vực nguy hiểm"
+
+#: templates/account/profile.html:107 templates/account/profile.html:112
+msgid "Cerrar sesión"
+msgstr "Đăng xuất"
+
+#: templates/account/profile.html:118
+msgid "Desactivar cuenta"
+msgstr "Vô hiệu hóa tài khoản"
+
+#: templates/account/profile.html:122
+msgid " Desactivar cuenta"
+msgstr "Vô hiệu hóa tài khoản"
+
+#: templates/account/profile.html:124
+msgid "Desactivar"
+msgstr "Vô hiệu hóa"
+
+#: templates/account/profile.html:130
+msgid "Eliminar cuenta"
+msgstr "Xóa tài khoản"
+
+#: templates/account/profile.html:134
+msgid " Eliminar cuenta"
+msgstr "Xóa tài khoản"
+
+#: templates/account/profile.html:136
+msgid "Eliminar"
+msgstr "Loại bỏ"
+
+#: templates/account/register.html:4
+msgid "Registro de Cuenta"
+msgstr "Đăng ký tài khoản"
+
+#: templates/account/register.html:14 users/forms/change_name.py:14
+#: users/forms/change_name.py:16 users/models.py:49
+msgid "Primer nombre"
+msgstr "Tên"
+
+#: templates/account/register.html:18
+msgid "Tu primer nombre"
+msgstr "tên của bạn"
+
+#: templates/account/register.html:25 users/forms/register.py:11
+msgid "Apellido"
+msgstr "Họ"
+
+#: templates/account/register.html:29
+msgid "Tu apellido"
+msgstr "Họ của bạn"
+
+#: templates/account/register.html:59 users/forms/register.py:13
+msgid "Confirmar contraseña"
+msgstr "Xác nhận mật khẩu"
+
+#: templates/account/register.html:88
+msgid "¿Ya tienes cuenta?"
+msgstr "Bạn đã có tài khoản chưa?"
+
+#: templates/account/register.html:92
+msgid "Iniciar sesión"
+msgstr "Đăng nhập"
+
+#: templates/base/base.html:27
+msgid "Toggle sidebar"
+msgstr "Chuyển đổi thanh bên"
+
+#: templates/blog/article_list.html:12
+msgid "Explorar Artículos"
+msgstr "Duyệt bài viết"
+
+#: templates/blog/article_list.html:16
+msgid "Inicio"
+msgstr "Bắt đầu"
+
+#: templates/blog/article_list.html:24
+#: templates/partials/library/_library_navbar.html:30
+msgid "Buscar"
+msgstr "tìm kiếm"
+
+#: templates/blog/article_list.html:29
+msgid "Buscar artículos..."
+msgstr "Tìm kiếm bài viết..."
+
+#: templates/blog/article_list.html:46
+msgid "Categorías"
+msgstr "Thể loại"
+
+#: templates/blog/article_list.html:52
+msgid "Todas"
+msgstr "Tất cả"
+
+#: templates/blog/article_list.html:65
+msgid "Sin categorías."
+msgstr "Không có danh mục."
+
+#: templates/blog/article_list.html:91
+msgid "Filtrando por:"
+msgstr "Lọc theo:"
+
+#: templates/blog/article_list.html:173
+#: templates/partials/blog/_article_cards.html:49
+#: templates/partials/blog/_hero_article.html:63
+msgid "Leer"
+msgstr "Đọc"
+
+#: templates/blog/article_list.html:181
+msgid "No se encontraron artículos."
+msgstr "Không tìm thấy mục nào."
+
+#: templates/count/index.html:13
+msgid "Conteo"
+msgstr "Đếm"
+
+#: templates/count/index.html:20
+msgid "vs. Gregoriano"
+msgstr "so với Gregorian"
+
+#: templates/count/index.html:25
+msgid "Descargar PDF"
+msgstr "Tải xuống bản PDF"
+
+#: templates/count/index.html:41
+msgid "No hay calendario disponible"
+msgstr "Không có lịch nào"
+
+#: templates/count/index.html:44
+msgid "El calendario aún no ha sido generado para este año"
+msgstr "Lịch vẫn chưa được tạo cho năm nay"
+
+#: templates/library/book_detail.html:4 templates/library/index.html:5
+#: templates/partials/_sidebar.html:25
+msgid "Biblioteca"
+msgstr "Thư viện"
+
+#: templates/library/book_detail.html:31
+msgid "cap."
+msgstr "chương."
+
+#: templates/library/chapter_detail.html:31
+msgid "versos"
+msgstr "câu thơ"
+
+#: templates/library/search.html:3
+msgid "Búsqueda - Biblioteca"
+msgstr "Tìm kiếm - Thư viện"
+
+#: templates/library/search.html:18
+msgid "Resultados para"
+msgstr "Kết quả cho"
+
+#: templates/library/search.html:48
+msgid "Sin resultados"
+msgstr "Không có kết quả"
+
+#: templates/library/search.html:50
+msgid "No hay coincidencias para"
+msgstr "Không có kết quả phù hợp cho"
+
+#: templates/library/search.html:53
+msgid "Verifica la ortografía o prueba con otra referencia."
+msgstr "Kiểm tra chính tả của bạn hoặc thử tài liệu tham khảo khác."
+
+#: templates/library/search.html:65
+msgid "Consejos de búsqueda"
+msgstr "Mẹo tìm kiếm"
+
+#: templates/library/search.html:75
+msgid "Libro completo"
+msgstr "Cuốn sách hoàn chỉnh"
+
+#: templates/library/search.html:77 templates/library/search.html:92
+#: templates/library/search.html:107
+msgid "Escribe"
+msgstr "viết"
+
+#: templates/library/search.html:105
+msgid "Versículo específico"
+msgstr "Câu thơ cụ thể"
+
+#: templates/partials/_footer.html:7
+msgid "De libre uso"
+msgstr "Miễn phí sử dụng"
+
+#: templates/partials/_footer.html:11
+msgid "Códex"
+msgstr "Codex"
+
+#: templates/partials/_footer.html:12
+msgid "Targum"
+msgstr "Targum"
+
+#: templates/partials/_footer.html:13
+msgid "Biblia"
+msgstr "Kinh Thánh"
+
+#: templates/partials/_footer.html:14
+msgid "Blog"
+msgstr "blog"
+
+#: templates/partials/_sidebar.html:34
+msgid "Diccionario"
+msgstr "Từ điển"
+
+#: templates/partials/_sidebar.html:43
+msgid "Estudiar"
+msgstr "Học"
+
+#: templates/partials/_sidebar.html:52
+#: templates/partials/blog/_hero_article.html:7
+msgid "Blog & Noticias"
+msgstr "Blog & Tin tức"
+
+#: templates/partials/_sidebar.html:61
+msgid "Calendario"
+msgstr "Lịch"
+
+#: templates/partials/_sidebar.html:70
+msgid "Arqueología"
+msgstr "Khảo cổ học"
+
+#: templates/partials/_sidebar.html:79
+msgid "Mi cuenta"
+msgstr "tài khoản của tôi"
+
+#: templates/partials/blog/_article_cards.html:57
+msgid "No hay artículos adicionales para mostrar."
+msgstr "Không có mục bổ sung để hiển thị."
+
+#: templates/partials/blog/_hero_article.html:11
+msgid "Ver todos"
+msgstr "Xem tất cả"
+
+#: templates/partials/blog/_hero_article.html:73
+msgid "No hay artículos publicados"
+msgstr "Không có bài viết nào được xuất bản"
+
+#: templates/partials/blog/_hero_article.html:74
+msgid "Vuelve pronto para descubrir nuevos hallazgos."
+msgstr "Kiểm tra lại sớm để tìm thấy mới."
+
+#: templates/partials/blog/_news_list.html:5
+msgid "Últimas Noticias"
+msgstr "Tin tức mới nhất"
+
+#: templates/partials/blog/_news_list.html:38
+msgid "No hay noticias recientes."
+msgstr "Không có tin tức gần đây."
+
+#: templates/partials/library/_book_list.html:6
+msgid "Todos"
+msgstr "Tất cả"
+
+#: templates/partials/library/_library_navbar.html:12
+msgid "Libro, capítulo:verso (Ej: Génesis 1:1)"
+msgstr "Sách, chương:câu (Ví dụ: Sáng thế ký 1:1)"
+
+#: templates/partials/library/_library_navbar.html:19
+msgid "Todos los catálogos"
+msgstr "Tất cả danh mục"
+
+#: templates/partials/library/_library_navbar.html:41
+msgid "Lista de Libros"
+msgstr "Danh Sách Sách"
+
+#: users/admin.py:10
+msgid "Aplicación"
+msgstr "Ứng dụng"
+
+#: users/forms/Change_profile_photo_privacy.py:7
+msgid "Pública"
+msgstr "Công cộng"
+
+#: users/forms/Change_profile_photo_privacy.py:8
+msgid "Privada"
+msgstr "Riêng tư"
+
+#: users/forms/Change_profile_photo_privacy.py:15
+msgid "Privacidad de la foto de perfil"
+msgstr "Quyền riêng tư ảnh hồ sơ"
+
+#: users/forms/change_bio.py:15
+msgid "Escribe tu biografía aquí..."
+msgstr "Viết tiểu sử của bạn ở đây..."
+
+#: users/forms/change_bio.py:18
+msgid "La biografía debe tener al menos 5 caracteres."
+msgstr "Tiểu sử phải có ít nhất 5 ký tự."
+
+#: users/forms/change_email.py:13
+msgid "nuevo@email.com"
+msgstr "new@email.com"
+
+#: users/forms/change_email.py:15
+msgid "Nuevo correo electrónico"
+msgstr "Email mới"
+
+#: users/forms/change_email.py:24
+msgid "Debes confirmar tu contraseña para cambiar tu correo."
+msgstr "Bạn phải xác nhận mật khẩu để thay đổi email của mình."
+
+#: users/forms/change_email.py:36
+msgid "Este es tu correo actual. Usa uno diferente."
+msgstr "Đây là email hiện tại của bạn. Sử dụng một cái khác."
+
+#: users/forms/change_email.py:41 users/models.py:43
+msgid "Este correo electrónico ya está registrado."
+msgstr "Email này đã được đăng ký."
+
+#: users/forms/change_email.py:50
+msgid "La contraseña es obligatoria."
+msgstr "Mật khẩu là bắt buộc."
+
+#: users/forms/change_email.py:53
+msgid "La contraseña es incorrecta."
+msgstr "Mật khẩu không đúng."
+
+#: users/forms/change_name.py:18 users/models.py:52
+msgid "El primer nombre debe tener al menos 2 caracteres."
+msgstr "Tên phải có ít nhất 2 ký tự."
+
+#: users/forms/change_name.py:21
+msgid "El primer nombre solo debe contener letras, espacios y guiones."
+msgstr "Tên đầu tiên chỉ được chứa các chữ cái, dấu cách và dấu gạch nối."
+
+#: users/forms/change_name.py:30 users/forms/change_name.py:32
+#: users/models.py:59
+msgid "Primer apellido"
+msgstr "Họ"
+
+#: users/forms/change_name.py:34
+msgid "El apellido debe tener al menos 2 caracteres."
+msgstr "Họ phải có ít nhất 2 ký tự."
+
+#: users/forms/change_name.py:37
+msgid "El apellido solo debe contener letras, espacios y guiones."
+msgstr "Họ chỉ được chứa các chữ cái, dấu cách và dấu gạch nối."
+
+#: users/forms/change_password.py:13 users/forms/change_password.py:15
+msgid "Contraseña actual"
+msgstr "Mật khẩu hiện tại"
+
+#: users/forms/change_password.py:21 users/forms/change_password.py:23
+msgid "Nueva contraseña"
+msgstr "Mật khẩu mới"
+
+#: users/forms/change_password.py:25
+msgid "Mínimo 8 caracteres, debe incluir mayúscula, minúscula y número."
+msgstr "Tối thiểu 8 ký tự, phải bao gồm chữ hoa, chữ thường và số."
+
+#: users/forms/change_password.py:30
+msgid "Confirma tu nueva contraseña"
+msgstr "Xác nhận mật khẩu mới của bạn"
+
+#: users/forms/change_password.py:32
+msgid "Confirmar nueva contraseña"
+msgstr "Xác nhận mật khẩu mới"
+
+#: users/forms/change_password.py:44
+msgid "La contraseña actual es incorrecta."
+msgstr "Mật khẩu hiện tại không chính xác."
+
+#: users/forms/change_password.py:53
+msgid "La nueva contraseña es igual a la actual."
+msgstr "Mật khẩu mới giống với mật khẩu hiện tại."
+
+#: users/forms/change_password.py:60
+msgid "La contraseña no cumple los requisitos de seguridad."
+msgstr "Mật khẩu không đáp ứng yêu cầu bảo mật."
+
+#: users/forms/change_password.py:70
+msgid "Debes confirmar la nueva contraseña."
+msgstr "Bạn phải xác nhận mật khẩu mới."
+
+#: users/forms/change_password.py:73
+msgid "Las contraseñas no coinciden."
+msgstr "Mật khẩu không khớp."
+
+#: users/forms/change_profile_photo.py:15
+msgid "Foto de perfil"
+msgstr "ảnh hồ sơ"
+
+#: users/forms/deactivate_account.py:10
+msgid "Escribe DESACTIVAR para confirmar"
+msgstr "Gõ DEACTIVATE để xác nhận"
+
+#: users/forms/deactivate_account.py:12 users/forms/delete_account.py:12
+msgid "Confirmación"
+msgstr "Xác nhận"
+
+#: users/forms/deactivate_account.py:13
+msgid ""
+"Tu cuenta será desactivada pero podrás reactivarla después. Escribe "
+"\"DESACTIVAR\" para confirmar."
+msgstr ""
+"Tài khoản của bạn sẽ bị vô hiệu hóa nhưng bạn có thể kích hoạt lại sau. Gõ "
+"\"DEACTIVATE\" để xác nhận."
+
+#: users/forms/deactivate_account.py:16
+msgid "Debes escribir exactamente \"DESACTIVAR\" para confirmar."
+msgstr "Bạn phải gõ chính xác \"DEACTIVATE\" để xác nhận."
+
+#: users/forms/delete_account.py:10
+msgid "Escribe ELIMINAR CUENTA para confirmar"
+msgstr "Gõ DELETE ACCOUNT để xác nhận"
+
+#: users/forms/delete_account.py:13
+msgid "Esta acción es irreversible. Escribe \"ELIMINAR CUENTA\" para confirmar."
+msgstr "Hành động này là không thể đảo ngược. Nhập \"XÓA TÀI KHOẢN\" để xác nhận."
+
+#: users/forms/delete_account.py:16
+msgid "Debes escribir exactamente \"ELIMINAR CUENTA\" para confirmar."
+msgstr "Bạn phải gõ chính xác \"XÓA TÀI KHOẢN\" để xác nhận."
+
+#: users/forms/delete_account.py:23
+msgid "Ingresa tu contraseña para confirmar"
+msgstr "Nhập mật khẩu của bạn để xác nhận"
+
+#: users/forms/delete_account.py:39
+msgid "Contraseña incorrecta."
+msgstr "Mật khẩu không chính xác."
+
+#: users/forms/login.py:27
+msgid "Credenciales inválidas"
+msgstr "Thông tin xác thực không hợp lệ"
+
+#: users/forms/register.py:18
+msgid "Este correo ya está registrado"
+msgstr "Email này đã được đăng ký"
+
+#: users/forms/register.py:24
+msgid "El nombre debe tener al menos 2 caracteres"
+msgstr "Tên phải có ít nhất 2 ký tự"
+
+#: users/forms/register.py:30
+msgid "El apellido debe tener al menos 2 caracteres"
+msgstr "Họ phải có ít nhất 2 ký tự"
+
+#: users/forms/register.py:38
+msgid "Las contraseñas no coinciden"
+msgstr "Mật khẩu không khớp"
+
+#: users/models.py:15
+msgid "El usuario debe tener un correo electrónico."
+msgstr "Người dùng phải có một email."
+
+#: users/models.py:29
+msgid "El superusuario debe tener is_staff=True."
+msgstr "Siêu người dùng phải có is_staff=True."
+
+#: users/models.py:31
+msgid "El superusuario debe tener is_superuser=True."
+msgstr "Siêu người dùng phải có is_superuser=True."
+
+#: users/models.py:37
+msgid "ID"
+msgstr "NHẬN DẠNG"
+
+#: users/models.py:37
+msgid "ID del usuario"
+msgstr "ID người dùng"
+
+#: users/models.py:50
+msgid "Primer nombre del usuario."
+msgstr "Tên của người dùng."
+
+#: users/models.py:60
+msgid "Primer apellido del usuario."
+msgstr "Họ của người dùng."
+
+#: users/models.py:62
+msgid "El primer apellido debe tener al menos 2 caracteres."
+msgstr "Họ đầu tiên phải có ít nhất 2 ký tự."
+
+#: users/models.py:73
+msgid ""
+"El número de teléfono debe ser en el formato: '+999999999'. Hasta 15 dígitos"
+" permitidos."
+msgstr ""
+"Số điện thoại phải có định dạng: '+999999999'. Cho phép tối đa 15 chữ số."
+
+#: users/models.py:76
+msgid "Número de teléfono en formato internacional."
+msgstr "Số điện thoại ở định dạng quốc tế."
+
+#: users/models.py:83
+msgid "Imagen de perfil"
+msgstr "ảnh hồ sơ"
+
+#: users/models.py:84
+msgid "Imagen de perfil del usuario."
+msgstr "Hình ảnh hồ sơ người dùng."
+
+#: users/models.py:89
+msgid "¿Imagen de perfil pública?"
+msgstr "Hình ảnh hồ sơ công khai?"
+
+#: users/models.py:90
+msgid "Determina si la imagen de perfil es visible para otros usuarios."
+msgstr ""
+"Xác định xem hình ảnh hồ sơ có hiển thị với người dùng khác hay không."
+
+#: users/models.py:93
+msgid "¿Cuenta verificada?"
+msgstr "Tài khoản đã được xác minh?"
+
+#: users/models.py:95
+msgid "¿Activo?"
+msgstr "Tài sản?"
+
+#: users/models.py:96
+msgid "¿Es staff?"
+msgstr "Có phải là nhân viên không?"
+
+#: users/models.py:100
+msgid "groups"
+msgstr "nhóm"
+
+#: users/models.py:102
+msgid "The groups this user belongs to."
+msgstr "Các nhóm mà người dùng này thuộc về."
+
+#: users/models.py:109
+msgid "user permissions"
+msgstr "quyền của người dùng"
+
+#: users/models.py:111
+msgid "Specific permissions for this user."
+msgstr "Quyền cụ thể cho người dùng này."
+
+#: users/models.py:120
+msgid "Una breve descripción sobre el usuario."
+msgstr "Mô tả ngắn gọn về người dùng."
+
+#: users/models.py:131
+msgid "Usuarios"
+msgstr "Người dùng"
+
+#: users/models.py:153
+msgid "Usuario pendiente"
+msgstr "Người dùng đang chờ xử lý"
+
+#: users/models.py:154
+msgid "Usuarios pendientes"
+msgstr "Người dùng đang chờ xử lý"
+
+#: users/models.py:202
+msgid "Código de cambio de correo electrónico"
+msgstr "Mã thay đổi email"
+
+#: users/models.py:203
+msgid "Códigos de cambio de correo electrónico"
+msgstr "Mã thay đổi email"
+
+#: users/tasks.py:129
+msgid "Confirm your new email address"
+msgstr "Xác nhận địa chỉ email mới của bạn"
+
+#: users/views.py:112 users/views.py:118 users/views.py:126 users/views.py:133
+#: users/views.py:150
+msgid "The link is not valid or has already been used."
+msgstr "Liên kết không hợp lệ hoặc đã được sử dụng."
+
+#: utilities/models.py:6 utilities/models.py:9
+msgid "Código"
+msgstr "Mã số"
+
+#: utilities/models.py:8
+msgid "RTL"
+msgstr "RTL"
+
+#: utilities/models.py:12
+msgid "Idiomas"
+msgstr "Ngôn ngữ"
+
+#: utilities/validators.py:40
+msgid "Archivo no válido."
+msgstr "Tệp không hợp lệ."
+
+#: utilities/validators.py:44
+#, python-format
+msgid "%(name)s: Tipo de archivo no permitido."
+msgstr "%(name)s: Loại tệp không được phép."
+
+#: utilities/validators.py:49
+#, python-format
+msgid "%(name)s: El archivo no tiene extensión."
+msgstr "%(name)s: File không có đuôi."
+
+#: utilities/validators.py:56
+#, python-format
+msgid "%(name)s: Extensión no permitida (%(exts)s)."
+msgstr "%(name)s: Không cho phép gia hạn (%(exts)s)."
+
+#: utilities/validators.py:64
+#, python-format
+msgid "%(name)s: Excede el tamaño máximo permitido (%(max)s MB)."
+msgstr "%(name)s: Vượt quá kích thước tối đa cho phép (%(max)s MB)."
+
+#: utilities/validators.py:82
+#, python-format
+msgid "%(name)s: Formato no permitido (%(fmt)s)."
+msgstr "%(name)s: Không cho phép định dạng (%(fmt)s)."
+
+#: utilities/validators.py:91
+#, python-format
+msgid "%(name)s: La extensión no coincide con el formato real (%(fmt)s)."
+msgstr "%(name)s: Phần mở rộng không khớp với định dạng thực tế (%(fmt)s)."
+
+#: utilities/validators.py:99
+#, python-format
+msgid "%(name)s: Dimensiones demasiado grandes (%(w)sx%(h)s)."
+msgstr "%(name)s: Kích thước quá lớn (%(w)sx%(h)s)."
+
+#: utilities/validators.py:111
+#, python-format
+msgid "%(name)s: Archivo inválido o corrupto."
+msgstr "%(name)s: Tệp không hợp lệ hoặc bị hỏng."

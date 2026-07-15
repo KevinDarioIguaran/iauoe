@@ -1,0 +1,338 @@
+{
+  "language": "Dutch",
+  "code": "nl",
+  "rtl": false,
+  "country_code": "nl",
+  "book-details": [
+    {
+      "id": 1,
+      "title": "Genesis",
+      "description": "Vertelt de oorsprong van het universum en de mensheid, inclusief de schepping, de val, de zondvloed en de verstrooiing van naties. Vervolgt met het verhaal van de aartsvaders, Abraham, Isaac, Jacob en Jozef, en toont het begin van het goddelijke verbond en de vestiging van het volk van Israël in Egypte."
+    },
+    {
+      "id": 2,
+      "title": "Exodus",
+      "description": "Vertelt over de onderdrukking van Israël in Egypte, de roeping van Mozes, de plagen, de uittocht en het oversteken van de Rode Zee. Beschrijft het verbond op de Sinaï, het geven van de wet en de bouw van de tabernakel als symbool van Gods aanwezigheid onder zijn volk."
+    },
+    {
+      "id": 3,
+      "title": "Leviticus",
+      "description": "Ontwikkelt het religieuze systeem van Israël: offers, het Levitische priesterschap, zuiverheidswetten en heiligheidscodes. Legt vast hoe de mensen God moesten benaderen en voor Hem apart moesten leven."
+    },
+    {
+      "id": 4,
+      "title": "Nummers",
+      "description": "Registreert de volkstelling, de stamorganisatie en de veertigjarige reis door de wildernis. Vertelt over opstanden, straffen en Gods trouw ondanks ongehoorzaamheid."
+    },
+    {
+      "id": 5,
+      "title": "Deuteronomium",
+      "description": "Mozes' laatste toespraken vóór de intocht in Kanaän. Samenvatting van de wet, herbevestigt het verbond en roept op tot gehoorzaamheid en waarschuwt voor zegeningen en vloeken."
+    },
+    {
+      "id": 6,
+      "title": "Jozua",
+      "description": "Beschrijft de militaire verovering van Kanaän onder Jozua, de vervulling van beloften aan de patriarchen en de verdeling van het gebied onder de stammen."
+    },
+    {
+      "id": 7,
+      "title": "Rechters",
+      "description": "Presenteert een periode van geestelijke en politieke anarchie waarin Israël herhaaldelijk tot afgoderij vervalt. God stelt rechters aan als bevrijders in een terugkerende cyclus van zonde, onderdrukking en herstel."
+    },
+    {
+      "id": 8,
+      "title": "Ruth",
+      "description": "Het speelt zich af in de tijd van de rechters en vertelt het verhaal van een Moabitische vrouw die, door haar trouw, geïntegreerd wordt in Gods volk en een voorouder wordt van koning David."
+    },
+    {
+      "id": 9,
+      "title": "1 Samuël",
+      "description": "Markeert de overgang van Israël naar de monarchie. Vertelt over de bediening van Samuël, de regering van Saul en de opkomst van David als de centrale figuur die door God werd gekozen."
+    },
+    {
+      "id": 10,
+      "title": "2 Samuël",
+      "description": "Beschrijft Davids regering over een verenigd Israël, zijn veroveringen, de vestiging van Jeruzalem als hoofdstad, en zijn persoonlijke mislukkingen die familiale en nationale gevolgen met zich meebrengen."
+    },
+    {
+      "id": 11,
+      "title": "1 Koningen",
+      "description": "Vertelt over de regering van Salomo, de bouw van de tempel en zijn wijsheid. Na zijn dood splitst het koninkrijk zich op in Israël (noord) en Juda (zuid)."
+    },
+    {
+      "id": 12,
+      "title": "2 koningen",
+      "description": "Volgt de geschiedenis van beide koninkrijken en benadrukt de afgoderij en het geestelijke verval die leidden tot de val van Israël (722 v.Chr.) en Juda (586 v.Chr.), culminerend in ballingschap."
+    },
+    {
+      "id": 13,
+      "title": "1 Kronieken",
+      "description": "Een theologisch overzicht van de geschiedenis van Adam tot David, met de nadruk op genealogieën, de tempel en aanbidding."
+    },
+    {
+      "id": 14,
+      "title": "2 Kronieken",
+      "description": "Vertelt de geschiedenis van Juda vanaf Salomo tot de ballingschap, met de nadruk op trouw aan de tempel en religieuze hervormingen."
+    },
+    {
+      "id": 15,
+      "title": "Esra",
+      "description": "Beschrijft de terugkeer uit de Babylonische ballingschap onder een Perzisch decreet, de herbouw van de tempel en het herstel van de aanbidding."
+    },
+    {
+      "id": 16,
+      "title": "Nehemia",
+      "description": "Vertelt over de wederopbouw van de muren van Jeruzalem en de sociale en spirituele hervormingen om de nationale identiteit te herstellen."
+    },
+    {
+      "id": 17,
+      "title": "Ester",
+      "description": "Het speelt zich af in het Perzische rijk en laat zien hoe het Joodse volk door Esthers tussenkomst voor uitroeiing wordt behoed."
+    },
+    {
+      "id": 18,
+      "title": "Functie",
+      "description": "Onderzoekt het lijden van een rechtvaardige man en stelt de relatie tussen pijn, gerechtigheid en Gods soevereiniteit in vraag door middel van poëtische dialogen."
+    },
+    {
+      "id": 19,
+      "title": "Psalmen",
+      "description": "Een verzameling van 150 psalmen over lofprijzing, klaagzang, smeekbede en dankzegging, die het geestelijke leven van Israël weerspiegelen."
+    },
+    {
+      "id": 20,
+      "title": "Spreuken",
+      "description": "Praktische wijsheid die grotendeels aan Salomo wordt toegeschreven en leert hoe we met voorzichtigheid, gerechtigheid en vrees voor God moeten leven."
+    },
+    {
+      "id": 21,
+      "title": "Prediker",
+      "description": "Een existentiële reflectie op de ijdelheid van het leven zonder God en de zoektocht naar het ware doel."
+    },
+    {
+      "id": 22,
+      "title": "Lied van Salomon",
+      "description": "Een lyrisch gedicht dat menselijke liefde, passie en intimiteit binnen toewijding viert."
+    },
+    {
+      "id": 23,
+      "title": "Jesaja",
+      "description": "Profetieën uit de Assyrische periode combineren waarschuwingen voor oordeel met beloften van herstel en de komende Messias."
+    },
+    {
+      "id": 24,
+      "title": "Jeremia",
+      "description": "Profetische bediening tijdens de laatste dagen van Juda, waarbij de val van Jeruzalem en de ballingschap werden aangekondigd, samen met de belofte van een nieuw verbond."
+    },
+    {
+      "id": 25,
+      "title": "Klaagliederen",
+      "description": "Vijf gedichten waarin de verwoesting van Jeruzalem na de Babylonische invasie wordt betreurd."
+    },
+    {
+      "id": 26,
+      "title": "Ezechiël",
+      "description": "Profetieën en symbolische visioenen uit ballingschap, waaronder oordeel, herstel en een toekomstige tempel."
+    },
+    {
+      "id": 27,
+      "title": "Daniël",
+      "description": "Verhalen over trouw in Babylon en apocalyptische visioenen over rijken en de eindtijd."
+    },
+    {
+      "id": 28,
+      "title": "Hosea",
+      "description": "Gebruikt het huwelijk van de profeet als symbool van Israëls ontrouw en Gods standvastige liefde."
+    },
+    {
+      "id": 29,
+      "title": "Joël",
+      "description": "Beschrijft een sprinkhanenplaag als een beeld van oordeel en roept op tot bekering."
+    },
+    {
+      "id": 30,
+      "title": "Amos",
+      "description": "Een profeet van het noordelijke koninkrijk die sociaal onrecht en valse religiositeit aan de kaak stelt."
+    },
+    {
+      "id": 31,
+      "title": "Obadja",
+      "description": "Een profetie tegen Edom vanwege zijn geweld en trots."
+    },
+    {
+      "id": 32,
+      "title": "Jona",
+      "description": "Vertelt over de missie van de profeet naar Nineve en Gods barmhartigheid jegens de heidenen."
+    },
+    {
+      "id": 33,
+      "title": "Micha",
+      "description": "Keurt sociale corruptie aan de kaak en kondigt toekomstig herstel en de Messias aan."
+    },
+    {
+      "id": 34,
+      "title": "Nahum",
+      "description": "Kondigt de definitieve val van Nineve aan als een daad van goddelijke gerechtigheid."
+    },
+    {
+      "id": 35,
+      "title": "Habakuk",
+      "description": "Een dialoog met God over het probleem van het kwaad, met de conclusie dat geloof het antwoord is."
+    },
+    {
+      "id": 36,
+      "title": "Zefanja",
+      "description": "Waarschuwt voor de dag des Heren en biedt hoop op herstel."
+    },
+    {
+      "id": 37,
+      "title": "Haggaï",
+      "description": "Dringt er bij het volk op aan de tempel na de ballingschap te herbouwen."
+    },
+    {
+      "id": 38,
+      "title": "Zacharias",
+      "description": "Symbolische visioenen en Messiaanse beloften in de periode na de ballingschap."
+    },
+    {
+      "id": 39,
+      "title": "Maleachi",
+      "description": "De laatste OT-profeet, die geestelijke corruptie aan de kaak stelt en de komst van een voorloper-boodschapper aankondigt."
+    },
+    {
+      "id": 40,
+      "title": "Mattheüs",
+      "description": "Een evangelie gericht op Joden waarin Jezus wordt gepresenteerd als de vervulling van Messiaanse profetieën."
+    },
+    {
+      "id": 41,
+      "title": "Markering",
+      "description": "Een kort evangelie dat de daden, wonderen en autoriteit van Jezus benadrukt."
+    },
+    {
+      "id": 42,
+      "title": "Lucas",
+      "description": "Een overzichtelijk verslag waarin het medeleven van Jezus en zijn universele missie worden benadrukt."
+    },
+    {
+      "id": 43,
+      "title": "John",
+      "description": "Een theologisch evangelie waarin Jezus wordt gepresenteerd als het vleesgeworden Woord en de bron van het eeuwige leven."
+    },
+    {
+      "id": 44,
+      "title": "Handelingen",
+      "description": "Geschiedenis van de vroege kerk, het werk van de Heilige Geest en de verspreiding van het evangelie van Jeruzalem naar Rome."
+    },
+    {
+      "id": 45,
+      "title": "Romeinen",
+      "description": "Een theologische verhandeling over zonde, genade en rechtvaardiging door geloof."
+    },
+    {
+      "id": 46,
+      "title": "1 Korintiërs",
+      "description": "Behandelt verdeeldheid, morele kwesties en leerstellige problemen in de kerk van Korinthe."
+    },
+    {
+      "id": 47,
+      "title": "2 Korintiërs",
+      "description": "Verdediging van het apostolisch ambt en een oproep tot verzoening."
+    },
+    {
+      "id": 48,
+      "title": "Galaten",
+      "description": "Benadrukt vrijheid in Christus boven legalisme."
+    },
+    {
+      "id": 49,
+      "title": "Efeziërs",
+      "description": "Beschrijft de kerk als het lichaam van Christus en de eenheid van gelovigen."
+    },
+    {
+      "id": 50,
+      "title": "Filippenzen",
+      "description": "Een vreugdebrief, geschreven in de gevangenis, die doorzettingsvermogen aanmoedigt."
+    },
+    {
+      "id": 51,
+      "title": "Kolossenzen",
+      "description": "Verheerlijkt de suprematie van Christus over alle dingen."
+    },
+    {
+      "id": 52,
+      "title": "1 Thessalonicenzen",
+      "description": "Onderwijst over hoop op de wederkomst van Christus."
+    },
+    {
+      "id": 53,
+      "title": "2 Thessalonicenzen",
+      "description": "Verheldert misverstanden over de eindtijd."
+    },
+    {
+      "id": 54,
+      "title": "1 Timotheüs",
+      "description": "Instructies voor de organisatie van de kerk."
+    },
+    {
+      "id": 55,
+      "title": "2 Timotheüs",
+      "description": "Paulus' laatste boodschap, waarin wordt opgeroepen tot trouw."
+    },
+    {
+      "id": 56,
+      "title": "Titus",
+      "description": "Advies voor het vestigen van gezond leiderschap."
+    },
+    {
+      "id": 57,
+      "title": "Filemon",
+      "description": "Een persoonlijke brief over vergeving en verzoening."
+    },
+    {
+      "id": 58,
+      "title": "Hebreeën",
+      "description": "Presenteert Christus als de vervulling van het Oude Verbond."
+    },
+    {
+      "id": 59,
+      "title": "Jakobus",
+      "description": "Nadruk op actief, praktisch geloof."
+    },
+    {
+      "id": 60,
+      "title": "1 Petrus",
+      "description": "Troost en vermaning te midden van het lijden."
+    },
+    {
+      "id": 61,
+      "title": "2 Petrus",
+      "description": "Waarschuwing tegen valse leraren."
+    },
+    {
+      "id": 62,
+      "title": "1 Johannes",
+      "description": "Liefde als bewijs van waar geloof."
+    },
+    {
+      "id": 63,
+      "title": "2 Johannes",
+      "description": "Aansporing om in de waarheid te blijven."
+    },
+    {
+      "id": 64,
+      "title": "3 Johannes",
+      "description": "Een voorbeeld van gastvrijheid en een kritiek op trots."
+    },
+    {
+      "id": 65,
+      "title": "Judas",
+      "description": "Een oproep om het geloof te verdedigen."
+    },
+    {
+      "id": 66,
+      "title": "Onthullingen",
+      "description": "Openbaringen van het laatste conflict tussen goed en kwaad, Gods oordeel en de definitieve overwinning van Christus met een vernieuwde schepping."
+    }
+  ]
+}

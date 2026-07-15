@@ -1,0 +1,338 @@
+{
+  "language": "Romanian",
+  "code": "ro",
+  "rtl": false,
+  "country_code": "ro",
+  "book-details": [
+    {
+      "id": 1,
+      "title": "Geneză",
+      "description": "Povestește originile universului și ale umanității, inclusiv creația, căderea, potopul și împrăștierea națiunilor. Continuă cu povestea patriarhilor, Avraam, Isaac, Iacov și Iosif, arătând începutul legământului divin și stabilirea poporului lui Israel în Egipt."
+    },
+    {
+      "id": 2,
+      "title": "Exod",
+      "description": "Povestește asuprirea lui Israel în Egipt, chemarea lui Moise, urgiile, exodul și trecerea Mării Roșii. Descrie legământul de la Sinai, darea Legii și construirea cortului ca simbol al prezenței lui Dumnezeu în mijlocul poporului său."
+    },
+    {
+      "id": 3,
+      "title": "Leviticul",
+      "description": "Dezvolta sistemul religios al Israelului: sacrificii, preoția levitică, legile purității și codurile sfințeniei. Stabilește modul în care oamenii trebuiau să se apropie de Dumnezeu și să trăiască deoparte pentru el."
+    },
+    {
+      "id": 4,
+      "title": "Numerele",
+      "description": "Înregistrează recensământul poporului, organizația tribală și călătoria de patruzeci de ani prin pustie. Povestește răzvrătiri, pedepse și credincioșia lui Dumnezeu în ciuda neascultării."
+    },
+    {
+      "id": 5,
+      "title": "Deuteronomul",
+      "description": "Discursurile finale ale lui Moise înainte de intrarea în Canaan. Recapitulează Legea, reafirmă legământul și cheamă la ascultare, avertizând asupra binecuvântărilor și blestemelor."
+    },
+    {
+      "id": 6,
+      "title": "Iosua",
+      "description": "Descrie cucerirea militară a Canaanului sub Iosua, împlinirea promisiunilor făcute patriarhilor și împărțirea teritoriului între triburi."
+    },
+    {
+      "id": 7,
+      "title": "Judecătorii",
+      "description": "Prezintă o perioadă de anarhie spirituală și politică în care Israelul cade în mod repetat în idolatrie. Dumnezeu ridică judecători ca eliberatori într-un ciclu recurent de păcat, asuprire și restaurare."
+    },
+    {
+      "id": 8,
+      "title": "Ruth",
+      "description": "Amplasat pe vremea judecătorilor, povestea unei femei moabite care, prin credincioșia ei, este integrată în poporul lui Dumnezeu și devine strămoșul regelui David."
+    },
+    {
+      "id": 9,
+      "title": "1 Samuel",
+      "description": "Marchează tranziția Israelului la monarhie. Povestește slujirea lui Samuel, domnia lui Saul și ascensiunea lui David ca figura centrală aleasă de Dumnezeu."
+    },
+    {
+      "id": 10,
+      "title": "2 Samuel",
+      "description": "Descrie domnia lui David asupra unui Israel unificat, cuceririle sale, stabilirea Ierusalimului ca capitală și eșecurile sale personale care aduc consecințe familiale și naționale."
+    },
+    {
+      "id": 11,
+      "title": "1 Regi",
+      "description": "Povestește domnia lui Solomon, construcția templului și înțelepciunea lui. După moartea sa, regatul se împarte în Israel (la nord) și Iuda (la sud)."
+    },
+    {
+      "id": 12,
+      "title": "2 Regi",
+      "description": "Urmărește istoria ambelor regate, evidențiind idolatria și declinul spiritual care au dus la căderea lui Israel (722 î.Hr.) și a lui Iuda (586 î.Hr.), culminând cu exilul."
+    },
+    {
+      "id": 13,
+      "title": "1 Cronici",
+      "description": "O revizuire teologică a istoriei de la Adam la David, cu accent pe genealogii, templu și închinare."
+    },
+    {
+      "id": 14,
+      "title": "2 Cronici",
+      "description": "Povestește istoria lui Iuda de la Solomon până la exil, concentrându-se pe credincioșia față de templu și reformele religioase."
+    },
+    {
+      "id": 15,
+      "title": "Ezra",
+      "description": "Descrie întoarcerea din exilul babilonian în temeiul unui decret persan, reconstruirea templului și restaurarea închinării."
+    },
+    {
+      "id": 16,
+      "title": "Neemia",
+      "description": "Povestește reconstrucția zidurilor Ierusalimului și reformele sociale și spirituale pentru a restabili identitatea națională."
+    },
+    {
+      "id": 17,
+      "title": "Esther",
+      "description": "Amplasat în Imperiul Persan, arată cum poporul evreu este păstrat de la exterminare prin intervenția Esterei."
+    },
+    {
+      "id": 18,
+      "title": "Post",
+      "description": "Explorează suferința unui om drept, punând la îndoială relația dintre durere, dreptate și suveranitatea lui Dumnezeu prin dialoguri poetice."
+    },
+    {
+      "id": 19,
+      "title": "Psalmii",
+      "description": "O colecție de 150 de psalmi care acoperă laude, plângeri, cereri și mulțumiri, reflectând viața spirituală a lui Israel."
+    },
+    {
+      "id": 20,
+      "title": "Proverbe",
+      "description": "Înțelepciunea practică atribuită în mare parte lui Solomon, învățând cum să trăiești cu prudență, dreptate și frică de Dumnezeu."
+    },
+    {
+      "id": 21,
+      "title": "Eclesiastul",
+      "description": "O reflecție existențială despre deșertăciunea vieții fără Dumnezeu și căutarea unui scop adevărat."
+    },
+    {
+      "id": 22,
+      "title": "Cântarea lui Solomon",
+      "description": "Un poem liric care celebrează dragostea umană, pasiunea și intimitatea în cadrul angajamentului."
+    },
+    {
+      "id": 23,
+      "title": "Isaia",
+      "description": "Profeții din timpul perioadei asiriene combinând avertismente de judecată cu promisiuni de restaurare și venirea lui Mesia."
+    },
+    {
+      "id": 24,
+      "title": "Ieremia",
+      "description": "Slujire profetică în ultimele zile ale lui Iuda, anunțând căderea Ierusalimului și exilul, împreună cu promisiunea unui nou legământ."
+    },
+    {
+      "id": 25,
+      "title": "Lamentații",
+      "description": "Cinci poezii care deplâng distrugerea Ierusalimului după invazia babiloniană."
+    },
+    {
+      "id": 26,
+      "title": "Ezechiel",
+      "description": "Profeții și viziuni simbolice date în exil, inclusiv judecată, restaurare și un viitor templu."
+    },
+    {
+      "id": 27,
+      "title": "Daniel",
+      "description": "Povești despre credincioșie în Babilon și viziuni apocaliptice despre imperii și sfârșitul vremurilor."
+    },
+    {
+      "id": 28,
+      "title": "Osea",
+      "description": "Folosește căsătoria profetului ca simbol al infidelității lui Israel și al iubirii statornice a lui Dumnezeu."
+    },
+    {
+      "id": 29,
+      "title": "Joel",
+      "description": "Descrie o plagă de lăcuste ca o imagine a judecății și cheamă la pocăință."
+    },
+    {
+      "id": 30,
+      "title": "Amos",
+      "description": "Un profet al regatului nordic care denunță nedreptatea socială și falsa religiozitate."
+    },
+    {
+      "id": 31,
+      "title": "Obadiah",
+      "description": "O profeție împotriva Edomului pentru violența și mândria lui."
+    },
+    {
+      "id": 32,
+      "title": "Iona",
+      "description": "Povestește misiunea profetului la Ninive și mila lui Dumnezeu față de neamuri."
+    },
+    {
+      "id": 33,
+      "title": "Mica",
+      "description": "Denunță corupția socială și anunță viitoarea restaurare și Mesia."
+    },
+    {
+      "id": 34,
+      "title": "Nahum",
+      "description": "Anunță căderea definitivă a Ninivei ca un act al dreptății divine."
+    },
+    {
+      "id": 35,
+      "title": "Habacuc",
+      "description": "Un dialog cu Dumnezeu despre problema răului, concluzionand că credința este răspunsul."
+    },
+    {
+      "id": 36,
+      "title": "Sofonia",
+      "description": "Avertizează despre ziua Domnului și oferă speranță pentru restaurare."
+    },
+    {
+      "id": 37,
+      "title": "Hagai",
+      "description": "Îndeamnă oamenii să reconstruiască templul după exil."
+    },
+    {
+      "id": 38,
+      "title": "Zaharia",
+      "description": "Viziuni simbolice și promisiuni mesianice în perioada post-exil."
+    },
+    {
+      "id": 39,
+      "title": "Maleahi",
+      "description": "Ultimul profet din VT, denunțând corupția spirituală și anunțând venirea unui mesager premergător."
+    },
+    {
+      "id": 40,
+      "title": "Matei",
+      "description": "O Evanghelie îndreptată către evrei, care îl prezintă pe Isus ca împlinirea profețiilor mesianice."
+    },
+    {
+      "id": 41,
+      "title": "Marca",
+      "description": "O scurtă Evanghelie care subliniază acțiunile, miracolele și autoritatea lui Isus."
+    },
+    {
+      "id": 42,
+      "title": "Luke",
+      "description": "O relatare ordonată care evidențiază compasiunea lui Isus și misiunea sa universală."
+    },
+    {
+      "id": 43,
+      "title": "Ioan",
+      "description": "O Evanghelie teologică care îl prezintă pe Isus ca Cuvântul întrupat și sursa vieții veșnice."
+    },
+    {
+      "id": 44,
+      "title": "Acte",
+      "description": "Istoria bisericii primare, lucrarea Duhului Sfânt și răspândirea Evangheliei de la Ierusalim la Roma."
+    },
+    {
+      "id": 45,
+      "title": "romani",
+      "description": "Un tratat teologic despre păcat, har și îndreptățire prin credință."
+    },
+    {
+      "id": 46,
+      "title": "1 Corinteni",
+      "description": "Abordează diviziunile, problemele morale și problemele doctrinare din biserica din Corint."
+    },
+    {
+      "id": 47,
+      "title": "2 Corinteni",
+      "description": "Apărarea slujirii apostolice și chemarea la reconciliere."
+    },
+    {
+      "id": 48,
+      "title": "Galateni",
+      "description": "Subliniază libertatea în Hristos în detrimentul legalismului."
+    },
+    {
+      "id": 49,
+      "title": "Efeseni",
+      "description": "Descrie biserica ca fiind trupul lui Hristos și unitatea credincioșilor."
+    },
+    {
+      "id": 50,
+      "title": "Filipeni",
+      "description": "O scrisoare de bucurie scrisă în închisoare, încurajând perseverența."
+    },
+    {
+      "id": 51,
+      "title": "Coloseni",
+      "description": "Înălță supremația lui Hristos asupra tuturor lucrurilor."
+    },
+    {
+      "id": 52,
+      "title": "1 Tesaloniceni",
+      "description": "Învață despre speranța în a doua venire a lui Hristos."
+    },
+    {
+      "id": 53,
+      "title": "2 Tesaloniceni",
+      "description": "Clarifică neînțelegerile despre vremurile de sfârșit."
+    },
+    {
+      "id": 54,
+      "title": "1 Timotei",
+      "description": "Instructiuni de organizare a bisericii."
+    },
+    {
+      "id": 55,
+      "title": "2 Timotei",
+      "description": "Mesajul final al lui Pavel, care cheamă la credincioșie."
+    },
+    {
+      "id": 56,
+      "title": "Titus",
+      "description": "Sfaturi pentru stabilirea unui leadership sănătos."
+    },
+    {
+      "id": 57,
+      "title": "Filemon",
+      "description": "O scrisoare personală despre iertare și reconciliere."
+    },
+    {
+      "id": 58,
+      "title": "evrei",
+      "description": "Îl prezintă pe Hristos ca împlinirea Vechiului Legământ."
+    },
+    {
+      "id": 59,
+      "title": "James",
+      "description": "Accent pe credința activă, practică."
+    },
+    {
+      "id": 60,
+      "title": "1 Petru",
+      "description": "Mângâiere și îndemn în mijlocul suferinței."
+    },
+    {
+      "id": 61,
+      "title": "2 Petru",
+      "description": "Avertisment împotriva profesorilor falși."
+    },
+    {
+      "id": 62,
+      "title": "1 Ioan",
+      "description": "Dragostea ca dovadă a adevăratei credințe."
+    },
+    {
+      "id": 63,
+      "title": "2 Ioan",
+      "description": "Îndemnul de a rămâne în adevăr."
+    },
+    {
+      "id": 64,
+      "title": "3 Ioan",
+      "description": "Un exemplu de ospitalitate și o critică a mândriei."
+    },
+    {
+      "id": 65,
+      "title": "Jude",
+      "description": "O chemare la apărarea credinței."
+    },
+    {
+      "id": 66,
+      "title": "Revelații",
+      "description": "Revelații ale conflictului final dintre bine și rău, judecata lui Dumnezeu și victoria definitivă a lui Hristos cu o creație reînnoită."
+    }
+  ]
+}

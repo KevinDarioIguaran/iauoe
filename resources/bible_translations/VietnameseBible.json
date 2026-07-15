@@ -1,0 +1,338 @@
+{
+  "language": "Vietnamese",
+  "code": "vi",
+  "rtl": false,
+  "country_code": "vn",
+  "book-details": [
+    {
+      "id": 1,
+      "title": "Sáng Thế Ký",
+      "description": "Kể lại nguồn gốc của vũ trụ và nhân loại, bao gồm sự sáng tạo, sự sụp đổ, trận lụt và sự phân tán của các quốc gia. Tiếp tục với câu chuyện về các tổ phụ Áp-ra-ham, Y-sác, Gia-cốp và Giô-sép, cho thấy sự khởi đầu của giao ước thiêng liêng và sự thành lập dân tộc Y-sơ-ra-ên ở Ai Cập."
+    },
+    {
+      "id": 2,
+      "title": "Di cư",
+      "description": "Kể lại sự áp bức của Israel ở Ai Cập, sự kêu gọi của Moses, các bệnh dịch, cuộc di cư và việc vượt qua Biển Đỏ. Mô tả giao ước ở Sinai, việc ban hành Luật và việc xây dựng Nhà tạm như một biểu tượng cho sự hiện diện của Thiên Chúa giữa dân Người."
+    },
+    {
+      "id": 3,
+      "title": "Lê-vi Ký",
+      "description": "Phát triển hệ thống tôn giáo của Israel: tế lễ, chức tư tế Lê-vi, luật thanh sạch và quy tắc thánh thiện. Thiết lập cách mọi người đến gần Chúa và sống biệt riêng cho Ngài."
+    },
+    {
+      "id": 4,
+      "title": "số",
+      "description": "Ghi lại cuộc điều tra dân số, tổ chức bộ lạc và cuộc hành trình bốn mươi năm xuyên qua vùng hoang dã. Kể lại những cuộc nổi loạn, trừng phạt và sự thành tín của Chúa bất chấp sự bất tuân."
+    },
+    {
+      "id": 5,
+      "title": "Phục truyền luật lệ ký",
+      "description": "Bài phát biểu cuối cùng của Môi-se trước khi vào Ca-na-an. Tóm tắt Luật pháp, tái khẳng định giao ước và kêu gọi sự vâng phục, cảnh báo về phước lành và sự rủa sả."
+    },
+    {
+      "id": 6,
+      "title": "Joshua",
+      "description": "Mô tả cuộc chinh phục quân sự của Ca-na-an dưới thời Giô-suê, việc thực hiện lời hứa với các tộc trưởng và sự phân chia lãnh thổ giữa các bộ lạc."
+    },
+    {
+      "id": 7,
+      "title": "Thẩm phán",
+      "description": "Trình bày một thời kỳ hỗn loạn về tinh thần và chính trị, trong đó Israel liên tục rơi vào tình trạng thờ thần tượng. Đức Chúa Trời dấy lên các thẩm phán như những người giải cứu trong một chu kỳ tội lỗi, áp bức và phục hồi tái diễn."
+    },
+    {
+      "id": 8,
+      "title": "Ru-tơ",
+      "description": "Lấy bối cảnh vào thời các thẩm phán, phim kể câu chuyện về một người phụ nữ Moabite, nhờ lòng trung thành của mình, đã được hòa nhập vào dân Chúa và trở thành tổ tiên của Vua Đa-vít."
+    },
+    {
+      "id": 9,
+      "title": "1 Sa-mu-ên",
+      "description": "Đánh dấu sự chuyển đổi sang chế độ quân chủ của Israel. Kể lại chức vụ của Sa-mu-ên, triều đại của Sau-lơ và sự nổi lên của Đa-vít với tư cách là nhân vật trung tâm được Chúa chọn."
+    },
+    {
+      "id": 10,
+      "title": "2 Sa-mu-ên",
+      "description": "Mô tả triều đại của Đa-vít trên một nước Y-sơ-ra-ên thống nhất, những cuộc chinh phục của ông, việc thành lập Giê-ru-sa-lem làm thủ đô và những thất bại cá nhân của ông gây ra hậu quả cho gia đình và quốc gia."
+    },
+    {
+      "id": 11,
+      "title": "1 vị vua",
+      "description": "Kể lại triều đại của Sa-lô-môn, việc xây dựng đền thờ và sự khôn ngoan của ông. Sau khi ông qua đời, vương quốc chia thành Israel (phía bắc) và Judah (phía nam)."
+    },
+    {
+      "id": 12,
+      "title": "2 vị vua",
+      "description": "Theo dõi lịch sử của cả hai vương quốc, nêu bật nạn thờ thần tượng và suy thoái tâm linh dẫn đến sự sụp đổ của Israel (722 TCN) và Giu-đa (586 TCN), đỉnh điểm là sự lưu vong."
+    },
+    {
+      "id": 13,
+      "title": "1 Biên niên sử",
+      "description": "Một bài phê bình thần học về lịch sử từ A-đam đến Đa-vít, nhấn mạnh vào gia phả, đền thờ và sự thờ phượng."
+    },
+    {
+      "id": 14,
+      "title": "2 Biên niên sử",
+      "description": "Kể lại lịch sử của Giu-đa từ thời Sa-lô-môn đến thời lưu đày, tập trung vào lòng trung thành với đền thờ và những cải cách tôn giáo."
+    },
+    {
+      "id": 15,
+      "title": "Ezra",
+      "description": "Mô tả sự trở về từ cuộc lưu đày ở Babylon dưới sắc lệnh của Ba Tư, việc xây dựng lại đền thờ và khôi phục sự thờ phượng."
+    },
+    {
+      "id": 16,
+      "title": "Nê-hê-mi",
+      "description": "Kể lại việc xây dựng lại các bức tường của Jerusalem và những cải cách xã hội và tinh thần để khôi phục bản sắc dân tộc."
+    },
+    {
+      "id": 17,
+      "title": "Esther",
+      "description": "Lấy bối cảnh ở Đế chế Ba Tư, phim cho thấy cách người Do Thái được bảo vệ khỏi sự hủy diệt nhờ sự can thiệp của Esther."
+    },
+    {
+      "id": 18,
+      "title": "Công việc",
+      "description": "Khám phá nỗi đau của một người công chính, đặt câu hỏi về mối quan hệ giữa nỗi đau, công lý và quyền tối thượng của Chúa thông qua những cuộc đối thoại đầy chất thơ."
+    },
+    {
+      "id": 19,
+      "title": "Thánh vịnh",
+      "description": "Một bộ sưu tập gồm 150 thánh vịnh bao gồm khen ngợi, than thở, cầu xin và tạ ơn, phản ánh đời sống tâm linh của người Israel."
+    },
+    {
+      "id": 20,
+      "title": "Tục ngữ",
+      "description": "Sự khôn ngoan thực tế phần lớn là do Sa-lô-môn dạy, dạy cách sống khôn ngoan, công bằng và kính sợ Chúa."
+    },
+    {
+      "id": 21,
+      "title": "truyền đạo",
+      "description": "Một sự phản ánh hiện sinh về sự phù phiếm của cuộc sống không có Chúa và việc tìm kiếm mục đích đích thực."
+    },
+    {
+      "id": 22,
+      "title": "Bài hát của Solomon",
+      "description": "Một bài thơ trữ tình ca ngợi tình yêu con người, niềm đam mê và sự gần gũi trong cam kết."
+    },
+    {
+      "id": 23,
+      "title": "Ê-sai",
+      "description": "Những lời tiên tri trong thời kỳ A-si-ri kết hợp những lời cảnh báo về sự phán xét với những lời hứa về sự phục hồi và Đấng Mê-si sắp đến."
+    },
+    {
+      "id": 24,
+      "title": "Giê-rê-mi",
+      "description": "Chức vụ tiên tri trong những ngày cuối cùng của Giu-đa, thông báo về sự sụp đổ của Giê-ru-sa-lem và sự lưu đày, cùng với lời hứa về một giao ước mới."
+    },
+    {
+      "id": 25,
+      "title": "Lời than thở",
+      "description": "Năm bài thơ than thở về sự tàn phá của Jerusalem sau cuộc xâm lược của người Babylon."
+    },
+    {
+      "id": 26,
+      "title": "Ê-xê-chi-ên",
+      "description": "Những lời tiên tri và khải tượng mang tính biểu tượng được đưa ra khi bị lưu đày, kể cả sự phán xét, sự khôi phục và đền thờ trong tương lai."
+    },
+    {
+      "id": 27,
+      "title": "Daniel",
+      "description": "Những câu chuyện về lòng trung thành ở Babylon và những viễn cảnh khải huyền về các đế quốc và thời kỳ cuối cùng."
+    },
+    {
+      "id": 28,
+      "title": "Ô-sê",
+      "description": "Sử dụng cuộc hôn nhân của nhà tiên tri như một biểu tượng cho sự bất trung của Israel và tình yêu bền vững của Thiên Chúa."
+    },
+    {
+      "id": 29,
+      "title": "Joel",
+      "description": "Mô tả nạn châu chấu là hình ảnh của sự phán xét và kêu gọi sự ăn năn."
+    },
+    {
+      "id": 30,
+      "title": "A-mốt",
+      "description": "Một nhà tiên tri của vương quốc phía bắc, người tố cáo sự bất công xã hội và tôn giáo sai lầm."
+    },
+    {
+      "id": 31,
+      "title": "Ápđia",
+      "description": "Lời tiên tri chống lại Ê-đôm vì bạo lực và kiêu ngạo của nó."
+    },
+    {
+      "id": 32,
+      "title": "Giô-na",
+      "description": "Kể lại sứ mệnh của vị tiên tri đến thành Ni-ni-ve và lòng thương xót của Chúa đối với dân ngoại."
+    },
+    {
+      "id": 33,
+      "title": "Micah",
+      "description": "Tố cáo sự tham nhũng của xã hội và công bố sự phục hồi trong tương lai và Đấng Mê-si."
+    },
+    {
+      "id": 34,
+      "title": "Na-hum",
+      "description": "Công bố sự sụp đổ dứt khoát của Nineveh như một hành động công lý thiêng liêng."
+    },
+    {
+      "id": 35,
+      "title": "Ha-ba-cúc",
+      "description": "Một cuộc đối thoại với Thiên Chúa về vấn đề sự dữ, kết luận rằng đức tin là câu trả lời."
+    },
+    {
+      "id": 36,
+      "title": "Sô-phô-ni",
+      "description": "Cảnh báo về ngày của Chúa và mang đến hy vọng phục hồi."
+    },
+    {
+      "id": 37,
+      "title": "Haggai",
+      "description": "Kêu gọi người dân xây dựng lại ngôi chùa sau thời lưu đày."
+    },
+    {
+      "id": 38,
+      "title": "Xa-cha-ri",
+      "description": "Những tầm nhìn mang tính biểu tượng và những lời hứa về đấng cứu thế trong thời kỳ hậu lưu đày."
+    },
+    {
+      "id": 39,
+      "title": "Malachi",
+      "description": "Nhà tiên tri cuối cùng của Cựu Ước, tố cáo sự bại hoại thuộc linh và thông báo về sự xuất hiện của một sứ giả tiền thân."
+    },
+    {
+      "id": 40,
+      "title": "Matthew",
+      "description": "Một phúc âm nhắm vào người Do Thái trình bày Chúa Giêsu là sự ứng nghiệm những lời tiên tri về đấng cứu thế."
+    },
+    {
+      "id": 41,
+      "title": "Đánh dấu",
+      "description": "Một phúc âm ngắn gọn nhấn mạnh đến những hành động, phép lạ và thẩm quyền của Chúa Giêsu."
+    },
+    {
+      "id": 42,
+      "title": "Luke",
+      "description": "Một trình thuật có trật tự nêu bật lòng thương xót của Chúa Giêsu và sứ mạng phổ quát của Người."
+    },
+    {
+      "id": 43,
+      "title": "John",
+      "description": "Một phúc âm thần học trình bày Chúa Giêsu là Ngôi Lời nhập thể và là nguồn của sự sống đời đời."
+    },
+    {
+      "id": 44,
+      "title": "hành vi",
+      "description": "Lịch sử của hội thánh đầu tiên, công tác của Đức Thánh Linh và sự truyền bá phúc âm từ Giê-ru-sa-lem đến Rô-ma."
+    },
+    {
+      "id": 45,
+      "title": "người La Mã",
+      "description": "Một luận thuyết thần học về tội lỗi, ân sủng và sự công chính bởi đức tin."
+    },
+    {
+      "id": 46,
+      "title": "1 Cô-rinh-tô",
+      "description": "Giải quyết những chia rẽ, các vấn đề đạo đức và các vấn đề giáo lý trong hội thánh ở Cô-rinh-tô."
+    },
+    {
+      "id": 47,
+      "title": "2 Cô-rinh-tô",
+      "description": "Bảo vệ sứ vụ tông đồ và kêu gọi hòa giải."
+    },
+    {
+      "id": 48,
+      "title": "người Ga-la-ti",
+      "description": "Nhấn mạnh sự tự do trong Đấng Christ hơn chủ nghĩa luật pháp."
+    },
+    {
+      "id": 49,
+      "title": "Ê-phê-sô",
+      "description": "Mô tả hội thánh là thân thể của Chúa Kitô và sự hiệp nhất của các tín hữu."
+    },
+    {
+      "id": 50,
+      "title": "người Phi-líp",
+      "description": "Thư vui viết trong tù, khích lệ lòng kiên trì."
+    },
+    {
+      "id": 51,
+      "title": "Cô-lô-se",
+      "description": "Tôn vinh quyền tối cao của Chúa Kitô trên tất cả mọi thứ."
+    },
+    {
+      "id": 52,
+      "title": "1 người Tê-sa-lô-ni-ca",
+      "description": "Dạy về niềm hy vọng vào sự tái lâm của Chúa Kitô."
+    },
+    {
+      "id": 53,
+      "title": "2 người Tê-sa-lô-ni-ca",
+      "description": "Làm sáng tỏ những hiểu lầm về thời kỳ cuối cùng."
+    },
+    {
+      "id": 54,
+      "title": "1 Ti-mô-thê",
+      "description": "Hướng dẫn tổ chức hội thánh."
+    },
+    {
+      "id": 55,
+      "title": "2 Ti-mô-thê",
+      "description": "Thông điệp cuối cùng của Thánh Phaolô, kêu gọi sự trung thành."
+    },
+    {
+      "id": 56,
+      "title": "Tít",
+      "description": "Lời khuyên để thiết lập sự lãnh đạo lành mạnh."
+    },
+    {
+      "id": 57,
+      "title": "Phi-lê-môn",
+      "description": "Một lá thư cá nhân về sự tha thứ và hòa giải."
+    },
+    {
+      "id": 58,
+      "title": "tiếng Do Thái",
+      "description": "Trình bày Chúa Kitô như sự hoàn thành Giao Ước Cũ."
+    },
+    {
+      "id": 59,
+      "title": "James",
+      "description": "Nhấn mạnh vào đức tin tích cực, thực tế."
+    },
+    {
+      "id": 60,
+      "title": "1 Phi-e-rơ",
+      "description": "An ủi và khích lệ giữa lúc đau khổ."
+    },
+    {
+      "id": 61,
+      "title": "2 Phi-e-rơ",
+      "description": "Cảnh cáo các giáo sư giả."
+    },
+    {
+      "id": 62,
+      "title": "1 Giăng",
+      "description": "Tình yêu là bằng chứng của đức tin đích thực."
+    },
+    {
+      "id": 63,
+      "title": "2 Giăng",
+      "description": "Khuyến khích ở lại trong sự thật."
+    },
+    {
+      "id": 64,
+      "title": "3 Giăng",
+      "description": "Một ví dụ về lòng hiếu khách và một lời phê bình về niềm tự hào."
+    },
+    {
+      "id": 65,
+      "title": "Giuđa",
+      "description": "Lời kêu gọi bảo vệ đức tin"
+    },
+    {
+      "id": 66,
+      "title": "Tiết lộ",
+      "description": "Những điều mặc khải về cuộc xung đột cuối cùng giữa thiện và ác, sự phán xét của Thiên Chúa và chiến thắng cuối cùng của Chúa Kitô đối với tạo vật được đổi mới."
+    }
+  ]
+}

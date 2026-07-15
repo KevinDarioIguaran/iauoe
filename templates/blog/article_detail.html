@@ -1,0 +1,334 @@
+{% extends 'base/base.html' %}
+{% load static %}
+
+
+
+{% block content %}
+<div class="p-5">
+    <div class="flex items-center gap-3 py-4 text-sm text-[#8B7355] border-b border-[#E8E0D0] mb-8">
+        <a href="{% url 'blog:index' %}" class="hover:text-[#C65D3B] transition-colors">
+            <i class="fa-solid fa-house"></i>
+        </a>
+        <i class="fa-solid fa-chevron-right text-xs"></i>
+        <a href="{% url 'blog:article_list' %}" class="hover:text-[#C65D3B] transition-colors">Artículos</a>
+        <i class="fa-solid fa-chevron-right text-xs"></i>
+        {% if article.category %}
+        <a href="{% url 'blog:article_list' %}?category={{ article.category.slug }}"
+            class="hover:text-[#C65D3B] transition-colors">{{ article.category.name }}</a>
+        <i class="fa-solid fa-chevron-right text-xs"></i>
+        {% endif %}
+        <span class="text-[#5A5048] truncate max-w-xs">{{ article.title }}</span>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+        <div class="lg:col-span-2">
+            <div class="mb-6">
+                <div class="flex items-center gap-3 mb-4">
+                    {% if article.category %}
+                    <a href="{% url 'blog:article_list' %}?category={{ article.category.slug }}"
+                        class="tag-pill bg-[#C65D3B] text-white hover:bg-[#B54D2B] transition-colors">
+                        <i class="fa-solid fa-folder mr-1"></i>{{ article.category.name }}
+                    </a>
+                    {% endif %}
+                    {% for tag in article.tags.all %}
+                    <a href="{% url 'blog:article_list' %}?tag={{ tag.slug }}"
+                        class="flex flex-row justify-center items-center px-5 py-2 bg-[#C65D3B] text-white rounded-lg hover:bg-[#B54D2B] transition-colors text-sm font-medium flex items-center gap-2">
+                        <i class="fa-solid fa-tag mr-1"></i>{{ tag.name }}
+                    </a>
+                    {% endfor %}
+                </div>
+                <h1 class="font-serif font-bold text-4xl text-[#2C3E50] leading-tight mb-4">
+                    {{ article.title }}
+                </h1>
+                <div class="flex items-center gap-6 text-sm text-[#8B7355]">
+                    <div class="flex items-center gap-2">
+                        {% if article.author.user.profile_image %}
+                        <img src="{{ article.author.user.profile_image.url }}"
+                            class="w-8 h-8 rounded-full object-contain" alt="">
+                        {% else %}
+                        <div class="w-8 h-8 rounded-full bg-[#C65D3B]/10 flex items-center justify-center">
+                            <i class="fa-solid fa-user text-[#C65D3B] text-xs"></i>
+                        </div>
+                        {% endif %}
+                        <span class="font-medium text-[#5A5048]">{{
+                            article.author.user.get_full_name|default:article.author.user.email }}</span>
+                    </div>
+                    <span><i class="fa-regular fa-calendar mr-1"></i>
+                        {% if article.published_at %}{{ article.published_at|date:"d F Y" }}{% else %}{{
+                        article.created_at|date:"d F Y" }}{% endif %}
+                    </span>
+                </div>
+            </div>
+
+            {% if article.featured_image %}
+            <div class="mb-8 rounded-xl overflow-hidden shadow-parchment">
+                <img src="{{ article.featured_image.url }}" alt="{{ article.title }}"
+                    class="w-full max-h-[500px] object-contain">
+            </div>
+            {% endif %}
+
+            <div class="bg-[#F5F1E8] border-l-4 border-[#C65D3B] p-5 rounded-r-lg mb-8">
+                <p class="font-serif text-lg text-[#5A5048] italic leading-relaxed">{{ article.summary }}</p>
+            </div>
+
+            <div class="prose max-w-none mb-8">
+                {{ article.content|safe }}
+            </div>
+
+            {% if article.image_two or article.image_three %}
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+                {% if article.image_two %}
+                <div class="overflow-hidden">
+                    <img src="{{ article.image_two.url }}" alt="Imagen adicional" class="w-full h-56 object-contain">
+                </div>
+                {% endif %}
+                {% if article.image_three %}
+                <div class="overflow-hidden">
+                    <img src="{{ article.image_three.url }}" alt="Imagen adicional" class="w-full h-56 object-contain">
+                </div>
+                {% endif %}
+            </div>
+            {% endif %}
+
+            {% if article.pdf_file %}
+            <div class="mb-8 p-5 bg-[#F5F1E8] rounded-xl border border-[#E8E0D0] flex items-center gap-4">
+                <div class="w-14 h-14 bg-[#C65D3B]/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <i class="fa-solid fa-file-pdf text-3xl text-[#C65D3B]"></i>
+                </div>
+                <div class="flex-1">
+                    <p class="font-semibold text-[#2C3E50] mb-1">Documento de referencia disponible</p>
+                    <p class="text-sm text-[#8B7355]">Descarga el archivo PDF adjunto a este artículo</p>
+                </div>
+                <a href="{{ article.pdf_file.url }}" target="_blank"
+                    class="flex flex-row justify-center items-center px-5 py-2 bg-[#C65D3B] text-white rounded-lg hover:bg-[#B54D2B] transition-colors text-sm font-medium flex items-center gap-2">
+                    <i class="fa-solid fa-download"></i> Descargar
+                </a>
+            </div>
+            {% endif %}
+
+            <div class="border-t border-[#E8E0D0] pt-6 mb-8">
+                <div class="flex items-center justify-between flex-wrap gap-4">
+                    <div class="flex gap-3">
+                        <button id="like-btn-{{ article.id }}"
+                            onclick="{% if user.is_authenticated %}handleLike(){% else %} window.location.href='{% url 'login' %}?next={{ request.path }}'{% endif %}"
+                            class="flex items-center gap-2 px-5 py-2.5 rounded-full transition-colors group">
+                            <i
+                                class="fa-{% if is_liked %}solid{% else %}regular{% endif %} fa-thumbs-up text-[#C65D3B] group-hover:scale-110 transition-transform"></i>
+                            <span class="font-semibold text-[#5A5048]" id="likes-count-{{ article.id }}">{{ likes_count
+                                }}</span>
+                            <span class="text-sm text-[#8B7355]">Me gusta</span>
+                        </button>
+                        <button id="dislike-btn-{{ article.id }}"
+                            onclick="{% if user.is_authenticated %}handleDislike(){% else %} window.location.href='{% url 'login' %}?next={{ request.path }}'{% endif %}"
+                            class="flex items-center gap-2 px-5 py-2.5 rounded-full transition-colors group">
+                            <i
+                                class="fa-{% if is_disliked %}solid{% else %}regular{% endif %} fa-thumbs-down text-red-500 group-hover:scale-110 transition-transform"></i>
+                            <span class="font-semibold text-[#5A5048]" id="dislikes-count-{{ article.id }}">{{
+                                dislikes_count }}</span>
+                        </button>
+                    </div>
+                    <div class="flex gap-2">
+                        <button id="share-btn"
+                            class="px-4 py-2.5 bg-[#F5F1E8] text-[#5A5048] rounded-lg hover:bg-[#E8E0D0] transition-colors text-sm font-medium flex items-center gap-2">
+                            <i class="fa-solid fa-share-nodes text-[#C65D3B]"></i> Compartir
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-parchment border border-[#E8E0D0] p-6">
+                <h3 class="font-serif font-bold text-xl text-[#2C3E50] mb-6 flex items-center gap-2">
+                    <i class="fa-solid fa-comments text-[#C65D3B]"></i>
+                    Comentarios
+                    <span class="text-base font-sans font-normal text-[#8B7355]" id="comments-count-label">({{
+                        likes_count }})</span>
+                </h3>
+
+                {% if user.is_authenticated %}
+                <div class="mb-6 pb-6 border-b border-[#F0EAE0]">
+                    <div class="flex gap-3">
+                        <div
+                            class="w-10 h-10 rounded-full bg-[#C65D3B]/10 flex items-center justify-center flex-shrink-0">
+                            <i class="fa-solid fa-user text-[#C65D3B]"></i>
+                        </div>
+                        <div class="flex-1">
+                            <textarea id="comment-input-{{ article.id }}" rows="3"
+                                placeholder="Escribe tu comentario..."
+                                class="w-full p-3 border-2 border-[#E8E0D0] focus:border-[#C65D3B] focus:outline-none rounded-lg text-sm text-[#2C3E50] placeholder-[#8B7355] resize-none transition-colors"></textarea>
+                            <div class="flex justify-end mt-2">
+                                <button id="comment-submit-{{ article.id }}"
+                                    class="flex flex-row justify-center items-center px-5 py-2 bg-[#C65D3B] text-white rounded-lg hover:bg-[#B54D2B] transition-colors text-sm font-medium flex items-center gap-2">
+                                    <i class="fa-solid fa-paper-plane mr-2"></i>Publicar comentario
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                {% else %}
+                <div class="mb-6 pb-6 border-b border-[#F0EAE0] text-center py-4 bg-[#F5F1E8] rounded-lg">
+                    <i class="fa-solid fa-lock text-[#C65D3B] text-2xl mb-2 block"></i>
+                    <p class="text-[#5A5048] text-sm mb-3">Inicia sesión para dejar un comentario</p>
+                    <a href="/accounts/login/?next={{ request.path }}"
+                        class="px-5 py-2 bg-[#C65D3B] text-white rounded-lg hover:bg-[#B54D2B] transition-colors text-sm font-medium">
+                        Iniciar sesión
+                    </a>
+                </div>
+                {% endif %}
+
+                <div id="comments-list-{{ article.id }}" class="space-y-0"></div>
+
+                {% if has_comments %}
+                <div id="loader" class="py-4 text-center text-sm text-[#8B7355]">
+                    <i class="fa-solid fa-spinner fa-spin mr-2"></i>Cargando comentarios...
+                </div>
+                {% else %}
+                <p id="no-comments-msg" class="text-[#5A5048] text-sm">Aún no hay comentarios.</p>
+                {% endif %}
+            </div>
+        </div>
+
+        <div class="lg:col-span-1 space-y-6">
+            <div class="bg-white rounded-xl shadow-parchment border border-[#E8E0D0] p-6">
+                <h3 class="font-serif font-bold text-lg text-[#2C3E50] mb-4 flex items-center gap-2">
+                    <i class="fa-solid fa-user-graduate text-[#C65D3B]"></i> Sobre el autor
+                </h3>
+                <div class="flex items-center gap-4">
+                    {% if article.author.user.profile_image %}
+                    <img src="{{ article.author.user.profile_image.url }}"
+                        class="w-16 h-16 rounded-full object-contain flex-shrink-0" alt="">
+                    {% else %}
+                    <div class="w-16 h-16 rounded-full bg-[#C65D3B]/10 flex items-center justify-center flex-shrink-0">
+                        <i class="fa-solid fa-user text-[#C65D3B] text-2xl"></i>
+                    </div>
+                    {% endif %}
+                    <div>
+                        <p class="font-semibold text-[#2C3E50] mb-1">{{
+                            article.author.user.get_full_name|default:article.author.user.email }}</p>
+                        {% if article.author.bio %}
+                        <p class="text-sm text-[#5A5048] leading-relaxed">{{ article.author.bio }}</p>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+
+            {% if related_articles %}
+            <div class="bg-white rounded-xl shadow-parchment border border-[#E8E0D0] p-6">
+                <h3 class="font-serif font-bold text-lg text-[#2C3E50] mb-4 flex items-center gap-2">
+                    <i class="fa-solid fa-newspaper text-[#C65D3B]"></i> Artículos relacionados
+                </h3>
+                <div class="space-y-4">
+                    {% for related in related_articles %}
+                    <div class="flex gap-3 group cursor-pointer py-3 border-b border-[#F0EAE0] last:border-0"
+                        onclick="openModal('{{ related.id }}')">
+                        {% if related.featured_image %}
+                        <img src="{{ related.featured_image.url }}"
+                            class="w-16 h-14 object-contain rounded-lg flex-shrink-0" alt="">
+                        {% else %}
+                        <div class="w-16 h-14 bg-[#F5F1E8] rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i class="fa-solid fa-scroll text-[#C65D3B]"></i>
+                        </div>
+                        {% endif %}
+                        <div class="flex-1 min-w-0">
+                            <h4
+                                class="text-sm font-serif font-bold text-[#2C3E50] group-hover:text-[#C65D3B] transition-colors line-clamp-2 leading-tight mb-1">
+                                {{ related.title }}
+                            </h4>
+                            <span class="text-xs text-[#8B7355]">{{ related.created_at|timesince }} ago</span>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+
+            {% if article.tags.all %}
+            <div class="bg-white rounded-xl shadow-parchment border border-[#E8E0D0] p-6">
+                <h3 class="font-serif font-bold text-lg text-[#2C3E50] mb-4 flex items-center gap-2">
+                    <i class="fa-solid fa-tags text-[#C65D3B]"></i> Etiquetas
+                </h3>
+                <div class="flex flex-wrap gap-2">
+                    {% for tag in article.tags.all %}
+                    <a href="{% url 'blog:article_list' %}?tag={{ tag.slug }}"
+                        class="tag-pill bg-[#F5F1E8] text-[#5A5048] hover:bg-[#C65D3B]/10 hover:text-[#C65D3B] transition-colors text-xs">
+                        <i class="fa-solid fa-tag mr-1"></i>{{ tag.name }}
+                    </a>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+
+            <div class="bg-[#2C3E50] rounded-xl p-6 text-center">
+                <i class="fa-solid fa-scroll text-4xl text-[#C65D3B] mb-3 block"></i>
+                <h4 class="font-serif font-bold text-lg text-[#F5F1E8] mb-2">Explora más artículos</h4>
+                <p class="text-[#B8A99A] text-sm mb-4">Descubre todos nuestros escritos sobre manuscritos y arqueología.
+                </p>
+                <a href="{% url 'blog:article_list' %}"
+                    class="flex flex-row justify-center items-center w-full px-5 py-2 bg-[#C65D3B] text-white rounded-lg hover:bg-[#B54D2B] transition-colors text-sm font-medium flex items-center gap-2">
+                    Ver todos los artículos <i class="fa-solid fa-arrow-right ml-1"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% if user.is_authenticated %}
+<script>
+    async function refreshHandlikeAndDislike() {
+        const likeValue = document.getElementById(`likes-count-{{ article.id }}`);
+        const dislikeValue = document.getElementById(`dislikes-count-{{ article.id }}`);
+        const response = await fetch(`{% url 'blog:like_dislike_status_api' article.id %}`, {
+            method: 'GET',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            credentials: 'include'
+        });
+        const data = await response.json();
+
+        likeValue.textContent = data.likes;
+        dislikeValue.textContent = data.dislikes;
+
+        console.log(data.likes);
+        console.log(data.dislikes);
+    }
+
+    async function handleLike() {
+        const response = await fetch(`{% url 'blog:like_article_api' article.id %}`, {
+            method: 'POST',
+            headers: {
+                'X-CSRFToken': getCSRFToken(),
+                'Content-Type': 'application/json'
+            },
+            credentials: 'include'
+        });
+        if (response.ok) {
+            refreshHandlikeAndDislike();
+        }
+
+    }
+
+    async function handleDislike() {
+        const response = await fetch(`{% url 'blog:dislike_article_api' article.id %}`, {
+            method: 'POST',
+            headers: {
+                'X-CSRFToken': getCSRFToken(),
+                'Content-Type': 'application/json'
+            },
+            credentials: 'include'
+        });
+        if (response.ok) {
+            refreshHandlikeAndDislike();
+        }
+    }
+
+
+
+    setInterval(() => {
+        refreshHandlikeAndDislike();
+    }, 30000);
+
+</script>
+
+{% endif %}
+
+{% endblock %}

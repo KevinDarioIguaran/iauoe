@@ -1,0 +1,35 @@
+{% load i18n %}
+<div id="deactivateAccountFormTemplate" class="hidden">
+    <form id="deactivateAccountForm" onsubmit="submitDeactivateForm(event)">
+        {% csrf_token %}
+        <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-4 mb-4">
+            <p class="text-yellow-800 text-sm font-medium">
+                <i class="fa-solid fa-exclamation-circle mr-2"></i>
+                {% trans "Tu cuenta será desactivada temporalmente. Podrás reactivarla después." %}
+            </p>
+        </div>
+
+        <div>
+            <label for="confirmDeactivate" class="block text-sm font-medium text-gray-700 mb-1">
+                {% trans "Confirmación" %}
+            </label>
+            <input type="text" id="confirmDeactivate" name="confirm_text" placeholder="{% trans "Escribe DESACTIVAR" %}"
+                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-yellow-500 focus:border-transparent"
+                required />
+            <span id="confirmDeactivateError" class="text-red-500 text-sm mt-1"></span>
+            <span class="text-gray-500 text-xs mt-1">{% trans "Debes escribir exactamente " %}{% trans "DESACTIVAR" %}</span>
+        </div>
+
+        <div class="flex gap-2 justify-end">
+            <button type="button" onclick="closeModal()"
+                class="flex flex-row justify-center items-center px-5 py-2 border border-gray-300 text-gray-800 rounded-lg hover:bg-gray-100 transition-colors text-sm font-medium flex items-center gap-2">
+                {% trans "Cancelar" %}
+            </button>
+            <button type="submit"
+                class="flex flex-row justify-center items-center px-5 py-2 bg-yellow-600 text-white rounded-lg hover:bg-yellow-700 transition-colors text-sm font-medium flex items-center gap-2">
+                <i class="fa-solid fa-pause"></i>
+                {% trans "Desactivar cuenta" %}
+            </button>
+        </div>
+    </form>
+</div>

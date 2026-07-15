@@ -1,0 +1,338 @@
+{
+  "language": "Italian",
+  "code": "it",
+  "rtl": false,
+  "country_code": "it",
+  "book-details": [
+    {
+      "id": 1,
+      "title": "Genesi",
+      "description": "Narra le origini dell'universo e dell'umanità, inclusa la creazione, la caduta, il diluvio e la dispersione delle nazioni. Continua con la storia dei patriarchi Abramo, Isacco, Giacobbe e Giuseppe, mostrando l'inizio dell'alleanza divina e l'insediamento del popolo d'Israele in Egitto."
+    },
+    {
+      "id": 2,
+      "title": "Esodo",
+      "description": "Racconta l'oppressione di Israele in Egitto, la chiamata di Mosè, le piaghe, l'esodo e l'attraversamento del Mar Rosso. Descrive l'alleanza del Sinai, la consegna della Legge e la costruzione del tabernacolo come simbolo della presenza di Dio in mezzo al suo popolo."
+    },
+    {
+      "id": 3,
+      "title": "Levitico",
+      "description": "Sviluppa il sistema religioso di Israele: sacrifici, sacerdozio levitico, leggi di purezza e codici di santità. Stabilisce come le persone dovevano avvicinarsi a Dio e vivere appartate per lui."
+    },
+    {
+      "id": 4,
+      "title": "Numeri",
+      "description": "Registra il censimento del popolo, l'organizzazione tribale e il viaggio di quarant'anni attraverso il deserto. Narra ribellioni, punizioni e la fedeltà di Dio nonostante la disobbedienza."
+    },
+    {
+      "id": 5,
+      "title": "Deuteronomio",
+      "description": "Ultimi discorsi di Mosè prima dell'ingresso in Canaan. Riassume la Legge, riafferma il patto e invita all'obbedienza, avvertendo di benedizioni e maledizioni."
+    },
+    {
+      "id": 6,
+      "title": "Giosuè",
+      "description": "Descrive la conquista militare di Canaan sotto Giosuè, l'adempimento delle promesse fatte ai patriarchi e la distribuzione del territorio tra le tribù."
+    },
+    {
+      "id": 7,
+      "title": "Giudici",
+      "description": "Presenta un periodo di anarchia spirituale e politica in cui Israele cade ripetutamente nell'idolatria. Dio suscita giudici come liberatori in un ciclo ricorrente di peccato, oppressione e restaurazione."
+    },
+    {
+      "id": 8,
+      "title": "Ruth",
+      "description": "Ambientato al tempo dei giudici, racconta la storia di una donna moabita che, grazie alla sua fedeltà, si integra nel popolo di Dio e diventa antenata del re Davide."
+    },
+    {
+      "id": 9,
+      "title": "1 Samuele",
+      "description": "Segna la transizione di Israele alla monarchia. Narra il ministero di Samuele, il regno di Saul e l'ascesa di Davide come figura centrale scelta da Dio."
+    },
+    {
+      "id": 10,
+      "title": "2 Samuele",
+      "description": "Descrive il regno di Davide su un Israele unificato, le sue conquiste, l'istituzione di Gerusalemme come capitale e i suoi fallimenti personali che portano conseguenze familiari e nazionali."
+    },
+    {
+      "id": 11,
+      "title": "1 Re",
+      "description": "Racconta il regno di Salomone, la costruzione del tempio e la sua saggezza. Dopo la sua morte, il regno si divide in Israele (nord) e Giuda (sud)."
+    },
+    {
+      "id": 12,
+      "title": "2 Re",
+      "description": "Segue la storia di entrambi i regni, evidenziando l'idolatria e il declino spirituale che portano alla caduta di Israele (722 a.C.) e di Giuda (586 a.C.), culminando nell'esilio."
+    },
+    {
+      "id": 13,
+      "title": "1 Cronache",
+      "description": "Una revisione teologica della storia da Adamo a Davide, con enfasi sulle genealogie, sul tempio e sul culto."
+    },
+    {
+      "id": 14,
+      "title": "2 Cronache",
+      "description": "Racconta la storia di Giuda da Salomone all'esilio, concentrandosi sulla fedeltà al tempio e sulle riforme religiose."
+    },
+    {
+      "id": 15,
+      "title": "Esdra",
+      "description": "Descrive il ritorno dall'esilio babilonese sotto un decreto persiano, la ricostruzione del tempio e il ripristino del culto."
+    },
+    {
+      "id": 16,
+      "title": "Neemia",
+      "description": "Racconta la ricostruzione delle mura di Gerusalemme e le riforme sociali e spirituali per restaurare l'identità nazionale."
+    },
+    {
+      "id": 17,
+      "title": "Ester",
+      "description": "Ambientato nell'impero persiano, mostra come il popolo ebraico viene preservato dallo sterminio grazie all'intervento di Ester."
+    },
+    {
+      "id": 18,
+      "title": "Lavoro",
+      "description": "Esplora la sofferenza di un uomo giusto, mettendo in discussione il rapporto tra dolore, giustizia e sovranità di Dio attraverso dialoghi poetici."
+    },
+    {
+      "id": 19,
+      "title": "Salmi",
+      "description": "Una raccolta di 150 salmi che coprono lodi, lamenti, suppliche e ringraziamenti, riflettendo la vita spirituale di Israele."
+    },
+    {
+      "id": 20,
+      "title": "Proverbi",
+      "description": "Saggezza pratica attribuita in gran parte a Salomone, che insegnava a vivere con prudenza, giustizia e timore di Dio."
+    },
+    {
+      "id": 21,
+      "title": "Ecclesiaste",
+      "description": "Una riflessione esistenziale sulla vanità della vita senza Dio e sulla ricerca del vero scopo."
+    },
+    {
+      "id": 22,
+      "title": "Cantico dei Cantici",
+      "description": "Una poesia lirica che celebra l’amore umano, la passione e l’intimità nell’impegno."
+    },
+    {
+      "id": 23,
+      "title": "Isaia",
+      "description": "Profezie durante il periodo assiro che combinavano avvertimenti di giudizio con promesse di restaurazione e della venuta del Messia."
+    },
+    {
+      "id": 24,
+      "title": "Geremia",
+      "description": "Ministero profetico durante gli ultimi giorni di Giuda, che annuncia la caduta di Gerusalemme e l'esilio, insieme alla promessa di una nuova alleanza."
+    },
+    {
+      "id": 25,
+      "title": "Lamentazioni",
+      "description": "Cinque poesie che lamentano la distruzione di Gerusalemme in seguito all'invasione babilonese."
+    },
+    {
+      "id": 26,
+      "title": "Ezechiele",
+      "description": "Profezie e visioni simboliche date in esilio, inclusi giudizio, restaurazione e un futuro tempio."
+    },
+    {
+      "id": 27,
+      "title": "Daniele",
+      "description": "Storie di fedeltà a Babilonia e visioni apocalittiche sugli imperi e sulla fine dei tempi."
+    },
+    {
+      "id": 28,
+      "title": "Osea",
+      "description": "Usa il matrimonio del profeta come simbolo dell'infedeltà di Israele e dell'amore costante di Dio."
+    },
+    {
+      "id": 29,
+      "title": "Gioele",
+      "description": "Descrive una piaga di locuste come immagine di giudizio e invita al pentimento."
+    },
+    {
+      "id": 30,
+      "title": "Amos",
+      "description": "Un profeta del regno del nord che denuncia l'ingiustizia sociale e la falsa religiosità."
+    },
+    {
+      "id": 31,
+      "title": "Abdia",
+      "description": "Una profezia contro Edom per la sua violenza e il suo orgoglio."
+    },
+    {
+      "id": 32,
+      "title": "Giona",
+      "description": "Racconta la missione del profeta a Ninive e la misericordia di Dio verso le genti."
+    },
+    {
+      "id": 33,
+      "title": "Mica",
+      "description": "Denuncia la corruzione sociale e annuncia la futura restaurazione e il Messia."
+    },
+    {
+      "id": 34,
+      "title": "Nahum",
+      "description": "Annuncia la caduta definitiva di Ninive come atto di giustizia divina."
+    },
+    {
+      "id": 35,
+      "title": "Abacuc",
+      "description": "Un dialogo con Dio sul problema del male, concludendo che la fede è la risposta."
+    },
+    {
+      "id": 36,
+      "title": "Sofonia",
+      "description": "Avverte del giorno del Signore e offre speranza per la restaurazione."
+    },
+    {
+      "id": 37,
+      "title": "Aggeo",
+      "description": "Esorta il popolo a ricostruire il tempio dopo l'esilio."
+    },
+    {
+      "id": 38,
+      "title": "Zaccaria",
+      "description": "Visioni simboliche e promesse messianiche nel periodo post-esilico."
+    },
+    {
+      "id": 39,
+      "title": "Malachia",
+      "description": "L'ultimo profeta dell'Antico Testamento, denuncia la corruzione spirituale e annuncia la venuta di un messaggero precursore."
+    },
+    {
+      "id": 40,
+      "title": "Matteo",
+      "description": "Un vangelo rivolto agli ebrei che presenta Gesù come l'adempimento delle profezie messianiche."
+    },
+    {
+      "id": 41,
+      "title": "Segno",
+      "description": "Un breve vangelo che enfatizza le azioni, i miracoli e l'autorità di Gesù."
+    },
+    {
+      "id": 42,
+      "title": "Luca",
+      "description": "Un racconto ordinato che mette in luce la compassione di Gesù e la sua missione universale."
+    },
+    {
+      "id": 43,
+      "title": "Giovanni",
+      "description": "Un vangelo teologico che presenta Gesù come Verbo incarnato e fonte di vita eterna."
+    },
+    {
+      "id": 44,
+      "title": "Atti",
+      "description": "Storia della chiesa primitiva, opera dello Spirito Santo e diffusione del Vangelo da Gerusalemme a Roma."
+    },
+    {
+      "id": 45,
+      "title": "Romani",
+      "description": "Un trattato teologico sul peccato, la grazia e la giustificazione per fede."
+    },
+    {
+      "id": 46,
+      "title": "1 Corinzi",
+      "description": "Affronta divisioni, questioni morali e problemi dottrinali nella chiesa di Corinto."
+    },
+    {
+      "id": 47,
+      "title": "2 Corinzi",
+      "description": "Difesa del ministero apostolico e appello alla riconciliazione."
+    },
+    {
+      "id": 48,
+      "title": "Galati",
+      "description": "Sottolinea la libertà in Cristo rispetto al legalismo."
+    },
+    {
+      "id": 49,
+      "title": "Efesini",
+      "description": "Descrive la Chiesa come il corpo di Cristo e l'unità dei credenti."
+    },
+    {
+      "id": 50,
+      "title": "Filippesi",
+      "description": "Una lettera di gioia scritta in carcere, che incoraggia la perseveranza."
+    },
+    {
+      "id": 51,
+      "title": "Colossesi",
+      "description": "Esalta la supremazia di Cristo su tutte le cose."
+    },
+    {
+      "id": 52,
+      "title": "1 Tessalonicesi",
+      "description": "Insegna la speranza nella seconda venuta di Cristo."
+    },
+    {
+      "id": 53,
+      "title": "2 Tessalonicesi",
+      "description": "Chiarisce i malintesi sulla fine dei tempi."
+    },
+    {
+      "id": 54,
+      "title": "1 Timoteo",
+      "description": "Istruzioni per l'organizzazione della chiesa."
+    },
+    {
+      "id": 55,
+      "title": "2 Timoteo",
+      "description": "Il messaggio finale di Paolo, che invita alla fedeltà."
+    },
+    {
+      "id": 56,
+      "title": "Tito",
+      "description": "Consigli per stabilire una leadership sana."
+    },
+    {
+      "id": 57,
+      "title": "Filemone",
+      "description": "Una lettera personale sul perdono e la riconciliazione."
+    },
+    {
+      "id": 58,
+      "title": "Ebrei",
+      "description": "Presenta Cristo come compimento dell'Antica Alleanza."
+    },
+    {
+      "id": 59,
+      "title": "Giacomo",
+      "description": "Enfasi sulla fede attiva e pratica."
+    },
+    {
+      "id": 60,
+      "title": "1 Pietro",
+      "description": "Conforto ed esortazione in mezzo alla sofferenza."
+    },
+    {
+      "id": 61,
+      "title": "2 Pietro",
+      "description": "Avvertimento contro i falsi maestri."
+    },
+    {
+      "id": 62,
+      "title": "1 Giovanni",
+      "description": "L'amore come prova della vera fede."
+    },
+    {
+      "id": 63,
+      "title": "2 Giovanni",
+      "description": "Esortazione a rimanere nella verità."
+    },
+    {
+      "id": 64,
+      "title": "3 Giovanni",
+      "description": "Un esempio di ospitalità e una critica all'orgoglio."
+    },
+    {
+      "id": 65,
+      "title": "Giuda",
+      "description": "Un appello a difendere la fede."
+    },
+    {
+      "id": 66,
+      "title": "Rivelazioni",
+      "description": "Rivelazioni del conflitto finale tra il bene e il male, il giudizio di Dio e la vittoria definitiva di Cristo con una creazione rinnovata."
+    }
+  ]
+}

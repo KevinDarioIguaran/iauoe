@@ -1,0 +1,77 @@
+{% load i18n %}
+{% if hero_article %}
+<div class="animate-fade-in">
+    <div
+        class="flex flex-col sm:flex-row sm:items-center justify-between mb-4 sm:mb-6 border-b-2 border-[#C65D3B]/30 pb-3 gap-3">
+        <h2 class="text-2xl sm:text-3xl font-serif font-bold text-[#2C3E50] flex items-center gap-3">
+            <i class="fa-solid fa-newspaper text-[#C65D3B]"></i>
+            {% trans "Blog & Noticias" %}
+        </h2>
+        <a href="{% url 'blog:article_list' %}"
+            class="text-[#C65D3B] font-semibold text-sm flex items-center gap-2 hover:text-[#B54D2B] transition-colors w-fit">
+            {% trans "Ver todos" %} <i class="fa-solid fa-arrow-right"></i>
+        </a>
+    </div>
+
+    <a href="{{ hero_article.get_absolute_url }}" class="mb-6 sm:mb-8 article-card cursor-pointer"
+        onclick="openModal('{{ hero_article.id }}')" data-article-id="{{ hero_article.id }}">
+        <div class="relative h-[300px] sm:h-[420px] overflow-hidden rounded-xl group">
+            {% if hero_article.featured_image %}
+            <img src="{{ hero_article.featured_image.url }}" alt="{{ hero_article.title }}"
+                class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105">
+            {% else %}
+            <div class="w-full h-full bg-gradient-to-br from-[#C65D3B] to-[#8B4513] flex items-center justify-center">
+                <i class="fa-solid fa-newspaper text-white text-6xl opacity-50"></i>
+            </div>
+            {% endif %}
+            <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-black/20 to-transparent"></div>
+
+            <div class="absolute bottom-0 left-0 right-0 p-4 sm:p-8">
+                <div class="flex flex-wrap items-center gap-2 sm:gap-3 mb-2 sm:mb-3">
+                    {% if hero_article.category %}
+                    <span
+                        class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-white/20 text-white backdrop-blur-sm">
+                        <i class="fa-solid fa-folder mr-1"></i> {{ hero_article.category.name }}
+                    </span>
+                    {% endif %}
+                    <span class="text-white/60 text-xs flex items-center">
+                        <i class="fa-regular fa-clock mr-1"></i>
+                        {% if hero_article.published_at %}{{ hero_article.published_at|timesince }}{% endif %}
+                    </span>
+                </div>
+                <h3 class="font-serif font-bold text-xl sm:text-3xl text-white leading-tight mb-2 sm:mb-3 max-w-2xl">
+                    {{ hero_article.title }}
+                </h3>
+                <p class="text-white/75 text-sm leading-relaxed max-w-xl mb-3 sm:mb-4 line-clamp-2 sm:line-clamp-none">
+                    {{ hero_article.summary }}
+                </p>
+                <div class="flex flex-wrap items-center gap-3 sm:gap-4">
+                    {% if hero_article.author.user.profile_image %}
+                    <img src="{{ hero_article.author.user.profile_image.url }}"
+                        class="w-8 h-8 sm:w-10 sm:h-10 rounded-full border-2 border-white/50 object-cover"
+                        alt="{{ hero_article.author.user.get_full_name|default:hero_article.author.user.email }}">
+                    {% else %}
+                    <div
+                        class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-[#C65D3B] flex items-center justify-center border-2 border-white/50">
+                        <i class="fa-solid fa-user text-white text-sm"></i>
+                    </div>
+                    {% endif %}
+                    <span class="text-white/80 text-sm">
+                        {{ hero_article.author.user.get_full_name|default:hero_article.author.user.email }}
+                    </span>
+                    <span
+                        class="ml-auto text-[#C65D3B] font-semibold text-xs sm:text-sm bg-[#C65D3B]/10 backdrop-blur-sm px-3 sm:px-4 py-1.5 sm:py-2 rounded-full transition-colors flex items-center gap-1 sm:gap-2 border-2 border-[#C65D3B]">
+                        {% trans "Leer" %} <i class="fa-solid fa-arrow-right hidden sm:inline"></i>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </a>
+</div>
+{% else %}
+<div class="mb-8 sm:mb-10 text-center py-12 bg-[#F5F1E8] rounded-lg border-2 border-dashed border-[#E8E0D0]">
+    <i class="fa-solid fa-scroll text-4xl text-[#C65D3B]/50 mb-4"></i>
+    <h3 class="text-xl font-serif font-bold text-[#5A5048]">{% trans "No hay artículos publicados" %}</h3>
+    <p class="text-[#8B7355] mt-2">{% trans "Vuelve pronto para descubrir nuevos hallazgos." %}</p>
+</div>
+{% endif %}

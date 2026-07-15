@@ -1,0 +1,63 @@
+{% extends 'base/base.html' %}
+{% load i18n %}
+
+{% block title %}{% trans 'Eliminar Entrada Strong' %}{% endblock %}
+
+{% block content %}
+<div class="container mx-auto px-4 py-8">
+    <div class="max-w-2xl mx-auto">
+        <div class="bg-white rounded-xl shadow-parchment border border-[#E8E0D0] p-6">
+            <div class="text-center mb-6">
+                <i class="fa-solid fa-exclamation-triangle text-6xl text-red-500 mb-4"></i>
+                <h1 class="text-2xl font-bold text-[#2C3E50] mb-2">{% trans '¿Estás seguro?' %}</h1>
+                <p class="text-[#8B7355]">{% trans 'Esta acción no se puede deshacer.' %}</p>
+            </div>
+
+            <div class="bg-red-50 border border-red-200 rounded-lg p-4 mb-6">
+                <h2 class="text-lg font-semibold text-red-800 mb-2">{% trans 'Entrada a eliminar:' %}</h2>
+                <div class="space-y-1">
+                    <p class="text-red-700"><strong>{% trans 'Número Strong:' %}</strong> {{ entry.strong_number }}</p>
+                    <p class="text-red-700"><strong>{% trans 'Lema:' %}</strong> {{ entry.lemma }}</p>
+                    <p class="text-red-700"><strong>{% trans 'Idioma:' %}</strong> {{ entry.get_language_display }}</p>
+                    {% if entry.transliteration %}
+                    <p class="text-red-700"><strong>{% trans 'Transliteración:' %}</strong> {{ entry.transliteration }}</p>
+                    {% endif %}
+                </div>
+            </div>
+
+            {% if entry.definitions.count > 0 or entry.derivations.count > 0 or entry.lexical_relations_from.count > 0 or entry.lexical_relations_to.count > 0 %}
+            <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-4 mb-6">
+                <h3 class="text-lg font-semibold text-yellow-800 mb-2">{% trans 'Advertencia:' %}</h3>
+                <p class="text-yellow-700">{% trans 'Esta entrada tiene datos relacionados que también serán eliminados:' %}</p>
+                <ul class="mt-2 text-yellow-700 list-disc list-inside">
+                    {% if entry.definitions.count > 0 %}
+                    <li>{{ entry.definitions.count }} {% trans 'definición(es)' %}</li>
+                    {% endif %}
+                    {% if entry.derivations.count > 0 %}
+                    <li>{{ entry.derivations.count }} {% trans 'derivación(es)' %}</li>
+                    {% endif %}
+                    {% if entry.lexical_relations_from.count > 0 %}
+                    <li>{{ entry.lexical_relations_from.count }} {% trans 'relación(es) léxica(s) desde esta entrada' %}</li>
+                    {% endif %}
+                    {% if entry.lexical_relations_to.count > 0 %}
+                    <li>{{ entry.lexical_relations_to.count }} {% trans 'relación(es) léxica(s) hacia esta entrada' %}</li>
+                    {% endif %}
+                </ul>
+            </div>
+            {% endif %}
+
+            <form method="post" class="flex items-center justify-center gap-4">
+                {% csrf_token %}
+                <button type="submit" 
+                        class="px-6 py-3 bg-red-600 text-white rounded-lg hover:bg-red-700 transition-colors font-medium">
+                    <i class="fa-solid fa-trash mr-2"></i>{% trans 'Sí, eliminar' %}
+                </button>
+                <a href="{% url 'dictionaries:strongs_entry_detail' entry.pk %}" 
+                   class="px-6 py-3 bg-gray-200 text-[#2C3E50] rounded-lg hover:bg-gray-300 transition-colors font-medium">
+                    {% trans 'Cancelar' %}
+                </a>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}

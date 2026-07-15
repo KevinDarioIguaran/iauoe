@@ -1,0 +1,338 @@
+{
+  "language": "Uzbek",
+  "code": "uz",
+  "rtl": false,
+  "country_code": "uz",
+  "book-details": [
+    {
+      "id": 1,
+      "title": "Ibtido",
+      "description": "Koinot va insoniyatning kelib chiqishi, jumladan, yaratilish, qulash, suv toshqini va xalqlarning tarqalib ketishi haqida hikoya qiladi. Ibrohim, Ishoq, Yoqub va Yusuf bobolar hikoyasi bilan davom etib, ilohiy ahdning boshlanishi va Isroil xalqining Misrda o'rnatilishini ko'rsatadi."
+    },
+    {
+      "id": 2,
+      "title": "Chiqish",
+      "description": "Isroilning Misrdagi zulmi, Muso alayhissalomning chaqiruvi, o‘latlar, mamlakatdan chiqib ketish va Qizil dengizni kesib o‘tishlari haqida hikoya qiladi. Sinaydagi ahd, Qonunning berilishi va muqaddas chodirning qurilishi O'z xalqi orasida Xudo borligining ramzi sifatida tasvirlangan."
+    },
+    {
+      "id": 3,
+      "title": "Levilar",
+      "description": "Isroilning diniy tizimini rivojlantiradi: qurbonliklar, Levilarning ruhoniyligi, poklik qonunlari va muqaddaslik qoidalari. Odamlar Xudoga qanday yaqinlashishlari va U uchun alohida yashashlari kerakligini belgilaydi."
+    },
+    {
+      "id": 4,
+      "title": "Raqamlar",
+      "description": "Odamlarni ro'yxatga olish, qabila tashkiloti va cho'l bo'ylab qirq yillik sayohatni qayd etadi. Isyonlar, jazolar va itoatsizlikka qaramay Xudoning sodiqligi haqida hikoya qiladi."
+    },
+    {
+      "id": 5,
+      "title": "Qonunlar",
+      "description": "Musoning Kan'onga kirishidan oldingi so'nggi nutqlari. Qonunni takrorlaydi, ahdni tasdiqlaydi va itoatkorlikka chaqiradi, baraka va la'natlardan ogohlantiradi."
+    },
+    {
+      "id": 6,
+      "title": "Yoshua",
+      "description": "Yoshua boshchiligida Kan'onning harbiy zabt etilishi, patriarxlarga berilgan va'dalarning bajarilishi va hududning qabilalar o'rtasida taqsimlanishi tasvirlangan."
+    },
+    {
+      "id": 7,
+      "title": "Hakamlar",
+      "description": "Isroil qayta-qayta butparastlikka tushib qolgan ruhiy va siyosiy anarxiya davrini taqdim etadi. Xudo qayta-qayta takrorlanadigan gunoh, zulm va tiklanish davrida sudyalarni qutqaruvchilar sifatida ko'taradi."
+    },
+    {
+      "id": 8,
+      "title": "Rut",
+      "description": "Sudyalar davrida bo'lib o'tgan film o'zining sodiqligi tufayli Xudoning xalqiga qo'shilgan va shoh Dovudning ajdodiga aylangan mo'ablik ayol haqida hikoya qiladi."
+    },
+    {
+      "id": 9,
+      "title": "1 Shomuil",
+      "description": "Isroilning monarxiyaga o'tishini belgilaydi. Shomuilning xizmati, Shoulning hukmronligi va Dovudning Xudo tanlagan asosiy shaxs sifatida yuksalishi haqida hikoya qiladi."
+    },
+    {
+      "id": 10,
+      "title": "2 Shomuil",
+      "description": "Dovudning birlashgan Isroil ustidan hukmronligi, uning zabt etishlari, Quddusning poytaxt sifatida o'rnatilishi va oilaviy va milliy oqibatlarga olib keladigan shaxsiy muvaffaqiyatsizliklari tasvirlangan."
+    },
+    {
+      "id": 11,
+      "title": "1 Shohlar",
+      "description": "Sulaymonning hukmronligi, ma'badning qurilishi va uning donoligi haqida hikoya qiladi. Uning o'limidan so'ng, shohlik Isroil (shimolda) va Yahudoga (janubda) bo'linadi."
+    },
+    {
+      "id": 12,
+      "title": "2 Shoh",
+      "description": "Isroil (miloddan avvalgi 722 yil) va Yahudoning (miloddan avvalgi 586 yil) qulashiga olib keladigan va surgun bilan yakunlangan butparastlik va ruhiy tanazzulni ta'kidlab, ikkala shohlik tarixini kuzatib boradi."
+    },
+    {
+      "id": 13,
+      "title": "1 Solnomalar",
+      "description": "Odam Atodan Dovudgacha bo'lgan tarixning ilohiy sharhi, nasl-nasabga, ma'badga va ibodatga e'tibor qaratish."
+    },
+    {
+      "id": 14,
+      "title": "2 Solnomalar",
+      "description": "Ma'badga sodiqlik va diniy islohotlarga e'tibor qaratib, Yahudoning Sulaymondan surgungacha bo'lgan tarixini hikoya qiladi."
+    },
+    {
+      "id": 15,
+      "title": "Ezra",
+      "description": "Fors farmoniga binoan Bobil surgunidan qaytish, ma'badni qayta qurish va ibodatning qayta tiklanishini tasvirlaydi."
+    },
+    {
+      "id": 16,
+      "title": "Naximiyo",
+      "description": "Quddus devorlarini qayta qurish va milliy o'zlikni tiklash uchun ijtimoiy va ma'naviy islohotlar haqida hikoya qiladi."
+    },
+    {
+      "id": 17,
+      "title": "Ester",
+      "description": "Fors imperiyasida joylashgan bo'lib, yahudiy xalqi Esterning aralashuvi orqali qanday qilib yo'q bo'lib ketishdan saqlanib qolganligini ko'rsatadi."
+    },
+    {
+      "id": 18,
+      "title": "Ish",
+      "description": "Solih insonning azob-uqubatlarini o‘rganadi, she’riy dialoglar orqali dard, adolat va Xudoning hukmronligi o‘rtasidagi munosabatni shubha ostiga oladi."
+    },
+    {
+      "id": 19,
+      "title": "Zabur",
+      "description": "Isroilning ruhiy hayotini aks ettiruvchi maqtov, nola, iltijo va minnatdorchilikni o'z ichiga olgan 150 ta sanolar to'plami."
+    },
+    {
+      "id": 20,
+      "title": "Hikmatlar",
+      "description": "Amaliy donolik asosan Sulaymonga tegishli bo'lib, ehtiyotkorlik, adolat va Xudodan qo'rqish bilan yashashni o'rgatadi."
+    },
+    {
+      "id": 21,
+      "title": "Voizlar",
+      "description": "Xudosiz hayotning behudaligi va haqiqiy maqsadni izlash haqida ekzistensial mulohaza."
+    },
+    {
+      "id": 22,
+      "title": "Sulaymon qo'shig'i",
+      "description": "Inson sevgisi, ishtiyoqi va sadoqat doirasidagi yaqinlikni tarannum etuvchi lirik she'r."
+    },
+    {
+      "id": 23,
+      "title": "Ishayo",
+      "description": "Ossuriya davridagi bashoratlar hukm haqidagi ogohlantirishlarni qayta tiklash va kelayotgan Masih va'dalari bilan birlashtiradi."
+    },
+    {
+      "id": 24,
+      "title": "Yeremiyo",
+      "description": "Yahudoning so'nggi kunlaridagi payg'ambarlik xizmati, Quddusning qulashi va surgun qilinishi, yangi ahd va'dasi bilan birga."
+    },
+    {
+      "id": 25,
+      "title": "Marosimlar",
+      "description": "Bobil istilosidan so'ng Quddusning vayron bo'lganidan nola qilingan beshta she'r."
+    },
+    {
+      "id": 26,
+      "title": "Hizqiyo",
+      "description": "Surgunda berilgan bashoratlar va ramziy vahiylar, jumladan hukm, qayta tiklash va kelajakdagi ma'bad."
+    },
+    {
+      "id": 27,
+      "title": "Daniel",
+      "description": "Bobildagi sodiqlik haqidagi hikoyalar va imperiyalar va oxirzamon haqidagi apokaliptik vahiylar."
+    },
+    {
+      "id": 28,
+      "title": "Xo'sheya",
+      "description": "Payg'ambarning nikohini Isroilning xiyonati va Xudoning sobit sevgisining ramzi sifatida ishlatadi."
+    },
+    {
+      "id": 29,
+      "title": "Joel",
+      "description": "Chigirtkalar vabosini hukm tasviri sifatida tasvirlaydi va tavba qilishga chaqiradi."
+    },
+    {
+      "id": 30,
+      "title": "Amos",
+      "description": "Ijtimoiy adolatsizlik va soxta dindorlikni qoralovchi shimoliy shohlikning payg'ambari."
+    },
+    {
+      "id": 31,
+      "title": "Obodiyo",
+      "description": "Zo'ravonligi va mag'rurligi uchun Edomga qarshi bashorat."
+    },
+    {
+      "id": 32,
+      "title": "Yunus",
+      "description": "Payg'ambarning Naynavoga qilgan topshirig'i va Xudoning g'ayriyahudiylarga bo'lgan rahm-shafqati haqida hikoya qiladi."
+    },
+    {
+      "id": 33,
+      "title": "Mixa",
+      "description": "Ijtimoiy korruptsiyani qoralaydi va kelajakda tiklanish va Masihni e'lon qiladi."
+    },
+    {
+      "id": 34,
+      "title": "Nahum",
+      "description": "Naynavoning to'liq qulashini ilohiy adolat harakati sifatida e'lon qiladi."
+    },
+    {
+      "id": 35,
+      "title": "Xabakkuk",
+      "description": "Yovuzlik muammosi haqida Xudo bilan suhbat, imon - bu javob degan xulosaga kelish."
+    },
+    {
+      "id": 36,
+      "title": "Zafaniyo",
+      "description": "Rabbiyning kuni haqida ogohlantiradi va tiklanish uchun umid beradi."
+    },
+    {
+      "id": 37,
+      "title": "Xaggay",
+      "description": "Odamlarni surgundan keyin ma'badni qayta qurishga undaydi."
+    },
+    {
+      "id": 38,
+      "title": "Zakariyo",
+      "description": "Surgundan keyingi davrda ramziy tasavvurlar va messianik va'dalar."
+    },
+    {
+      "id": 39,
+      "title": "Malakiy",
+      "description": "Oxirgi OT payg'ambari, ruhiy buzuqlikni qoralab, oldingi xabarchi kelishini e'lon qiladi."
+    },
+    {
+      "id": 40,
+      "title": "Metyu",
+      "description": "Isoni Masihiy bashoratlarning amalga oshishi sifatida ko'rsatuvchi yahudiylarga qaratilgan xushxabar."
+    },
+    {
+      "id": 41,
+      "title": "Mark",
+      "description": "Isoning harakatlari, mo''jizalari va hokimiyatini ta'kidlaydigan qisqa xushxabar."
+    },
+    {
+      "id": 42,
+      "title": "Luqo",
+      "description": "Isoning rahm-shafqati va uning umumbashariy missiyasini ta'kidlaydigan tartibli hikoya."
+    },
+    {
+      "id": 43,
+      "title": "Jon",
+      "description": "Isoni mujassamlangan Kalom va abadiy hayotning manbai sifatida taqdim etuvchi teologik xushxabar."
+    },
+    {
+      "id": 44,
+      "title": "Amallar",
+      "description": "Ilk cherkov tarixi, Muqaddas Ruhning ishi va Quddusdan Rimga xushxabarning tarqalishi."
+    },
+    {
+      "id": 45,
+      "title": "Rimliklar",
+      "description": "Gunoh, inoyat va imon orqali oqlanish haqida ilohiy risola."
+    },
+    {
+      "id": 46,
+      "title": "1 Korinfliklarga",
+      "description": "Korinfdagi jamoatdagi bo'linishlar, axloqiy muammolar va ta'limot muammolarini ko'rib chiqadi."
+    },
+    {
+      "id": 47,
+      "title": "2 Korinfliklarga",
+      "description": "Havoriylar xizmatini himoya qilish va yarashuvga chaqirish."
+    },
+    {
+      "id": 48,
+      "title": "Galatiyaliklar",
+      "description": "Qonunchilikdan ko'ra Masihdagi erkinlikni ta'kidlaydi."
+    },
+    {
+      "id": 49,
+      "title": "Efesliklar",
+      "description": "Jamoatni Masihning tanasi va imonlilarning birligi sifatida tasvirlaydi."
+    },
+    {
+      "id": 50,
+      "title": "Filippiliklar",
+      "description": "Qamoqxonada yozilgan quvonch maktubi, sabr-toqatga undaydi."
+    },
+    {
+      "id": 51,
+      "title": "Kolosaliklar",
+      "description": "Masihning hamma narsadan ustunligini yuksaltiradi."
+    },
+    {
+      "id": 52,
+      "title": "1 Salonikaliklar",
+      "description": "Masihning ikkinchi kelishidagi umid haqida o'rgatadi."
+    },
+    {
+      "id": 53,
+      "title": "2 Salonikaliklarga",
+      "description": "Oxir zamon haqidagi tushunmovchiliklarga oydinlik kiritadi."
+    },
+    {
+      "id": 54,
+      "title": "1 Timo'tiy",
+      "description": "Jamoatni tashkil etish bo'yicha ko'rsatmalar."
+    },
+    {
+      "id": 55,
+      "title": "2 Timo'tiy",
+      "description": "Sodiqlikka chaqiruvchi Pavlusning so'nggi xabari."
+    },
+    {
+      "id": 56,
+      "title": "Titus",
+      "description": "Sog'lom etakchilikni o'rnatish bo'yicha maslahatlar."
+    },
+    {
+      "id": 57,
+      "title": "Filimon",
+      "description": "Kechirim va yarashuv haqida shaxsiy xat."
+    },
+    {
+      "id": 58,
+      "title": "ibroniylar",
+      "description": "Masihni Eski Ahdning bajarilishi sifatida taqdim etadi."
+    },
+    {
+      "id": 59,
+      "title": "Jeyms",
+      "description": "Faol, amaliy e'tiqodga urg'u berish."
+    },
+    {
+      "id": 60,
+      "title": "1 Butrus",
+      "description": "Azoblar orasida tasalli va nasihat."
+    },
+    {
+      "id": 61,
+      "title": "2 Butrus",
+      "description": "Soxta o'qituvchilarga qarshi ogohlantirish."
+    },
+    {
+      "id": 62,
+      "title": "1 Yuhanno",
+      "description": "Haqiqiy imonning dalili sifatida sevgi."
+    },
+    {
+      "id": 63,
+      "title": "2 Yuhanno",
+      "description": "Haqiqatda qolishga nasihat."
+    },
+    {
+      "id": 64,
+      "title": "3 Yuhanno",
+      "description": "Mehmondo'stlik namunasi va g'urur tanqidi."
+    },
+    {
+      "id": 65,
+      "title": "Yahudo",
+      "description": "Imonni himoya qilishga chaqiriq."
+    },
+    {
+      "id": 66,
+      "title": "Vahiylar",
+      "description": "Yaxshilik va yomonlik o'rtasidagi yakuniy ziddiyatning vahiylari, Xudoning hukmi va yangilangan ijod bilan Masihning aniq g'alabasi."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+.active_sidebar {
+    background-color: #4A423C;
+    color: white;
+    border-left-color: #C65D3B;
+}
+
+.lang-dropdown summary::-webkit-details-marker {
+    display: none;
+}

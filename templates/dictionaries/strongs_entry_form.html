@@ -1,0 +1,153 @@
+{% extends 'base/base.html' %}
+{% load i18n %}
+
+{% block title %}{{ title }}{% endblock %}
+
+{% block content %}
+<div class="container mx-auto px-4 py-8">
+    <div class="mb-6">
+        <a href="{% if entry %}{% url 'dictionaries:strongs_entry_detail' entry.pk %}{% else %}{% url 'dictionaries:strongs_entry_list' %}{% endif %}" 
+           class="inline-flex items-center text-[#C65D3B] hover:text-[#B54D2B] transition-colors">
+            <i class="fa-solid fa-arrow-left mr-2"></i>
+            {% if entry %}{% trans 'Volver a los detalles' %}{% else %}{% trans 'Volver a la lista' %}{% endif %}
+        </a>
+    </div>
+
+    <div class="max-w-2xl mx-auto">
+        <div class="bg-white rounded-xl shadow-parchment border border-[#E8E0D0] p-6">
+            <h1 class="text-2xl font-bold text-[#2C3E50] mb-6">{{ title }}</h1>
+
+            <form method="post" novalidate>
+                {% csrf_token %}
+                
+                <div class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="{{ form.strong_number.id_for_label }}" class="block text-sm font-medium text-[#2C3E50] mb-2">
+                                {{ form.strong_number.label }} <span class="text-red-500">*</span>
+                            </label>
+                            {{ form.strong_number }}
+                            {% if form.strong_number.errors %}
+                            <div class="mt-1 text-sm text-red-600">
+                                {{ form.strong_number.errors.0 }}
+                            </div>
+                            {% endif %}
+                        </div>
+
+                        <div>
+                            <label for="{{ form.language.id_for_label }}" class="block text-sm font-medium text-[#2C3E50] mb-2">
+                                {{ form.language.label }} <span class="text-red-500">*</span>
+                            </label>
+                            {{ form.language }}
+                            {% if form.language.errors %}
+                            <div class="mt-1 text-sm text-red-600">
+                                {{ form.language.errors.0 }}
+                            </div>
+                            {% endif %}
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="{{ form.lemma.id_for_label }}" class="block text-sm font-medium text-[#2C3E50] mb-2">
+                            {{ form.lemma.label }} <span class="text-red-500">*</span>
+                        </label>
+                        {{ form.lemma }}
+                        {% if form.lemma.errors %}
+                        <div class="mt-1 text-sm text-red-600">
+                            {{ form.lemma.errors.0 }}
+                        </div>
+                        {% endif %}
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="{{ form.transliteration.id_for_label }}" class="block text-sm font-medium text-[#2C3E50] mb-2">
+                                {{ form.transliteration.label }}
+                            </label>
+                            {{ form.transliteration }}
+                            {% if form.transliteration.errors %}
+                            <div class="mt-1 text-sm text-red-600">
+                                {{ form.transliteration.errors.0 }}
+                            </div>
+                            {% endif %}
+                        </div>
+
+                        <div>
+                            <label for="{{ form.pronunciation.id_for_label }}" class="block text-sm font-medium text-[#2C3E50] mb-2">
+                                {{ form.pronunciation.label }}
+                            </label>
+                            {{ form.pronunciation }}
+                            {% if form.pronunciation.errors %}
+                            <div class="mt-1 text-sm text-red-600">
+                                {{ form.pronunciation.errors.0 }}
+                            </div>
+                            {% endif %}
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="{{ form.source_version.id_for_label }}" class="block text-sm font-medium text-[#2C3E50] mb-2">
+                            {{ form.source_version.label }} <span class="text-red-500">*</span>
+                        </label>
+                        {{ form.source_version }}
+                        {% if form.source_version.errors %}
+                        <div class="mt-1 text-sm text-red-600">
+                            {{ form.source_version.errors.0 }}
+                        </div>
+                            {% endif %}
+                        </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="{{ form.valid_from.id_for_label }}" class="block text-sm font-medium text-[#2C3E50] mb-2">
+                                {{ form.valid_from.label }}
+                            </label>
+                            {{ form.valid_from }}
+                            {% if form.valid_from.errors %}
+                            <div class="mt-1 text-sm text-red-600">
+                                {{ form.valid_from.errors.0 }}
+                            </div>
+                            {% endif %}
+                        </div>
+
+                        <div>
+                            <label for="{{ form.valid_to.id_for_label }}" class="block text-sm font-medium text-[#2C3E50] mb-2">
+                                {{ form.valid_to.label }}
+                            </label>
+                            {{ form.valid_to }}
+                            {% if form.valid_to.errors %}
+                            <div class="mt-1 text-sm text-red-600">
+                                {{ form.valid_to.errors.0 }}
+                            </div>
+                            {% endif %}
+                        </div>
+                    </div>
+
+                    <div class="flex items-center">
+                        <label for="{{ form.is_active.id_for_label }}" class="flex items-center cursor-pointer">
+                            {{ form.is_active }}
+                            <span class="ml-2 text-sm font-medium text-[#2C3E50]">{{ form.is_active.label }}</span>
+                        </label>
+                        {% if form.is_active.errors %}
+                        <div class="mt-1 text-sm text-red-600">
+                            {{ form.is_active.errors.0 }}
+                        </div>
+                        {% endif %}
+                    </div>
+                </div>
+
+                <div class="mt-8 flex items-center gap-4">
+                    <button type="submit" 
+                            class="px-6 py-3 bg-[#C65D3B] text-white rounded-lg hover:bg-[#B54D2B] transition-colors font-medium">
+                        {% if entry %}{% trans 'Guardar cambios' %}{% else %}{% trans 'Crear entrada' %}{% endif %}
+                    </button>
+                    <a href="{% if entry %}{% url 'dictionaries:strongs_entry_detail' entry.pk %}{% else %}{% url 'dictionaries:strongs_entry_list' %}{% endif %}" 
+                       class="px-6 py-3 bg-gray-200 text-[#2C3E50] rounded-lg hover:bg-gray-300 transition-colors font-medium">
+                        {% trans 'Cancelar' %}
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}

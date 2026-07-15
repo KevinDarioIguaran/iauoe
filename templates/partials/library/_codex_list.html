@@ -1,0 +1,44 @@
+{% load i18n %}
+<div class="border-l border-[#E8E0D0] pl-4">
+    <h3 class="flex items-center gap-2 text-[#5C4A2A] font-semibold text-sm mb-3">
+        <i class="fa-solid fa-scroll-torah text-[#C65D3B]"></i>
+        <span>{% trans 'Códices' %}</span>
+    </h3>
+    {% if codex_list %}
+    <div class="space-y-2">
+        {% for codex in codex_list %}
+        <a href="{% url 'library:codex_viewer' %}?id={{ codex.id }}"
+            class="block px-3 py-2 rounded-lg border border-[#E8E0D0] bg-white text-[#5C4A2A] text-xs hover:border-[#C65D3B] hover:text-[#C65D3B] hover:bg-[#FDF0EB] transition-all">
+            <div class="flex items-center justify-between gap-2">
+                <span class="truncate font-medium">{{ codex.title }}</span>
+                <span class="shrink-0">
+                    {% if codex.status == 'processing' %}
+                    <span class="inline-flex items-center gap-1 text-[10px] text-[#C65D3B]">
+                        <i class="fa-solid fa-spinner fa-spin"></i>
+                        {% trans 'Procesando…' %}
+                    </span>
+                    {% elif codex.status == 'done' %}
+                    <span class="inline-flex items-center gap-1 text-[10px] text-[#2E7D32]">
+                        <i class="fa-solid fa-check-circle"></i>
+                        {{ codex.total_pages }} {% trans 'págs.' %}
+                    </span>
+                    {% elif codex.status == 'error' %}
+                    <span class="inline-flex items-center gap-1 text-[10px] text-[#C62828]">
+                        <i class="fa-solid fa-exclamation-triangle"></i>
+                        {% trans 'Error' %}
+                    </span>
+                    {% else %}
+                    <span class="inline-flex items-center gap-1 text-[10px] text-[#999]">
+                        <i class="fa-solid fa-hourglass"></i>
+                        {% trans 'Pendiente' %}
+                    </span>
+                    {% endif %}
+                </span>
+            </div>
+        </a>
+        {% endfor %}
+    </div>
+    {% else %}
+    <p class="text-[#8B7355] text-xs italic">{% trans 'No hay códices disponibles todavía.' %}</p>
+    {% endif %}
+</div>

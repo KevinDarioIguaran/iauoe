@@ -1,0 +1,123 @@
+{% extends 'base/base.html' %}
+{% load i18n %}
+
+{% block title %}{% trans 'Búsqueda - Biblioteca' %}{% endblock %}
+
+{% block content %}
+
+{% include 'partials/library/_library_navbar.html' %}
+
+<div class="max-w-4xl mx-auto m-5">
+
+    {% if query %}
+
+    {% if results %}
+
+    <div class="flex items-center gap-3 mb-6">
+        <div class="w-1 h-6 bg-[#C65D3B] rounded-full shrink-0"></div>
+        <p class="text-[#5C4A2A] text-sm">
+            {% trans 'Resultados para' %}
+            <span class="font-semibold text-[#C65D3B]">"{{ query }}"</span>
+        </p>
+    </div>
+
+    <div class="space-y-3">
+        {% for verse in results %}
+        <article class="bg-white border border-[#E8E0D0] rounded-xl p-5 hover:border-[#C65D3B]/100 hover:shadow-sm transition-all">
+            <div class="flex items-start gap-4">
+                <div class="shrink-0 mt-0.5">
+                    <a href="{% url 'library:chapter_detail' order=verse.book_order chapter_number=verse.chapter_number %}"
+                        class="inline-flex items-center gap-1.5 bg-[#FDF0EB] border border-[#C65D3B]/30 text-[#C65D3B] text-xs font-bold px-3 py-1.5 rounded-lg whitespace-nowrap hover:bg-[#C65D3B] hover:text-white transition-colors">
+                        <i class="fa-solid fa-bookmark text-[10px]"></i>
+                        {{ verse.book_name }} {{ verse.chapter_number }}:{{ verse.verse_number }}
+                    </a>
+                </div>
+                <p class="text-[#2C3E50] leading-relaxed text-sm flex-1">
+                    {{ verse.highlighted_text|safe }}
+                </p>
+            </div>
+        </article>
+        {% endfor %}
+    </div>
+
+    {% else %}
+
+    <div class="mt-10 flex flex-col items-center justify-center py-20 text-center">
+        <div class="w-16 h-16 rounded-full bg-[#F5EDE6] border-2 border-[#E8D5C8] flex items-center justify-center mb-5">
+            <i class="fa-solid fa-magnifying-glass text-2xl text-[#C65D3B]/50"></i>
+        </div>
+        <p class="text-[#3D3530] font-semibold text-base mb-1">{% trans 'Sin resultados' %}</p>
+        <p class="text-[#8B7355] text-sm">
+            {% trans 'No hay coincidencias para' %}
+            <span class="italic text-[#C65D3B]">"{{ query }}"</span>
+        </p>
+        <p class="text-[#8B7355] text-xs mt-1">{% trans 'Verifica la ortografía o prueba con otra referencia.' %}</p>
+    </div>
+
+    {% endif %}
+
+    {% else %}
+
+    <div class="mt-6 bg-white border border-[#E8E0D0] rounded-xl overflow-hidden">
+        <div class="bg-[#3D3530] px-6 py-4 flex items-center gap-3">
+            <div class="w-8 h-8 rounded-lg bg-[#C65D3B] flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-lightbulb text-white text-sm"></i>
+            </div>
+            <span class="text-[#F5F1E8] font-semibold text-sm tracking-wide uppercase">{% trans 'Consejos de búsqueda' %}</span>
+        </div>
+
+        <div class="divide-y divide-[#E8E0D0]">
+
+            <div class="flex items-start gap-4 px-6 py-5 hover:bg-[#FDFAF6] transition-colors">
+                <div class="shrink-0 w-10 h-10 rounded-xl bg-[#FDF0EB] border border-[#C65D3B]/20 flex items-center justify-center">
+                    <i class="fa-solid fa-book text-[#C65D3B]"></i>
+                </div>
+                <div>
+                    <p class="text-[#3D3530] font-semibold text-sm mb-1">{% trans 'Libro completo' %}</p>
+                    <p class="text-[#8B7355] text-xs leading-relaxed">
+                        {% trans 'Escribe' %}
+                        <span class="font-mono bg-[#F5F1E8] px-1.5 py-0.5 rounded text-[#5C4A2A] border border-[#E8E0D0]">Génesis</span>
+                        o
+                        <span class="font-mono bg-[#F5F1E8] px-1.5 py-0.5 rounded text-[#5C4A2A] border border-[#E8E0D0]">Éxodo</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="flex items-start gap-4 px-6 py-5 hover:bg-[#FDFAF6] transition-colors">
+                <div class="shrink-0 w-10 h-10 rounded-xl bg-[#FDF0EB] border border-[#C65D3B]/20 flex items-center justify-center">
+                    <i class="fa-solid fa-scroll text-[#C65D3B]"></i>
+                </div>
+                <div>
+                    <p class="text-[#3D3530] font-semibold text-sm mb-1">{% trans 'Capítulo' %}</p>
+                    <p class="text-[#8B7355] text-xs leading-relaxed">
+                        {% trans 'Escribe' %}
+                        <span class="font-mono bg-[#F5F1E8] px-1.5 py-0.5 rounded text-[#5C4A2A] border border-[#E8E0D0]">Génesis 1</span>
+                        o
+                        <span class="font-mono bg-[#F5F1E8] px-1.5 py-0.5 rounded text-[#5C4A2A] border border-[#E8E0D0]">Éxodo 20</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="flex items-start gap-4 px-6 py-5 hover:bg-[#FDFAF6] transition-colors">
+                <div class="shrink-0 w-10 h-10 rounded-xl bg-[#FDF0EB] border border-[#C65D3B]/20 flex items-center justify-center">
+                    <i class="fa-solid fa-bookmark text-[#C65D3B]"></i>
+                </div>
+                <div>
+                    <p class="text-[#3D3530] font-semibold text-sm mb-1">{% trans 'Versículo específico' %}</p>
+                    <p class="text-[#8B7355] text-xs leading-relaxed">
+                        {% trans 'Escribe' %}
+                        <span class="font-mono bg-[#F5F1E8] px-1.5 py-0.5 rounded text-[#5C4A2A] border border-[#E8E0D0]">{% trans "Juan 3:16" %}</span>
+                        o
+                        <span class="font-mono bg-[#F5F1E8] px-1.5 py-0.5 rounded text-[#5C4A2A] border border-[#E8E0D0]">{% trans "Salmos 23:1" %}</span>
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    {% endif %}
+
+</div>
+
+{% endblock %}

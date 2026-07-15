@@ -1,0 +1,33 @@
+{% load i18n %}
+<div id="bioFormTemplate" class="hidden" data-bio="{{ user.bio|default:'' }}" data-delete-url="{% url 'users:delete_bio' %}">
+    <form id="changeBioForm" onsubmit="submitBioForm(event)" data-url="{% url 'users:change_bio' %}" class="flex flex-col gap-5">
+        {% csrf_token %}
+        <div>
+            <label for="bio" class="block text-sm font-medium text-gray-700 mb-1">
+                {% trans "Biografía" %}
+            </label>
+            <textarea id="bio" name="bio" rows="6" placeholder="{% trans 'Cuéntanos algo sobre ti... al menos 5 caracteres' %}" maxlength="255"
+                class="w-full px-4 py-3 border-2 border-[#E8E0D0] focus:border-[#C65D3B] focus:outline-none rounded-lg text-sm text-[#2C3E50] placeholder-[#8B7355] resize-none transition-colors"
+                rows="4"
+            ></textarea>
+            <span id="bioError" class="text-red-500 text-sm mt-1"></span>
+            <span class="text-gray-500 text-xs mt-1">{% trans 'Máximo 255 caracteres' %}</span>
+        </div>
+        <div id="MessageBioContainer"></div>
+        <div class="flex gap-2 justify-end">
+            <button type="button"
+                class="flex flex-row justify-center items-center px-5 py-2 border border-red-400 text-red-700 rounded-lg hover:bg-red-50 transition-colors text-sm font-medium gap-2"
+                onclick="deleteBio()">
+                <i class="fa-solid fa-trash"></i>
+
+                {% trans "Eliminar" %}
+            </button>
+
+            <button type="submit"
+                class="flex flex-row justify-center items-center px-5 py-2 bg-[#C65D3B] text-white rounded-lg hover:bg-[#B54D2B] transition-colors text-sm font-medium flex items-center gap-2">
+                <i class="fa-solid fa-save"></i>
+                {% trans "Guardar" %}
+            </button>
+        </div>
+    </form>
+</div>
