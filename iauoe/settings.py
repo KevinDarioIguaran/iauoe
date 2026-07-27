@@ -47,11 +47,12 @@ INSTALLED_APPS = [
     'django_extensions',
     'django.contrib.humanize',
     'blog',
+    'linguistics',
     'library',
     'study',
     'count',
     'archeology',
-    'dictionaries',
+
     'django_dev_toolkit',
     'rest_framework',
 ]
@@ -86,7 +87,7 @@ TEMPLATES = [
                 'django.template.context_processors.request',
                 'django.contrib.auth.context_processors.auth',
                 'django.contrib.messages.context_processors.messages',
-                'library.context_processors.codex_list',
+
             ],
         },
     },

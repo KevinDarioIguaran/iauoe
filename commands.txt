@@ -1,4 +1,15 @@
-python manage.py load_torah: Descarga los 66 libros (rv1960)
-python manage.py load_torah --translation rv1909: Usa Reina Valera 1909
-python manage.py load_torah --clear: Borra todo y reimporta desde cero
-python manage.py load_torah --book GEN: Descarga un solo libro, ejemple Genesis
+python manage.py tanakh: Importa datos del Tanakh (lenguas originales)
+python manage.py tanakh --force: Borra todo y reimporta desde cero
+python manage.py tanakh --file path.json: Importa desde un archivo JSON custom
+
+# Traducción
+python manage.py tanakh --language en: Importa + traduce a inglés
+python manage.py tanakh -l fr: Importa + traduce a francés
+python manage.py tanakh -l ar: Importa + traduce a árabe
+python manage.py tanakh --all-languages: Importa + traduce a todos los idiomas
+python manage.py tanakh --translate-only: Solo traduce datos existentes (sin reimportar)
+python manage.py tanakh --all-languages --force: Limpia, importa y traduce todo
+
+# Combinaciones
+python manage.py tanakh -l en --force: Limpia, importa y traduce a inglés
+python manage.py tanakh -t -l es: Solo traduce existentes a español

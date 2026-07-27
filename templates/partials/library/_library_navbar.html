@@ -41,12 +41,6 @@
                     <span>{% trans 'Lista de Libros' %}</span>
                     <i id="chevron-icon" class="fa-solid fa-chevron-down text-xs transition-transform duration-200"></i>
                 </button>
-                <div class="hidden sm:block h-4 w-px bg-[#D4C5B0]"></div>
-                <a href="{% url 'library:codex_viewer' %}"
-                    class="flex items-center gap-2 text-[#C65D3B] font-semibold hover:text-[#B54D2B] transition-colors group w-fit">
-                    <i class="fa-solid fa-scroll-torah"></i>
-                    <span>{% trans 'Códices' %}</span>
-                </a>
             </div>
         </form>
 
@@ -55,9 +49,6 @@
                 <div>
                     {% include "partials/library/_book_list.html" %}
                 </div>
-                <div>
-                    {% include "partials/library/_codex_list.html" %}
-                </div>
             </div>
         </div>
 
@@ -65,14 +56,24 @@
 </header>
 
 <script>
-    function toggleBooksList() {
+    window.toggleBooksList = function () {
         const panel = document.getElementById('books-panel');
         const chevron = document.getElementById('chevron-icon');
-        panel.classList.toggle('hidden');
-        chevron.classList.toggle('rotate-180');
-    }
 
-    function filterCatalog(catalogId) {
+        if (!panel) return;
+
+        const open = panel.classList.contains('hidden');
+
+        if (open) {
+            panel.classList.remove('hidden');
+            chevron.classList.add('rotate-180');
+        } else {
+            panel.classList.add('hidden');
+            chevron.classList.remove('rotate-180');
+        }
+    };
+
+    window.filterCatalog = function(catalogId) {
         document.querySelectorAll('.catalog-tab').forEach(tab => {
             tab.classList.remove('active-tab', 'bg-[#C65D3B]', 'text-white', 'border-[#C65D3B]');
             tab.classList.add('border-[#E8E0D0]', 'text-[#8B7355]');
@@ -91,5 +92,5 @@
             const show = !catalogId || chip.dataset.catalog === catalogId;
             chip.classList.toggle('hidden', !show);
         });
-    }
+    };
 </script>

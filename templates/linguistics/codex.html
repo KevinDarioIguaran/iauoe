@@ -1,0 +1,142 @@
+{% extends 'base/base.html' %}
+{% load i18n %}
+{% load static %}
+
+{% block title %}{% trans 'Códex' %}{% endblock %}
+
+{% block content %}
+<div class="container mx-auto px-4 py-8 max-w-7xl">
+
+    <div class="mb-8">
+        <div class="flex items-center gap-3 mb-2">
+            <i class="fa-solid fa-scroll-torah text-2xl text-[#C65D3B]"></i>
+            <h1 class="text-3xl font-bold text-[#2C3E50]">{% trans 'Códex' %}</h1>
+        </div>
+        <p class="text-[#8B7355]">{% trans 'Consulta lingüística pública de léxico bíblico' %}</p>
+    </div>
+
+    <div class="relative mb-8" id="codex-search-container">
+        <div class="flex items-center gap-2">
+            <div class="relative flex-1">
+                <i class="fa-solid fa-search absolute left-4 top-1/2 -translate-y-1/2 text-[#8B7355]"></i>
+                <input
+                    type="text"
+                    id="codex-search-input"
+                    class="w-full pl-11 pr-4 py-3 border-2 border-[#E8E0D0] focus:border-[#C65D3B] focus:outline-none rounded-lg text-sm text-[#2C3E50] placeholder-[#8B7355] transition-colors"
+                    placeholder="{% trans 'Buscar por número Strong, lema o transliteración...' %}"
+                    autocomplete="off"
+                >
+            </div>
+        </div>
+        <div id="codex-suggestions" class="hidden absolute left-0 right-0 mt-1 bg-white border-2 border-[#E8E0D0] rounded-lg shadow-lg z-50 max-h-96 overflow-y-auto"></div>
+    </div>
+
+    {% if entry %}
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="bg-white rounded-xl p-5">
+            <div class="flex items-center justify-between mb-4">
+                <div class="flex items-center gap-3">
+                    <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold
+                        {% if entry.language == 'he' %}bg-blue-100 text-blue-800{% else %}bg-green-100 text-green-800{% endif %}">
+                        {{ entry.language_display }}
+                    </span>
+                    <h2 class="text-2xl font-bold text-[#2C3E50]">{{ entry.strong_number }}</h2>
+                </div>
+                <button onclick="copyStrongNumber()" class="text-[#8B7355] hover:text-[#C65D3B] transition-colors" title="{% trans 'Copiar' %}">
+                    <i class="fa-solid fa-copy"></i>
+                </button>
+            </div>
+
+            <div class="mb-4">
+                <div class="text-xs uppercase tracking-wider text-[#8B7355] mb-1">{% trans 'Lema' %}</div>
+                <div class="text-lg font-medium text-[#2C3E50]">{{ entry.lemma }}</div>
+            </div>
+
+            {% if entry.transliteration %}
+            <div class="mb-4">
+                <div class="text-xs uppercase tracking-wider text-[#8B7355] mb-1">{% trans 'Transliteración' %}</div>
+                <div class="text-lg text-[#5C4A2A] italic">{{ entry.transliteration }}</div>
+            </div>
+            {% endif %}
+
+            {% if entry.part_of_speech %}
+            <div class="mb-4">
+                <div class="text-xs uppercase tracking-wider text-[#8B7355] mb-1">{% trans 'Tipo gramatical' %}</div>
+                <div class="text-sm font-medium text-[#2C3E50]">{{ entry.part_of_speech }}</div>
+            </div>
+            {% endif %}
+
+            {% if morphology %}
+            <div class="border-t border-[#E8E0D0] pt-4 mt-4">
+                <div class="text-xs uppercase tracking-wider text-[#8B7355] mb-3">{% trans 'Morfológia' %}</div>
+                <div class="grid grid-cols-2 gap-3">
+                    {% if morphology.gender %}
+                    <div>
+                        <span class="text-xs text-[#8B7355]">{% trans 'Género' %}</span>
+                        <div class="text-sm font-medium text-[#2C3E50]">{{ morphology.gender }}</div>
+                    </div>
+                    {% endif %}
+                    {% if morphology.number %}
+                    <div>
+                        <span class="text-xs text-[#8B7355]">{% trans 'Número' %}</span>
+                        <div class="text-sm font-medium text-[#2C3E50]">{{ morphology.number }}</div>
+                    </div>
+                    {% endif %}
+                    {% if morphology.binyan %}
+                    <div>
+                        <span class="text-xs text-[#8B7355]">{% trans 'Patrón verbal' %}</span>
+                        <div class="text-sm font-medium text-[#2C3E50]">{{ morphology.binyan }}</div>
+                    </div>
+                    {% endif %}
+                    {% if morphology.tense %}
+                    <div>
+                        <span class="text-xs text-[#8B7355]">{% trans 'Tiempo' %}</span>
+                        <div class="text-sm font-medium text-[#2C3E50]">{{ morphology.tense }}</div>
+                    </div>
+                    {% endif %}
+                    {% if morphology.person %}
+                    <div>
+                        <span class="text-xs text-[#8B7355]">{% trans 'Persona' %}</span>
+                        <div class="text-sm font-medium text-[#2C3E50]">{{ morphology.person }}</div>
+                    </div>
+                    {% endif %}
+                    {% if morphology.state %}
+                    <div>
+                        <span class="text-xs text-[#8B7355]">{% trans 'Estado' %}</span>
+                        <div class="text-sm font-medium text-[#2C3E50]">{{ morphology.state }}</div>
+                    </div>
+                    {% endif %}
+                </div>
+            </div>
+            {% endif %}
+
+            {% if entry.gloss or entry.definition %}
+            <div class="border-t border-[#E8E0D0] pt-4 mt-4">
+                <div class="text-xs uppercase tracking-wider text-[#8B7355] mb-1">{% trans 'Significado' %}</div>
+                <div class="text-sm text-[#2C3E50]">{{ entry.gloss|default:entry.definition }}</div>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+
+    {% elif not entry and not search_performed %}
+    <div class="text-center py-16">
+        <i class="fa-solid fa-scroll-torah text-6xl text-[#E8E0D0] mb-4"></i>
+        <h3 class="text-xl font-bold text-[#2C3E50] mb-2">{% trans 'Consulta lingüística' %}</h3>
+        <p class="text-[#8B7355] max-w-md mx-auto">{% trans 'Busca una palabra por su número Strong, lema o transliteración para consultar su morfología y significado.' %}</p>
+    </div>
+    {% else %}
+    <div class="text-center py-16">
+        <i class="fa-solid fa-magnifying-glass text-6xl text-[#8B7355] mb-4"></i>
+        <h3 class="text-xl font-bold text-[#2C3E50] mb-2">{% trans 'Sin resultados' %}</h3>
+        <p class="text-[#8B7355]">{% trans 'No se encontró ninguna entrada que coincida con tu búsqueda.' %}</p>
+    </div>
+    {% endif %}
+
+    <input type="hidden" id="codex-csrf-token" value="{{ csrf_token }}">
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script src="{% static 'js/linguistics/codex.js' %}"></script>
+{% endblock %}

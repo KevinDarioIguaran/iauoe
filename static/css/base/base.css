@@ -151,17 +151,16 @@
     border-radius: 1rem 1rem 0 0;
 }
 
-.sidebar-collapsed aside {
+#sidebar {
+    transition: margin-left 0.3s ease-in-out;
+}
+
+.sidebar-collapsed #sidebar {
     margin-left: -18rem;
 }
 
 .sidebar-collapsed main {
     margin-left: 0;
-}
-
-
-aside {
-    transition: margin-left 0.3s ease-in-out;
 }
 
 main {

@@ -11,7 +11,7 @@ urlpatterns = [
     path('library/', include('library.urls')),
     path('study/', include('study.urls')),
     path('cuenta/', include('users.urls')),
-    path('dictionaries/', include('dictionaries.urls')),
+    path('linguistics/', include('linguistics.urls')),
     path('admin/', admin.site.urls),
 
   #  path('api/', include('library.api.urls')),

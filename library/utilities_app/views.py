@@ -56,7 +56,7 @@ def parse_reference(query, book_qs, book_translations=None):
     best_score = 0
 
     for b in book_qs:
-        book_title = book_translations.get(b.id).title if book_translations and book_translations.get(b.id) else b.title_es
+        book_title = book_translations.get(b.id).title if book_translations and book_translations.get(b.id) else b.title
         norm_name = normalize(book_title)
 
         if raw_book == norm_name:

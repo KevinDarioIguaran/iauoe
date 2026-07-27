@@ -1,0 +1,44 @@
+{% extends 'base/base.html' %}
+{% load i18n %}
+
+{% block title %}{% trans 'Eliminar Derivación' %}{% endblock %}
+
+{% block content %}
+<div class="container mx-auto px-4 py-8">
+    <div class="max-w-2xl mx-auto">
+        <div class="bg-white rounded-xl shadow-parchment border border-[#E8E0D0] p-6">
+            <div class="text-center mb-6">
+                <i class="fa-solid fa-exclamation-triangle text-6xl text-red-500 mb-4"></i>
+                <h1 class="text-2xl font-bold text-[#2C3E50] mb-2">{% trans '¿Estás seguro?' %}</h1>
+                <p class="text-[#8B7355]">{% trans 'Esta acción no se puede deshacer.' %}</p>
+            </div>
+
+            <div class="bg-red-50 border border-red-200 rounded-lg p-4 mb-6">
+                <h2 class="text-lg font-semibold text-red-800 mb-2">{% trans 'Derivación a eliminar:' %}</h2>
+                <div class="space-y-1">
+                    <p class="text-red-700"><strong>{% trans 'Entrada origen:' %}</strong> {{ derivation.entry.strong_number }} - {{ derivation.entry.lemma }}</p>
+                    {% if derivation.related_entry %}
+                    <p class="text-red-700"><strong>{% trans 'Entrada relacionada:' %}</strong> {{ derivation.related_entry.strong_number }} - {{ derivation.related_entry.lemma }}</p>
+                    {% endif %}
+                    {% if derivation.text %}
+                    <p class="text-red-700"><strong>{% trans 'Texto:' %}</strong> {{ derivation.text|truncatechars:100 }}</p>
+                    {% endif %}
+                    <p class="text-red-700"><strong>{% trans 'Tipo:' %}</strong> {{ derivation.get_type_display }}</p>
+                </div>
+            </div>
+
+            <form method="post" class="flex items-center justify-center gap-4">
+                {% csrf_token %}
+                <button type="submit" 
+                        class="px-6 py-3 bg-red-600 text-white rounded-lg hover:bg-red-700 transition-colors font-medium">
+                    <i class="fa-solid fa-trash mr-2"></i>{% trans 'Sí, eliminar' %}
+                </button>
+                <a href="{% url 'linguistics:strongs_entry_detail' derivation.entry.pk %}" 
+                   class="px-6 py-3 bg-gray-200 text-[#2C3E50] rounded-lg hover:bg-gray-300 transition-colors font-medium">
+                    {% trans 'Cancelar' %}
+                </a>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}

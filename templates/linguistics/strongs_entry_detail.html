@@ -1,0 +1,154 @@
+{% extends 'base/base.html' %}
+{% load i18n %}
+{% load static %}
+
+{% block title %}{{ entry.strong_number }} - {{ entry.lemma }}{% endblock %}
+
+{% block content %}
+<div class="container mx-auto px-4 py-8">
+    <div class="mb-6">
+        <a href="{% url 'linguistics:strongs_entry_list' %}" 
+           class="inline-flex items-center text-[#C65D3B] hover:text-[#B54D2B] transition-colors">
+            <i class="fa-solid fa-arrow-left mr-2"></i>
+            {% trans 'Volver a la lista' %}
+        </a>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div class="lg:col-span-2">
+            <div class="bg-white rounded-xl shadow-parchment border border-[#E8E0D0] p-6 mb-6">
+                <div class="flex items-start justify-between mb-4">
+                    <div>
+                        <h1 class="text-3xl font-bold text-[#2C3E50] mb-2">{{ entry.strong_number }}</h1>
+                        <div class="flex items-center gap-3 mb-3">
+                            <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium 
+                                {% if entry.language == 'he' %}bg-blue-100 text-blue-800{% else %}bg-green-100 text-green-800{% endif %}">
+                                {{ entry.language_display }}
+                            </span>
+                            {% if entry.part_of_speech %}
+                            <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-[#F5F1E8] text-[#5A5048]">
+                                {{ entry.part_of_speech }}
+                            </span>
+                            {% endif %}
+                        </div>
+                    </div>
+                    <button id="copy-btn"
+                       data-strong="{{ entry.strong_number }}"
+                       data-lemma="{{ entry.lemma }}"
+                       class="px-3 py-2 bg-[#C65D3B] text-white rounded-lg hover:bg-[#B54D2B] transition-colors text-sm">
+                        <i class="fa-solid fa-copy mr-2"></i>{% trans 'Copiar' %}
+                    </button>
+                </div>
+
+                <div class="space-y-4">
+                    <div>
+                        <h3 class="text-sm font-medium text-[#8B7355] uppercase tracking-wider mb-1">{% trans 'Lema' %}</h3>
+                        <p class="text-lg font-bold text-[#2C3E50]">{{ entry.lemma }}</p>
+                    </div>
+
+                    {% if entry.transliteration %}
+                    <div>
+                        <h3 class="text-sm font-medium text-[#8B7355] uppercase tracking-wider mb-1">{% trans 'Transliteración' %}</h3>
+                        <p class="text-[#2C3E50] italic">{{ entry.transliteration }}</p>
+                    </div>
+                    {% endif %}
+
+                    {% if entry.pronunciation %}
+                    <div>
+                        <h3 class="text-sm font-medium text-[#8B7355] uppercase tracking-wider mb-1">{% trans 'Pronunciación' %}</h3>
+                        <p class="text-[#2C3E50]">{{ entry.pronunciation }}</p>
+                    </div>
+                    {% endif %}
+
+                    {% if entry.root %}
+                    <div>
+                        <h3 class="text-sm font-medium text-[#8B7355] uppercase tracking-wider mb-1">{% trans 'Raíz' %}</h3>
+                        <p class="text-[#2C3E50]">{{ entry.root }}</p>
+                    </div>
+                    {% endif %}
+
+                    {% if entry.etymology %}
+                    <div>
+                        <h3 class="text-sm font-medium text-[#8B7355] uppercase tracking-wider mb-1">{% trans 'Etimología' %}</h3>
+                        <p class="text-[#2C3E50] text-sm">{{ entry.etymology }}</p>
+                    </div>
+                    {% endif %}
+
+                    {% if entry.frequency %}
+                    <div>
+                        <h3 class="text-sm font-medium text-[#8B7355] uppercase tracking-wider mb-1">{% trans 'Frecuencia' %}</h3>
+                        <p class="text-[#2C3E50]">{{ entry.frequency }}</p>
+                    </div>
+                    {% endif %}
+                </div>
+            </div>
+
+            {% if entry.gloss or entry.definition %}
+            <div class="bg-white rounded-xl shadow-parchment border border-[#E8E0D0] p-6 mb-6">
+                <h2 class="text-xl font-bold text-[#2C3E50] mb-4">{% trans 'Definición' %}</h2>
+                <div class="border-l-4 border-[#C65D3B] pl-4 py-2">
+                    {% if entry.gloss %}
+                    <p class="text-[#2C3E50] font-medium">{{ entry.gloss }}</p>
+                    {% endif %}
+                    {% if entry.definition and entry.definition != entry.gloss %}
+                    <p class="text-[#5A5048] text-sm mt-1">{{ entry.definition }}</p>
+                    {% endif %}
+                </div>
+            </div>
+            {% endif %}
+        </div>
+
+        <div class="lg:col-span-1">
+            {% if morphology %}
+            <div class="bg-white rounded-xl shadow-parchment border border-[#E8E0D0] p-6">
+                <h2 class="text-xl font-bold text-[#2C3E50] mb-4">{% trans 'Morfología' %}</h2>
+                <div class="space-y-3">
+                    {% if morphology.gender %}
+                    <div>
+                        <span class="text-xs text-[#8B7355] uppercase tracking-wider">{% trans 'Género' %}</span>
+                        <div class="text-sm font-medium text-[#2C3E50]">{{ morphology.gender }}</div>
+                    </div>
+                    {% endif %}
+                    {% if morphology.number %}
+                    <div>
+                        <span class="text-xs text-[#8B7355] uppercase tracking-wider">{% trans 'Número' %}</span>
+                        <div class="text-sm font-medium text-[#2C3E50]">{{ morphology.number }}</div>
+                    </div>
+                    {% endif %}
+                    {% if morphology.person %}
+                    <div>
+                        <span class="text-xs text-[#8B7355] uppercase tracking-wider">{% trans 'Persona' %}</span>
+                        <div class="text-sm font-medium text-[#2C3E50]">{{ morphology.person }}</div>
+                    </div>
+                    {% endif %}
+                    {% if morphology.tense %}
+                    <div>
+                        <span class="text-xs text-[#8B7355] uppercase tracking-wider">{% trans 'Tiempo' %}</span>
+                        <div class="text-sm font-medium text-[#2C3E50]">{{ morphology.tense }}</div>
+                    </div>
+                    {% endif %}
+                    {% if morphology.binyan %}
+                    <div>
+                        <span class="text-xs text-[#8B7355] uppercase tracking-wider">{% trans 'Patrón verbal' %}</span>
+                        <div class="text-sm font-medium text-[#2C3E50]">{{ morphology.binyan }}</div>
+                    </div>
+                    {% endif %}
+                    {% if morphology.state %}
+                    <div>
+                        <span class="text-xs text-[#8B7355] uppercase tracking-wider">{% trans 'Estado' %}</span>
+                        <div class="text-sm font-medium text-[#2C3E50]">{{ morphology.state }}</div>
+                    </div>
+                    {% endif %}
+                    {% if morphology.voice %}
+                    <div>
+                        <span class="text-xs text-[#8B7355] uppercase tracking-wider">{% trans 'Voz' %}</span>
+                        <div class="text-sm font-medium text-[#2C3E50]">{{ morphology.voice }}</div>
+                    </div>
+                    {% endif %}
+                </div>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+</div>
+{% endblock %}

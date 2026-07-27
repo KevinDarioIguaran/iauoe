@@ -8,29 +8,39 @@
 
 {% include 'partials/library/_library_navbar.html' %}
 
-<div class="max-w-4xl mx-auto m-5">
+<div class="max-w-[1600px] mx-auto m-5 px-4">
 
-    <div class="bg-white border border-[#E8E0D0] rounded-xl overflow-hidden mb-6">
-        <div class="bg-[#3D3530] px-6 py-5">
+    <div class="bg-white border border-[#E8E0D0] rounded-xl overflow-hidden mb-4">
+        <div class="bg-[#3D3530] px-6 py-4">
             <div class="flex items-center gap-4">
                 <a href="{% url 'library:book_detail' order=book.order %}"
-                    class="w-12 h-12 rounded-xl bg-[#C65D3B] flex items-center justify-center shrink-0">
-                    <i class="fa-solid fa-scroll text-white text-lg"></i>
+                    class="w-10 h-10 rounded-xl bg-[#C65D3B] flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-scroll text-white text-sm"></i>
                 </a>
                 <div class="flex-1 min-w-0">
-                    <h1 class="text-[#F5F1E8] font-bold text-xl leading-tight">{{ book_translation.title }}</h1>
-                    <div class="flex items-center gap-3 mt-1">
-                        <span class="text-[#C65D3B] text-xs font-semibold uppercase tracking-wider">
-                            {% trans "Capítulo" %} {{ chapter.number }}
-                        </span>
-                    </div>
+                    <h1 class="text-[#F5F1E8] font-bold text-lg leading-tight">{{ book_translation.title }}</h1>
+                    <span class="text-[#C65D3B] text-xs font-semibold uppercase tracking-wider">
+                        {% trans "Capítulo" %} {{ chapter.number }}
+                    </span>
                 </div>
-                <div class="flex items-center gap-3 shrink-0">
-                    <button id="toggle-strongs" onclick="toggleStrongs()"
+                <div class="flex items-center gap-2 shrink-0">
+                    <button id="toggle-view" onclick="toggleView()"
+                        class="flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-bold transition-colors
+                        bg-[#4A423C] text-[#F5F1E8] hover:bg-[#C65D3B]">
+                        <i class="fa-solid fa-columns"></i>
+                        <span id="view-label">{% trans "Split" %}</span>
+                    </button>
+                    <button id="toggle-strong" onclick="toggleStrong()"
+                        class="flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-bold transition-colors
+                        bg-[#4A423C] text-[#F5F1E8] hover:bg-[#C65D3B]">
+                        <i class="fa-solid fa-hashtag"></i>
+                        <span>{% trans "Strong" %}</span>
+                    </button>
+                    <button id="toggle-translit" onclick="toggleTranslit()"
                         class="flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-bold transition-colors
                         bg-[#4A423C] text-[#F5F1E8] hover:bg-[#C65D3B]">
                         <i class="fa-solid fa-language"></i>
-                        <span id="strongs-label">Strong's</span>
+                        <span>{% trans "Transliteración" %}</span>
                     </button>
                     {% if verses %}
                     <span class="inline-flex items-center gap-2 bg-[#C65D3B]/20 border border-[#C65D3B]/40 text-[#F5F1E8] text-xs font-bold px-3 py-1.5 rounded-lg">
@@ -43,27 +53,63 @@
         </div>
     </div>
 
-    <div class="space-y-3 mb-5">
-        {% for verse in verses %}
-        <article class="bg-white border border-[#E8E0D0] rounded-xl p-5 hover:border-[#C65D3B]/100 hover:shadow-sm transition-all">
-            <div class="flex items-start gap-4">
-                <div class="shrink-0 mt-0.5">
-                    <div class="inline-flex items-center gap-1.5 bg-[#FDF0EB] border border-[#C65D3B]/30 text-[#C65D3B] text-xs font-bold px-3 py-1.5 rounded-lg whitespace-nowrap hover:bg-[#C65D3B] hover:text-white transition-colors">
-                        <i class="fa-solid fa-bookmark text-[10px]"></i>
-                        {{ book_translation.title }} {{ chapter.number }}:{{ verse.verse.number }}
+    <div id="split-container" class="flex gap-4 mb-5">
+        <div id="pane-translation" class="flex-1 min-w-0 space-y-2">
+            {% for verse in verses %}
+            <article class="bg-white border border-[#E8E0D0] rounded-xl p-4 hover:border-[#C65D3B]/50 transition-all"
+                     data-verse="{{ verse.verse.number }}">
+                <div class="flex items-start gap-3">
+                    <div class="shrink-0 mt-0.5">
+                        <span class="inline-flex items-center gap-1 bg-[#FDF0EB] border border-[#C65D3B]/30 text-[#C65D3B] text-[10px] font-bold px-2 py-1 rounded-md whitespace-nowrap">
+                            {{ verse.verse.number }}
+                        </span>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <p class="text-[#2C3E50] leading-relaxed text-sm">
+                            {% if verse.trans_words %}
+                            {% for tw in verse.trans_words %}<span class="trans-word cursor-pointer" data-orig-word-id="{{ tw.orig_word_id|default:'' }}" onclick="if(this.dataset.origWordId) handleTranslationWordClick(this)">{{ tw.text }}<sup class="strong-num text-[#C65D3B] text-[9px] hidden" onclick="event.stopPropagation(); if(this.parentElement.dataset.origWordId) handleTranslationWordClick(this.parentElement)">{{ tw.strong_number }}</sup></span> {% endfor %}
+                            {% else %}
+                            {{ verse.text }}
+                            {% endif %}
+                        </p>
                     </div>
                 </div>
-                <div class="flex-1">
-                    <p class="text-[#2C3E50] leading-relaxed text-sm" id="verse-text-{{ verse.verse.number }}">{{ verse.text }}</p>
-                    {% if verse.words %}
-                    <p class="text-[#2C3E50] leading-relaxed text-sm hidden" id="verse-interlinear-{{ verse.verse.number }}">
-                        {% for w in verse.words %}<span class="word-group" data-word="{{ w.original }}" data-strongs="{{ w.strongs_number }}" data-translation="{{ w.translation }}"><span class="original-word">{{ w.original }}</span><sup class="strongs-tag hidden text-[10px] text-[#C65D3B] font-bold ml-0.5 cursor-pointer" title="{{ w.translation }} ({{ w.strongs_number }})" onclick="goToCodex('{{ w.strongs_number }}', '{{ language_code }}')">{{ w.strongs_number }}</sup> </span>{% endfor %}
-                    </p>
-                    {% endif %}
+            </article>
+            {% endfor %}
+        </div>
+
+        <div id="pane-original" class="flex-1 min-w-0 space-y-2 border-l border-[#E8E0D0] pl-4">
+            {% for verse in verses %}
+            <article class="bg-white border border-[#E8E0D0] rounded-xl p-4 hover:border-[#C65D3B]/50 transition-all"
+                     data-verse="{{ verse.verse.number }}">
+                <div class="flex items-start gap-3">
+                    <div class="shrink-0 mt-0.5">
+                        <span class="inline-flex items-center gap-1 bg-[#FDF0EB] border border-[#C65D3B]/30 text-[#C65D3B] text-[10px] font-bold px-2 py-1 rounded-md whitespace-nowrap">
+                            {{ verse.verse.number }}
+                        </span>
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        {% if verse.original_words %}
+                        <p class="leading-relaxed text-sm {% if verse.original_words.0.is_rtl %}text-right{% endif %}" dir="{% if verse.original_words.0.is_rtl %}rtl{% else %}ltr{% endif %}">
+                            {% for w in verse.original_words %}<span class="word-token cursor-pointer hover:bg-[#C65D3B]/10 rounded px-0.5 transition-colors"
+                                onclick="showWordDetail(this)"
+                                data-word-id="{{ w.id }}"
+                                data-text="{{ w.text }}"
+                                data-translit="{{ w.transliteration }}"
+                                data-lema="{{ w.lema }}"
+                                data-strong="{{ w.strong_number }}"
+                                data-morph="{{ w.morphology }}"
+                                data-morph-scheme="{{ w.morph_scheme }}"
+                                data-is-rtl="{{ w.is_rtl }}">{{ w.text }}<sup class="strong-num text-[#C65D3B] text-[9px] hidden">{{ w.strong_number }}</sup><span class="translit text-[#8B7355] text-[10px] hidden">{{ w.transliteration }}</span></span>{% if not forloop.last %} {% endif %}{% endfor %}
+                        </p>
+                        {% else %}
+                        <p class="text-gray-400 text-sm italic">{% trans "Sin texto original" %}</p>
+                        {% endif %}
+                    </div>
                 </div>
-            </div>
-        </article>
-        {% endfor %}
+            </article>
+            {% endfor %}
+        </div>
     </div>
 
     <div class="flex items-center gap-3 mb-6">
@@ -92,59 +138,234 @@
         <div class="flex-1"></div>
         {% endif %}
     </div>
-
 </div>
+
+<div id="word-detail-panel"
+    class="fixed top-0 right-0 h-full w-80 bg-white border-l border-[#E8E0D0] shadow-2xl transform translate-x-full transition-transform duration-300 z-50 flex flex-col">
+    <div class="bg-[#3D3530] px-4 py-3 flex items-center justify-between shrink-0">
+        <span class="text-[#F5F1E8] text-sm font-bold">
+            <i class="fa-solid fa-book-open mr-1"></i>
+            {% trans "Detalle de palabra" %}
+        </span>
+        <button onclick="closePanel()" class="text-[#F5F1E8] hover:text-[#C65D3B] transition-colors">
+            <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+    </div>
+    <div class="flex-1 overflow-y-auto p-4 space-y-4">
+        <div class="text-center pb-4 border-b border-[#E8E0D0]">
+            <div id="panel-word" class="text-3xl font-bold text-[#2C3E50] mb-1" dir="rtl"></div>
+            <div id="panel-strong" class="text-[#C65D3B] text-xs font-bold uppercase tracking-wider"></div>
+        </div>
+        <div>
+            <h4 class="text-[10px] uppercase tracking-wider text-[#8B7355] font-bold mb-1">{% trans "Lema" %}</h4>
+            <p id="panel-lema" class="text-[#2C3E50] text-sm"></p>
+        </div>
+        <div>
+            <h4 class="text-[10px] uppercase tracking-wider text-[#8B7355] font-bold mb-1">{% trans "Strong" %}</h4>
+            <p id="panel-strong-val" class="text-[#2C3E50] text-sm font-mono"></p>
+        </div>
+        <div>
+            <h4 class="text-[10px] uppercase tracking-wider text-[#8B7355] font-bold mb-1">{% trans "Morfología" %}</h4>
+            <p id="panel-morph" class="text-[#2C3E50] text-sm font-mono"></p>
+        </div>
+        <div id="panel-morph-row" class="hidden">
+            <h4 class="text-[10px] uppercase tracking-wider text-[#8B7355] font-bold mb-1">{% trans "Esquema" %}</h4>
+            <p id="panel-morph-scheme" class="text-[#2C3E50] text-sm font-mono"></p>
+        </div>
+    </div>
+</div>
+
+<div id="panel-overlay" class="fixed inset-0 bg-black/30 z-40 hidden" onclick="closePanel()"></div>
+
 {% endblock %}
 
 {% block extra_scripts %}
 <script>
 (function () {
-    var strongsVisible = false;
-    window.toggleStrongs = function () {
-        strongsVisible = !strongsVisible;
-        var tags = document.querySelectorAll('.strongs-tag');
-        var translations = document.querySelectorAll('[id^="verse-text-"]');
-        var interlinears = document.querySelectorAll('[id^="verse-interlinear-"]');
-        var label = document.getElementById('strongs-label');
-        var btn = document.getElementById('toggle-strongs');
-        for (var i = 0; i < tags.length; i++) {
-            if (strongsVisible) {
-                tags[i].classList.remove('hidden');
-            } else {
-                tags[i].classList.add('hidden');
-            }
-        }
-        for (var i = 0; i < translations.length; i++) {
-            if (strongsVisible) {
-                translations[i].classList.add('hidden');
-            } else {
-                translations[i].classList.remove('hidden');
-            }
-        }
-        for (var i = 0; i < interlinears.length; i++) {
-            if (strongsVisible) {
-                interlinears[i].classList.remove('hidden');
-            } else {
-                interlinears[i].classList.add('hidden');
-            }
-        }
-        if (strongsVisible) {
-            label.textContent = "Strong's ON";
-            btn.classList.add('bg-[#C65D3B]');
-            btn.classList.remove('bg-[#4A423C]');
+    var panelOpen = false;
+    
+    // Cargar configuración desde localStorage o usar defaults
+    var currentView = localStorage.getItem('library_view') || 'split';
+    var strongVisible = localStorage.getItem('library_strong_visible') === 'true';
+    var translitVisible = localStorage.getItem('library_translit_visible') === 'true';
+
+    // Aplicar configuración al cargar la página
+    function applySettings() {
+        // Aplicar vista
+        applyView(currentView);
+        
+        // Aplicar visibilidad de strong numbers en AMBOS lados
+        var nums = document.querySelectorAll('.strong-num');
+        if (strongVisible) {
+            nums.forEach(function (n) {
+                n.classList.remove('hidden');
+            });
+            var btn = document.getElementById('toggle-strong');
+            if (btn) btn.classList.add('bg-[#C65D3B]', 'text-white');
         } else {
-            label.textContent = "Strong's";
-            btn.classList.remove('bg-[#C65D3B]');
-            btn.classList.add('bg-[#4A423C]');
+            nums.forEach(function (n) {
+                n.classList.add('hidden');
+            });
+            var btn = document.getElementById('toggle-strong');
+            if (btn) btn.classList.remove('bg-[#C65D3B]', 'text-white');
+        }
+        
+        // Aplicar visibilidad de transliteración
+        var trs = document.querySelectorAll('.translit');
+        if (translitVisible) {
+            trs.forEach(function (t) {
+                t.classList.remove('hidden');
+            });
+            var btn2 = document.getElementById('toggle-translit');
+            if (btn2) btn2.classList.add('bg-[#C65D3B]', 'text-white');
+        } else {
+            trs.forEach(function (t) {
+                t.classList.add('hidden');
+            });
+            var btn2 = document.getElementById('toggle-translit');
+            if (btn2) btn2.classList.remove('bg-[#C65D3B]', 'text-white');
+        }
+    }
+
+    function applyView(view) {
+        var origPane = document.getElementById('pane-original');
+        var transPane = document.getElementById('pane-translation');
+        var label = document.getElementById('view-label');
+
+        origPane.classList.remove('hidden');
+        transPane.classList.remove('hidden');
+        transPane.classList.remove('w-full');
+        origPane.classList.remove('w-full');
+        transPane.classList.remove('flex-1');
+        origPane.classList.remove('flex-1');
+
+        if (view === 'translation') {
+            origPane.classList.add('hidden');
+            transPane.classList.add('w-full');
+            label.textContent = 'Traducción';
+        } else if (view === 'original') {
+            transPane.classList.add('hidden');
+            origPane.classList.add('w-full');
+            label.textContent = 'Original';
+        } else {
+            transPane.classList.add('flex-1');
+            origPane.classList.add('flex-1');
+            label.textContent = '{% trans "Split" %}';
+        }
+    }
+
+    window.toggleView = function () {
+        if (currentView === 'split') {
+            currentView = 'translation';
+        } else if (currentView === 'translation') {
+            currentView = 'original';
+        } else {
+            currentView = 'split';
+        }
+        localStorage.setItem('library_view', currentView);
+        applyView(currentView);
+    };
+
+    window.toggleStrong = function () {
+        var nums = document.querySelectorAll('.strong-num');
+        strongVisible = !strongVisible;
+        localStorage.setItem('library_strong_visible', strongVisible);
+        
+        nums.forEach(function (n) {
+            if (strongVisible) {
+                n.classList.remove('hidden');
+            } else {
+                n.classList.add('hidden');
+            }
+        });
+        
+        var btn = document.getElementById('toggle-strong');
+        if (strongVisible) {
+            btn.classList.add('bg-[#C65D3B]', 'text-white');
+        } else {
+            btn.classList.remove('bg-[#C65D3B]', 'text-white');
         }
     };
-    window.goToCodex = function (strongsNumber, langCode) {
-        var url = '/dictionaries/strongs/by-number/' + encodeURIComponent(strongsNumber.toUpperCase()) + '/';
-        if (langCode) {
-            url += '?lang=' + encodeURIComponent(langCode);
+
+    window.toggleTranslit = function () {
+        var trs = document.querySelectorAll('.translit');
+        translitVisible = !translitVisible;
+        localStorage.setItem('library_translit_visible', translitVisible);
+        
+        trs.forEach(function (t) {
+            if (translitVisible) {
+                t.classList.remove('hidden');
+            } else {
+                t.classList.add('hidden');
+            }
+        });
+        
+        var btn = document.getElementById('toggle-translit');
+        if (translitVisible) {
+            btn.classList.add('bg-[#C65D3B]', 'text-white');
+        } else {
+            btn.classList.remove('bg-[#C65D3B]', 'text-white');
         }
-        window.location.href = url;
     };
+
+    // Aplicar configuración cuando el DOM esté listo
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', applySettings);
+    } else {
+        applySettings();
+    }
+
+    window.showWordDetail = function (el) {
+        var panel = document.getElementById('word-detail-panel');
+        var overlay = document.getElementById('panel-overlay');
+
+        document.getElementById('panel-word').textContent = el.dataset.text;
+        document.getElementById('panel-strong').textContent = el.dataset.morph || '';
+        document.getElementById('panel-lema').textContent = el.dataset.lema || '—';
+        document.getElementById('panel-strong-val').textContent = el.dataset.strong || '—';
+        document.getElementById('panel-morph').textContent = el.dataset.morph || '—';
+
+        var schemeRow = document.getElementById('panel-morph-row');
+        if (el.dataset.morphScheme) {
+            schemeRow.classList.remove('hidden');
+            document.getElementById('panel-morph-scheme').textContent = el.dataset.morphScheme;
+        } else {
+            schemeRow.classList.add('hidden');
+        }
+
+        var wordRtl = el.dataset.isRtl === 'True';
+        var wordEl = document.getElementById('panel-word');
+        wordEl.dir = wordRtl ? 'rtl' : 'ltr';
+
+        panel.classList.remove('translate-x-full');
+        overlay.classList.remove('hidden');
+        panelOpen = true;
+    };
+
+    window.closePanel = function () {
+        var panel = document.getElementById('word-detail-panel');
+        var overlay = document.getElementById('panel-overlay');
+        panel.classList.add('translate-x-full');
+        overlay.classList.add('hidden');
+        panelOpen = false;
+    };
+
+    window.handleTranslationWordClick = function (el) {
+        var origWordId = el.dataset.origWordId;
+        if (origWordId) {
+            // Buscar la palabra original correspondiente
+            var origWord = document.querySelector('[data-word-id="' + origWordId + '"]');
+            if (origWord) {
+                showWordDetail(origWord);
+            }
+        }
+    };
+
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && panelOpen) {
+            closePanel();
+        }
+    });
 })();
 </script>
 {% endblock %}

@@ -2,21 +2,10 @@
     const toggleBtn = document.getElementById('sidebar-toggle');
     const appContainer = document.getElementById('app-container');
     const icon = toggleBtn.querySelector('i');
-    let isOpen = true;
 
-    const savedState = localStorage.getItem('sidebarOpen');
-    if (savedState !== null) {
-        isOpen = savedState === 'true';
-        if (!isOpen) {
-            appContainer.classList.add('sidebar-collapsed');
-            icon.classList.remove('fa-bars');
-            icon.classList.add('fa-chevron-right');
-        }
-    }
+    let isOpen = localStorage.getItem('sidebarOpen') !== 'false';
 
-    toggleBtn.addEventListener('click', function () {
-        isOpen = !isOpen;
-
+    function updateSidebar() {
         if (isOpen) {
             appContainer.classList.remove('sidebar-collapsed');
             icon.classList.remove('fa-chevron-right');
@@ -26,8 +15,15 @@
             icon.classList.remove('fa-bars');
             icon.classList.add('fa-chevron-right');
         }
+    }
 
+    updateSidebar();
+
+    toggleBtn.addEventListener('click', function () {
+        isOpen = !isOpen;
         localStorage.setItem('sidebarOpen', isOpen);
+
+        updateSidebar();
     });
 })();
 
